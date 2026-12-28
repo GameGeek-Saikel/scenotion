@@ -26,11 +26,11 @@ Use Node.js 22 (22.12+), 24, or 26 and later, npm 10 or later, and Chrome or Edg
 
 ### Install from npm
 
-Until the first release, use the Git instructions below. After release, choose one channel with a published version. For everyday use, choose `latest`.
+Use `latest` for everyday editing. To test another version, choose a channel with a published release.
 
 | Channel | Install command | Typical version |
 | --- | --- | --- |
-| Default | `npm install -g @gamegeek-saikel/scenotion@latest` | Release candidate such as `1.0.0-rc.1`, or a stable release |
+| Default | `npm install -g @gamegeek-saikel/scenotion@latest` | Release candidate such as `1.0.0-rc.2`, or a stable release |
 | Testing | `npm install -g @gamegeek-saikel/scenotion@beta` | Beta |
 | Experimental | `npm install -g @gamegeek-saikel/scenotion@alpha` | Alpha |
 
@@ -182,7 +182,7 @@ The script writes `reviews/seed-geometry-720p.mp4`. Use the original render for 
 
 ## Maintenance guides
 
-- [Scenotion 1.0.0-rc.1 installation, compatibility and plugin review (Chinese)](./docs/release-1.0.0.md)
+- [Scenotion 1.0.0-rc.2 installation, compatibility and plugin review (Chinese)](./docs/release-1.0.0.md)
 - [Editing backlog and acceptance criteria (Chinese)](./TODO.md)
 - [Editing workflows and shortcuts (Chinese)](./docs/resolve-comparison.md)
 - [Plugin host maintenance (Chinese)](./docs/plugin-maintenance.md)

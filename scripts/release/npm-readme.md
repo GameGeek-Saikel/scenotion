@@ -6,7 +6,7 @@
 
 使用 Node.js 22（至少 22.12）、24 或 26 及以上版本、npm 10 或更高版本，以及 Chrome 或 Edge。
 
-选择已发布的渠道安装。日常使用推荐 `latest`，其中通常包含候选版（如 `1.0.0-rc.1`）或正式版。渠道与版本号后缀独立。
+选择已发布的渠道安装。日常使用推荐 `latest`，其中通常包含候选版（如 `1.0.0-rc.2`）或正式版。渠道与版本号后缀独立。
 
 ~~~bash
 npm install -g @gamegeek-saikel/scenotion@latest

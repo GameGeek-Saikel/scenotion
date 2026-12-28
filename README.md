@@ -26,11 +26,11 @@ Scenotion 是独立项目，与 Motion Canvas 无隶属关系。
 
 ### 通过 npm 安装
 
-首次发布前，请用下方的 Git 源码方式启动。发布后，选择一个已有版本的渠道安装。日常使用推荐 `latest`。
+日常使用推荐安装 `latest`。如需测试其他版本，请选择已发布的渠道。
 
 | 渠道 | 安装命令 | 常见版本 |
 | --- | --- | --- |
-| 默认渠道 | `npm install -g @gamegeek-saikel/scenotion@latest` | 候选版（如 `1.0.0-rc.1`）或正式版 |
+| 默认渠道 | `npm install -g @gamegeek-saikel/scenotion@latest` | 候选版（如 `1.0.0-rc.2`）或正式版 |
 | 测试渠道 | `npm install -g @gamegeek-saikel/scenotion@beta` | Beta 测试版 |
 | 实验渠道 | `npm install -g @gamegeek-saikel/scenotion@alpha` | Alpha 预览版 |
 
@@ -180,7 +180,7 @@ npm run review -- "output/Seed Geometry.mp4" seed-geometry
 
 ## 维护文档
 
-- [Scenotion 1.0.0-rc.1 安装、兼容性和插件验收](./docs/release-1.0.0.md)
+- [Scenotion 1.0.0-rc.2 安装、兼容性和插件验收](./docs/release-1.0.0.md)
 - [剪辑待办与验收条件](./TODO.md)
 - [剪辑操作对照](./docs/resolve-comparison.md)
 - [插件宿主维护指南](./docs/plugin-maintenance.md)
