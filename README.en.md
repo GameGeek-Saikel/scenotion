@@ -30,7 +30,7 @@ Use `latest` for everyday editing. To test another version, choose a channel wit
 
 | Channel | Install command | Typical version |
 | --- | --- | --- |
-| Default | `npm install -g @gamegeek-saikel/scenotion@latest` | Release candidate such as `1.0.0-rc.2`, or a stable release |
+| Default | `npm install -g @gamegeek-saikel/scenotion@latest` | Release candidate such as `1.0.0-rc.3`, or a stable release |
 | Testing | `npm install -g @gamegeek-saikel/scenotion@beta` | Beta |
 | Experimental | `npm install -g @gamegeek-saikel/scenotion@alpha` | Alpha |
 
@@ -182,7 +182,7 @@ The script writes `reviews/seed-geometry-720p.mp4`. Use the original render for 
 
 ## Maintenance guides
 
-- [Scenotion 1.0.0-rc.2 installation, compatibility and plugin review (Chinese)](./docs/release-1.0.0.md)
+- [Scenotion 1.0.0-rc.3 installation, compatibility and plugin review (Chinese)](./docs/release-1.0.0.md)
 - [Editing backlog and acceptance criteria (Chinese)](./TODO.md)
 - [Editing workflows and shortcuts (Chinese)](./docs/resolve-comparison.md)
 - [Plugin host maintenance (Chinese)](./docs/plugin-maintenance.md)

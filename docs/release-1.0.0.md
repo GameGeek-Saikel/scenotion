@@ -1,6 +1,6 @@
-# Scenotion 1.0.0-rc.2 发布说明
+# Scenotion 1.0.0-rc.3 发布说明
 
-主应用、编辑器、UI 和 MCP 服务使用 `1.0.0-rc.2`。16 个内置插件和宿主插件 API 保留 `1.0.0`，项目文件格式保留 `2`。现有插件可继续用 `^1.0.0` 声明依赖。安装方式见[开始剪辑](../README.md#开始剪辑)。
+主应用、编辑器、UI 和 MCP 服务使用 `1.0.0-rc.3`。16 个内置插件和宿主插件 API 保留 `1.0.0`，项目文件格式保留 `2`。现有插件可继续用 `^1.0.0` 声明依赖。安装方式见[开始剪辑](../README.md#开始剪辑)。
 
 ## 暂存 npm 候选版
 
@@ -16,7 +16,7 @@ npm 的 Trusted Publisher 绑定到 `GameGeek-Saikel/scenotion` 的 `npm-stage.y
 
 ### 在本地暂存
 
-1. 运行 `npm run package:npm`，生成源码包和 `output/scenotion-1.0.0-rc.2/gamegeek-saikel-scenotion-1.0.0-rc.2.tgz`。检查归档文件和 SHA-256 摘要。
+1. 运行 `npm run package:npm`，生成源码包和 `output/scenotion-1.0.0-rc.3/gamegeek-saikel-scenotion-1.0.0-rc.3.tgz`。检查归档文件和 SHA-256 摘要。
 2. 在隔离环境安装该 tarball，验证 `scenotion --version` 和 `scenotion start`。检查项目库和样片。
 3. 运行 `npm run stage:npm -- --tag latest --dry-run` 演练，核对包名、版本和渠道。如需其他渠道，将 `latest` 换为 `beta` 或 `alpha`。
 4. 获得授权后运行 `npm run stage:npm -- --tag latest`。使用与演练一致的渠道。脚本先核验源码和安装包，再用 `npm stage publish` 暂存同一份 tarball。用 `npm stage list @gamegeek-saikel/scenotion` 查看记录。

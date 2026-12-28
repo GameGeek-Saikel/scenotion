@@ -39,7 +39,7 @@ Scenotion source is MIT. Direct dependencies:
 | `bcp-47` | 3.0.1 | MIT |
 | `iso-639-2` | 3.0.2 | MIT |
 | `language-subtag-registry` | 0.4.2 | CC0-1.0 |
-| `@scenotion/ui` (Motion Canvas UI fork) | 1.0.0-rc.2 | [MIT](./packages/scenotion-ui/LICENSE) for upstream code, [MIT](./packages/scenotion-ui/LICENSE.scenotion) for Scenotion modifications |
+| `@scenotion/ui` (Motion Canvas UI fork) | 1.0.0-rc.3 | [MIT](./packages/scenotion-ui/LICENSE) for upstream code, [MIT](./packages/scenotion-ui/LICENSE.scenotion) for Scenotion modifications |
 | `@motion-canvas/vite-plugin` | 3.17.2 | MIT |
 | `@codemirror/language` | 6.13.1 | MIT |
 | `@lezer/highlight` | 1.2.5 | MIT |

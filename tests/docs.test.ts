@@ -1,4 +1,5 @@
 import { spawnSync } from "node:child_process";
+import { createRequire } from "node:module";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { posix as path } from "node:path";
 import { marked } from "marked";
@@ -85,12 +86,37 @@ it("uses only the Chinese default and English README at the repository root", ()
 });
 
 it("documents the scoped npm package and the same three channels on every installation page", () => {
-  for (const file of [...readmes, "scripts/release/npm-readme.md"]) {
+  for (const file of readmes) {
     const page = readFileSync(file, "utf8");
     const installs = [...page.matchAll(/npm install -g ([^\s`]+)/g)].map(match => match[1]);
     expect(installs.sort(), file).toEqual(["alpha", "beta", "latest"].map(tag => "@gamegeek-saikel/scenotion@" + tag));
     expect(page).toContain("scenotion start");
   }
+});
+
+const { packageReadme } = createRequire(import.meta.url)("../scripts/release/readme.mjs");
+
+it("keeps the whole root README and resolves npm images, directories and sections at the release commit", () => {
+  const root = docs.get("README.md")!;
+  const ref = "a".repeat(64);
+  const page: string = packageReadme(root, ref);
+  const github = "https://github.com/GameGeek-Saikel/scenotion";
+  const raw = "https://raw.githubusercontent.com/GameGeek-Saikel/scenotion/" + ref + "/";
+  const blob = github + "/blob/" + ref + "/";
+  const tree = github + "/tree/" + ref + "/";
+  expect(page).toContain('src="' + raw + 'docs/assets/banner-scenotion.svg"');
+  expect(page).toContain('href="' + blob + 'README.en.md"');
+  expect(page).toContain('href="' + blob + 'README.md#开始剪辑"');
+  expect(page).toContain("](" + blob + "docs/narration.md#时间轴工具栏)");
+  expect(page).toContain("](" + tree + "src/narration)");
+  expect(page.split(raw + "docs/assets/script-zh-CN.png")).toHaveLength(3);
+  expect(page.replaceAll(blob + "README.md#", "#").replaceAll(blob, "./")
+    .replaceAll(tree, "./").replaceAll(raw, "./")).toBe(root);
+  marked.walkTokens(marked.lexer(page), token => {
+    if (token.type === "image") expect(token.href.startsWith(raw)).toBe(true);
+    if (token.type === "link") expect(token.href).toMatch(/^https:\/\//);
+    if (token.type === "html") expect(token.text).not.toMatch(/(?:href|src)="(?!https:\/\/)/);
+  });
 });
 
 it("links Chinese guides and their English translations in both directions", () => {

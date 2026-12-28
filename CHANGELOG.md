@@ -4,7 +4,11 @@
 
 这里记录影响剪辑、交付和插件兼容性的变化。安装步骤见 [README](./README.md#开始剪辑)。
 
-## 1.0.0-rc.2 — 待发布
+## 1.0.0-rc.3 — 待发布
+
+- npm 包和 GitHub 仓库共用根目录的 README。npm 页面包含完整的 SVG 封面、架构图、样片截图和使用指南，图片与文档链接指向对应版本的 GitHub 提交。
+
+## 1.0.0-rc.2 — 2026-12-28
 
 - 维护者可在 GitHub Actions 中通过 OIDC 将候选包暂存到 npm。上线前仍需人工审批。详见[发布说明](./docs/release-1.0.0.md)。
 - 源码包根目录保留中文和英文两份 README，更新了 npm 安装说明。编辑器功能、项目格式和插件 API 与 `1.0.0-rc.1` 相同。
@@ -38,7 +42,11 @@
 
 ## English
 
-### 1.0.0-rc.2 — Unreleased
+### 1.0.0-rc.3 — Unreleased
+
+- The npm package now uses the full repository README, including the SVG cover, diagrams, screenshots and guides. Images and documentation links point to the release commit on GitHub.
+
+### 1.0.0-rc.2 — 2026-12-28
 
 - Maintainers can stage packages on npm through GitHub Actions using OIDC. Publishing still requires manual approval.
 - The source archive includes only the Chinese and English READMEs at the root, with updated npm installation instructions. Editor features, the project format and the plugin API are unchanged from `1.0.0-rc.1`.

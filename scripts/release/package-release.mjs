@@ -22,7 +22,7 @@ const additions = [
   /^(?:CHANGELOG|README\.en|CONTRIBUTING\.en)\.md$/,
   /^docs\/(?:assets|i18n|parity|requirements|transitions|ui-fork)\.en\.md$/,
   /^docs\/assets\/(?:(?:architecture(?:\.zh-CN)?|banner-scenotion|seed-geometry)\.svg|(?:color|cover|script|timeline)-(?:zh-CN|en-US)\.png)$/,
-  /^scripts\/release\/(?:cli\.mjs|npm\.mjs|npm-stage\.mjs|npm-readme\.md)$/,
+  /^scripts\/release\/(?:cli|npm|npm-stage|readme)\.mjs$/,
   /^plugins\/[a-z][a-z0-9-]*\/(?:plugin\.json|README\.md|icon(?:-light)?\.svg|CLIFF-LICENSE\.txt|previews\/[\w-]+\.png|src\/[\w/.-]+\.(?:ts|tsx|css|frag|meta))$/,
   /^server\/builtinEntries\.generated\.ts$/,
   /^plugins\/([a-z][a-z0-9-]*)\/locales\/[a-z]{2}-[A-Z]{2}\/\1\.cliff$/,

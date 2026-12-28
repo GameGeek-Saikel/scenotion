@@ -1,10 +1,11 @@
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
-import { copyFileSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { copyFileSync, existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import semver from "semver";
 import { stageOptions } from "./npm-stage.mjs";
+import { packageReadme } from "./readme.mjs";
 
 const pkg = JSON.parse(readFileSync("package.json"));
 const { version, license, engines, repository, description } = pkg;
@@ -55,7 +56,8 @@ function packCandidate(folder) {
   writeFileSync(path.join(folder, "package.json"), JSON.stringify(manifest, null, 2) + "\n");
   for (const file of ["LICENSE", "THIRD_PARTY_NOTICES.md"]) copyFileSync(file, path.join(folder, file));
   copyFileSync(archive, path.join(folder, "source.zip"));
-  copyFileSync("scripts/release/npm-readme.md", path.join(folder, "README.md"));
+  const ref = existsSync(".git") ? execFileSync("git", ["rev-parse", "HEAD"], { encoding: "utf8" }).trim() : "main";
+  writeFileSync(path.join(folder, "README.md"), packageReadme(readFileSync("README.md", "utf8"), ref));
   writeFileSync(path.join(folder, "cli.mjs"), readFileSync("scripts/release/cli.mjs", "utf8").replaceAll("\r\n", "\n"), { mode: 0o755 });
   const [pack] = JSON.parse(npm(["pack", folder, "--pack-destination", dir, "--json", "--ignore-scripts"], { stdio: "pipe" }));
   assert.equal(pack.name, name);
