@@ -1,0 +1,817 @@
+CLIFF 1.2
+namespace: scenotion
+clan: color
+source-language: en-US
+target-language: ar-SA
+format: mf2
+
+[Workspace]
+type: label
+
+<ps_color>
+source: "Color management"
+target: "إدارة الألوان"
+status: translated
+
+<ps_gamut>
+source: "Working primaries"
+target: "الألوان الأساسية للعمل"
+status: translated
+
+<ps_hdrMode>
+source: "Working dynamic range"
+target: "النطاق الديناميكي للعمل"
+status: translated
+
+<ps_defaultSpace>
+source: "Untagged input space"
+target: "فضاء الإدخال غير الموسوم"
+status: translated
+
+<ps_sourceTransfer>
+source: "Input transfer"
+target: "دالة نقل الإدخال"
+status: translated
+
+<ps_defaultRange>
+source: "Untagged input transfer"
+target: "دالة نقل الإدخال غير الموسوم"
+status: translated
+
+<ps_outputRange>
+source: "Output transfer"
+target: "دالة نقل الإخراج"
+status: translated
+
+<ps_detectColor>
+source: "Auto"
+target: "تلقائي"
+status: translated
+
+<ps_wideNote>
+source: "SDR displays use tone mapping. PQ and HLG exports require HEVC Main 10 or ProRes. Automatic output uses sRGB for SDR and working primaries for HDR."
+target: "تستخدم شاشات SDR تعيين النغمات. يتطلب تصدير PQ وHLG ترميز HEVC Main 10 أو ProRes. يستخدم الإخراج التلقائي sRGB لـ SDR والألوان الأساسية للعمل لـ HDR."
+status: translated
+
+<ps_autoOutput>
+source: "Automatic"
+target: "تلقائي"
+status: translated
+
+<ps_managedLut>
+source: "LUTs operate on working RGB values. HDR uses PQ with 203 nit graphics white."
+target: "تعمل جداول البحث اللوني على قيم RGB العاملة. يستخدم HDR ‏PQ بأبيض رسومي 203 نيت."
+status: translated
+
+<ps_space>
+source: "Input color space"
+target: "فضاء ألوان الإدخال"
+status: translated
+
+<ps_lut>
+source: "Conversion LUT"
+target: "جدول تحويل الألوان (LUT)"
+status: translated
+
+<ps_lutMix>
+source: "LUT strength (%)"
+target: "قوة LUT (%)"
+status: translated
+
+<ps_importLut>
+source: "Import 3D LUT"
+target: "استيراد LUT ثلاثي الأبعاد"
+status: translated
+
+<ps_chooseLut>
+source: "Choose a .cube file"
+target: "اختيار ملف ‎.cube"
+status: translated
+
+<ps_warm>
+source: "Warm"
+target: "دافئ"
+status: translated
+
+<ps_bw>
+source: "Monochrome"
+target: "أحادي اللون"
+status: translated
+
+<ps_contrast>
+source: "Contrast"
+target: "التباين"
+status: translated
+
+<ps_badLut>
+source: "Check the .cube size, domain and data."
+target: "تحقق من حجم ملف ‎.cube ونطاقه وبياناته."
+status: translated
+
+<pluginShot_grading>
+source: "Nodes, color wheels, curves and RGB parade"
+target: "العقد وعجلات الألوان والمنحنيات واستعراض RGB"
+status: translated
+
+<pluginShot_color>
+source: "Project color spaces and 3D LUT settings"
+target: "فضاءات ألوان المشروع وإعدادات LUT ثلاثي الأبعاد"
+status: translated
+
+<pluginAbout_color>
+source: "Open **Color** and choose a shot in the clip strip. Combine wheels, curves and LUTs in serial nodes, then check exposure and color balance on the scopes. Switch to **Timeline** to grade all shots. Set working and output spaces in **Color management**."
+target: "افتح **اللون** واختر لقطة من شريط المقاطع. اجمع بين عجلات الألوان والمنحنيات وجداول LUT في عقد متسلسلة، ثم تحقّق من التعريض وتوازن الألوان باستخدام أدوات قياس اللون. انتقل إلى **المخطط الزمني** لضبط ألوان جميع اللقطات. حدّد فضاء ألوان العمل وفضاء ألوان الإخراج في **إدارة الألوان**."
+status: translated
+
+<ps_adobeOutput>
+source: "Adobe RGB (1998) · untagged primaries"
+target: "Adobe RGB (1998) · ألوان أساسية غير موسومة"
+status: translated
+
+<ps_outputSpace>
+source: "Export color space"
+target: "فضاء ألوان التصدير"
+status: translated
+
+<ps_sourceColors>
+source: "Source primaries, transfer and matrix"
+target: "ألوان المصدر الأساسية ودالة النقل والمصفوفة"
+status: translated
+
+<ps_unspecified>
+source: "Unspecified"
+target: "غير محدد"
+status: translated
+
+<cgPage>
+source: "Color"
+target: "اللون"
+status: translated
+
+<cgPrimary>
+source: "Primary correction"
+target: "التصحيح الأولي"
+status: translated
+
+<cgWheels>
+source: "Color wheels"
+target: "عجلات الألوان"
+status: translated
+
+<cgSliders>
+source: "Sliders"
+target: "أشرطة التمرير"
+status: translated
+
+<cgResetPrimary>
+source: "Reset primary correction"
+target: "إعادة تعيين التصحيح الأولي"
+status: translated
+
+<cg_lift>
+source: "Lift"
+target: "رفع"
+status: translated
+
+<cg_gamma>
+source: "Gamma"
+target: "غاما"
+status: translated
+
+<cg_gain>
+source: "Gain"
+target: "الكسب"
+status: translated
+
+<cg_offset>
+source: "Offset"
+target: "إزاحة"
+status: translated
+
+<cg_temperature>
+source: "Temp"
+target: "الحرارة"
+status: translated
+
+<cg_tint>
+source: "Tint"
+target: "صبغة اللون"
+status: translated
+
+<cg_exposure>
+source: "Exposure"
+target: "التعريض"
+status: translated
+
+<cg_contrast>
+source: "Contrast"
+target: "التباين"
+status: translated
+
+<cg_pivot>
+source: "Pivot"
+target: "نقطة الارتكاز"
+status: translated
+
+<cg_vibrance>
+source: "Vibrance"
+target: "الحيوية"
+status: translated
+
+<cg_shadows>
+source: "Shadows"
+target: "الظلال"
+status: translated
+
+<cg_highlights>
+source: "Highlights"
+target: "الإضاءات"
+status: translated
+
+<cg_saturation>
+source: "Saturation"
+target: "التشبع"
+status: translated
+
+<cg_hue>
+source: "Hue"
+target: "درجة اللون"
+status: translated
+
+<cg_lightness>
+source: "Lightness"
+target: "السطوع"
+status: translated
+
+<cg_softness>
+source: "Softness"
+target: "النعومة"
+status: translated
+
+<cgDrag>
+source: "Drag to adjust, hold Shift for finer control"
+target: "اسحب للضبط واضغط Shift للتحكم الدقيق"
+status: translated
+
+<cgWheelHint>
+source: "Drag to change color. Hold Shift for fine control or double-click to center."
+target: "اسحب لتغيير اللون. اضغط Shift للضبط الدقيق أو انقر مرتين للتوسيط."
+status: translated
+
+<cgReset>
+source: "Reset"
+target: "إعادة تعيين"
+status: translated
+
+<cgScopes>
+source: "Scopes"
+target: "أدوات قياس اللون"
+status: translated
+
+<cg_wave>
+source: "Waveform"
+target: "شكل الموجة"
+status: translated
+
+<cg_parade>
+source: "RGB parade"
+target: "استعراض RGB"
+status: translated
+
+<cg_vector>
+source: "Vectorscope"
+target: "منظار المتجهات"
+status: translated
+
+<cg_histogram>
+source: "Histogram"
+target: "المدرج التكراري"
+status: translated
+
+<cg_curves>
+source: "Curves"
+target: "المنحنيات"
+status: translated
+
+<cg_hsl>
+source: "HSL"
+target: "HSL"
+status: translated
+
+<cg_key>
+source: "Qualifier"
+target: "المحدد"
+status: translated
+
+<cg_window>
+source: "Window"
+target: "نافذة"
+status: translated
+
+<cgRemovePoint>
+source: "Remove point"
+target: "إزالة النقطة"
+status: translated
+
+<cgResetCurve>
+source: "Reset this curve"
+target: "إعادة تعيين هذا المنحنى"
+status: translated
+
+<cgCurveHint>
+source: "Click to add a point. Drag to move it or select it and press Delete."
+target: "انقر لإضافة نقطة. اسحبها لتحريكها أو حددها واضغط Delete."
+status: translated
+
+<cg_red>
+source: "Red"
+target: "أحمر"
+status: translated
+
+<cg_orange>
+source: "Orange"
+target: "برتقالي"
+status: translated
+
+<cg_yellow>
+source: "Yellow"
+target: "أصفر"
+status: translated
+
+<cg_green>
+source: "Green"
+target: "أخضر"
+status: translated
+
+<cg_cyan>
+source: "Cyan"
+target: "سماوي"
+status: translated
+
+<cg_blue>
+source: "Blue"
+target: "أزرق"
+status: translated
+
+<cg_purple>
+source: "Purple"
+target: "بنفسجي"
+status: translated
+
+<cg_magenta>
+source: "Magenta"
+target: "أرجواني"
+status: translated
+
+<cgResetBands>
+source: "Reset all HSL bands"
+target: "إعادة تعيين جميع نطاقات HSL"
+status: translated
+
+<cgEllipse>
+source: "Ellipse"
+target: "قطع ناقص"
+status: translated
+
+<cgRectangle>
+source: "Rectangle"
+target: "مستطيل"
+status: translated
+
+<cgPick>
+source: "Pick color"
+target: "التقاط لون"
+status: translated
+
+<cgPickHint>
+source: "Pick a color in the viewer"
+target: "التقط لونًا في العارض"
+status: translated
+
+<cgInvert>
+source: "Invert selection"
+target: "عكس التحديد"
+status: translated
+
+<cgMatte>
+source: "Show matte"
+target: "إظهار القناع"
+status: translated
+
+<cgWindowHint>
+source: "Choose a shape, then drag it in the viewer to move it. Drag a corner to resize."
+target: "اختر شكلًا واسحبه في العارض لتحريكه. اسحب زاوية لتغيير حجمه."
+status: translated
+
+<cgKeyHint>
+source: "Pick a color in the viewer to limit this node to similar colors."
+target: "التقط لونًا في العارض لقصر هذه العقدة على الألوان المشابهة."
+status: translated
+
+<cg_x>
+source: "Center X"
+target: "المركز X"
+status: translated
+
+<cg_y>
+source: "Center Y"
+target: "المركز Y"
+status: translated
+
+<cg_width>
+source: "Width"
+target: "العرض"
+status: translated
+
+<cg_height>
+source: "Height"
+target: "الارتفاع"
+status: translated
+
+<cg_feather>
+source: "Feather"
+target: "تدرج الحافة"
+status: translated
+
+<cgNodes>
+source: "Nodes"
+target: "العقد"
+status: translated
+
+<cgNode>
+source: "Node"
+target: "عقدة"
+status: translated
+
+<cgClip>
+source: "Clip"
+target: "مقطع"
+status: translated
+
+<cgTimeline>
+source: "Timeline"
+target: "المخطط الزمني"
+status: translated
+
+<cgEnable>
+source: "Enable node"
+target: "تفعيل العقدة"
+status: translated
+
+<cgName>
+source: "Node name"
+target: "اسم العقدة"
+status: translated
+
+<cgCopy>
+source: "Copy grade"
+target: "نسخ التدريج اللوني"
+status: translated
+
+<cgPaste>
+source: "Paste grade"
+target: "لصق التدريج اللوني"
+status: translated
+
+<cgMix>
+source: "Strength"
+target: "القوة"
+status: translated
+
+<cgAdd>
+source: "Add node"
+target: "إضافة عقدة"
+status: translated
+
+<cgEarlier>
+source: "Move earlier"
+target: "نقل إلى موضع أسبق"
+status: translated
+
+<cgLater>
+source: "Move later"
+target: "نقل إلى موضع لاحق"
+status: translated
+
+<cgResetNode>
+source: "Reset node"
+target: "إعادة تعيين العقدة"
+status: translated
+
+<cgRemoveNode>
+source: "Remove node"
+target: "إزالة العقدة"
+status: translated
+
+<cgGallery>
+source: "Gallery"
+target: "المعرض"
+status: translated
+
+<cgLuts>
+source: "LUTs"
+target: "جداول LUT"
+status: translated
+
+<cgGrab>
+source: "Grab still"
+target: "التقاط صورة ثابتة"
+status: translated
+
+<cgNoStills>
+source: "Grab a still to compare shots or reuse a grade."
+target: "التقط صورة ثابتة لمقارنة اللقطات أو إعادة استخدام التدريج اللوني."
+status: translated
+
+<cgCompareStill>
+source: "Wipe with still"
+target: "مقارنة بالمسح مع الصورة الثابتة"
+status: translated
+
+<cgApplyStill>
+source: "Apply saved grade"
+target: "تطبيق التدريج المحفوظ"
+status: translated
+
+<cgRemoveStill>
+source: "Remove from gallery"
+target: "إزالة من المعرض"
+status: translated
+
+<cgNoLut>
+source: "No LUT"
+target: "بلا LUT"
+status: translated
+
+<cgLutMix>
+source: "LUT mix"
+target: "مزج LUT"
+status: translated
+
+<cgMissing>
+source: "This clip is no longer on the timeline."
+target: "لم يعد هذا المقطع في المخطط الزمني."
+status: translated
+
+<cgBypass>
+source: "Bypass clip and timeline grades"
+target: "تجاوز تدريج المقطع والمخطط الزمني"
+status: translated
+
+<cgWipe>
+source: "Drag to compare"
+target: "اسحب للمقارنة"
+status: translated
+
+<cgBefore>
+source: "Before grading"
+target: "قبل التدريج"
+status: translated
+
+<cgEmpty>
+source: "Add a visible video clip to begin grading."
+target: "أضف مقطع فيديو ظاهرًا لبدء التدريج."
+status: translated
+
+<cgLibrary>
+source: "Gallery and LUTs"
+target: "المعرض وجداول LUT"
+status: translated
+
+<cgLocked>
+source: "Track locked"
+target: "المسار مقفل"
+status: translated
+
+<cgDisabled>
+source: "Node bypassed"
+target: "تم تجاوز العقدة"
+status: translated
+
+<cgGap>
+source: "No clip at playhead"
+target: "لا مقطع عند رأس التشغيل"
+status: translated
+
+<cgNoSample>
+source: "No usable frame at the playhead."
+target: "لا إطار صالح عند رأس التشغيل."
+status: translated
+
+<cgAuto>
+source: "Auto color from current frame"
+target: "لون تلقائي من الإطار الحالي"
+status: translated
+
+<cgWhite>
+source: "White balance picker"
+target: "منتقي توازن الأبيض"
+status: translated
+
+<cgWhiteHint>
+source: "Pick a neutral gray or white area"
+target: "اختر منطقة رمادية محايدة أو بيضاء"
+status: translated
+
+<cgNeutral>
+source: "Pick a lighter neutral area for white balance."
+target: "اختر منطقة محايدة أفتح لتوازن الأبيض."
+status: translated
+
+<cgBars>
+source: "Primary bars"
+target: "الأشرطة الأولية"
+status: translated
+
+<cgCurveType>
+source: "Curve type"
+target: "نوع المنحنى"
+status: translated
+
+<cg_custom>
+source: "Custom"
+target: "مخصص"
+status: translated
+
+<cg_hueHue>
+source: "Hue vs Hue"
+target: "درجة اللون مقابل درجة اللون"
+status: translated
+
+<cg_hueSat>
+source: "Hue vs Sat"
+target: "درجة اللون مقابل التشبع"
+status: translated
+
+<cg_hueLum>
+source: "Hue vs Lum"
+target: "درجة اللون مقابل الإضاءة"
+status: translated
+
+<cg_lumSat>
+source: "Lum vs Sat"
+target: "الإضاءة مقابل التشبع"
+status: translated
+
+<cg_satSat>
+source: "Sat vs Sat"
+target: "التشبع مقابل التشبع"
+status: translated
+
+<cg_satLum>
+source: "Sat vs Lum"
+target: "التشبع مقابل الإضاءة"
+status: translated
+
+<cgCurvePick>
+source: "Pick a range in the viewer"
+target: "اختر نطاقًا في العارض"
+status: translated
+
+<cgPickRange>
+source: "Pick a color or add a point"
+target: "اختر لونًا أو أضف نقطة"
+status: translated
+
+<cgInput>
+source: "Input"
+target: "الإدخال"
+status: translated
+
+<cgOutput>
+source: "Output"
+target: "الإخراج"
+status: translated
+
+<cgCenter>
+source: "Center"
+target: "المركز"
+status: translated
+
+<cgRadius>
+source: "Radius"
+target: "نصف القطر"
+status: translated
+
+<cgLow>
+source: "Low"
+target: "منخفض"
+status: translated
+
+<cgHigh>
+source: "High"
+target: "مرتفع"
+status: translated
+
+<cgBandHint>
+source: "Drag the range or either edge. Hold Shift for fine control."
+target: "اسحب النطاق أو إحدى حافتيه. اضغط Shift للضبط الدقيق."
+status: translated
+
+<cgAddSample>
+source: "Add to selection"
+target: "إضافة إلى التحديد"
+status: translated
+
+<cgSubtractSample>
+source: "Subtract from selection"
+target: "طرح من التحديد"
+status: translated
+
+<cgRemoveSample>
+source: "Remove selected sample"
+target: "إزالة العينة المحددة"
+status: translated
+
+<cgRefine>
+source: "Matte finesse"
+target: "تحسين القناع"
+status: translated
+
+<cg_denoise>
+source: "Denoise"
+target: "إزالة الضوضاء"
+status: translated
+
+<cg_black>
+source: "Clean black"
+target: "تنظيف الأسود"
+status: translated
+
+<cg_white>
+source: "Clean white"
+target: "تنظيف الأبيض"
+status: translated
+
+<cg_blur>
+source: "Blur radius"
+target: "نصف قطر التمويه"
+status: translated
+
+<cgLock>
+source: "Lock node"
+target: "قفل العقدة"
+status: translated
+
+<cgUnlock>
+source: "Unlock node"
+target: "فتح قفل العقدة"
+status: translated
+
+<cgNodeLocked>
+source: "Node locked"
+target: "العقدة مقفلة"
+status: translated
+
+<cgRename>
+source: "Node label"
+target: "تسمية العقدة"
+status: translated
+
+<cgDisable>
+source: "Disable node"
+target: "تعطيل العقدة"
+status: translated
+
+<cgSerial>
+source: "Add serial node"
+target: "إضافة عقدة متسلسلة"
+status: translated
+
+<cgBeforeNode>
+source: "Add serial node before"
+target: "إضافة عقدة متسلسلة قبل العقدة الحالية"
+status: translated
+
+<cgDuplicate>
+source: "Duplicate node"
+target: "تكرار العقدة"
+status: translated
+
+<cgSecondary>
+source: "Secondary correction"
+target: "التصحيح الثانوي"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Color management"
+target: "إدارة الألوان"
+status: translated
+
+<category>
+source: "Video"
+target: "فيديو"
+status: translated
+
+<group>
+source: "Media processing"
+target: "معالجة الوسائط"
+status: translated
+
+<description>
+source: "Grade individual shots and match the timeline"
+target: "تدريج اللقطات الفردية وتوحيد المخطط الزمني"
+status: translated

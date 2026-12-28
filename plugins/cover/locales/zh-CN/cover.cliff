@@ -1,0 +1,977 @@
+CLIFF 1.2
+namespace: scenotion
+clan: cover
+source-language: en-US
+target-language: zh-CN
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_cover>
+source: "Cover canvas, layers and type controls"
+target: "封面画布、图层和文字属性"
+status: final
+
+<pluginShot_cover_export>
+source: "Crop preview and export sizes"
+target: "预览裁切范围并选择输出比例"
+status: final
+
+<pluginShot_cover_guides>
+source: "Aspect ratio guides on a square canvas"
+target: "方形画布上的多比例参考框"
+status: final
+
+<pluginShot_cover_encoding>
+source: "AVIF encoding options for covers"
+target: "AVIF 封面编码选项"
+status: final
+
+<pluginAbout_cover>
+source: "Open **Cover**, import an image or capture a frame, then arrange text and graphics on separate layers. Use **aspect ratio guides** to check crops. Choose sizes and formats in **Export → Cover**. The design is saved with your project."
+target: "打开**封面**，导入图片或截取预览帧，分层排版标题和图形。打开**比例参考框**检查不同裁切范围，再到**导出 → 封面**选择尺寸和编码。设计随项目保存。"
+status: final
+
+<cvCover>
+source: "Cover"
+target: "封面"
+status: final
+
+<cvCanvas>
+source: "Canvas"
+target: "画布"
+status: final
+
+<cvLayers>
+source: "Layers"
+target: "图层"
+status: final
+
+<cvTools>
+source: "Tools"
+target: "工具"
+status: final
+
+<cvProperties>
+source: "Properties"
+target: "属性"
+status: final
+
+<cvExport>
+source: "Export cover"
+target: "导出封面"
+status: final
+
+<cvImport>
+source: "Import images"
+target: "导入图片"
+status: final
+
+<cvCapture>
+source: "Use current frame as a cover layer"
+target: "截取当前帧到封面"
+status: final
+
+<cvCustom>
+source: "Custom size"
+target: "自定义尺寸"
+status: final
+
+<cvAspectGuides>
+source: "Aspect ratio guides"
+target: "比例参考框"
+status: final
+
+<cvSafe>
+source: "Safe area"
+target: "安全框"
+status: final
+
+<cvGrid>
+source: "Rule of thirds"
+target: "三分线"
+status: final
+
+<cvFit>
+source: "Fit canvas"
+target: "适应画布"
+status: final
+
+<cvZoom>
+source: "Canvas zoom"
+target: "画布缩放"
+status: final
+
+<cvSize>
+source: "Canvas size"
+target: "画布尺寸"
+status: final
+
+<cvRatio>
+source: "Aspect ratio"
+target: "宽高比"
+status: final
+
+<cvBili>
+source: "Bilibili"
+target: "哔哩哔哩"
+status: final
+
+<cvImage>
+source: "Image"
+target: "图片"
+status: final
+
+<cvText>
+source: "Text"
+target: "文字"
+status: final
+
+<cvShape>
+source: "Shape"
+target: "形状"
+status: final
+
+<cvRect>
+source: "Rectangle"
+target: "矩形"
+status: final
+
+<cvEllipse>
+source: "Ellipse"
+target: "椭圆"
+status: final
+
+<cvMove>
+source: "Move"
+target: "移动"
+status: final
+
+<cvHand>
+source: "Pan"
+target: "平移画布"
+status: final
+
+<cvGradient>
+source: "Gradient"
+target: "渐变"
+status: final
+
+<cvSolid>
+source: "Solid color"
+target: "纯色"
+status: final
+
+<cvTransparent>
+source: "Transparent"
+target: "透明"
+status: final
+
+<cvBackground>
+source: "Background"
+target: "背景"
+status: final
+
+<cvGroup>
+source: "Group"
+target: "编组"
+status: final
+
+<cvNewGroup>
+source: "New group"
+target: "新建组"
+status: final
+
+<cvUngroup>
+source: "Ungroup"
+target: "取消编组"
+status: final
+
+<cvFold>
+source: "Collapse or expand"
+target: "折叠或展开组"
+status: final
+
+<cvNoGroup>
+source: "Outside groups"
+target: "不在组内"
+status: final
+
+<cvPaint>
+source: "New paint layer"
+target: "新建绘画层"
+status: final
+
+<cvShow>
+source: "Show layer"
+target: "显示图层"
+status: final
+
+<cvHide>
+source: "Hide layer"
+target: "隐藏图层"
+status: final
+
+<cvLock>
+source: "Lock layer"
+target: "锁定图层"
+status: final
+
+<cvUnlock>
+source: "Unlock layer"
+target: "解锁图层"
+status: final
+
+<cvUp>
+source: "Move layer up"
+target: "上移图层"
+status: final
+
+<cvDown>
+source: "Move layer down"
+target: "下移图层"
+status: final
+
+<cvDelete>
+source: "Delete layer"
+target: "删除图层"
+status: final
+
+<cvDuplicate>
+source: "Duplicate layer"
+target: "复制图层"
+status: final
+
+<cvName>
+source: "Layer name"
+target: "图层名称"
+status: final
+
+<cvMask>
+source: "Layer mask"
+target: "图层蒙版"
+status: final
+
+<cvBlend>
+source: "Blend mode"
+target: "混合模式"
+status: final
+
+<cvBlend0>
+source: "Normal"
+target: "正常"
+status: final
+
+<cvBlend1>
+source: "Multiply"
+target: "正片叠底"
+status: final
+
+<cvBlend2>
+source: "Screen"
+target: "滤色"
+status: final
+
+<cvBlend3>
+source: "Overlay"
+target: "叠加"
+status: final
+
+<cvBlend4>
+source: "Darken"
+target: "变暗"
+status: final
+
+<cvBlend5>
+source: "Lighten"
+target: "变亮"
+status: final
+
+<cvBlend6>
+source: "Color dodge"
+target: "颜色减淡"
+status: final
+
+<cvBlend7>
+source: "Color burn"
+target: "颜色加深"
+status: final
+
+<cvBlend8>
+source: "Hard light"
+target: "强光"
+status: final
+
+<cvBlend9>
+source: "Soft light"
+target: "柔光"
+status: final
+
+<cvBlend10>
+source: "Difference"
+target: "差值"
+status: final
+
+<cvBlend11>
+source: "Exclusion"
+target: "排除"
+status: final
+
+<cvBlend12>
+source: "Hue"
+target: "色相"
+status: final
+
+<cvBlend13>
+source: "Saturation"
+target: "饱和度"
+status: final
+
+<cvBlend14>
+source: "Color"
+target: "颜色"
+status: final
+
+<cvBlend15>
+source: "Luminosity"
+target: "明度"
+status: final
+
+<cvEmpty>
+source: "Or drop or paste an image"
+target: "也可拖入或粘贴图片"
+status: final
+
+<cvTransform>
+source: "Transform"
+target: "变换"
+status: final
+
+<cvFlipX>
+source: "Flip horizontally"
+target: "水平翻转"
+status: final
+
+<cvFlipY>
+source: "Flip vertically"
+target: "垂直翻转"
+status: final
+
+<cvCenterX>
+source: "Center horizontally"
+target: "水平居中"
+status: final
+
+<cvCenterY>
+source: "Center vertically"
+target: "垂直居中"
+status: final
+
+<cvFillCanvas>
+source: "Fill canvas"
+target: "铺满画布"
+status: final
+
+<cvFont>
+source: "Font family"
+target: "字体"
+status: final
+
+<cvBold>
+source: "Bold"
+target: "粗体"
+status: final
+
+<cvItalic>
+source: "Italic"
+target: "斜体"
+status: final
+
+<cvAlign0>
+source: "Align left"
+target: "左对齐"
+status: final
+
+<cvAlign1>
+source: "Center text"
+target: "居中对齐"
+status: final
+
+<cvAlign2>
+source: "Align right"
+target: "右对齐"
+status: final
+
+<cvFill>
+source: "Fill"
+target: "填充色"
+status: final
+
+<cvEndColor>
+source: "End color"
+target: "渐变终点"
+status: final
+
+<cvDirection>
+source: "Angle"
+target: "渐变角度"
+status: final
+
+<cvRadius>
+source: "Corner radius"
+target: "圆角"
+status: final
+
+<cvStroke>
+source: "Stroke"
+target: "描边"
+status: final
+
+<cvEffects>
+source: "Adjustments and filters"
+target: "调色与滤镜"
+status: final
+
+<cvFx_brightness>
+source: "Brightness"
+target: "亮度"
+status: final
+
+<cvFx_contrast>
+source: "Contrast"
+target: "对比度"
+status: final
+
+<cvFx_saturation>
+source: "Saturation"
+target: "饱和度"
+status: final
+
+<cvFx_hue>
+source: "Hue"
+target: "色相"
+status: final
+
+<cvFx_blur>
+source: "Blur"
+target: "模糊"
+status: final
+
+<cvResetFx>
+source: "Reset adjustments"
+target: "重置调色与滤镜"
+status: final
+
+<cvShadow>
+source: "Drop shadow"
+target: "投影"
+status: final
+
+<cvCode>
+source: "Edit source"
+target: "编辑源码"
+status: final
+
+<cvSandbox>
+source: "Use inline styles and local graphics. Scripts and external resources are blocked."
+target: "可用内联样式和图形。禁用脚本和外部资源。"
+status: final
+
+<cvTime>
+source: "Frame time (s)"
+target: "取帧时间（秒）"
+status: final
+
+<cvMaskRect>
+source: "Rectangle mask"
+target: "矩形蒙版"
+status: final
+
+<cvMaskEllipse>
+source: "Ellipse mask"
+target: "椭圆蒙版"
+status: final
+
+<cvDeselect>
+source: "Deselect"
+target: "取消选区"
+status: final
+
+<cvInvert>
+source: "Invert mask"
+target: "反转蒙版"
+status: final
+
+<cvClearMask>
+source: "Remove mask"
+target: "移除蒙版"
+status: final
+
+<cvClearCrop>
+source: "Reset crop"
+target: "重置裁切"
+status: final
+
+<cvReplace>
+source: "Replace image"
+target: "替换图片"
+status: final
+
+<cvLocalImage>
+source: "Replace for this language"
+target: "仅替换当前语言的图片"
+status: final
+
+<cvRevertLocale>
+source: "Use source content"
+target: "恢复源语言内容"
+status: final
+
+<cvImageFit>
+source: "Image fit"
+target: "图片适配"
+status: final
+
+<cvCropFit>
+source: "Fill and crop"
+target: "等比填充并裁切"
+status: final
+
+<cvContain>
+source: "Fit entire image"
+target: "等比完整显示"
+status: final
+
+<cvInk>
+source: "Foreground"
+target: "前景色"
+status: final
+
+<cvBrushSize>
+source: "Brush size"
+target: "画笔大小"
+status: final
+
+<cvTool_move>
+source: "Move"
+target: "移动"
+status: final
+
+<cvTool_pan>
+source: "Pan"
+target: "抓手"
+status: final
+
+<cvTool_select>
+source: "Select region"
+target: "矩形选区"
+status: final
+
+<cvTool_brush>
+source: "Brush"
+target: "画笔"
+status: final
+
+<cvTool_erase>
+source: "Eraser"
+target: "橡皮擦"
+status: final
+
+<cvTool_mask>
+source: "Paint mask"
+target: "涂抹蒙版"
+status: final
+
+<cvTool_reveal>
+source: "Restore mask"
+target: "恢复蒙版"
+status: final
+
+<cvTool_pick>
+source: "Eyedropper"
+target: "吸管"
+status: final
+
+<cvHint_brush>
+source: "Paint on the selected layer. Drag inside a selection to limit strokes."
+target: "在选中图层上绘画。创建选区可限制绘画范围。"
+status: final
+
+<cvHint_erase>
+source: "Erase pixels on this layer only."
+target: "只擦除当前图层内的像素。"
+status: final
+
+<cvHint_mask>
+source: "Brush over areas to hide them."
+target: "涂抹要隐藏的区域。"
+status: final
+
+<cvHint_reveal>
+source: "Brush over the mask to reveal hidden areas."
+target: "在蒙版上涂抹，恢复被隐藏的区域。"
+status: final
+
+<cvHint_pick>
+source: "Sample the canvas to set the foreground and the selected shape or text fill."
+target: "点击画布取色，同时设置前景色和所选文字或形状的填充色。"
+status: final
+
+<cvSelectHint>
+source: "Select a layer, then drag on the canvas to make a selection."
+target: "选中图层后在画布上拖出选区，可添加蒙版或使用画笔。"
+status: final
+
+<cvCanvasHint>
+source: "Drop or paste images here. Select a layer to change its properties. Drag a layer onto a group to add it."
+target: "拖入或粘贴图片。选中图层可编辑属性，拖到组上可加入该组。"
+status: final
+
+<cvChooseLayer>
+source: "Select an unlocked layer first."
+target: "请先选择未锁定的图层。"
+status: final
+
+<cvMinus>
+source: "Zoom out"
+target: "缩小"
+status: final
+
+<cvPlus>
+source: "Zoom in"
+target: "放大"
+status: final
+
+<cvCodeError>
+source: "Enter an SVG element."
+target: "请输入 SVG 元素。"
+status: final
+
+<cvEncodeError>
+source: "Could not encode the cover."
+target: "封面编码失败。"
+status: final
+
+<cvRenderError>
+source: "Unable to draw this cover. Check images and source layers."
+target: "无法绘制封面，请检查图片和源码图层。"
+status: final
+
+<cvConflict>
+source: "The cover or its translations changed elsewhere. Load the saved version before continuing."
+target: "封面或译文已在其他客户端更新，请先核对并载入已保存的版本。"
+status: final
+
+<cvLimit>
+source: "Use at most 16 layouts and 256 layers per canvas."
+target: "最多选择 16 个构图，每个画布最多 256 层。"
+status: final
+
+<cvDiscard>
+source: "Discard unsaved cover changes and load the saved version?"
+target: "放弃未保存的封面修改并载入已保存的版本？"
+status: final
+
+<cvNeedFormats>
+source: "Enable Extended formats for AVIF and JPEG XL. PNG is available without it."
+target: "启用「格式扩展」可使用 AVIF 和 JPEG XL。停用时可用 PNG。"
+status: final
+
+<cvPreviewSize>
+source: "Preview size"
+target: "预览尺寸"
+status: final
+
+<cvResolution>
+source: "Resolution"
+target: "分辨率"
+status: final
+
+<cvShortEdge>
+source: "Short edge"
+target: "短边"
+status: final
+
+<cvCustomLayout>
+source: "Custom"
+target: "自定义"
+status: final
+
+<cvPixelLimit>
+source: "Cover exceeds 8192 px per side or 32 MP. Lower the resolution or deselect the layout."
+target: "封面单边超过 8192 像素或总面积超过 32 兆像素。请降低分辨率或取消勾选该构图。"
+status: final
+
+<cvFormat>
+source: "Image format"
+target: "图片格式"
+status: final
+
+<cvWhite>
+source: "JPEG uses a white background for transparent pixels."
+target: "JPEG 会将透明区域填充为白色。"
+status: final
+
+<cvQuality>
+source: "Quality"
+target: "质量"
+status: final
+
+<cvInterlaced>
+source: "Adam7 interlacing"
+target: "Adam7 交错"
+status: final
+
+<cvCompressionHint>
+source: "PNG is lossless. Level 0 skips compression. Higher levels usually produce smaller files and take longer."
+target: "PNG 始终无损。0 级不压缩，级别越高通常文件越小，编码越慢。"
+status: final
+
+<cvSubsampling>
+source: "Chroma sampling"
+target: "色度采样"
+status: final
+
+<cvProgressive>
+source: "Progressive encoding"
+target: "渐进式编码"
+status: final
+
+<cvAlphaQuality>
+source: "Alpha quality"
+target: "透明通道质量"
+status: final
+
+<cvEncodeSpeed>
+source: "Encoding speed"
+target: "编码速度"
+status: final
+
+<cvDecodeSpeed>
+source: "Decoding speed"
+target: "解码速度"
+status: final
+
+<cvEffort>
+source: "Encoding effort"
+target: "压缩强度"
+status: final
+
+<cvSpeedHint>
+source: "Higher speeds shorten export time but can increase file size."
+target: "编码速度越高，导出用时越短，文件可能越大。"
+status: final
+
+<cvChromaHint>
+source: "4:4:4 preserves colored text edges. 4:2:0 usually produces smaller files."
+target: "4:4:4 保留彩色文字的边缘细节，4:2:0 通常能减小文件体积。"
+status: final
+
+<cvEffortHint>
+source: "Higher effort spends more time encoding to reduce file size."
+target: "提高压缩强度会增加编码时间，通常可以减小文件体积。"
+status: final
+
+<cvWidth>
+source: "Width (px)"
+target: "宽度（像素）"
+status: final
+
+<cvHeight>
+source: "Height (px)"
+target: "高度（像素）"
+status: final
+
+<cvDimensions>
+source: "Preview size only. Use 16–8192 pixels per side, up to 32 megapixels. Set the resolution in Export → Cover."
+target: "这里设置预览尺寸，每边 16 到 8192 像素，面积最多 32 兆像素。请在「导出 → 封面」中设置分辨率。"
+status: final
+
+<cvApply>
+source: "Apply size"
+target: "应用尺寸"
+status: final
+
+<cvMode>
+source: "Composition mode"
+target: "构图模式"
+status: final
+
+<cvUnified>
+source: "Shared layout"
+target: "统一构图"
+status: final
+
+<cvSplit>
+source: "Separate layouts"
+target: "分图模式"
+status: final
+
+<cvUnifiedHint>
+source: "The same layers adapt to every selected aspect ratio. Select the eye to preview the composition."
+target: "勾选的比例共用图层并等比适配。点击眼睛可预览对应构图。"
+status: final
+
+<cvSplitHint>
+source: "Each layout uses its own layers. The star marks the main layout."
+target: "分图模式使用各构图保存的图层。星标表示主构图。"
+status: final
+
+<cvMain>
+source: "Main layout"
+target: "主构图"
+status: final
+
+<cvSetMain>
+source: "Use this layout as the project cover"
+target: "设为主构图"
+status: final
+
+<cvSource>
+source: "Source"
+target: "源语言"
+status: final
+
+<cvDetachHint>
+source: "Edit shared layers or detach to edit this language independently."
+target: "当前共用图层，可单独修改文字和图片。点击后独立编辑全部图层。"
+status: final
+
+<cvLinkHint>
+source: "Follow the source cover. Your independent design will be retained."
+target: "点击后跟随源语言封面，独立构图仍将保留。"
+status: final
+
+<cvFollow>
+source: "Linked"
+target: "跟随源语言"
+status: final
+
+<cvIndependent>
+source: "Independent"
+target: "独立封面"
+status: final
+
+<cvReset>
+source: "Remove this cover"
+target: "移除此语言的封面"
+status: final
+
+<cvResetHint>
+source: "Remove this design? A linked language will fall back to its source. The library uses frame 0 if the source has no cover."
+target: "移除此设计？跟随源语言的版本将改用源语言封面。如果源语言没有封面，项目库将使用第 0 帧。"
+status: final
+
+<cvVideo>
+source: "Open Video to capture a frame"
+target: "打开视频页，截取预览帧"
+status: final
+
+<cvNoMotion>
+source: "Enable a motion plugin or add a project scene first."
+target: "请先启用动效插件或添加项目场景。"
+status: final
+
+<cvEmptyCrop>
+source: "Select some of the image to crop it."
+target: "选区内没有图片内容，请重新选择。"
+status: final
+
+<cvVariables>
+source: "Custom scene variables"
+target: "自定义场景参数"
+status: final
+
+<cvVariableHint>
+source: "Enter a variable name used in the scene TSX. Start with a letter. Use letters, numbers and underscores."
+target: "填写场景 TSX 使用的参数名。以英文字母开头，可包含字母、数字和下划线。"
+status: final
+
+<cvVariableName>
+source: "Variable name"
+target: "参数名"
+status: final
+
+<cvVariableType>
+source: "Value type"
+target: "参数类型"
+status: final
+
+<cvNumber>
+source: "Number"
+target: "数值"
+status: final
+
+<cvAddVar>
+source: "Add variable"
+target: "添加参数"
+status: final
+
+<cvDeleteVar>
+source: "Remove variable"
+target: "移除参数"
+status: final
+
+<cvOutputSizes>
+source: "Aspect ratios"
+target: "输出比例"
+status: final
+
+<cvCoverOnly>
+source: "Cover only"
+target: "仅导出封面"
+status: final
+
+<cvImageCount>
+source: "images"
+target: "张"
+status: final
+
+<cvPreview>
+source: "Cover preview"
+target: "封面预览"
+status: final
+
+<cvPreviewLocale>
+source: "Preview language"
+target: "预览语言"
+status: final
+
+<cvZip>
+source: "Download covers as ZIP"
+target: "将封面打包为 ZIP 下载"
+status: final
+
+<cvNoDesign>
+source: "Design a cover in the Cover workspace first."
+target: "请先在「封面」工作区制作封面。"
+status: final
+
+<cvSharedOutputs>
+source: "Linked languages share output settings. Independent covers can use their own resolution, format and aspect ratios."
+target: "跟随源语言的封面共用设置。独立封面可分别设置分辨率、格式和比例。"
+status: final
+
+[Manifest]
+type: label
+
+<name>
+source: "Cover designer"
+target: "封面制作"
+status: final
+
+<category>
+source: "Video"
+target: "视频"
+status: final
+
+<group>
+source: "Production"
+target: "创作工具"
+status: final
+
+<description>
+source: "Design layered covers for multiple aspect ratios"
+target: "用同一份图层设计制作多种比例的封面"
+status: final

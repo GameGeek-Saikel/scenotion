@@ -1,0 +1,504 @@
+CLIFF 1.2
+namespace: scenotion
+clan: native
+source-language: en-US
+target-language: ja-JP
+format: mf2
+
+[MotionCanvas]
+type: label
+
+<Project_Selection>
+source: "Project Selection"
+target: "プロジェクト選択"
+status: translated
+
+<Projects>
+source: "Projects"
+target: "プロジェクト"
+status: translated
+
+<Video_Settings>
+source: "Video Settings"
+target: "動画設定"
+status: translated
+
+<Scene_Graph>
+source: "Scene Graph"
+target: "シーングラフ"
+status: translated
+
+<Threads>
+source: "Threads"
+target: "スレッド"
+status: translated
+
+<Thread_Debugger>
+source: "Thread Debugger"
+target: "スレッドデバッガー"
+status: translated
+
+<Console>
+source: "Console"
+target: "コンソール"
+status: translated
+
+<Settings>
+source: "Settings"
+target: "設定"
+status: translated
+
+<Timeline>
+source: "Timeline"
+target: "タイムライン"
+status: translated
+
+<Docs>
+source: "Docs"
+target: "ドキュメント"
+status: translated
+
+<Narration>
+source: "Narration"
+target: "ナレーション"
+status: translated
+
+<Experimental_features_enabled>
+source: "Experimental features enabled"
+target: "実験的機能を有効化済み"
+status: translated
+
+<Render>
+source: "Render"
+target: "レンダリング"
+status: translated
+
+<Present>
+source: "Present"
+target: "プレゼンテーション"
+status: translated
+
+<Abort>
+source: "Abort"
+target: "中止"
+status: translated
+
+<Aborting>
+source: "Aborting"
+target: "中止中"
+status: translated
+
+<Output_Directory>
+source: "Output Directory"
+target: "出力ディレクトリ"
+status: translated
+
+<Reveal_the_output_directory_in_file_explorer>
+source: "Reveal the output directory in file explorer"
+target: "ファイルマネージャーで出力ディレクトリを表示"
+status: translated
+
+<General>
+source: "General"
+target: "一般"
+status: translated
+
+<background>
+source: "background"
+target: "背景"
+status: translated
+
+<range>
+source: "range"
+target: "範囲"
+status: translated
+
+<end>
+source: "end"
+target: "終了"
+status: translated
+
+<resolution>
+source: "resolution"
+target: "解像度"
+status: translated
+
+<Preview>
+source: "Preview"
+target: "プレビュー"
+status: translated
+
+<frame_rate>
+source: "frame rate"
+target: "フレームレート"
+status: translated
+
+<scale>
+source: "scale"
+target: "スケール"
+status: translated
+
+<Rendering>
+source: "Rendering"
+target: "レンダリング"
+status: translated
+
+<color_space>
+source: "color space"
+target: "色空間"
+status: translated
+
+<exporter>
+source: "exporter"
+target: "エクスポーター"
+status: translated
+
+<fast_start>
+source: "fast start"
+target: "高速開始"
+status: translated
+
+<include_audio>
+source: "include audio"
+target: "音声を含める"
+status: translated
+
+<audio_offset>
+source: "audio offset"
+target: "音声オフセット"
+status: translated
+
+<label30_FPS>
+source: "30 FPS"
+target: "30 FPS"
+status: translated
+
+<label60_FPS>
+source: "60 FPS"
+target: "60 FPS"
+status: translated
+
+<label0_25x_Quarter>
+source: "0.25x (Quarter)"
+target: "0.25x（4 分の 1）"
+status: translated
+
+<label0_5x_Half>
+source: "0.5x (Half)"
+target: "0.5x（半分）"
+status: translated
+
+<label1_0x_Full>
+source: "1.0x (Full)"
+target: "1.0x（等速）"
+status: translated
+
+<label2_0x_Double>
+source: "2.0x (Double)"
+target: "2.0x（倍速）"
+status: translated
+
+<sRGB>
+source: "sRGB"
+target: "sRGB"
+status: translated
+
+<DCI_P3>
+source: "DCI-P3"
+target: "DCI-P3"
+status: translated
+
+<Image_sequence>
+source: "Image sequence"
+target: "画像シーケンス"
+status: translated
+
+<Video_FFmpeg>
+source: "Video (FFmpeg)"
+target: "動画 (FFmpeg)"
+status: translated
+
+<Current_time_HH_MM_SS_FF>
+source: "Current time [HH:MM:SS:FF]"
+target: "現在時刻 [HH:MM:SS:FF]"
+status: translated
+
+<Current_frame>
+source: "Current frame"
+target: "現在のフレーム"
+status: translated
+
+<Playback_speed>
+source: "Playback speed"
+target: "再生速度"
+status: translated
+
+<Mute_audio_M>
+source: "Mute audio [M]"
+target: "音声をミュート [M]"
+status: translated
+
+<Unmute_audio_M>
+source: "Unmute audio [M]"
+target: "音声のミュートを解除 [M]"
+status: translated
+
+<Start_Shift_Left_arrow>
+source: "Start [Shift + Left arrow]"
+target: "先頭 [Shift + 左矢印]"
+status: translated
+
+<Previous_frame_Left_arrow>
+source: "Previous frame [Left arrow]"
+target: "前のフレーム [左矢印]"
+status: translated
+
+<Play_Space>
+source: "Play [Space]"
+target: "再生 [スペース]"
+status: translated
+
+<Pause_Space>
+source: "Pause [Space]"
+target: "一時停止 [スペース]"
+status: translated
+
+<Next_frame_Right_arrow>
+source: "Next frame [Right arrow]"
+target: "次のフレーム [右矢印]"
+status: translated
+
+<End_Shift_Right_arrow>
+source: "End [Shift + Right arrow]"
+target: "末尾 [Shift + 右矢印]"
+status: translated
+
+<Enable_looping_L>
+source: "Enable looping [L]"
+target: "ループを有効化 [L]"
+status: translated
+
+<Disable_looping_L>
+source: "Disable looping [L]"
+target: "ループを無効化 [L]"
+status: translated
+
+<Current_framerate>
+source: "Current framerate"
+target: "現在のフレームレート"
+status: translated
+
+<Save_snapshot>
+source: "Save snapshot"
+target: "スナップショットを保存"
+status: translated
+
+<Duration_in_frames>
+source: "Duration in frames"
+target: "フレーム単位のデュレーション"
+status: translated
+
+<Duration_HH_MM_SS_FF>
+source: "Duration [HH:MM:SS:FF]"
+target: "デュレーション [HH:MM:SS:FF]"
+status: translated
+
+<Go_to_source>
+source: "Go to source"
+target: "ソースへ移動"
+status: translated
+
+<Copy_version_information>
+source: "Copy version information"
+target: "バージョン情報をコピー"
+status: translated
+
+<Change_zoom>
+source: "Change zoom"
+target: "ズームを変更"
+status: translated
+
+<Recenter>
+source: "Recenter"
+target: "中央に戻す"
+status: translated
+
+<Toggle_grid>
+source: "Toggle grid [']"
+target: "グリッド切り替え [']"
+status: translated
+
+<Use_color_picker_I>
+source: "Use color picker [I]"
+target: "カラーピッカーを使用 [I]"
+status: translated
+
+<Coordinates>
+source: "Coordinates"
+target: "座標"
+status: translated
+
+<Show_inspector>
+source: "Show inspector"
+target: "インスペクターを表示"
+status: translated
+
+<Clear_console>
+source: "Clear console"
+target: "コンソールをクリア"
+status: translated
+
+<Related_object>
+source: "Related object:"
+target: "関連オブジェクト:"
+status: translated
+
+<Select_related_node>
+source: "Select related node"
+target: "関連ノードを選択"
+status: translated
+
+<The_problem_occurred_here>
+source: "The problem occurred here:"
+target: "問題の発生箇所:"
+status: translated
+
+<Zoom_to_fit>
+source: "Zoom to fit"
+target: "全体を表示"
+status: translated
+
+<PAUSED>
+source: "PAUSED"
+target: "一時停止中"
+status: translated
+
+<Elapsed>
+source: "Elapsed"
+target: "経過時間"
+status: translated
+
+<ETA>
+source: "ETA:"
+target: "推定残り時間:"
+status: translated
+
+<Duration>
+source: "Duration"
+target: "デュレーション"
+status: translated
+
+<Appearance>
+source: "Appearance"
+target: "外観"
+status: translated
+
+<Defaults>
+source: "Defaults"
+target: "既定値"
+status: translated
+
+<Application_Settings>
+source: "Application Settings"
+target: "アプリケーション設定"
+status: translated
+
+<accent_color>
+source: "accent color"
+target: "アクセントカラー"
+status: translated
+
+<legacy_font>
+source: "legacy font"
+target: "旧フォント"
+status: translated
+
+<coordinates>
+source: "coordinates"
+target: "座標"
+status: translated
+
+<The_current_scene_doesn_t_support_threading>
+source: "The current scene doesn't support threading"
+target: "現在のシーンはスレッド処理に対応していません"
+status: translated
+
+<UPDATE_AVAILABLE>
+source: "UPDATE AVAILABLE"
+target: "更新があります"
+status: translated
+
+<See_what_s_new>
+source: "See what's new"
+target: "新機能を確認"
+status: translated
+
+<SLIDES>
+source: "SLIDES"
+target: "スライド"
+status: translated
+
+<none>
+source: "none"
+target: "なし"
+status: translated
+
+<alpha>
+source: "alpha"
+target: "アルファ"
+status: translated
+
+<red>
+source: "red"
+target: "赤"
+status: translated
+
+<green>
+source: "green"
+target: "緑"
+status: translated
+
+<blue>
+source: "blue"
+target: "青"
+status: translated
+
+<top>
+source: "top"
+target: "上"
+status: translated
+
+<right>
+source: "right"
+target: "右"
+status: translated
+
+<bottom>
+source: "bottom"
+target: "下"
+status: translated
+
+<left>
+source: "left"
+target: "左"
+status: translated
+
+<Version>
+source: "Version"
+target: "バージョン"
+status: translated
+
+<consoleCount>
+source: "Console ({$count})"
+target: "コンソール ({$count})"
+status: translated
+
+<elapsedTime>
+source: "Elapsed: {$time}"
+target: "経過時間: {$time}"
+status: translated
+
+<remainingTime>
+source: "ETA: {$time}"
+target: "推定残り時間: {$time}"
+status: translated

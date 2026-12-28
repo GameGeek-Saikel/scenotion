@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Sunflower.webm",
+    "file": "take-6485c9f7-ad3d-49ad-a79e-1aaf3719a807.mp4",
+    "duration": 20,
+    "audio": false,
+    "audioDuration": 0,
+    "streams": [],
+    "audioOnly": false,
+    "colorMatrix": "bt470bg",
+    "width": 1920,
+    "fps": 25,
+    "height": 1080,
+    "colorTags": "bt470bg"
+  },
+  {
+    "name": "canopy.wav",
+    "file": "take-4e8ac19e-c2bb-440c-a3b4-0ba97c465688.m4a",
+    "duration": 216,
+    "audio": true,
+    "audioDuration": 216,
+    "streams": [
+      {
+        "duration": 216,
+        "language": "und"
+      }
+    ],
+    "audioOnly": true
+  },
+  {
+    "name": "Gust.wav",
+    "file": "take-b33f3532-fc3d-4db5-b038-25d119b70c52.m4a",
+    "duration": 3,
+    "audio": true,
+    "audioDuration": 3,
+    "streams": [
+      {
+        "duration": 3,
+        "language": "und"
+      }
+    ],
+    "audioOnly": true
+  },
+  {
+    "name": "Husk.wav",
+    "file": "take-b03e37c1-6ad8-49bd-8497-1e27c1da76e2.m4a",
+    "duration": 3.089,
+    "audio": true,
+    "audioDuration": 3.089,
+    "streams": [
+      {
+        "duration": 3.089,
+        "language": "und"
+      }
+    ],
+    "audioOnly": true
+  }
+]

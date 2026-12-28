@@ -1,0 +1,240 @@
+CLIFF 1.2
+namespace: scenotion
+clan: code
+source-language: en-US
+target-language: ru-RU
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginCodeSettings>
+source: "Select a code clip on the timeline to edit its properties in the inspector."
+target: "Выберите клип с кодом на таймлайне, чтобы изменить его свойства в инспекторе."
+status: translated
+
+<pluginShot_code>
+source: "Line highlighting in a code scene"
+target: "Подсветка строк в сцене с кодом"
+status: translated
+
+<pluginShot_code_inspector>
+source: "Code clip and scene parameters on the timeline"
+target: "Клип с кодом и параметры сцены на таймлайне"
+status: translated
+
+<pluginAbout_code>
+source: "Drag a preset from **Project media → Motion** to a video track. Select the clip to adjust its title in the **Inspector**. Disabling these presets leaves custom Motion Canvas TSX scenes available. Three.js scenes require the 3D extension."
+target: "Перетащите пресет из **Медиа проекта → Движение** на видеодорожку. Выберите клип, чтобы настроить заголовок в **Инспекторе**. При отключении пресетов пользовательские сцены Motion Canvas TSX остаются доступны. Для сцен Three.js нужно расширение 3D."
+status: translated
+
+[Scenes]
+type: label
+
+<status__source>
+source: "SOURCE"
+target: "ИСТОЧНИК"
+status: translated
+
+<status__edited>
+source: "EDITED"
+target: "ИЗМЕНЕНО"
+status: translated
+
+<status__before>
+source: "BEFORE"
+target: "ДО"
+status: translated
+
+<status__after>
+source: "AFTER"
+target: "ПОСЛЕ"
+status: translated
+
+<codeWorkflow__index>
+source: "00 / CODE"
+target: "00 / КОД"
+status: translated
+
+<codeWorkflow__label>
+source: "CODE WORKFLOW"
+target: "РАБОТА С КОДОМ"
+status: translated
+
+<codeWorkflow__title>
+source: "Code is a timeline."
+target: "Код — это таймлайн."
+status: translated
+
+<codeWorkflow__subtitle>
+source: "A generic code scene: syntax highlighting, line numbers, selection, a code transition and a code-bound callout."
+target: "Типовая сцена с подсветкой синтаксиса, номерами строк, выделением, переходом кода и привязанной к коду пометкой."
+status: translated
+
+<codeWorkflow__footer>
+source: "scenotion / code-workflow"
+target: "scenotion / code-workflow"
+status: translated
+
+<codeWorkflow__annotation>
+source: "trim + fallback"
+target: "обрезка + запасной путь"
+status: translated
+
+<codeDiff__index>
+source: "01 / CODE"
+target: "01 / КОД"
+status: translated
+
+<codeDiff__label>
+source: "CODE DIFF"
+target: "РАЗЛИЧИЯ КОДА"
+status: translated
+
+<codeDiff__title>
+source: "Show the change."
+target: "Покажите изменение."
+status: translated
+
+<codeDiff__subtitle>
+source: "Two synchronized code panes. The changed line is selected, while the rest of the code stays visible for comparison."
+target: "Две синхронизированные панели кода. Изменённая строка выделена, остальной код виден для сравнения."
+status: translated
+
+<codeDiff__footer>
+source: "scenotion / code-diff"
+target: "scenotion / code-diff"
+status: translated
+
+<codeScroll__index>
+source: "02 / CODE"
+target: "02 / КОД"
+status: translated
+
+<codeScroll__label>
+source: "CODE VIEWPORT"
+target: "ОБЛАСТЬ КОДА"
+status: translated
+
+<codeScroll__title>
+source: "Scroll the window."
+target: "Прокрутите окно."
+status: translated
+
+<codeScroll__subtitle>
+source: "A long code file stays inside a fixed viewport while the gutter keeps the original line numbers."
+target: "Длинный файл кода остаётся в фиксированной области, а поле сохраняет исходные номера строк."
+status: translated
+
+<codeScroll__footer>
+source: "scenotion / code-scroll"
+target: "scenotion / code-scroll"
+status: translated
+
+<codeTabs__index>
+source: "03 / CODE"
+target: "03 / КОД"
+status: translated
+
+<codeTabs__label>
+source: "FILE TABS"
+target: "ВКЛАДКИ ФАЙЛОВ"
+status: translated
+
+<codeTabs__title>
+source: "Files are a timeline."
+target: "Файлы — это таймлайн."
+status: translated
+
+<codeTabs__subtitle>
+source: "Switch files without losing continuity. Tabs lead with their own spring; code wipes on a separate track."
+target: "Переключайте файлы без потери непрерывности. Вкладки движутся с собственной пружиной, а код сменяется шторкой на отдельной дорожке."
+status: translated
+
+<codeTabs__footer>
+source: "scenotion / code-tabs"
+target: "scenotion / code-tabs"
+status: translated
+
+<codeAnnotations__index>
+source: "04 / CODE"
+target: "04 / КОД"
+status: translated
+
+<codeAnnotations__label>
+source: "ANNOTATIONS"
+target: "АННОТАЦИИ"
+status: translated
+
+<codeAnnotations__title>
+source: "Annotations follow the code."
+target: "Аннотации следуют за кодом."
+status: translated
+
+<codeAnnotations__subtitle>
+source: "Callout, error underline, bracket pair and line note all re-anchor after the edit."
+target: "Выноска, подчёркивание ошибки, пара скобок и заметка строки заново привязываются после правки."
+status: translated
+
+<codeAnnotations__footer>
+source: "scenotion / code-annotations"
+target: "scenotion / code-annotations"
+status: translated
+
+<codeAnnotations__fallback>
+source: "fallback path"
+target: "запасной путь"
+status: translated
+
+<codeAnnotations__target>
+source: "target branch"
+target: "целевая ветвь"
+status: translated
+
+<codeTransitionDebug__index>
+source: "05 / CODE"
+target: "05 / КОД"
+status: translated
+
+<codeTransitionDebug__label>
+source: "/ TRANSITION DEBUG"
+target: "/ ОТЛАДКА ПЕРЕХОДОВ"
+status: translated
+
+<codeTransitionDebug__title>
+source: "Five transitions, one API."
+target: "Пять переходов, один API."
+status: translated
+
+<codeTransitionDebug__subtitle>
+source: "Fixed validation: snappy, smooth, cinematic, wipe and quick."
+target: "Фиксированная проверка: резкий, плавный, кинематографичный, шторка и быстрый."
+status: translated
+
+<codeTransitionDebug__footer>
+source: "scenotion / code-transition-debug"
+target: "scenotion / code-transition-debug"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Code demonstration presets"
+target: "Пресеты демонстрации кода"
+status: translated
+
+<category>
+source: "Motion"
+target: "Движение"
+status: translated
+
+<group>
+source: "Production"
+target: "Производство"
+status: translated
+
+<description>
+source: "Seven presets for code highlighting, diffs, scrolling, file switching and annotations"
+target: "Семь пресетов для подсветки кода, различий, прокрутки, смены файлов и аннотаций"
+status: translated

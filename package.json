@@ -1,0 +1,104 @@
+{
+  "name": "scenotion",
+  "version": "1.0.0-rc.1",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/GameGeek-Saikel/scenotion.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "description": "Scenotion is a plugin-based multilingual video editor built on Motion Canvas.",
+  "engines": {
+    "node": "^22.12.0 || ^24.0.0 || >=26.0.0",
+    "npm": ">=10"
+  },
+  "scripts": {
+    "ffmpeg:install": "node scripts/install-ffmpeg.mjs",
+    "postinstall": "node scripts/install-ffmpeg.mjs --optional",
+    "mcp": "node scripts/mcp.mjs",
+    "package:release": "node scripts/release/package-release.mjs",
+    "check:release": "node scripts/release/package-release.mjs --check",
+    "package:npm": "npm run package:release && node scripts/release/npm.mjs",
+    "stage:npm": "node scripts/release/npm.mjs --stage",
+    "start": "npm run build:ui && vite",
+    "serve": "npm run build:ui && vite",
+    "catalogs": "node scripts/build/catalogs.mjs",
+    "catalogs:extract": "node scripts/build/catalogs.mjs extract",
+    "catalogs:sync": "node scripts/build/catalogs.mjs sync",
+    "catalogs:export": "node scripts/build/catalogs.mjs export",
+    "pretest": "npm run catalogs",
+    "build:ui": "npm run catalogs && npm --prefix packages/scenotion-ui run build",
+    "build": "npm run build:ui && node node_modules/typescript/bin/tsc --noEmit && vite build",
+    "check": "npm run build:ui && node node_modules/typescript/bin/tsc --noEmit",
+    "check:licenses": "node scripts/release/check-licenses.mjs",
+    "test": "node scripts/test.mjs",
+    "review": "node scripts/export-review.mjs"
+  },
+  "dependencies": {
+    "@cliff-format/core": "0.3.0",
+    "@cliff-format/i18n": "0.3.0",
+    "@codemirror/language": "^6.13.1",
+    "@ffmpeg-installer/ffmpeg": "1.1.0",
+    "@ffprobe-installer/ffprobe": "2.1.2",
+    "@jsquash/avif": "2.1.1",
+    "@jsquash/jpeg": "1.6.0",
+    "@jsquash/jxl": "1.3.0",
+    "@jsquash/webp": "1.5.0",
+    "@lezer/highlight": "^1.2.5",
+    "@lezer/javascript": "^1.5.8",
+    "@lezer/json": "^1.0.3",
+    "@lezer/python": "^1.1.22",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@motion-canvas/2d": "3.17.2",
+    "@motion-canvas/core": "3.17.2",
+    "@motion-canvas/ffmpeg": "3.17.2",
+    "bcp-47": "^3.0.1",
+    "diff": "^10.0.1",
+    "esbuild": "^0.28.2",
+    "fast-png": "8.0.0",
+    "fflate": "0.8.4",
+    "iso-639-2": "^3.0.2",
+    "language-subtag-registry": "^0.4.2",
+    "lucide-preact": "^1.96.0",
+    "marked": "^18.4.4",
+    "mediabunny": "1.66.8",
+    "playwright-core": "^1.66.1",
+    "semver": "^7.8.6",
+    "three": "0.188.0",
+    "yauzl": "^3.4.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@motion-canvas/vite-plugin": "3.17.2",
+    "@preact/signals": "^2.12.0",
+    "@types/node": "^26.6.12",
+    "@types/semver": "^7.8.0",
+    "@types/three": "0.188.0",
+    "@types/yauzl": "^3.4.0",
+    "@typescript/typescript6": "6.0.2",
+    "clsx": "^2.1.1",
+    "highlight.js": "^11.13.0",
+    "preact": "^11.3.0",
+    "sass": "^2.3.0",
+    "source-map-js": "^1.3.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "allowScripts": {
+    "ffmpeg-static": true,
+    "esbuild": true
+  },
+  "optionalDependencies": {
+    "ffmpeg-static": "5.3.0"
+  },
+  "overrides": {
+    "@motion-canvas/vite-plugin": {
+      "vite": "$vite"
+    },
+    "vite": {
+      "sass": "$sass"
+    }
+  }
+}

@@ -1,0 +1,817 @@
+CLIFF 1.2
+namespace: scenotion
+clan: color
+source-language: en-US
+target-language: pt-BR
+format: mf2
+
+[Workspace]
+type: label
+
+<ps_color>
+source: "Color management"
+target: "Gerenciamento de cor"
+status: translated
+
+<ps_gamut>
+source: "Working primaries"
+target: "Primárias de trabalho"
+status: translated
+
+<ps_hdrMode>
+source: "Working dynamic range"
+target: "Faixa dinâmica de trabalho"
+status: translated
+
+<ps_defaultSpace>
+source: "Untagged input space"
+target: "Espaço de entrada sem marcação"
+status: translated
+
+<ps_sourceTransfer>
+source: "Input transfer"
+target: "Transferência de entrada"
+status: translated
+
+<ps_defaultRange>
+source: "Untagged input transfer"
+target: "Transferência de entrada sem marcação"
+status: translated
+
+<ps_outputRange>
+source: "Output transfer"
+target: "Transferência de saída"
+status: translated
+
+<ps_detectColor>
+source: "Auto"
+target: "Auto"
+status: translated
+
+<ps_wideNote>
+source: "SDR displays use tone mapping. PQ and HLG exports require HEVC Main 10 or ProRes. Automatic output uses sRGB for SDR and working primaries for HDR."
+target: "Telas SDR usam mapeamento de tons. Exportações PQ e HLG exigem HEVC Main 10 ou ProRes. A saída automática usa sRGB para SDR e primárias de trabalho para HDR."
+status: translated
+
+<ps_autoOutput>
+source: "Automatic"
+target: "Automático"
+status: translated
+
+<ps_managedLut>
+source: "LUTs operate on working RGB values. HDR uses PQ with 203 nit graphics white."
+target: "LUTs operam nos valores RGB de trabalho. HDR usa PQ com branco gráfico de 203 nits."
+status: translated
+
+<ps_space>
+source: "Input color space"
+target: "Espaço de cor de entrada"
+status: translated
+
+<ps_lut>
+source: "Conversion LUT"
+target: "LUT de conversão"
+status: translated
+
+<ps_lutMix>
+source: "LUT strength (%)"
+target: "Intensidade da LUT (%)"
+status: translated
+
+<ps_importLut>
+source: "Import 3D LUT"
+target: "Importar LUT 3D"
+status: translated
+
+<ps_chooseLut>
+source: "Choose a .cube file"
+target: "Escolher um arquivo .cube"
+status: translated
+
+<ps_warm>
+source: "Warm"
+target: "Quente"
+status: translated
+
+<ps_bw>
+source: "Monochrome"
+target: "Monocromático"
+status: translated
+
+<ps_contrast>
+source: "Contrast"
+target: "Contraste"
+status: translated
+
+<ps_badLut>
+source: "Check the .cube size, domain and data."
+target: "Verifique o tamanho, o domínio e os dados do arquivo .cube."
+status: translated
+
+<pluginShot_grading>
+source: "Nodes, color wheels, curves and RGB parade"
+target: "Nós, rodas de cor, curvas e parada RGB"
+status: translated
+
+<pluginShot_color>
+source: "Project color spaces and 3D LUT settings"
+target: "Espaços de cor do projeto e configurações de LUT 3D"
+status: translated
+
+<pluginAbout_color>
+source: "Open **Color** and choose a shot in the clip strip. Combine wheels, curves and LUTs in serial nodes, then check exposure and color balance on the scopes. Switch to **Timeline** to grade all shots. Set working and output spaces in **Color management**."
+target: "Abra **Cor** e escolha um plano na faixa de clipes. Combine rodas de cor, curvas e LUTs em nós seriais. Confira a exposição e o equilíbrio de cores nos escopos. Mude para **Linha do tempo** para ajustar as cores de todos os planos de uma só vez. Defina os espaços de cor de trabalho e de saída em **Gerenciamento de cor**."
+status: translated
+
+<ps_adobeOutput>
+source: "Adobe RGB (1998) · untagged primaries"
+target: "Adobe RGB (1998) · primárias sem marcação"
+status: translated
+
+<ps_outputSpace>
+source: "Export color space"
+target: "Espaço de cor de exportação"
+status: translated
+
+<ps_sourceColors>
+source: "Source primaries, transfer and matrix"
+target: "Primárias, transferência e matriz de origem"
+status: translated
+
+<ps_unspecified>
+source: "Unspecified"
+target: "Não especificado"
+status: translated
+
+<cgPage>
+source: "Color"
+target: "Cor"
+status: translated
+
+<cgPrimary>
+source: "Primary correction"
+target: "Correção primária"
+status: translated
+
+<cgWheels>
+source: "Color wheels"
+target: "Rodas de cor"
+status: translated
+
+<cgSliders>
+source: "Sliders"
+target: "Controles deslizantes"
+status: translated
+
+<cgResetPrimary>
+source: "Reset primary correction"
+target: "Redefinir correção primária"
+status: translated
+
+<cg_lift>
+source: "Lift"
+target: "Lift"
+status: translated
+
+<cg_gamma>
+source: "Gamma"
+target: "Gama"
+status: translated
+
+<cg_gain>
+source: "Gain"
+target: "Ganho"
+status: translated
+
+<cg_offset>
+source: "Offset"
+target: "Deslocamento"
+status: translated
+
+<cg_temperature>
+source: "Temp"
+target: "Temperatura"
+status: translated
+
+<cg_tint>
+source: "Tint"
+target: "Coloração"
+status: translated
+
+<cg_exposure>
+source: "Exposure"
+target: "Exposição"
+status: translated
+
+<cg_contrast>
+source: "Contrast"
+target: "Contraste"
+status: translated
+
+<cg_pivot>
+source: "Pivot"
+target: "Pivô"
+status: translated
+
+<cg_vibrance>
+source: "Vibrance"
+target: "Vivacidade"
+status: translated
+
+<cg_shadows>
+source: "Shadows"
+target: "Sombras"
+status: translated
+
+<cg_highlights>
+source: "Highlights"
+target: "Realces"
+status: translated
+
+<cg_saturation>
+source: "Saturation"
+target: "Saturação"
+status: translated
+
+<cg_hue>
+source: "Hue"
+target: "Matiz"
+status: translated
+
+<cg_lightness>
+source: "Lightness"
+target: "Luminosidade"
+status: translated
+
+<cg_softness>
+source: "Softness"
+target: "Suavidade"
+status: translated
+
+<cgDrag>
+source: "Drag to adjust, hold Shift for finer control"
+target: "Arraste para ajustar, segure Shift para controle fino"
+status: translated
+
+<cgWheelHint>
+source: "Drag to change color. Hold Shift for fine control or double-click to center."
+target: "Arraste para mudar a cor. Segure Shift para ajustar com precisão ou clique duas vezes para centralizar."
+status: translated
+
+<cgReset>
+source: "Reset"
+target: "Redefinir"
+status: translated
+
+<cgScopes>
+source: "Scopes"
+target: "Escopos"
+status: translated
+
+<cg_wave>
+source: "Waveform"
+target: "Forma de onda"
+status: translated
+
+<cg_parade>
+source: "RGB parade"
+target: "Parada RGB"
+status: translated
+
+<cg_vector>
+source: "Vectorscope"
+target: "Vectorscópio"
+status: translated
+
+<cg_histogram>
+source: "Histogram"
+target: "Histograma"
+status: translated
+
+<cg_curves>
+source: "Curves"
+target: "Curvas"
+status: translated
+
+<cg_hsl>
+source: "HSL"
+target: "HSL"
+status: translated
+
+<cg_key>
+source: "Qualifier"
+target: "Qualificador"
+status: translated
+
+<cg_window>
+source: "Window"
+target: "Janela"
+status: translated
+
+<cgRemovePoint>
+source: "Remove point"
+target: "Remover ponto"
+status: translated
+
+<cgResetCurve>
+source: "Reset this curve"
+target: "Redefinir esta curva"
+status: translated
+
+<cgCurveHint>
+source: "Click to add a point. Drag to move it or select it and press Delete."
+target: "Clique para adicionar um ponto. Arraste para movê-lo ou selecione-o e pressione Delete."
+status: translated
+
+<cg_red>
+source: "Red"
+target: "Vermelho"
+status: translated
+
+<cg_orange>
+source: "Orange"
+target: "Laranja"
+status: translated
+
+<cg_yellow>
+source: "Yellow"
+target: "Amarelo"
+status: translated
+
+<cg_green>
+source: "Green"
+target: "Verde"
+status: translated
+
+<cg_cyan>
+source: "Cyan"
+target: "Ciano"
+status: translated
+
+<cg_blue>
+source: "Blue"
+target: "Azul"
+status: translated
+
+<cg_purple>
+source: "Purple"
+target: "Roxo"
+status: translated
+
+<cg_magenta>
+source: "Magenta"
+target: "Magenta"
+status: translated
+
+<cgResetBands>
+source: "Reset all HSL bands"
+target: "Redefinir todas as bandas HSL"
+status: translated
+
+<cgEllipse>
+source: "Ellipse"
+target: "Elipse"
+status: translated
+
+<cgRectangle>
+source: "Rectangle"
+target: "Retângulo"
+status: translated
+
+<cgPick>
+source: "Pick color"
+target: "Selecionar cor"
+status: translated
+
+<cgPickHint>
+source: "Pick a color in the viewer"
+target: "Selecione uma cor no visualizador"
+status: translated
+
+<cgInvert>
+source: "Invert selection"
+target: "Inverter seleção"
+status: translated
+
+<cgMatte>
+source: "Show matte"
+target: "Mostrar máscara"
+status: translated
+
+<cgWindowHint>
+source: "Choose a shape, then drag it in the viewer to move it. Drag a corner to resize."
+target: "Escolha uma forma e arraste-a no visualizador para movê-la. Arraste um canto para redimensionar."
+status: translated
+
+<cgKeyHint>
+source: "Pick a color in the viewer to limit this node to similar colors."
+target: "Selecione uma cor no visualizador para limitar este nó a cores semelhantes."
+status: translated
+
+<cg_x>
+source: "Center X"
+target: "Centro X"
+status: translated
+
+<cg_y>
+source: "Center Y"
+target: "Centro Y"
+status: translated
+
+<cg_width>
+source: "Width"
+target: "Largura"
+status: translated
+
+<cg_height>
+source: "Height"
+target: "Altura"
+status: translated
+
+<cg_feather>
+source: "Feather"
+target: "Suavização de borda"
+status: translated
+
+<cgNodes>
+source: "Nodes"
+target: "Nós"
+status: translated
+
+<cgNode>
+source: "Node"
+target: "Nó"
+status: translated
+
+<cgClip>
+source: "Clip"
+target: "Clipe"
+status: translated
+
+<cgTimeline>
+source: "Timeline"
+target: "Linha do tempo"
+status: translated
+
+<cgEnable>
+source: "Enable node"
+target: "Ativar nó"
+status: translated
+
+<cgName>
+source: "Node name"
+target: "Nome do nó"
+status: translated
+
+<cgCopy>
+source: "Copy grade"
+target: "Copiar gradação"
+status: translated
+
+<cgPaste>
+source: "Paste grade"
+target: "Colar gradação"
+status: translated
+
+<cgMix>
+source: "Strength"
+target: "Intensidade"
+status: translated
+
+<cgAdd>
+source: "Add node"
+target: "Adicionar nó"
+status: translated
+
+<cgEarlier>
+source: "Move earlier"
+target: "Mover para antes"
+status: translated
+
+<cgLater>
+source: "Move later"
+target: "Mover para depois"
+status: translated
+
+<cgResetNode>
+source: "Reset node"
+target: "Redefinir nó"
+status: translated
+
+<cgRemoveNode>
+source: "Remove node"
+target: "Remover nó"
+status: translated
+
+<cgGallery>
+source: "Gallery"
+target: "Galeria"
+status: translated
+
+<cgLuts>
+source: "LUTs"
+target: "LUTs"
+status: translated
+
+<cgGrab>
+source: "Grab still"
+target: "Capturar quadro fixo"
+status: translated
+
+<cgNoStills>
+source: "Grab a still to compare shots or reuse a grade."
+target: "Capture um quadro fixo para comparar planos ou reutilizar uma gradação."
+status: translated
+
+<cgCompareStill>
+source: "Wipe with still"
+target: "Comparar por varredura"
+status: translated
+
+<cgApplyStill>
+source: "Apply saved grade"
+target: "Aplicar gradação salva"
+status: translated
+
+<cgRemoveStill>
+source: "Remove from gallery"
+target: "Remover da galeria"
+status: translated
+
+<cgNoLut>
+source: "No LUT"
+target: "Sem LUT"
+status: translated
+
+<cgLutMix>
+source: "LUT mix"
+target: "Mistura de LUT"
+status: translated
+
+<cgMissing>
+source: "This clip is no longer on the timeline."
+target: "Este clipe não está mais na linha do tempo."
+status: translated
+
+<cgBypass>
+source: "Bypass clip and timeline grades"
+target: "Ignorar gradações de clipe e linha do tempo"
+status: translated
+
+<cgWipe>
+source: "Drag to compare"
+target: "Arraste para comparar"
+status: translated
+
+<cgBefore>
+source: "Before grading"
+target: "Antes da gradação"
+status: translated
+
+<cgEmpty>
+source: "Add a visible video clip to begin grading."
+target: "Adicione um clipe de vídeo visível para iniciar a gradação."
+status: translated
+
+<cgLibrary>
+source: "Gallery and LUTs"
+target: "Galeria e LUTs"
+status: translated
+
+<cgLocked>
+source: "Track locked"
+target: "Faixa bloqueada"
+status: translated
+
+<cgDisabled>
+source: "Node bypassed"
+target: "Nó ignorado"
+status: translated
+
+<cgGap>
+source: "No clip at playhead"
+target: "Nenhum clipe no indicador"
+status: translated
+
+<cgNoSample>
+source: "No usable frame at the playhead."
+target: "Nenhum quadro utilizável no indicador."
+status: translated
+
+<cgAuto>
+source: "Auto color from current frame"
+target: "Cor automática do quadro atual"
+status: translated
+
+<cgWhite>
+source: "White balance picker"
+target: "Seletor de balanço de branco"
+status: translated
+
+<cgWhiteHint>
+source: "Pick a neutral gray or white area"
+target: "Selecione uma área cinza neutra ou branca"
+status: translated
+
+<cgNeutral>
+source: "Pick a lighter neutral area for white balance."
+target: "Selecione uma área neutra mais clara para o balanço de branco."
+status: translated
+
+<cgBars>
+source: "Primary bars"
+target: "Barras primárias"
+status: translated
+
+<cgCurveType>
+source: "Curve type"
+target: "Tipo de curva"
+status: translated
+
+<cg_custom>
+source: "Custom"
+target: "Personalizado"
+status: translated
+
+<cg_hueHue>
+source: "Hue vs Hue"
+target: "Matiz vs. matiz"
+status: translated
+
+<cg_hueSat>
+source: "Hue vs Sat"
+target: "Matiz vs. saturação"
+status: translated
+
+<cg_hueLum>
+source: "Hue vs Lum"
+target: "Matiz vs. luminância"
+status: translated
+
+<cg_lumSat>
+source: "Lum vs Sat"
+target: "Luminância vs. saturação"
+status: translated
+
+<cg_satSat>
+source: "Sat vs Sat"
+target: "Saturação vs. saturação"
+status: translated
+
+<cg_satLum>
+source: "Sat vs Lum"
+target: "Saturação vs. luminância"
+status: translated
+
+<cgCurvePick>
+source: "Pick a range in the viewer"
+target: "Selecione um intervalo no visualizador"
+status: translated
+
+<cgPickRange>
+source: "Pick a color or add a point"
+target: "Selecione uma cor ou adicione um ponto"
+status: translated
+
+<cgInput>
+source: "Input"
+target: "Entrada"
+status: translated
+
+<cgOutput>
+source: "Output"
+target: "Saída"
+status: translated
+
+<cgCenter>
+source: "Center"
+target: "Centro"
+status: translated
+
+<cgRadius>
+source: "Radius"
+target: "Raio"
+status: translated
+
+<cgLow>
+source: "Low"
+target: "Baixo"
+status: translated
+
+<cgHigh>
+source: "High"
+target: "Alto"
+status: translated
+
+<cgBandHint>
+source: "Drag the range or either edge. Hold Shift for fine control."
+target: "Arraste o intervalo ou uma das bordas. Segure Shift para ajuste fino."
+status: translated
+
+<cgAddSample>
+source: "Add to selection"
+target: "Adicionar à seleção"
+status: translated
+
+<cgSubtractSample>
+source: "Subtract from selection"
+target: "Subtrair da seleção"
+status: translated
+
+<cgRemoveSample>
+source: "Remove selected sample"
+target: "Remover amostra selecionada"
+status: translated
+
+<cgRefine>
+source: "Matte finesse"
+target: "Refinamento de máscara"
+status: translated
+
+<cg_denoise>
+source: "Denoise"
+target: "Reduzir ruído"
+status: translated
+
+<cg_black>
+source: "Clean black"
+target: "Limpar pretos"
+status: translated
+
+<cg_white>
+source: "Clean white"
+target: "Limpar brancos"
+status: translated
+
+<cg_blur>
+source: "Blur radius"
+target: "Raio de desfoque"
+status: translated
+
+<cgLock>
+source: "Lock node"
+target: "Bloquear nó"
+status: translated
+
+<cgUnlock>
+source: "Unlock node"
+target: "Desbloquear nó"
+status: translated
+
+<cgNodeLocked>
+source: "Node locked"
+target: "Nó bloqueado"
+status: translated
+
+<cgRename>
+source: "Node label"
+target: "Rótulo do nó"
+status: translated
+
+<cgDisable>
+source: "Disable node"
+target: "Desativar nó"
+status: translated
+
+<cgSerial>
+source: "Add serial node"
+target: "Adicionar nó serial"
+status: translated
+
+<cgBeforeNode>
+source: "Add serial node before"
+target: "Adicionar nó serial antes do atual"
+status: translated
+
+<cgDuplicate>
+source: "Duplicate node"
+target: "Duplicar nó"
+status: translated
+
+<cgSecondary>
+source: "Secondary correction"
+target: "Correção secundária"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Color management"
+target: "Gerenciamento de cor"
+status: translated
+
+<category>
+source: "Video"
+target: "Vídeo"
+status: translated
+
+<group>
+source: "Media processing"
+target: "Processamento de mídia"
+status: translated
+
+<description>
+source: "Grade individual shots and match the timeline"
+target: "Graduar planos individuais e harmonizar a linha do tempo"
+status: translated

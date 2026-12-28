@@ -1,0 +1,22 @@
+{
+  "id": "scenotion.cliff",
+  "name": "CLIFF",
+  "author": "Saikel-Orado-Liu",
+  "category": "基础服务",
+  "group": "本地化",
+  "description": "读取并校验界面和视频共用的 CLIFF 翻译文件",
+  "version": "1.0.0",
+  "api": "^1.0.0",
+  "entries": {
+    "shared": "src/shared.ts"
+  },
+  "icon": "icon.svg",
+  "iconLight": "icon-light.svg",
+  "previews": [
+    "previews/cliff.png"
+  ],
+  "builtin": {
+    "key": "cliff",
+    "order": 6
+  }
+}

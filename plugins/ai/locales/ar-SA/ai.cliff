@@ -1,0 +1,167 @@
+CLIFF 1.2
+namespace: scenotion
+clan: ai
+source-language: en-US
+target-language: ar-SA
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_ai>
+source: "AI client tier, approvals and review resolution"
+target: "مستوى عميل الذكاء الاصطناعي والموافقات وحسم المراجعة"
+status: translated
+
+<pluginAbout_ai>
+source: "Open **Settings** for the MCP connection example and approval mode. A connected client can plan shots, edit the timeline and review exports. Select **MCP** in the library or editor toolbar to review requests. Your client manages models and credentials."
+target: "افتح **الإعدادات** للاطلاع على مثال اتصال MCP ووضع الموافقة. يمكن للعميل المتصل تخطيط اللقطات وتحرير المخطط الزمني ومراجعة الصادرات. اختر **MCP** في المكتبة أو شريط أدوات المحرر لمراجعة الطلبات. يدير العميل النماذج وبيانات الاعتماد."
+status: translated
+
+<aiTier_pro>
+source: "Pro"
+target: "Pro"
+status: translated
+
+<aiTier_flash>
+source: "Flash"
+target: "Flash"
+status: translated
+
+<aiHint_pro>
+source: "Pro starts with four tools and a guide index. The client looks up other tools and guides as needed."
+target: "يبدأ Pro بأربع أدوات وفهرس أدلة. يبحث العميل عن الأدوات والأدلة الأخرى عند الحاجة."
+status: translated
+
+<aiHint_flash>
+source: "Flash registers all 24 tools with detailed instructions, 12 guides and 12 prompt templates."
+target: "يسجّل Flash الأدوات الأربع والعشرين مع تعليمات مفصلة و12 دليلًا و12 قالبًا للمطالبات."
+status: translated
+
+<aiGlobalTier>
+source: "Change the AI tier in global preferences."
+target: "غيّر مستوى الذكاء الاصطناعي في التفضيلات العامة."
+status: translated
+
+<aiReconnect>
+source: "Reconnect your MCP client after saving. SCENOTION_CONTEXT in the client takes precedence."
+target: "أعد توصيل عميل MCP بعد الحفظ. تكون الأولوية لـ SCENOTION_CONTEXT في العميل."
+status: translated
+
+<aiMode_standard>
+source: "Standard"
+target: "قياسي"
+status: translated
+
+<aiMode_auto>
+source: "Autonomous"
+target: "مستقل"
+status: translated
+
+<aiMode_step>
+source: "Approve each step"
+target: "الموافقة على كل خطوة"
+status: translated
+
+<aiModes>
+source: "Standard asks before replacing the script or exporting a final cut. Step mode asks before each write or render. Autonomous runs without prompts. Reading and previews are always available. Projects can only narrow global access."
+target: "يطلب الوضع القياسي التأكيد قبل استبدال النص أو تصدير النسخة النهائية. يطلب وضع الخطوات التأكيد قبل كل كتابة أو تصيير. يعمل الوضع المستقل دون مطالبات. القراءة والمعاينات متاحتان دائمًا. يمكن للمشاريع تضييق نطاق الوصول العام فقط."
+status: translated
+
+<aiReview>
+source: "Review"
+target: "مراجعة"
+status: translated
+
+<aiRequests>
+source: "Pending requests on this computer"
+target: "الطلبات المعلقة على هذا الكمبيوتر"
+status: translated
+
+<aiEmpty>
+source: "No pending requests. This list refreshes automatically."
+target: "لا توجد طلبات معلقة. تُحدّث هذه القائمة تلقائيًا."
+status: translated
+
+<aiExpiry>
+source: "Expires"
+target: "تنتهي الصلاحية"
+status: translated
+
+<aiArguments>
+source: "Inspect the full request"
+target: "فحص الطلب بالكامل"
+status: translated
+
+<aiDecline>
+source: "Decline"
+target: "رفض"
+status: translated
+
+<aiAllow>
+source: "Allow once"
+target: "السماح مرة واحدة"
+status: translated
+
+<aiCopyConfig>
+source: "Copy MCP configuration"
+target: "نسخ إعداد MCP"
+status: translated
+
+<aiCopiedConfig>
+source: "Configuration copied."
+target: "تم نسخ الإعداد."
+status: translated
+
+<aiManualCopy>
+source: "Select and copy the configuration below."
+target: "حدد الإعداد أدناه وانسخه."
+status: translated
+
+<aiConnect>
+source: "Merge this entry into your MCP client and reconnect. Copy it again if the port changes. Connected clients can access local media and project text."
+target: "ادمج هذا الإدخال في عميل MCP وأعد الاتصال. انسخه مرة أخرى إذا تغير المنفذ. يمكن للعملاء المتصلين الوصول إلى الوسائط المحلية ونص المشروع."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "AI video production"
+target: "إنتاج الفيديو بالذكاء الاصطناعي"
+status: translated
+
+<category>
+source: "Video"
+target: "فيديو"
+status: translated
+
+<group>
+source: "Production"
+target: "الإنتاج"
+status: translated
+
+<description>
+source: "Connect an AI client over MCP for planning, editing and review"
+target: "اتصل بعميل ذكاء اصطناعي عبر MCP للتخطيط والتحرير والمراجعة"
+status: translated
+
+<setting_tier>
+source: "Connected AI"
+target: "الذكاء الاصطناعي المتصل"
+status: translated
+
+<setting_mode>
+source: "Approval mode"
+target: "وضع الموافقة"
+status: translated
+
+<setting_budget>
+source: "Context characters per page"
+target: "أحرف السياق لكل صفحة"
+status: translated
+
+<setting_height>
+source: "Maximum review height"
+target: "أقصى ارتفاع للمراجعة"
+status: translated

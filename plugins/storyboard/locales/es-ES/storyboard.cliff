@@ -1,0 +1,462 @@
+CLIFF 1.2
+namespace: scenotion
+clan: storyboard
+source-language: en-US
+target-language: es-ES
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_storyboard>
+source: "Outline, shot notes and storyboard thumbnails"
+target: "Esquema, notas de plano y miniaturas del guion gráfico"
+status: translated
+
+<pluginShot_storyboard_capture>
+source: "Assigning a captured frame to a shot"
+target: "Asignar un fotograma capturado a un plano"
+status: translated
+
+<pluginShot_storyboard_marker>
+source: "Shot reference on the timeline ruler"
+target: "Referencia de plano en la regla de tiempo"
+status: translated
+
+<pluginShot_storyboard_view>
+source: "Script panels in the View menu"
+target: "Paneles de guion en el menú Ver"
+status: translated
+
+<sbScript>
+source: "Script"
+target: "Guion"
+status: translated
+
+<pluginAbout_storyboard>
+source: "Open **Script** to outline a sequence and set each shot’s timing, dialogue and sound. Capture a frame in the viewer for the shot thumbnail. Pin a shot to the ruler and hover over its marker while editing. All languages share the same board."
+target: "Abre **Guion** para esbozar una secuencia y definir el tiempo, diálogo y sonido de cada plano. Captura un fotograma en el visor para su miniatura. Fija un plano a la regla y pasa el puntero sobre su marcador al editar. Todos los idiomas comparten el tablero."
+status: translated
+
+<sb_outline>
+source: "Outline"
+target: "Esquema"
+status: translated
+
+<sb_draft>
+source: "Draft"
+target: "Borrador"
+status: translated
+
+<sb_music>
+source: "Music"
+target: "Música"
+status: translated
+
+<sb_hint_outline>
+source: "What should the audience take away?\n\nSketch the opening, turning points and ending. Separate beats with a blank line to turn them into shots."
+target: "¿Qué debe llevarse el público?\n\nEsboza el inicio, los puntos de giro y el final. Separa los momentos con una línea en blanco para convertirlos en planos."
+status: translated
+
+<sb_hint_draft>
+source: "Start writing here…\n\nSelect a passage to turn it into shots, or separate paragraphs with a blank line."
+target: "Empieza a escribir aquí…\n\nSelecciona un pasaje para convertirlo en planos o separa párrafos con una línea en blanco."
+status: translated
+
+<sb_hint_music>
+source: "Describe the rhythm, instrumentation or a cue for a cut. You can link audio before writing the script."
+target: "Describe el ritmo, la instrumentación o una señal para el corte. Puedes vincular audio antes de escribir el guion."
+status: translated
+
+<sb_hint_scene>
+source: "Scene or location"
+target: "Escena o ubicación"
+status: translated
+
+<sb_hint_visual>
+source: "What is in frame? Describe action, framing and camera movement."
+target: "¿Qué hay en el plano? Describe acción, encuadre y movimiento de cámara."
+status: translated
+
+<sb_hint_dialogue>
+source: "Voice-over, dialogue or on-screen text"
+target: "Voz en off, diálogo o texto en pantalla"
+status: translated
+
+<sb_hint_sound>
+source: "Ambience, effects or music cues"
+target: "Ambiente, efectos o señales musicales"
+status: translated
+
+<sb_visual>
+source: "Picture & camera"
+target: "Imagen y cámara"
+status: translated
+
+<sb_dialogue>
+source: "Dialogue & narration"
+target: "Diálogo y narración"
+status: translated
+
+<sb_sound>
+source: "Sound"
+target: "Sonido"
+status: translated
+
+<sbImages>
+source: "Shot images"
+target: "Imágenes del plano"
+status: translated
+
+<sbImportImages>
+source: "Add images"
+target: "Añadir imágenes"
+status: translated
+
+<sbImageDrop>
+source: "Drop images or paste a screenshot"
+target: "Suelta imágenes o pega una captura"
+status: translated
+
+<sbImageHint>
+source: "PNG, JPEG or WebP · Up to 20 MiB each · Paste with Ctrl+V"
+target: "PNG, JPEG o WebP · Hasta 20 MiB cada una · Pega con Ctrl+V"
+status: translated
+
+<sbImageFormat>
+source: "Use a valid PNG, JPEG or WebP image up to 40 megapixels."
+target: "Usa una imagen PNG, JPEG o WebP válida de hasta 40 megapíxeles."
+status: translated
+
+<sbImageSize>
+source: "Select a nonempty image up to 20 MiB."
+target: "Selecciona una imagen no vacía de hasta 20 MiB."
+status: translated
+
+<sbImageLimit>
+source: "A shot can have up to 64 images."
+target: "Un plano admite hasta 64 imágenes."
+status: translated
+
+<sbImageBusy>
+source: "Finish saving before adding images."
+target: "Espera a que termine el guardado antes de añadir imágenes."
+status: translated
+
+<sbEnlarge>
+source: "View full image"
+target: "Ver imagen completa"
+status: translated
+
+<sbPreviousImage>
+source: "Previous image"
+target: "Imagen anterior"
+status: translated
+
+<sbNextImage>
+source: "Next image"
+target: "Imagen siguiente"
+status: translated
+
+<sbCover>
+source: "Cover"
+target: "Portada"
+status: translated
+
+<sbMakeCover>
+source: "Set as cover"
+target: "Establecer como portada"
+status: translated
+
+<sbDetachImage>
+source: "Unlink this image"
+target: "Desvincular esta imagen"
+status: translated
+
+<sbCapture>
+source: "Capture a storyboard frame"
+target: "Capturar fotograma del guion gráfico"
+status: translated
+
+<sbFrame>
+source: "Preview frame"
+target: "Previsualizar fotograma"
+status: translated
+
+<sbDestination>
+source: "Target shot"
+target: "Plano de destino"
+status: translated
+
+<sbAttach>
+source: "Add to shot"
+target: "Añadir al plano"
+status: translated
+
+<sbCaptured>
+source: "Frame added"
+target: "Fotograma añadido"
+status: translated
+
+<sbFrameError>
+source: "Wait for the preview to load and try again."
+target: "Espera a que cargue la vista previa e inténtalo de nuevo."
+status: translated
+
+<sb_picture>
+source: "Link video"
+target: "Vincular vídeo"
+status: translated
+
+<sb_audio>
+source: "Link audio"
+target: "Vincular audio"
+status: translated
+
+<sb_soundtrack>
+source: "Choose music from project media"
+target: "Elegir música de los medios del proyecto"
+status: translated
+
+<sbBlank>
+source: "Untitled shot"
+target: "Plano sin título"
+status: translated
+
+<sbFirst>
+source: "Plan your first shot"
+target: "Planifica tu primer plano"
+status: translated
+
+<sbIntro>
+source: "Add a shot or split a passage from the script."
+target: "Añade un plano o divide un pasaje del guion."
+status: translated
+
+<sbWriting>
+source: "Writing"
+target: "Escritura"
+status: translated
+
+<sbShot>
+source: "Shot"
+target: "Plano"
+status: translated
+
+<sbBoard>
+source: "Storyboard"
+target: "Guion gráfico"
+status: translated
+
+<sbDuration>
+source: "Duration"
+target: "Duración"
+status: translated
+
+<sbAdd>
+source: "Add shot"
+target: "Añadir plano"
+status: translated
+
+<sbSplit>
+source: "Create shots"
+target: "Crear planos"
+status: translated
+
+<sbSplitHint>
+source: "Use the selection or the full text. Blank lines separate shots. The original stays intact."
+target: "Usa la selección o todo el texto. Las líneas vacías separan los planos. El original se conserva."
+status: translated
+
+<sbChars>
+source: "characters"
+target: "caracteres"
+status: translated
+
+<sbExpand>
+source: "Expand writing area"
+target: "Ampliar área de escritura"
+status: translated
+
+<sbCollapse>
+source: "Show storyboard"
+target: "Mostrar guion gráfico"
+status: translated
+
+<sbUp>
+source: "Move shot up"
+target: "Subir plano"
+status: translated
+
+<sbDown>
+source: "Move shot down"
+target: "Bajar plano"
+status: translated
+
+<sbDuplicate>
+source: "Duplicate shot"
+target: "Duplicar plano"
+status: translated
+
+<sbRemove>
+source: "Remove shot"
+target: "Quitar plano"
+status: translated
+
+<sbRemoveHint>
+source: "Remove this shot and its pin?"
+target: "¿Quitar este plano y su marcador?"
+status: translated
+
+<sbMarkerGroup>
+source: "Overlapping markers. Hover or use the left and right arrow keys to preview."
+target: "Marcadores superpuestos. Pasa el puntero o usa las flechas izquierda y derecha para previsualizar."
+status: translated
+
+<sbReference>
+source: "Script references"
+target: "Referencias del guion"
+status: translated
+
+<sbOpen>
+source: "Open in Script"
+target: "Abrir en Guion"
+status: translated
+
+<sbPinText>
+source: "Pin this document at the playhead"
+target: "Fijar este documento en el cabezal"
+status: translated
+
+<sbUnpin>
+source: "Remove reference"
+target: "Quitar referencia"
+status: translated
+
+<sbMarkAll>
+source: "Pin all shots"
+target: "Fijar todos los planos"
+status: translated
+
+<sbMarkAllHint>
+source: "Pin unmarked shots at their planned starts. Keep existing pins."
+target: "Fija los planos sin marcar en sus inicios previstos. Conserva las marcas existentes."
+status: translated
+
+<sbClearMarks>
+source: "Unpin all shots"
+target: "Desfijar todos los planos"
+status: translated
+
+<sbClearHint>
+source: "Remove shot references only. Keep the script and regular markers."
+target: "Quita solo las referencias de plano. Conserva el guion y los marcadores normales."
+status: translated
+
+<sbAuto>
+source: "Follow timing"
+target: "Seguir tiempos"
+status: translated
+
+<sbAutoHint>
+source: "Pin at the planned start. The pin moves as you reorder shots or change durations. Click again to unpin."
+target: "Fija al inicio previsto. La marca se mueve al reordenar planos o cambiar duraciones. Vuelve a pulsar para desfijar."
+status: translated
+
+<sbAtPlayhead>
+source: "At playhead"
+target: "En el cabezal"
+status: translated
+
+<sbPinHint>
+source: "Pin at the current playhead time, independent of shot order. Click again to unpin."
+target: "Fija al tiempo actual del cabezal, independientemente del orden. Vuelve a pulsar para desfijar."
+status: translated
+
+<sbLocate>
+source: "View on video ruler"
+target: "Ver en la regla de vídeo"
+status: translated
+
+<sbPlace>
+source: "Add to audio track at playhead"
+target: "Añadir a pista de audio en el cabezal"
+status: translated
+
+<sbPlaced>
+source: "Added to audio track"
+target: "Añadido a la pista de audio"
+status: translated
+
+<sbLimit>
+source: "Use up to 2,000 shots, 50,000 characters per shot field and 24 hours in total."
+target: "Usa hasta 2.000 planos, 50.000 caracteres por campo y 24 horas en total."
+status: translated
+
+<sbTooLong>
+source: "This change exceeds the character limit"
+target: "Este cambio supera el límite de caracteres"
+status: translated
+
+<sbConflict>
+source: "The storyboard changed elsewhere. Copy your draft before loading the current version."
+target: "El guion gráfico cambió en otro lugar. Copia tu borrador antes de cargar la versión actual."
+status: translated
+
+<sbSaved>
+source: "Saved to project"
+target: "Guardado en el proyecto"
+status: translated
+
+<sbSaving>
+source: "Saving…"
+target: "Guardando…"
+status: translated
+
+<sbUnsaved>
+source: "Unsaved changes"
+target: "Cambios sin guardar"
+status: translated
+
+<sbRetry>
+source: "Retry"
+target: "Reintentar"
+status: translated
+
+<sbDiscard>
+source: "Load saved version"
+target: "Cargar versión guardada"
+status: translated
+
+<sbDiscardHint>
+source: "Discard unsaved script changes and load the saved version?"
+target: "¿Descartar los cambios sin guardar y cargar la versión guardada?"
+status: translated
+
+<sbBoardEmpty>
+source: "Shots appear here in order"
+target: "Los planos aparecen aquí en orden"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Script and storyboard"
+target: "Guion y guion gráfico"
+status: translated
+
+<category>
+source: "Video"
+target: "Vídeo"
+status: translated
+
+<group>
+source: "Production"
+target: "Producción"
+status: translated
+
+<description>
+source: "Turn a script into shots and reference them while editing"
+target: "Convertir un guion en planos y consultarlos al editar"
+status: translated

@@ -1,0 +1,192 @@
+CLIFF 1.2
+namespace: scenotion
+clan: math
+source-language: en-US
+target-language: en-US
+format: mf2
+
+[Workspace]
+type: label
+
+<motionMath>
+source: "Math"
+target: "Math"
+status: final
+
+<motion_formula>
+source: "Equation"
+target: "Equation"
+status: final
+
+<motion_axes>
+source: "Axes"
+target: "Axes"
+status: final
+
+<motion_function>
+source: "Function"
+target: "Function"
+status: final
+
+<motion_plot>
+source: "Path"
+target: "Path"
+status: final
+
+<motion_vector>
+source: "Vector"
+target: "Vector"
+status: final
+
+<motion_circle>
+source: "Circle"
+target: "Circle"
+status: final
+
+<motion_matrix>
+source: "Matrix"
+target: "Matrix"
+status: final
+
+<motion_array>
+source: "Array"
+target: "Array"
+status: final
+
+<motion_fft>
+source: "FFT butterflies"
+target: "FFT butterflies"
+status: final
+
+<motion_ray>
+source: "Ray tracing"
+target: "Ray tracing"
+status: final
+
+<motion_voxels>
+source: "Voxel traversal"
+target: "Voxel traversal"
+status: final
+
+<motionParam_unit>
+source: "Pixels per unit"
+target: "Pixels per unit"
+status: final
+
+<motionParam_grid>
+source: "Show grid"
+target: "Show grid"
+status: final
+
+<motionParam_fn>
+source: "Function"
+target: "Function"
+status: final
+
+<motionParam_domain>
+source: "Domain"
+target: "Domain"
+status: final
+
+<motionParam_coefficients>
+source: "Coefficients (ascending)"
+target: "Coefficients (ascending)"
+status: final
+
+<motionParam_frequency>
+source: "Frequency factor"
+target: "Frequency factor"
+status: final
+
+<motionParam_amplitude>
+source: "Amplitude"
+target: "Amplitude"
+status: final
+
+<motionParam_phase>
+source: "Phase (rad)"
+target: "Phase (rad)"
+status: final
+
+<motionParam_values>
+source: "Values (JSON)"
+target: "Values (JSON)"
+status: final
+
+<motionParam_samples>
+source: "Samples (JSON)"
+target: "Samples (JSON)"
+status: final
+
+<motionParam_origin>
+source: "Ray origin"
+target: "Ray origin"
+status: final
+
+<motionParam_direction>
+source: "Direction"
+target: "Direction"
+status: final
+
+<motionParam_spheres>
+source: "Spheres (JSON)"
+target: "Spheres (JSON)"
+status: final
+
+<motionParam_bounces>
+source: "Max reflections"
+target: "Max reflections"
+status: final
+
+<motionChoice_sin>
+source: "Sine"
+target: "Sine"
+status: final
+
+<motionChoice_cos>
+source: "Cosine"
+target: "Cosine"
+status: final
+
+<motionChoice_exp>
+source: "Exponential"
+target: "Exponential"
+status: final
+
+<motionChoice_polynomial>
+source: "Polynomial"
+target: "Polynomial"
+status: final
+
+<pluginShot_math>
+source: "Sine and cosine curves on shared axes"
+target: "Sine and cosine curves on shared axes"
+status: final
+
+<pluginAbout_math>
+source: "Add axes and curves to a **motion scene**, or build a proof with equations, vectors and matrices. Animate progress in source time. Enable **3D Motion Extension** for ray reflections and voxel traversal."
+target: "Add axes and curves to a **motion scene**, or build a proof with equations, vectors and matrices. Animate progress in source time. Enable **3D Motion Extension** for ray reflections and voxel traversal."
+status: final
+
+[Manifest]
+type: label
+
+<name>
+source: "Math and algorithms"
+target: "Math and algorithms"
+status: final
+
+<category>
+source: "Motion"
+target: "Motion"
+status: final
+
+<group>
+source: "Production"
+target: "Production"
+status: final
+
+<description>
+source: "Animate equations, graphs and algorithm steps"
+target: "Animate equations, graphs and algorithm steps"
+status: final

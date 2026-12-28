@@ -1,0 +1,167 @@
+CLIFF 1.2
+namespace: scenotion
+clan: ai
+source-language: en-US
+target-language: es-ES
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_ai>
+source: "AI client tier, approvals and review resolution"
+target: "Nivel del cliente de IA, aprobaciones y resolución de revisiones"
+status: translated
+
+<pluginAbout_ai>
+source: "Open **Settings** for the MCP connection example and approval mode. A connected client can plan shots, edit the timeline and review exports. Select **MCP** in the library or editor toolbar to review requests. Your client manages models and credentials."
+target: "Abre **Ajustes** para consultar el ejemplo de conexión MCP y el modo de aprobación. Un cliente conectado puede planificar planos, editar la línea de tiempo y revisar exportaciones. Selecciona **MCP** en la biblioteca o en la barra del editor para revisar solicitudes. Tu cliente administra modelos y credenciales."
+status: translated
+
+<aiTier_pro>
+source: "Pro"
+target: "Pro"
+status: translated
+
+<aiTier_flash>
+source: "Flash"
+target: "Flash"
+status: translated
+
+<aiHint_pro>
+source: "Pro starts with four tools and a guide index. The client looks up other tools and guides as needed."
+target: "Pro incluye cuatro herramientas y un índice de guías. El cliente consulta otras herramientas y guías según las necesita."
+status: translated
+
+<aiHint_flash>
+source: "Flash registers all 24 tools with detailed instructions, 12 guides and 12 prompt templates."
+target: "Flash registra las 24 herramientas con instrucciones detalladas, 12 guías y 12 plantillas de indicaciones."
+status: translated
+
+<aiGlobalTier>
+source: "Change the AI tier in global preferences."
+target: "Cambia el nivel de IA en las preferencias globales."
+status: translated
+
+<aiReconnect>
+source: "Reconnect your MCP client after saving. SCENOTION_CONTEXT in the client takes precedence."
+target: "Vuelve a conectar tu cliente MCP tras guardar. SCENOTION_CONTEXT del cliente tiene prioridad."
+status: translated
+
+<aiMode_standard>
+source: "Standard"
+target: "Estándar"
+status: translated
+
+<aiMode_auto>
+source: "Autonomous"
+target: "Autónomo"
+status: translated
+
+<aiMode_step>
+source: "Approve each step"
+target: "Aprobar cada paso"
+status: translated
+
+<aiModes>
+source: "Standard asks before replacing the script or exporting a final cut. Step mode asks before each write or render. Autonomous runs without prompts. Reading and previews are always available. Projects can only narrow global access."
+target: "El modo estándar pregunta antes de sustituir el guion o exportar un montaje final. El modo por pasos pregunta antes de cada escritura o renderizado. El modo autónomo funciona sin preguntar. La lectura y las vistas previas siempre están disponibles. Los proyectos solo pueden restringir el acceso global."
+status: translated
+
+<aiReview>
+source: "Review"
+target: "Revisión"
+status: translated
+
+<aiRequests>
+source: "Pending requests on this computer"
+target: "Solicitudes pendientes en este equipo"
+status: translated
+
+<aiEmpty>
+source: "No pending requests. This list refreshes automatically."
+target: "No hay solicitudes pendientes. Esta lista se actualiza automáticamente."
+status: translated
+
+<aiExpiry>
+source: "Expires"
+target: "Caduca"
+status: translated
+
+<aiArguments>
+source: "Inspect the full request"
+target: "Inspeccionar la solicitud completa"
+status: translated
+
+<aiDecline>
+source: "Decline"
+target: "Rechazar"
+status: translated
+
+<aiAllow>
+source: "Allow once"
+target: "Permitir una vez"
+status: translated
+
+<aiCopyConfig>
+source: "Copy MCP configuration"
+target: "Copiar configuración MCP"
+status: translated
+
+<aiCopiedConfig>
+source: "Configuration copied."
+target: "Configuración copiada."
+status: translated
+
+<aiManualCopy>
+source: "Select and copy the configuration below."
+target: "Selecciona y copia la configuración siguiente."
+status: translated
+
+<aiConnect>
+source: "Merge this entry into your MCP client and reconnect. Copy it again if the port changes. Connected clients can access local media and project text."
+target: "Integra esta entrada en tu cliente MCP y vuelve a conectarlo. Cópiala de nuevo si cambia el puerto. Los clientes conectados pueden acceder a medios locales y al texto del proyecto."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "AI video production"
+target: "Producción de vídeo con IA"
+status: translated
+
+<category>
+source: "Video"
+target: "Vídeo"
+status: translated
+
+<group>
+source: "Production"
+target: "Producción"
+status: translated
+
+<description>
+source: "Connect an AI client over MCP for planning, editing and review"
+target: "Conectar un cliente de IA por MCP para planificar, editar y revisar"
+status: translated
+
+<setting_tier>
+source: "Connected AI"
+target: "IA conectada"
+status: translated
+
+<setting_mode>
+source: "Approval mode"
+target: "Modo de aprobación"
+status: translated
+
+<setting_budget>
+source: "Context characters per page"
+target: "Caracteres de contexto por página"
+status: translated
+
+<setting_height>
+source: "Maximum review height"
+target: "Altura máxima de revisión"
+status: translated

@@ -1,0 +1,71 @@
+.sn.workspace .dock-surface {
+  position: relative;
+  min-height: 0;
+  min-width: 0;
+  isolation: isolate;
+}
+.sn.workspace .dock-surface[data-docked] {
+  display: block;
+  direction: ltr;
+}
+.sn.workspace .dock-surface[data-docked] :is(.upper, .media-stack, .edit-stack),
+.sn.workspace .cv-body[data-docked] > aside:not(.card) {
+  display: contents;
+}
+.sn.workspace .dock-surface[data-docked] .splitter:not(.dock-divider) { display: none; }
+.sn.workspace .dock-surface[data-docked] [data-dock-pane],
+.sn.workspace .dock-surface .dock-divider {
+  position: absolute;
+  margin: 0;
+  grid-area: auto;
+}
+.sn.workspace .dock-divider[aria-orientation=horizontal] { cursor: row-resize; }
+.sn.workspace .dock-divider[aria-orientation=horizontal]::after { inset: 2px 0; }
+.sn.workspace .dock-surface .splitter:focus-visible::after { background: var(--accent); }
+.sn.workspace .dock-surface .pane-title {
+  cursor: grab;
+  touch-action: none;
+}
+.sn.workspace .dock-surface .pane-title:active { cursor: grabbing; }
+.sn.workspace .dock-surface .pane-title :is(input, textarea) { touch-action: auto; }
+.sn.workspace .dock-surface[data-moving] { cursor: grabbing; overflow: clip; }
+.sn.workspace .dock-surface[data-moving] [data-dock-pane]:has(.pane-title:active) {
+  opacity: .58;
+  scale: .985;
+  box-shadow: 0 14px 36px #0006;
+}
+.sn.workspace .dock-surface :is(.dock-target, .dock-edges, .dock-ghost) {
+  position: absolute;
+  pointer-events: none;
+  z-index: 50;
+  border-radius: var(--radius);
+}
+.sn.workspace .dock-edges { inset: 2px; border: 2px dashed color-mix(in srgb,var(--accent) 28%,transparent); }
+.sn.workspace :is(.dock-target, .dock-ghost) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  font-weight: 600;
+  box-shadow: var(--shadow);
+}
+.sn.workspace .dock-target {
+  border: 2px solid var(--accent);
+  color: var(--text);
+  background: color-mix(in srgb, var(--panel) 74%, transparent);
+  backdrop-filter: blur(4px);
+}
+.sn.workspace .dock-ghost {
+  translate: 12px 14px;
+  background: var(--primary);
+  color: var(--on-primary);
+  padding: 8px 14px 8px 9px;
+}
+:root[data-appearance=motion] .sn .dock-target {
+  transition: left .13s ease-out, top .13s ease-out, width .13s ease-out, height .13s ease-out;
+  animation: sn-dialog-in 120ms ease-out;
+}
+:root[data-appearance=motion] .sn .dock-ghost { animation: sn-dialog-in 100ms ease-out; }
+:root[data-appearance=motion] .sn .dock-surface [data-dock-pane] {
+  transition: scale .16s ease, opacity .16s ease, box-shadow .16s ease, border-color .16s ease;
+}

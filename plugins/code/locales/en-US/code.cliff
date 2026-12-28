@@ -1,0 +1,240 @@
+CLIFF 1.2
+namespace: scenotion
+clan: code
+source-language: en-US
+target-language: en-US
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginCodeSettings>
+source: "Select a code clip on the timeline to edit its properties in the inspector."
+target: "Select a code clip on the timeline to edit its properties in the inspector."
+status: final
+
+<pluginShot_code>
+source: "Line highlighting in a code scene"
+target: "Line highlighting in a code scene"
+status: final
+
+<pluginShot_code_inspector>
+source: "Code clip and scene parameters on the timeline"
+target: "Code clip and scene parameters on the timeline"
+status: final
+
+<pluginAbout_code>
+source: "Drag a preset from **Project media → Motion** to a video track. Select the clip to adjust its title in the **Inspector**. Disabling these presets leaves custom Motion Canvas TSX scenes available. Three.js scenes require the 3D extension."
+target: "Drag a preset from **Project media → Motion** to a video track. Select the clip to adjust its title in the **Inspector**. Disabling these presets leaves custom Motion Canvas TSX scenes available. Three.js scenes require the 3D extension."
+status: final
+
+[Scenes]
+type: label
+
+<status__source>
+source: "SOURCE"
+target: "SOURCE"
+status: final
+
+<status__edited>
+source: "EDITED"
+target: "EDITED"
+status: final
+
+<status__before>
+source: "BEFORE"
+target: "BEFORE"
+status: final
+
+<status__after>
+source: "AFTER"
+target: "AFTER"
+status: final
+
+<codeWorkflow__index>
+source: "00 / CODE"
+target: "00 / CODE"
+status: final
+
+<codeWorkflow__label>
+source: "CODE WORKFLOW"
+target: "CODE WORKFLOW"
+status: final
+
+<codeWorkflow__title>
+source: "Code is a timeline."
+target: "Code is a timeline."
+status: final
+
+<codeWorkflow__subtitle>
+source: "A generic code scene: syntax highlighting, line numbers, selection, a code transition and a code-bound callout."
+target: "A generic code scene: syntax highlighting, line numbers, selection, a code transition and a code-bound callout."
+status: final
+
+<codeWorkflow__footer>
+source: "scenotion / code-workflow"
+target: "scenotion / code-workflow"
+status: final
+
+<codeWorkflow__annotation>
+source: "trim + fallback"
+target: "trim + fallback"
+status: final
+
+<codeDiff__index>
+source: "01 / CODE"
+target: "01 / CODE"
+status: final
+
+<codeDiff__label>
+source: "CODE DIFF"
+target: "CODE DIFF"
+status: final
+
+<codeDiff__title>
+source: "Show the change."
+target: "Show the change."
+status: final
+
+<codeDiff__subtitle>
+source: "Two synchronized code panes. The changed line is selected, while the rest of the code stays visible for comparison."
+target: "Two synchronized code panes. The changed line is selected, while the rest of the code stays visible for comparison."
+status: final
+
+<codeDiff__footer>
+source: "scenotion / code-diff"
+target: "scenotion / code-diff"
+status: final
+
+<codeScroll__index>
+source: "02 / CODE"
+target: "02 / CODE"
+status: final
+
+<codeScroll__label>
+source: "CODE VIEWPORT"
+target: "CODE VIEWPORT"
+status: final
+
+<codeScroll__title>
+source: "Scroll the window."
+target: "Scroll the window."
+status: final
+
+<codeScroll__subtitle>
+source: "A long code file stays inside a fixed viewport while the gutter keeps the original line numbers."
+target: "A long code file stays inside a fixed viewport while the gutter keeps the original line numbers."
+status: final
+
+<codeScroll__footer>
+source: "scenotion / code-scroll"
+target: "scenotion / code-scroll"
+status: final
+
+<codeTabs__index>
+source: "03 / CODE"
+target: "03 / CODE"
+status: final
+
+<codeTabs__label>
+source: "FILE TABS"
+target: "FILE TABS"
+status: final
+
+<codeTabs__title>
+source: "Files are a timeline."
+target: "Files are a timeline."
+status: final
+
+<codeTabs__subtitle>
+source: "Switch files without losing continuity. Tabs lead with their own spring; code wipes on a separate track."
+target: "Switch files without losing continuity. Tabs lead with their own spring; code wipes on a separate track."
+status: final
+
+<codeTabs__footer>
+source: "scenotion / code-tabs"
+target: "scenotion / code-tabs"
+status: final
+
+<codeAnnotations__index>
+source: "04 / CODE"
+target: "04 / CODE"
+status: final
+
+<codeAnnotations__label>
+source: "ANNOTATIONS"
+target: "ANNOTATIONS"
+status: final
+
+<codeAnnotations__title>
+source: "Annotations follow the code."
+target: "Annotations follow the code."
+status: final
+
+<codeAnnotations__subtitle>
+source: "Callout, error underline, bracket pair and line note all re-anchor after the edit."
+target: "Callout, error underline, bracket pair and line note all re-anchor after the edit."
+status: final
+
+<codeAnnotations__footer>
+source: "scenotion / code-annotations"
+target: "scenotion / code-annotations"
+status: final
+
+<codeAnnotations__fallback>
+source: "fallback path"
+target: "fallback path"
+status: final
+
+<codeAnnotations__target>
+source: "target branch"
+target: "target branch"
+status: final
+
+<codeTransitionDebug__index>
+source: "05 / CODE"
+target: "05 / CODE"
+status: final
+
+<codeTransitionDebug__label>
+source: "/ TRANSITION DEBUG"
+target: "/ TRANSITION DEBUG"
+status: final
+
+<codeTransitionDebug__title>
+source: "Five transitions, one API."
+target: "Five transitions, one API."
+status: final
+
+<codeTransitionDebug__subtitle>
+source: "Fixed validation: snappy, smooth, cinematic, wipe and quick."
+target: "Fixed validation: snappy, smooth, cinematic, wipe and quick."
+status: final
+
+<codeTransitionDebug__footer>
+source: "scenotion / code-transition-debug"
+target: "scenotion / code-transition-debug"
+status: final
+
+[Manifest]
+type: label
+
+<name>
+source: "Code demonstration presets"
+target: "Code demonstration presets"
+status: final
+
+<category>
+source: "Motion"
+target: "Motion"
+status: final
+
+<group>
+source: "Production"
+target: "Production"
+status: final
+
+<description>
+source: "Seven presets for code highlighting, diffs, scrolling, file switching and annotations"
+target: "Seven presets for code highlighting, diffs, scrolling, file switching and annotations"
+status: final

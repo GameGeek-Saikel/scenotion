@@ -1,0 +1,53 @@
+{
+  "id": "example.iris",
+  "name": "Iris & soft fade",
+  "version": "1.0.0",
+  "api": "^1.0.0",
+  "group": "Production",
+  "category": "Video",
+  "requires": {
+    "scenotion.effects": "^1.0.0"
+  },
+  "entries": {
+    "render": "render.ts"
+  },
+  "transitions": [
+    {
+      "kind": "video",
+      "id": "example.iris/circle",
+      "title": "Circle reveal",
+      "duration": 1,
+      "fields": {
+        "center": {
+          "label": "Center X (%)",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "initial": 50
+        }
+      }
+    },
+    {
+      "kind": "audio",
+      "id": "example.iris/soft",
+      "title": "Soft crossfade",
+      "duration": 0.8,
+      "curve": {
+        "incoming": [
+          0,
+          0.16,
+          0.5,
+          0.84,
+          1
+        ],
+        "outgoing": [
+          1,
+          0.84,
+          0.5,
+          0.16,
+          0
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,504 @@
+CLIFF 1.2
+namespace: scenotion
+clan: native
+source-language: en-US
+target-language: ru-RU
+format: mf2
+
+[MotionCanvas]
+type: label
+
+<Project_Selection>
+source: "Project Selection"
+target: "Выбор проекта"
+status: translated
+
+<Projects>
+source: "Projects"
+target: "Проекты"
+status: translated
+
+<Video_Settings>
+source: "Video Settings"
+target: "Настройки видео"
+status: translated
+
+<Scene_Graph>
+source: "Scene Graph"
+target: "Граф сцены"
+status: translated
+
+<Threads>
+source: "Threads"
+target: "Потоки"
+status: translated
+
+<Thread_Debugger>
+source: "Thread Debugger"
+target: "Отладчик потоков"
+status: translated
+
+<Console>
+source: "Console"
+target: "Консоль"
+status: translated
+
+<Settings>
+source: "Settings"
+target: "Настройки"
+status: translated
+
+<Timeline>
+source: "Timeline"
+target: "Таймлайн"
+status: translated
+
+<Docs>
+source: "Docs"
+target: "Документация"
+status: translated
+
+<Narration>
+source: "Narration"
+target: "Озвучка"
+status: translated
+
+<Experimental_features_enabled>
+source: "Experimental features enabled"
+target: "Экспериментальные функции включены"
+status: translated
+
+<Render>
+source: "Render"
+target: "Рендеринг"
+status: translated
+
+<Present>
+source: "Present"
+target: "Показать"
+status: translated
+
+<Abort>
+source: "Abort"
+target: "Прервать"
+status: translated
+
+<Aborting>
+source: "Aborting"
+target: "Прерывание"
+status: translated
+
+<Output_Directory>
+source: "Output Directory"
+target: "Каталог вывода"
+status: translated
+
+<Reveal_the_output_directory_in_file_explorer>
+source: "Reveal the output directory in file explorer"
+target: "Показать каталог вывода в файловом менеджере"
+status: translated
+
+<General>
+source: "General"
+target: "Общие"
+status: translated
+
+<background>
+source: "background"
+target: "фон"
+status: translated
+
+<range>
+source: "range"
+target: "диапазон"
+status: translated
+
+<end>
+source: "end"
+target: "конец"
+status: translated
+
+<resolution>
+source: "resolution"
+target: "разрешение"
+status: translated
+
+<Preview>
+source: "Preview"
+target: "Предпросмотр"
+status: translated
+
+<frame_rate>
+source: "frame rate"
+target: "частота кадров"
+status: translated
+
+<scale>
+source: "scale"
+target: "масштаб"
+status: translated
+
+<Rendering>
+source: "Rendering"
+target: "Рендеринг"
+status: translated
+
+<color_space>
+source: "color space"
+target: "цветовое пространство"
+status: translated
+
+<exporter>
+source: "exporter"
+target: "экспортёр"
+status: translated
+
+<fast_start>
+source: "fast start"
+target: "быстрый запуск"
+status: translated
+
+<include_audio>
+source: "include audio"
+target: "включить аудио"
+status: translated
+
+<audio_offset>
+source: "audio offset"
+target: "смещение аудио"
+status: translated
+
+<label30_FPS>
+source: "30 FPS"
+target: "30 кадр/с"
+status: translated
+
+<label60_FPS>
+source: "60 FPS"
+target: "60 кадр/с"
+status: translated
+
+<label0_25x_Quarter>
+source: "0.25x (Quarter)"
+target: "0,25x (Четверть)"
+status: translated
+
+<label0_5x_Half>
+source: "0.5x (Half)"
+target: "0,5x (Половина)"
+status: translated
+
+<label1_0x_Full>
+source: "1.0x (Full)"
+target: "1,0x (Полная)"
+status: translated
+
+<label2_0x_Double>
+source: "2.0x (Double)"
+target: "2,0x (Двойная)"
+status: translated
+
+<sRGB>
+source: "sRGB"
+target: "sRGB"
+status: translated
+
+<DCI_P3>
+source: "DCI-P3"
+target: "DCI-P3"
+status: translated
+
+<Image_sequence>
+source: "Image sequence"
+target: "Последовательность изображений"
+status: translated
+
+<Video_FFmpeg>
+source: "Video (FFmpeg)"
+target: "Видео (FFmpeg)"
+status: translated
+
+<Current_time_HH_MM_SS_FF>
+source: "Current time [HH:MM:SS:FF]"
+target: "Текущее время [HH:MM:SS:FF]"
+status: translated
+
+<Current_frame>
+source: "Current frame"
+target: "Текущий кадр"
+status: translated
+
+<Playback_speed>
+source: "Playback speed"
+target: "Скорость воспроизведения"
+status: translated
+
+<Mute_audio_M>
+source: "Mute audio [M]"
+target: "Выключить звук [M]"
+status: translated
+
+<Unmute_audio_M>
+source: "Unmute audio [M]"
+target: "Включить звук [M]"
+status: translated
+
+<Start_Shift_Left_arrow>
+source: "Start [Shift + Left arrow]"
+target: "Начало [Shift + Стрелка влево]"
+status: translated
+
+<Previous_frame_Left_arrow>
+source: "Previous frame [Left arrow]"
+target: "Предыдущий кадр [Стрелка влево]"
+status: translated
+
+<Play_Space>
+source: "Play [Space]"
+target: "Воспроизвести [Пробел]"
+status: translated
+
+<Pause_Space>
+source: "Pause [Space]"
+target: "Пауза [Пробел]"
+status: translated
+
+<Next_frame_Right_arrow>
+source: "Next frame [Right arrow]"
+target: "Следующий кадр [Стрелка вправо]"
+status: translated
+
+<End_Shift_Right_arrow>
+source: "End [Shift + Right arrow]"
+target: "Конец [Shift + Стрелка вправо]"
+status: translated
+
+<Enable_looping_L>
+source: "Enable looping [L]"
+target: "Включить повтор [L]"
+status: translated
+
+<Disable_looping_L>
+source: "Disable looping [L]"
+target: "Выключить повтор [L]"
+status: translated
+
+<Current_framerate>
+source: "Current framerate"
+target: "Текущая частота кадров"
+status: translated
+
+<Save_snapshot>
+source: "Save snapshot"
+target: "Сохранить снимок"
+status: translated
+
+<Duration_in_frames>
+source: "Duration in frames"
+target: "Длительность в кадрах"
+status: translated
+
+<Duration_HH_MM_SS_FF>
+source: "Duration [HH:MM:SS:FF]"
+target: "Длительность [HH:MM:SS:FF]"
+status: translated
+
+<Go_to_source>
+source: "Go to source"
+target: "Перейти к источнику"
+status: translated
+
+<Copy_version_information>
+source: "Copy version information"
+target: "Скопировать сведения о версии"
+status: translated
+
+<Change_zoom>
+source: "Change zoom"
+target: "Изменить масштаб"
+status: translated
+
+<Recenter>
+source: "Recenter"
+target: "Центрировать"
+status: translated
+
+<Toggle_grid>
+source: "Toggle grid [']"
+target: "Переключить сетку [']"
+status: translated
+
+<Use_color_picker_I>
+source: "Use color picker [I]"
+target: "Использовать пипетку [I]"
+status: translated
+
+<Coordinates>
+source: "Coordinates"
+target: "Координаты"
+status: translated
+
+<Show_inspector>
+source: "Show inspector"
+target: "Показать инспектор"
+status: translated
+
+<Clear_console>
+source: "Clear console"
+target: "Очистить консоль"
+status: translated
+
+<Related_object>
+source: "Related object:"
+target: "Связанный объект:"
+status: translated
+
+<Select_related_node>
+source: "Select related node"
+target: "Выбрать связанный узел"
+status: translated
+
+<The_problem_occurred_here>
+source: "The problem occurred here:"
+target: "Проблема возникла здесь:"
+status: translated
+
+<Zoom_to_fit>
+source: "Zoom to fit"
+target: "Вписать в окно"
+status: translated
+
+<PAUSED>
+source: "PAUSED"
+target: "ПАУЗА"
+status: translated
+
+<Elapsed>
+source: "Elapsed"
+target: "Прошло"
+status: translated
+
+<ETA>
+source: "ETA:"
+target: "Осталось:"
+status: translated
+
+<Duration>
+source: "Duration"
+target: "Длительность"
+status: translated
+
+<Appearance>
+source: "Appearance"
+target: "Оформление"
+status: translated
+
+<Defaults>
+source: "Defaults"
+target: "Значения по умолчанию"
+status: translated
+
+<Application_Settings>
+source: "Application Settings"
+target: "Настройки приложения"
+status: translated
+
+<accent_color>
+source: "accent color"
+target: "акцентный цвет"
+status: translated
+
+<legacy_font>
+source: "legacy font"
+target: "устаревший шрифт"
+status: translated
+
+<coordinates>
+source: "coordinates"
+target: "координаты"
+status: translated
+
+<The_current_scene_doesn_t_support_threading>
+source: "The current scene doesn't support threading"
+target: "Текущая сцена не поддерживает потоки"
+status: translated
+
+<UPDATE_AVAILABLE>
+source: "UPDATE AVAILABLE"
+target: "ДОСТУПНО ОБНОВЛЕНИЕ"
+status: translated
+
+<See_what_s_new>
+source: "See what's new"
+target: "Что нового"
+status: translated
+
+<SLIDES>
+source: "SLIDES"
+target: "СЛАЙДЫ"
+status: translated
+
+<none>
+source: "none"
+target: "нет"
+status: translated
+
+<alpha>
+source: "alpha"
+target: "альфа"
+status: translated
+
+<red>
+source: "red"
+target: "красный"
+status: translated
+
+<green>
+source: "green"
+target: "зелёный"
+status: translated
+
+<blue>
+source: "blue"
+target: "синий"
+status: translated
+
+<top>
+source: "top"
+target: "верх"
+status: translated
+
+<right>
+source: "right"
+target: "справа"
+status: translated
+
+<bottom>
+source: "bottom"
+target: "низ"
+status: translated
+
+<left>
+source: "left"
+target: "слева"
+status: translated
+
+<Version>
+source: "Version"
+target: "Версия"
+status: translated
+
+<consoleCount>
+source: "Console ({$count})"
+target: "Консоль ({$count})"
+status: translated
+
+<elapsedTime>
+source: "Elapsed: {$time}"
+target: "Прошло: {$time}"
+status: translated
+
+<remainingTime>
+source: "ETA: {$time}"
+target: "Осталось: {$time}"
+status: translated

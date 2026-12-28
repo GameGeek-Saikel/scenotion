@@ -1,0 +1,227 @@
+CLIFF 1.2
+namespace: scenotion
+clan: video-locales
+source-language: en-US
+target-language: ja-JP
+format: mf2
+
+[Workspace]
+type: label
+
+<ps_burn>
+source: "Captions"
+target: "字幕"
+status: translated
+
+<videoLanguage>
+source: "Video language"
+target: "動画の言語"
+status: translated
+
+<workflow>
+source: "Language workflow"
+target: "言語のワークフロー"
+status: translated
+
+<scriptPlan>
+source: "Plan scenes and motion from the script. Adapt to the actual recording when it arrives."
+target: "台本からシーンとモーションを計画します。実際の収録が届いたら調整します。"
+status: translated
+
+<picturePlan>
+source: "Keep motion timing fixed when replacing narration. Check overlaps before delivery."
+target: "ナレーションの差し替え時はモーションのタイミングを固定します。納品前に重なりを確認します。"
+status: translated
+
+<voicePlan>
+source: "Use the linked audio for picture timing. Camera footage stays at its original speed."
+target: "リンクした音声で映像のタイミングを合わせます。カメラ映像は元の速度を維持します。"
+status: translated
+
+<ps_local>
+source: "Localization"
+target: "ローカライズ"
+status: translated
+
+<ps_sourceLanguage>
+source: "Source language"
+target: "元の言語"
+status: translated
+
+<ps_languageExample>
+source: "BCP 47 tag, e.g. en-US"
+target: "BCP 47 タグ（例：en-US）"
+status: translated
+
+<ps_addLanguage>
+source: "Add language"
+target: "言語を追加"
+status: translated
+
+<ps_removeLanguage>
+source: "Remove localization"
+target: "ローカライズを削除"
+status: translated
+
+<ps_languageExists>
+source: "This language has already been added."
+target: "この言語はすでに追加されています。"
+status: translated
+
+<ps_invalidLanguageTag>
+source: "Enter a BCP 47 language tag."
+target: "BCP 47 形式の言語タグを入力してください。"
+status: translated
+
+<ps_texts>
+source: "lines"
+target: "行"
+status: translated
+
+<ps_takes>
+source: "takes"
+target: "テイク"
+status: translated
+
+<pluginShot_video>
+source: "Side-by-side Chinese and English previews, captions and timelines"
+target: "中国語と英語のプレビュー、字幕、タイムラインを並べて表示"
+status: translated
+
+<pluginAbout_video>
+source: "In **Project settings → Localization**, add a language, import CLIFF translations and link regional media. Use the **viewer** language menu to compare two versions side by side and check caption wrapping, motion text and narration timing."
+target: "**プロジェクト設定 → ローカライズ**で言語を追加し、CLIFF 翻訳をインポートして地域別メディアをリンクします。**ビューアー**の言語メニューで 2 つの版を並べ、字幕の折り返し、モーションテキスト、ナレーションのタイミングを確認します。"
+status: translated
+
+<compareLink>
+source: "Linked"
+target: "リンク済み"
+status: translated
+
+<compareSolo>
+source: "Independent"
+target: "独立"
+status: translated
+
+<compareLinkHint>
+source: "Link matching edits · Hold Ctrl+Shift for this language only"
+target: "一致する編集をリンク · この言語のみの場合は Ctrl+Shift を押し続ける"
+status: translated
+
+<compareCommon>
+source: "Shared"
+target: "共有"
+status: translated
+
+<compareAssign>
+source: "Media language"
+target: "メディアの言語"
+status: translated
+
+<compareImport>
+source: "Import into"
+target: "インポート先"
+status: translated
+
+<compareGroup>
+source: "Group selected clips"
+target: "選択したクリップをグループ化"
+status: translated
+
+<compareUngroup>
+source: "Ungroup clips"
+target: "クリップのグループ解除"
+status: translated
+
+<compareGroupHint>
+source: "Ctrl-click video and audio clips on either side to group them"
+target: "左右の動画と音声クリップを Ctrl キーを押しながらクリックしてグループ化します"
+status: translated
+
+<compare>
+source: "Compare"
+target: "比較"
+status: translated
+
+<compareClose>
+source: "Exit"
+target: "終了"
+status: translated
+
+<compareLanguages>
+source: "Compare languages"
+target: "言語を比較"
+status: translated
+
+<compareExit>
+source: "Exit language comparison"
+target: "言語比較を終了"
+status: translated
+
+<comparePair>
+source: "Side by side"
+target: "左右に表示"
+status: translated
+
+<compareWipe>
+source: "Wipe comparison"
+target: "ワイプ比較"
+status: translated
+
+<compareRight>
+source: "Right language"
+target: "右側の言語"
+status: translated
+
+<compareLeft>
+source: "Left language"
+target: "左側の言語"
+status: translated
+
+<compareEdit>
+source: "Edit"
+target: "編集"
+status: translated
+
+<compareEditing>
+source: "Editing"
+target: "編集"
+status: translated
+
+<compareListen>
+source: "Edit and monitor this language"
+target: "この言語を編集してモニター"
+status: translated
+
+<compareSwap>
+source: "Swap sides"
+target: "左右を入れ替え"
+status: translated
+
+<compareDivider>
+source: "Comparison divider · Double-click to center"
+target: "比較の区切り · ダブルクリックで中央に配置"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Video localization"
+target: "動画のローカライズ"
+status: translated
+
+<category>
+source: "Video"
+target: "ビデオ"
+status: translated
+
+<group>
+source: "Localization"
+target: "ローカライズ"
+status: translated
+
+<description>
+source: "Compare language versions on a shared timeline"
+target: "共有タイムラインで言語版を比較"
+status: translated

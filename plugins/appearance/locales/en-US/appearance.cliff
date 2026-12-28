@@ -1,0 +1,142 @@
+CLIFF 1.2
+namespace: scenotion
+clan: appearance
+source-language: en-US
+target-language: en-US
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_dark>
+source: "Dark theme with raised panels"
+target: "Dark theme with raised panels"
+status: final
+
+<pluginShot_light>
+source: "Light theme with flat panels"
+target: "Light theme with flat panels"
+status: final
+
+<pluginShot_style>
+source: "Style preview in Preferences"
+target: "Style preview in Preferences"
+status: final
+
+<pluginAbout_appearance>
+source: "Drag a **panel header** to a highlighted area to swap or dock panels. Choose a theme, shadows and motion in **Preferences → Style**. Remap keys in **Help → Keyboard shortcuts**. Disabling this plugin opens projects in the Motion Canvas editor."
+target: "Drag a **panel header** to a highlighted area to swap or dock panels. Choose a theme, shadows and motion in **Preferences → Style**. Remap keys in **Help → Keyboard shortcuts**. Disabling this plugin opens projects in the Motion Canvas editor."
+status: final
+
+<style_density>
+source: "Control density"
+target: "Control density"
+status: final
+
+<style_compact>
+source: "Compact"
+target: "Compact"
+status: final
+
+<style_comfortable>
+source: "Comfortable"
+target: "Comfortable"
+status: final
+
+<style_cards>
+source: "Panel style"
+target: "Panel style"
+status: final
+
+<style_raised>
+source: "Raised"
+target: "Raised"
+status: final
+
+<style_flat>
+source: "Flat"
+target: "Flat"
+status: final
+
+<style_inspectorSide>
+source: "Inspector position"
+target: "Inspector position"
+status: final
+
+<style_right>
+source: "Right"
+target: "Right"
+status: final
+
+<style_left>
+source: "Left"
+target: "Left"
+status: final
+
+<style_controls>
+source: "Header controls"
+target: "Header controls"
+status: final
+
+<style_start>
+source: "Default order"
+target: "Default order"
+status: final
+
+<style_end>
+source: "Reverse order"
+target: "Reverse order"
+status: final
+
+<style_keys>
+source: "Keyboard layout"
+target: "Keyboard layout"
+status: final
+
+<style_resolve>
+source: "Scenotion default"
+target: "Scenotion default"
+status: final
+
+<style_classic>
+source: "Classic"
+target: "Classic"
+status: final
+
+<style_maximize>
+source: "Maximize panel"
+target: "Maximize panel"
+status: final
+
+<style_doubleClick>
+source: "Double-click header"
+target: "Double-click header"
+status: final
+
+<style_disabled>
+source: "Disabled"
+target: "Disabled"
+status: final
+
+[Manifest]
+type: label
+
+<name>
+source: "Appearance"
+target: "Appearance"
+status: final
+
+<category>
+source: "Interface"
+target: "Interface"
+status: final
+
+<group>
+source: "Workspace"
+target: "Workspace"
+status: final
+
+<description>
+source: "Arrange panels, controls and shortcuts around your workflow"
+target: "Arrange panels, controls and shortcuts around your workflow"
+status: final

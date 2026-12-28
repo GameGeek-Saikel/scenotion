@@ -1,0 +1,5014 @@
+CLIFF 1.2
+namespace: scenotion
+clan: editor
+source-language: en-US
+target-language: ar-SA
+format: mf2
+
+[Workspace]
+type: label
+
+<editorPages>
+source: "Editors"
+target: "المحررات"
+status: translated
+
+<openProjects>
+source: "Back to projects"
+target: "العودة إلى المشاريع"
+status: translated
+
+<light>
+source: "Light theme"
+target: "السمة الفاتحة"
+status: translated
+
+<dark>
+source: "Dark theme"
+target: "السمة الداكنة"
+status: translated
+
+<language>
+source: "Switch interface language"
+target: "تغيير لغة الواجهة"
+status: translated
+
+<export>
+source: "Export"
+target: "تصدير"
+status: translated
+
+<exportTitle>
+source: "Export project"
+target: "تصدير المشروع"
+status: translated
+
+<subtitleFiles>
+source: "Subtitle files"
+target: "ملفات الترجمة"
+status: translated
+
+<close>
+source: "Close"
+target: "إغلاق"
+status: translated
+
+<materials>
+source: "Project media"
+target: "وسائط المشروع"
+status: translated
+
+<all>
+source: "All"
+target: "الكل"
+status: translated
+
+<video>
+source: "Video"
+target: "فيديو"
+status: translated
+
+<caption>
+source: "Captions"
+target: "التسميات التوضيحية"
+status: translated
+
+<voice>
+source: "Voice"
+target: "الصوت البشري"
+status: translated
+
+<narrationTrack>
+source: "Narration"
+target: "السرد"
+status: translated
+
+<preview>
+source: "Preview"
+target: "معاينة"
+status: translated
+
+<timeline>
+source: "Timeline"
+target: "المخطط الزمني"
+status: translated
+
+<clipGainDrag>
+source: "Drag up or down to adjust clip gain"
+target: "اسحب لأعلى أو لأسفل لضبط كسب المقطع"
+status: translated
+
+<lockTrack>
+source: "Lock track"
+target: "قفل المسار"
+status: translated
+
+<unlockTrack>
+source: "Unlock track"
+target: "فتح قفل المسار"
+status: translated
+
+<timelineTimecode>
+source: "Enter timecode (HH:MM:SS:FF) and press Enter"
+target: "أدخل رمز الوقت (HH:MM:SS:FF) واضغط Enter"
+status: translated
+
+<invalidTimelineTimecode>
+source: "Enter a valid timecode in HH:MM:SS:FF format."
+target: "أدخل رمز وقت صالحًا بتنسيق HH:MM:SS:FF."
+status: translated
+
+<addCaption>
+source: "Add caption"
+target: "إضافة تسمية توضيحية"
+status: translated
+
+<captionTrack>
+source: "Caption track"
+target: "مسار التسميات التوضيحية"
+status: translated
+
+<showCaptionTrack>
+source: "Enable caption track"
+target: "تفعيل مسار التسميات"
+status: translated
+
+<hideCaptionTrack>
+source: "Disable caption track"
+target: "تعطيل مسار التسميات"
+status: translated
+
+<showNarrationTrack>
+source: "Add narration track"
+target: "إضافة مسار السرد"
+status: translated
+
+<hideNarrationTrack>
+source: "Disable narration track"
+target: "تعطيل مسار السرد"
+status: translated
+
+<align>
+source: "Position"
+target: "الموضع"
+status: translated
+
+<left>
+source: "Top left"
+target: "أعلى اليسار"
+status: translated
+
+<center>
+source: "Top center"
+target: "أعلى الوسط"
+status: translated
+
+<right>
+source: "Top right"
+target: "أعلى اليمين"
+status: translated
+
+<start>
+source: "Start (s)"
+target: "البداية (ث)"
+status: translated
+
+<end>
+source: "End (s)"
+target: "النهاية (ث)"
+status: translated
+
+<save>
+source: "Save"
+target: "حفظ"
+status: translated
+
+<record>
+source: "Record"
+target: "تسجيل"
+status: translated
+
+<stop>
+source: "Stop recording"
+target: "إيقاف التسجيل"
+status: translated
+
+<noVoice>
+source: "No recordings in this language yet"
+target: "لا تسجيلات بهذه اللغة بعد"
+status: translated
+
+<noCaption>
+source: "No captions yet"
+target: "لا تسميات بعد"
+status: translated
+
+<importVideo>
+source: "Import video"
+target: "استيراد فيديو"
+status: translated
+
+<take>
+source: "Take"
+target: "تسجيل"
+status: translated
+
+<back>
+source: "Back to media"
+target: "العودة إلى الوسائط"
+status: translated
+
+<previous>
+source: "Previous frame"
+target: "الإطار السابق"
+status: translated
+
+<next>
+source: "Next frame"
+target: "الإطار التالي"
+status: translated
+
+<play>
+source: "Play"
+target: "تشغيل"
+status: translated
+
+<pause>
+source: "Pause"
+target: "إيقاف مؤقت"
+status: translated
+
+<loop>
+source: "Loop playback"
+target: "تشغيل متكرر"
+status: translated
+
+<previewFps>
+source: "Actual preview frame rate"
+target: "معدل إطارات المعاينة الفعلي"
+status: translated
+
+<previewPlaybackMode>
+source: "Playback mode"
+target: "وضع التشغيل"
+status: translated
+
+<previewPlayOnce>
+source: "Play once"
+target: "تشغيل مرة واحدة"
+status: translated
+
+<previewPlayReverse>
+source: "Reverse playback"
+target: "تشغيل عكسي"
+status: translated
+
+<previewPlayPingPong>
+source: "Ping-pong playback"
+target: "تشغيل ذهابًا وإيابًا"
+status: translated
+
+<fullscreen>
+source: "Full screen"
+target: "ملء الشاشة"
+status: translated
+
+<fullscreenFailed>
+source: "The browser could not switch full screen mode. Bring this window to the front and try again."
+target: "تعذر على المتصفح الانتقال إلى ملء الشاشة. اجلب هذه النافذة إلى المقدمة وحاول مجددًا."
+status: translated
+
+<fullscreenUnavailable>
+source: "Full screen is unavailable on this page. Check the browser’s full screen permissions."
+target: "ملء الشاشة غير متاح في هذه الصفحة. تحقق من أذونات المتصفح."
+status: translated
+
+<zoom>
+source: "Timeline zoom"
+target: "تكبير المخطط الزمني"
+status: translated
+
+<zoomIn>
+source: "Zoom in"
+target: "تكبير"
+status: translated
+
+<zoomOut>
+source: "Zoom out"
+target: "تصغير"
+status: translated
+
+<fit>
+source: "Fit timeline"
+target: "ملاءمة المخطط الزمني"
+status: translated
+
+<showCaptions>
+source: "Show captions in preview and export"
+target: "إظهار التسميات في المعاينة والتصدير"
+status: translated
+
+<hideCaptions>
+source: "Hide captions in preview and export"
+target: "إخفاء التسميات في المعاينة والتصدير"
+status: translated
+
+<search>
+source: "Search projects"
+target: "البحث عن المشاريع"
+status: translated
+
+<empty>
+source: "No matching projects"
+target: "لا مشاريع مطابقة"
+status: translated
+
+<exportVideo>
+source: "Video"
+target: "فيديو"
+status: translated
+
+<cancel>
+source: "Cancel"
+target: "إلغاء"
+status: translated
+
+<audioOn>
+source: "Unmute"
+target: "إلغاء كتم الصوت"
+status: translated
+
+<audioOff>
+source: "Mute"
+target: "كتم الصوت"
+status: translated
+
+<noTake>
+source: "No take"
+target: "لا يوجد تسجيل"
+status: translated
+
+<editScript>
+source: "Script and voice"
+target: "النص والصوت"
+status: translated
+
+<sourceVideo>
+source: "Original video"
+target: "الفيديو الأصلي"
+status: translated
+
+<saveFirst>
+source: "Save or discard the script changes first"
+target: "احفظ تغييرات النص أو تجاهلها أولًا"
+status: translated
+
+<nothingToUndo>
+source: "No script edit to undo"
+target: "لا تعديل للنص يمكن التراجع عنه"
+status: translated
+
+<recognizing>
+source: "Recognizing locally…"
+target: "جارٍ التعرف محليًا…"
+status: translated
+
+<importing>
+source: "Importing…"
+target: "جارٍ الاستيراد…"
+status: translated
+
+<videoFirst>
+source: "Import footage first"
+target: "استورد اللقطات أولًا"
+status: translated
+
+<retryChunk>
+source: "Chunk save interrupted. Retrying the full take on stop."
+target: "تعذّر حفظ جزء من التسجيل. ستُعاد محاولة حفظ التسجيل كاملًا عند الإيقاف."
+status: translated
+
+<interrupted>
+source: "Mic interrupted. Saved chunks remain on disk."
+target: "انقطع الميكروفون. تبقى الأجزاء المحفوظة على القرص."
+status: translated
+
+<savedTake>
+source: "Take saved"
+target: "حُفظ التسجيل"
+status: translated
+
+<offset>
+source: "Offset (s)"
+target: "الإزاحة (ث)"
+status: translated
+
+<trimStart>
+source: "Trim in"
+target: "قص البداية"
+status: translated
+
+<trimEnd>
+source: "Trim out"
+target: "قص النهاية"
+status: translated
+
+<gain>
+source: "Gain (dB)"
+target: "الكسب (dB)"
+status: translated
+
+<fadeIn>
+source: "Fade in"
+target: "تلاشٍ للداخل"
+status: translated
+
+<fadeOut>
+source: "Fade out"
+target: "تلاشٍ للخارج"
+status: translated
+
+<applyMix>
+source: "Apply mix"
+target: "تطبيق المزيج"
+status: translated
+
+<deleteTakePrompt>
+source: "Delete this take?"
+target: "هل تريد حذف هذا التسجيل؟"
+status: translated
+
+<deleteTake>
+source: "Delete take"
+target: "حذف التسجيل"
+status: translated
+
+<conflict>
+source: "The same field changed elsewhere. Copy your draft, discard it and merge the latest changes."
+target: "تغير الحقل نفسه في مكان آخر. انسخ مسودتك وتجاهلها وادمج أحدث التغييرات."
+status: translated
+
+<savedScript>
+source: "Script saved"
+target: "حُفظ النص"
+status: translated
+
+<scriptHint>
+source: "Write a script or record to transcribe"
+target: "اكتب نصًا أو سجل لتفريغه"
+status: translated
+
+<scene>
+source: "Scene"
+target: "مشهد"
+status: translated
+
+<cueStart>
+source: "Cue start (s)"
+target: "بداية الإشارة (ث)"
+status: translated
+
+<linkedDuration>
+source: "Linked duration (s)"
+target: "المدة المرتبطة (ث)"
+status: translated
+
+<unsaved>
+source: "Unsaved changes"
+target: "تغييرات غير محفوظة"
+status: translated
+
+<saveBoth>
+source: "Save script"
+target: "حفظ النص"
+status: translated
+
+<discard>
+source: "Discard"
+target: "تجاهل"
+status: translated
+
+<undo>
+source: "Undo"
+target: "تراجع"
+status: translated
+
+<removePrompt>
+source: "Remove this line in all languages? Recordings stay on disk."
+target: "هل تريد إزالة هذا السطر في جميع اللغات؟ تبقى التسجيلات على القرص."
+status: translated
+
+<remove>
+source: "Remove"
+target: "إزالة"
+status: translated
+
+<quality>
+source: "Project quality"
+target: "جودة المشروع"
+status: translated
+
+<exportBoth>
+source: "Export both"
+target: "تصدير كليهما"
+status: translated
+
+<rendering>
+source: "Rendering"
+target: "التصيير"
+status: translated
+
+<exportWarnings>
+source: "Export warnings"
+target: "تحذيرات التصدير"
+status: translated
+
+<missingText>
+source: "No text"
+target: "لا نص"
+status: translated
+
+<missingVoice>
+source: "No voice"
+target: "لا صوت بشري"
+status: translated
+
+<outOfBounds>
+source: "Overlap or negative start"
+target: "تداخل أو بداية سالبة"
+status: translated
+
+<staleVoice>
+source: "Script changed since recording"
+target: "تغير النص منذ التسجيل"
+status: translated
+
+<overrun>
+source: "Voice exceeds fixed interval"
+target: "يتجاوز الصوت الفترة الثابتة"
+status: translated
+
+<mic>
+source: "Microphone"
+target: "ميكروفون"
+status: translated
+
+<defaultMic>
+source: "Default mic"
+target: "الميكروفون الافتراضي"
+status: translated
+
+<countdown>
+source: "3-second count-in"
+target: "عد تنازلي 3 ثوانٍ"
+status: translated
+
+<recordHint>
+source: "Start or stop recording. Chunks save locally. Only blank lines are transcribed."
+target: "ابدأ التسجيل أو أوقفه. تُحفظ الأجزاء محليًا. تُفرّغ الأسطر الفارغة فقط."
+status: translated
+
+<recover>
+source: "Recover unfinished take"
+target: "استعادة تسجيل غير مكتمل"
+status: translated
+
+<importRecording>
+source: "Import recording"
+target: "استيراد تسجيل"
+status: translated
+
+<speechReview>
+source: "Review transcript · current caption"
+target: "مراجعة التفريغ · التسمية الحالية"
+status: translated
+
+<speechChanges>
+source: "Differences in the original recognition"
+target: "اختلافات في التعرف الأصلي"
+status: translated
+
+<speechNumbers>
+source: "Numbers differ. Check the recording before applying."
+target: "الأرقام مختلفة. تحقق من التسجيل قبل التطبيق."
+status: translated
+
+<speechTruncated>
+source: "Only part of the changes are shown. Read the full text."
+target: "يظهر جزء من التغييرات فقط. اقرأ النص الكامل."
+status: translated
+
+<speechCandidate>
+source: "Edit recognition result"
+target: "تحرير نتيجة التعرف"
+status: translated
+
+<speechKeep>
+source: "Keep original"
+target: "الاحتفاظ بالأصل"
+status: translated
+
+<speechApply>
+source: "Apply caption"
+target: "تطبيق التسمية"
+status: translated
+
+<transcribe>
+source: "Transcribe"
+target: "تفريغ"
+status: translated
+
+<recordKey>
+source: "Start or stop recording"
+target: "بدء التسجيل أو إيقافه"
+status: translated
+
+<level>
+source: "Mic level"
+target: "مستوى الميكروفون"
+status: translated
+
+<sourceAudio>
+source: "Original audio"
+target: "الصوت الأصلي"
+status: translated
+
+<noSpeech>
+source: "No speech detected. The audio is saved. Check the Windows speech pack or edit the captions manually."
+target: "لم يُكتشف كلام. حُفظ الصوت. تحقق من حزمة الكلام في Windows أو حرر التسميات يدويًا."
+status: translated
+
+<badAudio>
+source: "Cannot decode audio. Check for a playable audio stream or try WAV."
+target: "تعذر فك ترميز الصوت. تحقق من وجود تدفق قابل للتشغيل أو جرّب WAV."
+status: translated
+
+<changed>
+source: "Project changed. Refresh and retry."
+target: "تغير المشروع. حدّث وحاول مجددًا."
+status: translated
+
+<largeFile>
+source: "Import a video smaller than 2 GB."
+target: "استورد فيديو أصغر من 2 GB."
+status: translated
+
+<requestError>
+source: "Narration request failed."
+target: "فشل طلب السرد."
+status: translated
+
+<permission>
+source: "Allow microphone access in your browser to record."
+target: "اسمح للمتصفح بالوصول إلى الميكروفون للتسجيل."
+status: translated
+
+<recordingActive>
+source: "A recording is already in progress."
+target: "التسجيل جارٍ بالفعل."
+status: translated
+
+<unavailable>
+source: "This browser cannot access the microphone."
+target: "لا يستطيع هذا المتصفح الوصول إلى الميكروفون."
+status: translated
+
+<inactive>
+source: "No recording in progress."
+target: "لا يوجد تسجيل جارٍ."
+status: translated
+
+<micFailed>
+source: "The microphone recorder failed."
+target: "فشل مسجل الميكروفون."
+status: translated
+
+<videoError>
+source: "Cannot decode video. Check for a playable video stream or try H.264."
+target: "تعذر فك ترميز الفيديو. تحقق من تدفق قابل للتشغيل أو جرّب H.264."
+status: translated
+
+<missingMotion>
+source: "Motion scene unavailable"
+target: "مشهد الحركة غير متاح"
+status: translated
+
+<audioTail>
+source: "Audio extends past video · Holding last frame"
+target: "يمتد الصوت بعد الفيديو · تثبيت الإطار الأخير"
+status: translated
+
+<splitHint>
+source: "Move the playhead inside a clip to split it"
+target: "انقل رأس التشغيل داخل المقطع لتقسيمه"
+status: translated
+
+<split>
+source: "Split at playhead"
+target: "تقسيم عند رأس التشغيل"
+status: translated
+
+<stretchHint>
+source: "Drag to trim, Shift-drag to change speed"
+target: "اسحب للقص واسحب مع Shift لتغيير السرعة"
+status: translated
+
+<dropVideo>
+source: "Drag video or motion here"
+target: "اسحب الفيديو أو الحركة إلى هنا"
+status: translated
+
+<freeze>
+source: "Hold frame"
+target: "تثبيت الإطار"
+status: translated
+
+<original>
+source: "Original"
+target: "الأصلي"
+status: translated
+
+<motion>
+source: "Motion"
+target: "الحركة"
+status: translated
+
+<motionFiles>
+source: "Project scene folder"
+target: "مجلد مشاهد المشروع"
+status: translated
+
+<assetHint>
+source: "Click to append or drag to the video track"
+target: "انقر للإلحاق أو اسحب إلى مسار الفيديو"
+status: translated
+
+<noVideo>
+source: "Import recordings to start editing"
+target: "استورد التسجيلات لبدء التحرير"
+status: translated
+
+<clipEditor>
+source: "Video clip"
+target: "مقطع فيديو"
+status: translated
+
+<sourceIn>
+source: "In (s)"
+target: "دخول (ث)"
+status: translated
+
+<sourceOut>
+source: "Out (s)"
+target: "خروج (ث)"
+status: translated
+
+<speed>
+source: "Speed (×)"
+target: "السرعة (×)"
+status: translated
+
+<length>
+source: "Duration (s)"
+target: "المدة (ث)"
+status: translated
+
+<removeClip>
+source: "Remove clip"
+target: "إزالة المقطع"
+status: translated
+
+<independentAudio>
+source: "Video edits leave audio and captions in place."
+target: "تترك تعديلات الفيديو الصوت والتسميات في مواضعها."
+status: translated
+
+<earlier>
+source: "Move left"
+target: "نقل لليسار"
+status: translated
+
+<later>
+source: "Move right"
+target: "نقل لليمين"
+status: translated
+
+<previousKey>
+source: "Previous keyframe"
+target: "الإطار المفتاحي السابق"
+status: translated
+
+<nextKey>
+source: "Next keyframe"
+target: "الإطار المفتاحي التالي"
+status: translated
+
+<interpolation>
+source: "Interpolation"
+target: "الاستيفاء"
+status: translated
+
+<linear>
+source: "Linear"
+target: "خطي"
+status: translated
+
+<smooth>
+source: "Smooth"
+target: "سلس"
+status: translated
+
+<hold>
+source: "Hold"
+target: "تثبيت"
+status: translated
+
+<resetTransform>
+source: "Reset picture"
+target: "إعادة تعيين الصورة"
+status: translated
+
+<resetKeys>
+source: "Reset the settings in this tab and clear their keyframes?"
+target: "إعادة تعيين إعدادات علامة التبويب ومسح إطاراتها المفتاحية؟"
+status: translated
+
+<returnClip>
+source: "Go to clip start"
+target: "الانتقال إلى بداية المقطع"
+status: translated
+
+<deleteKey>
+source: "Remove keyframe"
+target: "إزالة الإطار المفتاحي"
+status: translated
+
+<addKey>
+source: "Add keyframe"
+target: "إضافة إطار مفتاحي"
+status: translated
+
+<keyHint>
+source: "Click a diamond to set a keyframe. Move the playhead and edit that value to add another. Time is in source seconds."
+target: "انقر على المعين لتعيين إطار مفتاحي. انقل رأس التشغيل وعدّل القيمة لإضافة آخر. الوقت بثواني المصدر."
+status: translated
+
+<transform>
+source: "Transform"
+target: "تحويل"
+status: translated
+
+<crop>
+source: "Crop"
+target: "قص"
+status: translated
+
+<perspective>
+source: "Corner offsets (%)"
+target: "إزاحة الزوايا (%)"
+status: translated
+
+<x>
+source: "Position X (%)"
+target: "الموضع X (%)"
+status: translated
+
+<y>
+source: "Position Y (%)"
+target: "الموضع Y (%)"
+status: translated
+
+<scaleAll>
+source: "Scale (%)"
+target: "المقياس (%)"
+status: translated
+
+<width>
+source: "Width (%)"
+target: "العرض (%)"
+status: translated
+
+<height>
+source: "Height (%)"
+target: "الارتفاع (%)"
+status: translated
+
+<rotate>
+source: "Rotation (°)"
+target: "الدوران (°)"
+status: translated
+
+<skewX>
+source: "Skew X (°)"
+target: "إمالة X (°)"
+status: translated
+
+<skewY>
+source: "Skew Y (°)"
+target: "إمالة Y (°)"
+status: translated
+
+<opacity>
+source: "Opacity (%)"
+target: "العتامة (%)"
+status: translated
+
+<cropLeft>
+source: "Left (%)"
+target: "اليسار (%)"
+status: translated
+
+<cropTop>
+source: "Top (%)"
+target: "الأعلى (%)"
+status: translated
+
+<cropRight>
+source: "Right (%)"
+target: "اليمين (%)"
+status: translated
+
+<cropBottom>
+source: "Bottom (%)"
+target: "الأسفل (%)"
+status: translated
+
+<tlX>
+source: "Top left X"
+target: "X أعلى اليسار"
+status: translated
+
+<tlY>
+source: "Top left Y"
+target: "Y أعلى اليسار"
+status: translated
+
+<trX>
+source: "Top right X"
+target: "X أعلى اليمين"
+status: translated
+
+<trY>
+source: "Top right Y"
+target: "Y أعلى اليمين"
+status: translated
+
+<blX>
+source: "Bottom left X"
+target: "X أسفل اليسار"
+status: translated
+
+<blY>
+source: "Bottom left Y"
+target: "Y أسفل اليسار"
+status: translated
+
+<brX>
+source: "Bottom right X"
+target: "X أسفل اليمين"
+status: translated
+
+<brY>
+source: "Bottom right Y"
+target: "Y أسفل اليمين"
+status: translated
+
+<audioOnly>
+source: "Audio only · Black background"
+target: "صوت فقط · خلفية سوداء"
+status: translated
+
+<recognizeOriginal>
+source: "Transcribe original audio to subtitles"
+target: "تفريغ الصوت الأصلي إلى تسميات"
+status: translated
+
+<captionConflict>
+source: "Transcription overlaps existing lines. Adjust times first."
+target: "يتداخل التفريغ مع الأسطر الحالية. اضبط الأوقات أولًا."
+status: translated
+
+<inspector>
+source: "Inspector"
+target: "الفاحص"
+status: translated
+
+<resetLayout>
+source: "Reset layout"
+target: "إعادة تعيين التخطيط"
+status: translated
+
+<audio>
+source: "Audio"
+target: "الصوت"
+status: translated
+
+<music>
+source: "Music"
+target: "الموسيقى"
+status: translated
+
+<sfx>
+source: "Sound effects"
+target: "المؤثرات الصوتية"
+status: translated
+
+<stream>
+source: "Audio track"
+target: "مسار الصوت"
+status: translated
+
+<linkCaption>
+source: "Link at caption start"
+target: "ربط عند بداية التسمية"
+status: translated
+
+<linkVoice>
+source: "Link at audio start"
+target: "ربط عند بداية الصوت"
+status: translated
+
+<unlink>
+source: "Unlink"
+target: "إلغاء الربط"
+status: translated
+
+<linkHint>
+source: "Ctrl-select a caption and audio, then link them in the timeline toolbar."
+target: "حدد تسمية وصوتًا مع Ctrl ثم اربطهما في شريط المخطط الزمني."
+status: translated
+
+<linked>
+source: "Linked to audio"
+target: "مرتبط بالصوت"
+status: translated
+
+<micAccess>
+source: "Allow microphone access and refresh inputs"
+target: "السماح بالميكروفون وتحديث المدخلات"
+status: translated
+
+<silent>
+source: "No microphone signal detected. Check the selected input and its volume."
+target: "لم تُكتشف إشارة ميكروفون. تحقق من المدخل المحدد ومستواه."
+status: translated
+
+<monitorTake>
+source: "Play recording"
+target: "تشغيل التسجيل"
+status: translated
+
+<moveClip>
+source: "Drag to overwrite. Shift-drag to insert at a clip boundary. Hold Alt to bypass snapping."
+target: "اسحب للكتابة فوق المقطع. اسحب مع Shift للإدراج عند حد المقطع. اضغط Alt لتجاوز الالتقاط."
+status: translated
+
+<insertEdit>
+source: "Insert"
+target: "إدراج"
+status: translated
+
+<overwriteEdit>
+source: "Overwrite"
+target: "كتابة فوق"
+status: translated
+
+<dragClip>
+source: "Drag clip"
+target: "سحب المقطع"
+status: translated
+
+<insertDrag>
+source: "Insert at a clip boundary"
+target: "إدراج عند حد المقطع"
+status: translated
+
+<fitView>
+source: "Fit"
+target: "ملاءمة"
+status: translated
+
+<actualViewSize>
+source: "Actual size"
+target: "الحجم الفعلي"
+status: translated
+
+<viewZoom>
+source: "Preview zoom"
+target: "تكبير المعاينة"
+status: translated
+
+<editFrame>
+source: "Move or scale"
+target: "نقل أو تغيير المقياس"
+status: translated
+
+<frameTools>
+source: "Viewer tools"
+target: "أدوات العارض"
+status: translated
+
+<hideHandles>
+source: "Hide controls"
+target: "إخفاء عناصر التحكم"
+status: translated
+
+<resetFrameFields>
+source: "Reset visible parameters at this frame"
+target: "إعادة تعيين المعلمات الظاهرة في هذا الإطار"
+status: translated
+
+<micLost>
+source: "Microphone disconnected. Select an available input."
+target: "انقطع الميكروفون. حدد مدخلًا متاحًا."
+status: translated
+
+<audioRole>
+source: "Track"
+target: "مسار"
+status: translated
+
+<addMusic>
+source: "Add music"
+target: "إضافة موسيقى"
+status: translated
+
+<addSfx>
+source: "Add sound effects"
+target: "إضافة مؤثرات صوتية"
+status: translated
+
+<captionDuration>
+source: "Caption duration (s)"
+target: "مدة التسمية (ث)"
+status: translated
+
+<independent>
+source: "Independent caption"
+target: "تسمية مستقلة"
+status: translated
+
+<clipStart>
+source: "Timeline start (s)"
+target: "بداية المخطط الزمني (ث)"
+status: translated
+
+<zoomHint>
+source: "Wheel to scroll tracks · Ctrl + wheel to scroll horizontally · Shift + wheel to resize tracks in this group · Alt + wheel to zoom at the pointer"
+target: "العجلة لتمرير المسارات · Ctrl + العجلة للتمرير أفقيًا · Shift + العجلة لتغيير حجم مسارات المجموعة · Alt + العجلة للتكبير عند المؤشر"
+status: translated
+
+<wheel>
+source: "Wheel"
+target: "العجلة"
+status: translated
+
+<scrollTracks>
+source: "Scroll tracks vertically"
+target: "تمرير المسارات رأسيًا"
+status: translated
+
+<trackHeight>
+source: "Adjust track height in this group"
+target: "ضبط ارتفاع مسارات المجموعة"
+status: translated
+
+<panTimeline>
+source: "Scroll timeline horizontally"
+target: "تمرير المخطط الزمني أفقيًا"
+status: translated
+
+<autoSpeech>
+source: "Transcribe after recording"
+target: "التفريغ بعد التسجيل"
+status: translated
+
+<lineWorkflow>
+source: "Line workflow"
+target: "سير عمل الأسطر"
+status: translated
+
+<inherit>
+source: "Language default"
+target: "الافتراضي للغة"
+status: translated
+
+<scriptFirst>
+source: "Script first"
+target: "النص أولًا"
+status: translated
+
+<voiceFirst>
+source: "Voice first"
+target: "الصوت أولًا"
+status: translated
+
+<pictureFirst>
+source: "Picture first"
+target: "الصورة أولًا"
+status: translated
+
+<redo>
+source: "Redo"
+target: "إعادة"
+status: translated
+
+<nothingToRedo>
+source: "No edits to redo"
+target: "لا تعديلات لإعادتها"
+status: translated
+
+<projectSaved>
+source: "Project saved"
+target: "حُفظ المشروع"
+status: translated
+
+<blade>
+source: "Blade tool"
+target: "أداة الشفرة"
+status: translated
+
+<bladeHint>
+source: "Click the dashed line to split. Press A or Esc to exit."
+target: "انقر على الخط المتقطع للتقسيم. اضغط A أو Esc للخروج."
+status: translated
+
+<bladeEdge>
+source: "Move the blade farther from the clip edge."
+target: "أبعد الشفرة عن حافة المقطع."
+status: translated
+
+<snapping>
+source: "Snapping"
+target: "الالتقاط"
+status: translated
+
+<snapHint>
+source: "Snap across tracks to clip edges and the playhead. Snap to the original time when changing tracks. Hold Alt to bypass."
+target: "التقط إلى حواف المقاطع ورأس التشغيل عبر المسارات. عند تغيير المسار التقط إلى الوقت الأصلي. اضغط Alt للتجاوز."
+status: translated
+
+<previousEdit>
+source: "Previous edit"
+target: "التحرير السابق"
+status: translated
+
+<nextEdit>
+source: "Next edit"
+target: "التحرير التالي"
+status: translated
+
+<stopPlayback>
+source: "Stop playback"
+target: "إيقاف التشغيل"
+status: translated
+
+<seekPreview>
+source: "Preview position"
+target: "موضع المعاينة"
+status: translated
+
+<pointerTool>
+source: "Selection tool"
+target: "أداة التحديد"
+status: translated
+
+<toggleClipPick>
+source: "Toggle clip selection"
+target: "تبديل تحديد المقطع"
+status: translated
+
+<addClipPick>
+source: "Add a clip to the selection"
+target: "إضافة مقطع إلى التحديد"
+status: translated
+
+<addMarquee>
+source: "Add a selection box"
+target: "إضافة مربع تحديد"
+status: translated
+
+<clipClick>
+source: "Click"
+target: "نقر"
+status: translated
+
+<marqueeDrag>
+source: "Drag"
+target: "سحب"
+status: translated
+
+<saveProject>
+source: "Save project"
+target: "حفظ المشروع"
+status: translated
+
+<shortcuts>
+source: "Keyboard shortcuts"
+target: "اختصارات لوحة المفاتيح"
+status: translated
+
+<removeSelected>
+source: "Remove selected clip"
+target: "إزالة المقطع المحدد"
+status: translated
+
+<rippleDelete>
+source: "Ripple delete selected clip"
+target: "حذف المقطع المحدد مع إغلاق الفجوة"
+status: translated
+
+<addAudioTrack>
+source: "Add audio track"
+target: "إضافة مسار صوت"
+status: translated
+
+<audioTrackFormat>
+source: "Audio track format"
+target: "تنسيق مسار الصوت"
+status: translated
+
+<addVideoTrack>
+source: "Add video track"
+target: "إضافة مسار فيديو"
+status: translated
+
+<resizeCaptionTracks>
+source: "Resize the caption and narration group and the video tracks"
+target: "تغيير حجم مجموعة التسميات والسرد ومسارات الفيديو"
+status: translated
+
+<resizeTrackLabels>
+source: "Resize track titles"
+target: "تغيير حجم عناوين المسارات"
+status: translated
+
+<resizeVideoTracks>
+source: "Resize video and audio tracks"
+target: "تغيير حجم مسارات الفيديو والصوت"
+status: translated
+
+<importSound>
+source: "Import audio here"
+target: "استيراد الصوت هنا"
+status: translated
+
+<importAudio>
+source: "Import audio"
+target: "استيراد الصوت"
+status: translated
+
+<collapse>
+source: "Collapse"
+target: "طي"
+status: translated
+
+<expand>
+source: "Expand"
+target: "توسيع"
+status: translated
+
+<maximizePane>
+source: "Maximize panel"
+target: "تكبير اللوحة"
+status: translated
+
+<restorePane>
+source: "Restore panel"
+target: "استعادة اللوحة"
+status: translated
+
+<trackName>
+source: "Track name"
+target: "اسم المسار"
+status: translated
+
+<audioTrack>
+source: "Audio track"
+target: "مسار الصوت"
+status: translated
+
+<videoTrack>
+source: "Video track"
+target: "مسار الفيديو"
+status: translated
+
+<muteTrack>
+source: "Mute track"
+target: "كتم المسار"
+status: translated
+
+<unmuteTrack>
+source: "Unmute track"
+target: "إلغاء كتم المسار"
+status: translated
+
+<showTrack>
+source: "Show track"
+target: "إظهار المسار"
+status: translated
+
+<hideTrack>
+source: "Hide track"
+target: "إخفاء المسار"
+status: translated
+
+<trackLimit>
+source: "Track limit reached"
+target: "تم بلوغ حد المسارات"
+status: translated
+
+<addTrack>
+source: "Add track"
+target: "إضافة مسار"
+status: translated
+
+<seekFrame>
+source: "Previous / next frame"
+target: "الإطار السابق / التالي"
+status: translated
+
+<playPause>
+source: "Play / pause"
+target: "تشغيل / إيقاف مؤقت"
+status: translated
+
+<renameTrackHint>
+source: "Double-click to rename"
+target: "انقر مرتين لإعادة التسمية"
+status: translated
+
+<trackSortHint>
+source: "Drag up or down to reorder"
+target: "اسحب لأعلى أو لأسفل لإعادة الترتيب"
+status: translated
+
+<dragMediaTrack>
+source: "Drag up or down to reorder, or right to delete"
+target: "اسحب رأسيًا للترتيب أو يمينًا للحذف"
+status: translated
+
+<dragCloseTrack>
+source: "Drag right to close this track"
+target: "اسحب يمينًا لإغلاق هذا المسار"
+status: translated
+
+<dropDeleteTrack>
+source: "Drag here to delete the track and its clips"
+target: "اسحب هنا لحذف المسار ومقاطعه"
+status: translated
+
+<releaseDeleteTrack>
+source: "Release to delete the track and its clips"
+target: "أفلت لحذف المسار ومقاطعه"
+status: translated
+
+<dropCloseTrack>
+source: "Drag here to close the track and keep its contents"
+target: "اسحب هنا لإغلاق المسار والاحتفاظ بمحتواه"
+status: translated
+
+<releaseCloseTrack>
+source: "Release to close the track and keep its contents"
+target: "أفلت لإغلاق المسار والاحتفاظ بمحتواه"
+status: translated
+
+<dragCancel>
+source: "Esc to cancel"
+target: "اضغط Esc للإلغاء"
+status: translated
+
+<lastVideoTrack>
+source: "Keep at least one video track"
+target: "احتفظ بمسار فيديو واحد على الأقل"
+status: translated
+
+<lastAudioTrack>
+source: "Keep at least one audio track"
+target: "احتفظ بمسار صوت واحد على الأقل"
+status: translated
+
+<trackChanged>
+source: "The timeline changed. Drag the track again."
+target: "تغير المخطط الزمني. اسحب المسار مجددًا."
+status: translated
+
+<trackMoveLocked>
+source: "Unlock the affected tracks first"
+target: "افتح قفل المسارات المعنية أولًا"
+status: translated
+
+<clipCollision>
+source: "Move the selection to an open space on these tracks."
+target: "انقل التحديد إلى مساحة فارغة في هذه المسارات."
+status: translated
+
+<deleteClips>
+source: "Delete %count% selected clips"
+target: "حذف المقاطع المحددة (%count%)"
+status: translated
+
+<clipLinks>
+source: "%count% linked clips are outside your selection. Original files will be kept."
+target: "هناك %count% مقاطع مرتبطة خارج التحديد. ستُحفظ الملفات الأصلية."
+status: translated
+
+<deleteTrack>
+source: "Delete track"
+target: "حذف المسار"
+status: translated
+
+<oneTrackClip>
+source: "1 clip"
+target: "مقطع واحد"
+status: translated
+
+<trackClipCount>
+source: "%count% clips"
+target: "%count% مقاطع"
+status: translated
+
+<linkedTrackCount>
+source: "Linked clips on other tracks (%count%) will be affected. Original media files will be kept."
+target: "ستتأثر المقاطع المرتبطة في المسارات الأخرى (%count%). ستُحفظ ملفات الوسائط الأصلية."
+status: translated
+
+<unlinkTrack>
+source: "Unlink and keep the other clips"
+target: "إلغاء الربط والاحتفاظ بالمقاطع الأخرى"
+status: translated
+
+<deleteLinkedTrack>
+source: "Also delete linked clips on other tracks"
+target: "حذف المقاطع المرتبطة في المسارات الأخرى أيضًا"
+status: translated
+
+<effects>
+source: "Effects"
+target: "التأثيرات"
+status: translated
+
+<filters>
+source: "Filters"
+target: "المرشحات"
+status: translated
+
+<brightness>
+source: "Brightness (%)"
+target: "السطوع (%)"
+status: translated
+
+<contrast>
+source: "Contrast (%)"
+target: "التباين (%)"
+status: translated
+
+<saturation>
+source: "Saturation (%)"
+target: "التشبع (%)"
+status: translated
+
+<hue>
+source: "Hue (°)"
+target: "درجة اللون (°)"
+status: translated
+
+<blur>
+source: "Blur (px)"
+target: "تمويه (px)"
+status: translated
+
+<grayscale>
+source: "Grayscale (%)"
+target: "تدرج رمادي (%)"
+status: translated
+
+<sepia>
+source: "Sepia (%)"
+target: "بني داكن (%)"
+status: translated
+
+<invert>
+source: "Invert (%)"
+target: "عكس (%)"
+status: translated
+
+<resetFilters>
+source: "Reset filters"
+target: "إعادة تعيين المرشحات"
+status: translated
+
+<resetMotion>
+source: "Reset motion parameters"
+target: "إعادة تعيين معلمات الحركة"
+status: translated
+
+<motionStart>
+source: "Initial scene type"
+target: "نوع المشهد الأولي"
+status: translated
+
+<motionNew>
+source: "New motion scene"
+target: "مشهد حركة جديد"
+status: translated
+
+<motionEdit>
+source: "Edit shared scene"
+target: "تحرير المشهد المشترك"
+status: translated
+
+<motionName>
+source: "Scene name"
+target: "اسم المشهد"
+status: translated
+
+<motionTime>
+source: "Source time"
+target: "وقت المصدر"
+status: translated
+
+<motionDuration>
+source: "Duration (s)"
+target: "المدة (ث)"
+status: translated
+
+<motionKind>
+source: "Object type"
+target: "نوع الكائن"
+status: translated
+
+<motionObject>
+source: "Object"
+target: "كائن"
+status: translated
+
+<motionShape>
+source: "Geometry"
+target: "الهندسة"
+status: translated
+
+<motionLines>
+source: "LaTeX, one step per line"
+target: "LaTeX، خطوة لكل سطر"
+status: translated
+
+<motionStep>
+source: "Animation step"
+target: "خطوة الرسوم المتحركة"
+status: translated
+
+<motionDropObject>
+source: "Remove object"
+target: "إزالة الكائن"
+status: translated
+
+<motionShared>
+source: "Clips sharing this scene"
+target: "المقاطع التي تشارك هذا المشهد"
+status: translated
+
+<motionHint>
+source: "Use JSON to edit object IDs, camera parameters, data and timing. Click a saved scene in the media bin to add a clip."
+target: "استخدم JSON لتحرير معرّفات الكائنات ومعلمات الكاميرا والبيانات والتوقيت. انقر على مشهد محفوظ في الوسائط لإضافة مقطع."
+status: translated
+
+<motionJSON>
+source: "Scene JSON"
+target: "JSON المشهد"
+status: translated
+
+<motionRemove>
+source: "Remove scene"
+target: "إزالة المشهد"
+status: translated
+
+<motionRemoveConfirm>
+source: "Remove this unused scene from the project?"
+target: "إزالة هذا المشهد غير المستخدم من المشروع؟"
+status: translated
+
+<motionCopy>
+source: "Save a copy"
+target: "حفظ نسخة"
+status: translated
+
+<cameraFov>
+source: "Camera field of view (°)"
+target: "مجال رؤية الكاميرا (°)"
+status: translated
+
+<motion_color>
+source: "Color"
+target: "اللون"
+status: translated
+
+<motion_scale>
+source: "Scale"
+target: "المقياس"
+status: translated
+
+<motion_text>
+source: "Text"
+target: "النص"
+status: translated
+
+<motionDetails>
+source: "Object and camera settings"
+target: "إعدادات الكائن والكاميرا"
+status: translated
+
+<motionInvalidData>
+source: "Enter a valid JSON array."
+target: "أدخل مصفوفة JSON صالحة."
+status: translated
+
+<motionParam_type>
+source: "Light type"
+target: "نوع الضوء"
+status: translated
+
+<motionParam_fontSize>
+source: "Font size"
+target: "حجم الخط"
+status: translated
+
+<motionParam_progress>
+source: "Progress (0–1)"
+target: "التقدم (0–1)"
+status: translated
+
+<motionParam_x>
+source: "X range"
+target: "نطاق X"
+status: translated
+
+<motionParam_y>
+source: "Y range"
+target: "نطاق Y"
+status: translated
+
+<motionParam_stroke>
+source: "Line width"
+target: "عرض الخط"
+status: translated
+
+<motionParam_points>
+source: "Points (JSON)"
+target: "النقاط (JSON)"
+status: translated
+
+<motionParam_closed>
+source: "Close path"
+target: "إغلاق المسار"
+status: translated
+
+<motionParam_from>
+source: "Start point"
+target: "نقطة البداية"
+status: translated
+
+<motionParam_to>
+source: "End point"
+target: "نقطة النهاية"
+status: translated
+
+<motionParam_radius>
+source: "Radius"
+target: "نصف القطر"
+status: translated
+
+<motionParam_length>
+source: "Miss length"
+target: "طول الإخفاق"
+status: translated
+
+<motionParam_size>
+source: "Grid size"
+target: "حجم الشبكة"
+status: translated
+
+<motionParam_position>
+source: "Position"
+target: "الموضع"
+status: translated
+
+<motionParam_rotation>
+source: "Rotation (°)"
+target: "الدوران (°)"
+status: translated
+
+<motionParam_scale>
+source: "Scale"
+target: "المقياس"
+status: translated
+
+<motionParam_angle>
+source: "Angle (°)"
+target: "الزاوية (°)"
+status: translated
+
+<motionParam_color>
+source: "Color"
+target: "اللون"
+status: translated
+
+<motionParam_opacity>
+source: "Opacity (0–1)"
+target: "العتامة (0–1)"
+status: translated
+
+<motionParam_at>
+source: "Start (s)"
+target: "البداية (ث)"
+status: translated
+
+<motionParam_duration>
+source: "Duration (s)"
+target: "المدة (ث)"
+status: translated
+
+<motionParam_ease>
+source: "Easing"
+target: "تدرج الحركة"
+status: translated
+
+<motionChoice_linear>
+source: "Linear"
+target: "خطي"
+status: translated
+
+<motionChoice_smooth>
+source: "Smooth"
+target: "سلس"
+status: translated
+
+<motionChoice_in>
+source: "Ease in"
+target: "تسارع تدريجي"
+status: translated
+
+<motionChoice_out>
+source: "Ease out"
+target: "تباطؤ تدريجي"
+status: translated
+
+<motionChoice_hold>
+source: "Hold"
+target: "تثبيت"
+status: translated
+
+<motionParameters>
+source: "Motion parameters"
+target: "معلمات الحركة"
+status: translated
+
+<chapterText>
+source: "Chapter title"
+target: "عنوان الفصل"
+status: translated
+
+<seedRadius>
+source: "Moon radius"
+target: "نصف قطر القمر"
+status: translated
+
+<canvasColor>
+source: "Canvas color"
+target: "لون اللوحة"
+status: translated
+
+<captionStyle>
+source: "Caption style"
+target: "نمط التسمية"
+status: translated
+
+<resetStyle>
+source: "Reset style"
+target: "إعادة تعيين النمط"
+status: translated
+
+<captionFont>
+source: "Font"
+target: "الخط"
+status: translated
+
+<caption_color>
+source: "Text color"
+target: "لون النص"
+status: translated
+
+<caption_size>
+source: "Font size (px)"
+target: "حجم الخط (px)"
+status: translated
+
+<caption_outline>
+source: "Outline (px)"
+target: "حد النص (px)"
+status: translated
+
+<caption_outlineColor>
+source: "Outline color"
+target: "لون الحد"
+status: translated
+
+<caption_bottom>
+source: "Bottom margin (%)"
+target: "الهامش السفلي (%)"
+status: translated
+
+<caption_background>
+source: "Background"
+target: "الخلفية"
+status: translated
+
+<caption_backgroundOpacity>
+source: "Background opacity (%)"
+target: "عتامة الخلفية (%)"
+status: translated
+
+<addMarker>
+source: "Add marker"
+target: "إضافة علامة"
+status: translated
+
+<removeMarker>
+source: "Remove marker"
+target: "إزالة العلامة"
+status: translated
+
+<nextMarker>
+source: "Next marker"
+target: "العلامة التالية"
+status: translated
+
+<previousMarker>
+source: "Previous marker"
+target: "العلامة السابقة"
+status: translated
+
+<zoomSelection>
+source: "Zoom to selected clip"
+target: "تكبير المقطع المحدد"
+status: translated
+
+<monitorVolume>
+source: "Monitor volume"
+target: "مستوى المراقبة"
+status: translated
+
+<dim>
+source: "Dim monitoring by 20 dB"
+target: "خفض المراقبة بمقدار 20 dB"
+status: translated
+
+<marker>
+source: "Timeline marker"
+target: "علامة المخطط الزمني"
+status: translated
+
+<markerTime>
+source: "Time"
+target: "الوقت"
+status: translated
+
+<markerDuration>
+source: "Duration"
+target: "المدة"
+status: translated
+
+<markerDuplicateTime>
+source: "A marker already exists at this frame."
+target: "توجد علامة بالفعل عند هذا الإطار."
+status: translated
+
+<markerInvalidTime>
+source: "Enter a valid timecode within the timeline."
+target: "أدخل رمز وقت صالحًا ضمن المخطط الزمني."
+status: translated
+
+<markerInvalidDuration>
+source: "Enter a duration of at least one frame within the timeline."
+target: "أدخل مدة لا تقل عن إطار واحد ضمن المخطط الزمني."
+status: translated
+
+<markerName>
+source: "Name"
+target: "الاسم"
+status: translated
+
+<markerNotes>
+source: "Notes"
+target: "ملاحظات"
+status: translated
+
+<markerKeywords>
+source: "Keywords"
+target: "كلمات مفتاحية"
+status: translated
+
+<markerDone>
+source: "Done"
+target: "تم"
+status: translated
+
+<markerColor>
+source: "Marker color"
+target: "لون العلامة"
+status: translated
+
+<markerColorBlue>
+source: "Blue"
+target: "أزرق"
+status: translated
+
+<markerColorCyan>
+source: "Cyan"
+target: "سماوي"
+status: translated
+
+<markerColorGreen>
+source: "Green"
+target: "أخضر"
+status: translated
+
+<markerColorYellow>
+source: "Yellow"
+target: "أصفر"
+status: translated
+
+<markerColorRed>
+source: "Red"
+target: "أحمر"
+status: translated
+
+<markerColorPink>
+source: "Pink"
+target: "وردي"
+status: translated
+
+<markerColorPurple>
+source: "Purple"
+target: "بنفسجي"
+status: translated
+
+<markerColorMagenta>
+source: "Magenta"
+target: "أرجواني"
+status: translated
+
+<markerColorRose>
+source: "Rose"
+target: "وردي داكن"
+status: translated
+
+<markerColorLavender>
+source: "Lavender"
+target: "لافندر"
+status: translated
+
+<markerColorSky>
+source: "Sky blue"
+target: "أزرق سماوي"
+status: translated
+
+<markerColorMint>
+source: "Mint green"
+target: "أخضر نعناعي"
+status: translated
+
+<markerColorLemon>
+source: "Lemon yellow"
+target: "أصفر ليموني"
+status: translated
+
+<markerColorSand>
+source: "Sand"
+target: "رملي"
+status: translated
+
+<markerColorCocoa>
+source: "Cocoa"
+target: "كاكاو"
+status: translated
+
+<markerColorCream>
+source: "Cream"
+target: "كريمي"
+status: translated
+
+<dynamicZoom>
+source: "Dynamic zoom"
+target: "تكبير ديناميكي"
+status: translated
+
+<zoomFrom>
+source: "Start (%)"
+target: "البداية (%)"
+status: translated
+
+<zoomTo>
+source: "End (%)"
+target: "النهاية (%)"
+status: translated
+
+<swapZoom>
+source: "Reverse zoom"
+target: "عكس التكبير"
+status: translated
+
+<enableZoom>
+source: "Apply zoom"
+target: "تطبيق التكبير"
+status: translated
+
+<clearZoom>
+source: "Remove dynamic zoom"
+target: "إزالة التكبير الديناميكي"
+status: translated
+
+<quickEffects>
+source: "Quick effects"
+target: "تأثيرات سريعة"
+status: translated
+
+<frameTransform>
+source: "Transform"
+target: "تحويل"
+status: translated
+
+<voiceSettings>
+source: "Recording settings"
+target: "إعدادات التسجيل"
+status: translated
+
+<linkAV>
+source: "Link video and audio"
+target: "ربط الفيديو والصوت"
+status: translated
+
+<unlinkAV>
+source: "Unlink video and audio"
+target: "إلغاء ربط الفيديو والصوت"
+status: translated
+
+<linkAVHint>
+source: "Ctrl/⌘-select a video and audio clips, then link them. Unlink to edit independently."
+target: "حدد مقاطع الفيديو والصوت مع Ctrl/⌘ ثم اربطها. ألغِ الربط للتحرير المستقل."
+status: translated
+
+<linkedAV>
+source: "Linked audio and video move, trim, split and delete together. Use the chain button to unlink."
+target: "يتحرك الصوت والفيديو المرتبطان ويُقصان ويُقسمان ويُحذفان معًا. استخدم زر السلسلة لإلغاء الربط."
+status: translated
+
+<linkBounds>
+source: "Linked media would exceed its bounds. Adjust the edit or unlink first."
+target: "ستتجاوز الوسائط المرتبطة حدودها. اضبط التحرير أو ألغِ الربط أولًا."
+status: translated
+
+<switchProject>
+source: "Switch project"
+target: "تبديل المشروع"
+status: translated
+
+<shortcutEdit>
+source: "Editing"
+target: "التحرير"
+status: translated
+
+<shortcutPlayback>
+source: "Playback"
+target: "التشغيل"
+status: translated
+
+<shortcutProject>
+source: "Project"
+target: "المشروع"
+status: translated
+
+<jumpEnds>
+source: "Start / end"
+target: "البداية / النهاية"
+status: translated
+
+<skipSnap>
+source: "Temporarily disable snapping"
+target: "تعطيل الالتقاط مؤقتًا"
+status: translated
+
+<shortcutNavigation>
+source: "Navigation"
+target: "التنقل"
+status: translated
+
+<projectSettings>
+source: "Project settings"
+target: "إعدادات المشروع"
+status: translated
+
+<ps_format>
+source: "Timeline format"
+target: "تنسيق المخطط الزمني"
+status: translated
+
+<ps_preset>
+source: "Resolution"
+target: "الدقة"
+status: translated
+
+<ps_custom>
+source: "Custom"
+target: "مخصص"
+status: translated
+
+<ps_width>
+source: "Width (px)"
+target: "العرض (px)"
+status: translated
+
+<ps_height>
+source: "Height (px)"
+target: "الارتفاع (px)"
+status: translated
+
+<ps_fps>
+source: "Timeline frame rate"
+target: "معدل إطارات المخطط الزمني"
+status: translated
+
+<ps_exportFps>
+source: "Output frame rate"
+target: "معدل إطارات الإخراج"
+status: translated
+
+<ps_image>
+source: "Scaling & retiming"
+target: "التحجيم وإعادة التوقيت"
+status: translated
+
+<ps_fit>
+source: "Image scaling"
+target: "تحجيم الصورة"
+status: translated
+
+<ps_filter>
+source: "Resize filter"
+target: "مرشح تغيير الحجم"
+status: translated
+
+<ps_retime>
+source: "Frame interpolation"
+target: "استيفاء الإطارات"
+status: translated
+
+<ps_contain>
+source: "Fit"
+target: "ملاءمة"
+status: translated
+
+<ps_cover>
+source: "Fill"
+target: "تعبئة"
+status: translated
+
+<ps_stretch>
+source: "Stretch"
+target: "تمديد"
+status: translated
+
+<ps_nearest>
+source: "Nearest neighbor"
+target: "أقرب جار"
+status: translated
+
+<ps_bilinear>
+source: "Bilinear"
+target: "ثنائي الخطية"
+status: translated
+
+<ps_bicubic>
+source: "Bicubic"
+target: "ثنائي التكعيب"
+status: translated
+
+<ps_sample>
+source: "Frame sampling"
+target: "أخذ عينات الإطارات"
+status: translated
+
+<ps_blend>
+source: "Frame blending"
+target: "مزج الإطارات"
+status: translated
+
+<ps_flow>
+source: "Optical flow"
+target: "التدفق البصري"
+status: translated
+
+<ps_flowNote>
+source: "Optical flow takes longer to preview and export. Fast motion may cause ghosting."
+target: "يستغرق التدفق البصري وقتًا أطول للمعاينة والتصدير. قد تسبب الحركة السريعة صورًا شبحية."
+status: translated
+
+<ps_imageNote>
+source: "Scaling and interpolation apply to footage during preview and export."
+target: "ينطبق التحجيم والاستيفاء على اللقطات أثناء المعاينة والتصدير."
+status: translated
+
+<ps_quality>
+source: "Preview resolution"
+target: "دقة المعاينة"
+status: translated
+
+<ps_background>
+source: "Background"
+target: "الخلفية"
+status: translated
+
+<ps_grid>
+source: "Grid"
+target: "شبكة"
+status: translated
+
+<ps_guides>
+source: "Safe areas"
+target: "المناطق الآمنة"
+status: translated
+
+<ps_sampleRate>
+source: "Sample rate"
+target: "معدل العينات"
+status: translated
+
+<ps_channels>
+source: "Output channels"
+target: "قنوات الإخراج"
+status: translated
+
+<ps_mono>
+source: "Mono"
+target: "أحادي"
+status: translated
+
+<ps_stereo>
+source: "Stereo"
+target: "مجسم"
+status: translated
+
+<ps_defaults>
+source: "Restore defaults"
+target: "استعادة الافتراضيات"
+status: translated
+
+<ps_monitor>
+source: "Video monitoring"
+target: "مراقبة الفيديو"
+status: translated
+
+<ps_cache>
+source: "Media & render cache"
+target: "ذاكرة الوسائط والتصيير المؤقتة"
+status: translated
+
+<ps_captureTab>
+source: "Capture & playback"
+target: "الالتقاط والتشغيل"
+status: translated
+
+<ps_subtitles>
+source: "Subtitles"
+target: "الترجمات"
+status: translated
+
+<ps_zoom>
+source: "Scale (%)"
+target: "المقياس (%)"
+status: translated
+
+<ps_original>
+source: "Original"
+target: "الأصلي"
+status: translated
+
+<ps_off>
+source: "Off"
+target: "إيقاف"
+status: translated
+
+<ps_proxy>
+source: "Proxy height limit"
+target: "حد ارتفاع الملف البديل"
+status: translated
+
+<ps_cacheMB>
+source: "Preview frame cache"
+target: "ذاكرة إطارات المعاينة المؤقتة"
+status: translated
+
+<ps_proxyFormat>
+source: "Proxy and cache format"
+target: "تنسيق الملف البديل والذاكرة المؤقتة"
+status: translated
+
+<ps_cacheMode>
+source: "Timeline pre-render"
+target: "التصيير المسبق للمخطط الزمني"
+status: translated
+
+<cacheIdle>
+source: "Entire timeline when idle"
+target: "المخطط الزمني كله عند الخمول"
+status: translated
+
+<cacheManual>
+source: "Manual"
+target: "يدوي"
+status: translated
+
+<cacheRemaining>
+source: "Estimated time remaining"
+target: "الوقت المتبقي المقدر"
+status: translated
+
+<cacheDisk>
+source: "Pre-render timeline from playhead"
+target: "تصيير المخطط مسبقًا من رأس التشغيل"
+status: translated
+
+<ps_cacheNote>
+source: "ProRes and DNxHR require Format Extensions. A silent H.264 copy supports browser playback. Exports use original media."
+target: "يتطلب ProRes وDNxHR امتدادات التنسيق. تدعم نسخة H.264 الصامتة التشغيل في المتصفح. يستخدم التصدير الوسائط الأصلية."
+status: translated
+
+<ps_capture>
+source: "Microphone codec"
+target: "برنامج ترميز الميكروفون"
+status: translated
+
+<ps_bitrate>
+source: "Capture bitrate (kb/s)"
+target: "معدل بت الالتقاط (kb/s)"
+status: translated
+
+<ps_pcm>
+source: "Recording format"
+target: "تنسيق التسجيل"
+status: translated
+
+<ps_aac>
+source: "Export AAC (kb/s)"
+target: "تصدير AAC ‏(kb/s)"
+status: translated
+
+<ps_auto>
+source: "Browser default"
+target: "افتراضي المتصفح"
+status: translated
+
+<ps_unsupported>
+source: "Unsupported microphone codec. Select the browser default."
+target: "برنامج ترميز الميكروفون غير مدعوم. اختر افتراضي المتصفح."
+status: translated
+
+<ps_captureNote>
+source: "Record dry mono WAV at the project rate. Audio decoders follow the source. Enable headphone monitoring in the recording panel."
+target: "سجل WAV أحاديًا دون معالجة بمعدل المشروع. تتبع مفككات الصوت المصدر. فعّل المراقبة بالسماعات في لوحة التسجيل."
+status: translated
+
+<ps_minChars>
+source: "Preferred minimum characters per line"
+target: "الحد الأدنى المفضل للأحرف في السطر"
+status: translated
+
+<ps_maxChars>
+source: "Maximum characters per line"
+target: "أقصى عدد للأحرف في السطر"
+status: translated
+
+<ps_linesPerCue>
+source: "Maximum rows per cue"
+target: "أقصى عدد للأسطر لكل إشارة"
+status: translated
+
+<ps_subtitleNote>
+source: "Balance short last lines and preserve explicit breaks. Extra pages share time by character count in the viewer, video and SRT/VTT files."
+target: "وازن الأسطر الأخيرة القصيرة واحتفظ بفواصل الأسطر الصريحة. تتقاسم الصفحات الإضافية الوقت حسب عدد الأحرف في العارض والفيديو وملفات SRT/VTT."
+status: translated
+
+<ps_dimensionError>
+source: "Use even dimensions from 64 to 8192."
+target: "استخدم أبعادًا زوجية من 64 إلى 8192."
+status: translated
+
+<ps_limitError>
+source: "The minimum cannot exceed the maximum."
+target: "لا يمكن أن يتجاوز الحد الأدنى الحد الأعلى."
+status: translated
+
+<armTrack>
+source: "Arm track · Keep microphone on"
+target: "تسليح المسار · إبقاء الميكروفون قيد التشغيل"
+status: translated
+
+<disarmTrack>
+source: "Disarm track and release microphone"
+target: "إلغاء تسليح المسار وتحرير الميكروفون"
+status: translated
+
+<micOpening>
+source: "Opening microphone · Click to cancel"
+target: "جارٍ فتح الميكروفون · انقر للإلغاء"
+status: translated
+
+<micStarting>
+source: "Opening microphone…"
+target: "جارٍ فتح الميكروفون…"
+status: translated
+
+<dl_deliver>
+source: "Deliver"
+target: "تسليم"
+status: translated
+
+<dl_back>
+source: "Back to editing"
+target: "العودة للتحرير"
+status: translated
+
+<dl_settings>
+source: "Render settings"
+target: "إعدادات التصيير"
+status: translated
+
+<dl_preset>
+source: "Preset"
+target: "إعداد مسبق"
+status: translated
+
+<dl_master>
+source: "Project settings"
+target: "إعدادات المشروع"
+status: translated
+
+<dl_share>
+source: "Web video"
+target: "فيديو الويب"
+status: translated
+
+<dl_archive>
+source: "Editing master"
+target: "نسخة التحرير الرئيسية"
+status: translated
+
+<dl_animation>
+source: "Animated image"
+target: "صورة متحركة"
+status: translated
+
+<dl_music>
+source: "Audio only"
+target: "الصوت فقط"
+status: translated
+
+<dl_name>
+source: "File name"
+target: "اسم الملف"
+status: translated
+
+<dl_folder>
+source: "Location"
+target: "الموقع"
+status: translated
+
+<dl_choose>
+source: "Choose folder"
+target: "اختيار مجلد"
+status: translated
+
+<dl_folder_openError>
+source: "Could not open the system folder picker."
+target: "تعذر فتح منتقي مجلدات النظام."
+status: translated
+
+<dl_default>
+source: "Use default folder"
+target: "استخدام المجلد الافتراضي"
+status: translated
+
+<dl_single>
+source: "Single clip"
+target: "مقطع واحد"
+status: translated
+
+<dl_multiple>
+source: "Individual clips"
+target: "مقاطع منفردة"
+status: translated
+
+<dl_source>
+source: "Export each visible clip with its transforms, color and linked or source audio."
+target: "صدّر كل مقطع ظاهر مع تحويلاته ولونه وصوته المرتبط أو الأصلي."
+status: translated
+
+<dl_codec>
+source: "Codec"
+target: "برنامج الترميز"
+status: translated
+
+<dl_container>
+source: "Format"
+target: "التنسيق"
+status: translated
+
+<dl_encoder>
+source: "Encoder"
+target: "المرمّز"
+status: translated
+
+<dl_bitrate>
+source: "Bit rate (kb/s)"
+target: "معدل البت (kb/s)"
+status: translated
+
+<dl_auto>
+source: "Automatic"
+target: "تلقائي"
+status: translated
+
+<dl_video>
+source: "Export video"
+target: "تصدير الفيديو"
+status: translated
+
+<dl_audio>
+source: "Export audio"
+target: "تصدير الصوت"
+status: translated
+
+<dl_burn>
+source: "Burn into video"
+target: "حرق داخل الفيديو"
+status: translated
+
+<dl_sidecar>
+source: "Subtitle file"
+target: "ملف التسميات"
+status: translated
+
+<dl_off>
+source: "Off"
+target: "إيقاف"
+status: translated
+
+<dl_images>
+source: "This image format has no audio track."
+target: "لا يحتوي تنسيق الصورة هذا على مسار صوت."
+status: translated
+
+<dl_allLanguages>
+source: "All project languages"
+target: "جميع لغات المشروع"
+status: translated
+
+<dl_add>
+source: "Add to export queue"
+target: "إضافة إلى قائمة التصدير"
+status: translated
+
+<dl_queue>
+source: "Export queue"
+target: "قائمة التصدير"
+status: translated
+
+<dl_empty>
+source: "No export jobs"
+target: "لا مهام تصدير"
+status: translated
+
+<dl_hint>
+source: "Choose settings on the left, then add a job."
+target: "اختر الإعدادات على اليسار ثم أضف مهمة."
+status: translated
+
+<dl_run>
+source: "Export selected"
+target: "تصدير المحدد"
+status: translated
+
+<dl_all>
+source: "Export all"
+target: "تصدير الكل"
+status: translated
+
+<dl_queued>
+source: "Ready"
+target: "جاهز"
+status: translated
+
+<dl_waiting>
+source: "Waiting"
+target: "في الانتظار"
+status: translated
+
+<dl_running>
+source: "Rendering"
+target: "التصيير"
+status: translated
+
+<dl_cancelRender>
+source: "Cancel export"
+target: "إلغاء التصدير"
+status: translated
+
+<dl_confirmCancel>
+source: "Cancel this export at the next safe point? Completed files will be kept."
+target: "إلغاء التصدير عند النقطة الآمنة التالية؟ ستُحفظ الملفات المكتملة."
+status: translated
+
+<dl_cancelFailed>
+source: "Could not cancel this run. Check the queue for its latest status."
+target: "تعذر إلغاء التشغيل. تحقق من أحدث حالة في القائمة."
+status: translated
+
+<dl_stopping>
+source: "Stopping…"
+target: "جارٍ الإيقاف…"
+status: translated
+
+<dl_cancelled>
+source: "Cancelled"
+target: "ملغى"
+status: translated
+
+<dl_publish>
+source: "Saving files"
+target: "حفظ الملفات"
+status: translated
+
+<dl_done>
+source: "Export complete"
+target: "اكتمل التصدير"
+status: translated
+
+<dl_error>
+source: "Export failed"
+target: "فشل التصدير"
+status: translated
+
+<dl_prepare>
+source: "Preparing"
+target: "جارٍ التحضير"
+status: translated
+
+<dl_mix>
+source: "Mixing audio"
+target: "مزج الصوت"
+status: translated
+
+<dl_frameETA>
+source: "Time left in this pass"
+target: "الوقت المتبقي لهذه الجولة"
+status: translated
+
+<dl_throughput>
+source: "Rendering speed"
+target: "سرعة التصيير"
+status: translated
+
+<dl_recoveries>
+source: "Resumes"
+target: "مرات الاستئناف"
+status: translated
+
+<dl_frames>
+source: "Rendering frames"
+target: "تصيير الإطارات"
+status: translated
+
+<dl_finish>
+source: "Writing files"
+target: "كتابة الملفات"
+status: translated
+
+<dl_remove>
+source: "Remove job from queue"
+target: "إزالة المهمة من القائمة"
+status: translated
+
+<dl_strip>
+source: "Timeline clips"
+target: "مقاطع المخطط الزمني"
+status: translated
+
+<dl_tracks>
+source: "Delivery timeline"
+target: "مخطط التسليم الزمني"
+status: translated
+
+<dl_local>
+source: "Track switches apply to preview and new jobs only."
+target: "تنطبق مفاتيح المسارات على المعاينة والمهام الجديدة فقط."
+status: translated
+
+<dl_hardware>
+source: "Hardware"
+target: "الأجهزة"
+status: translated
+
+<dl_noHardware>
+source: "No compatible hardware encoder detected."
+target: "لم يُكتشف مرمّز عتادي متوافق."
+status: translated
+
+<dl_offline>
+source: "Lost connection to the renderer. Reconnecting…"
+target: "فُقد الاتصال بالمصيّر. جارٍ إعادة الاتصال…"
+status: translated
+
+<dl_interrupted>
+source: "The renderer restarted. Check the output folder and add the interrupted job again."
+target: "أعيد تشغيل المصيّر. تحقق من مجلد الإخراج وأضف المهمة المتقطعة مجددًا."
+status: translated
+
+<dl_invalid>
+source: "Select an output and enter a valid file name."
+target: "حدد مخرجًا وأدخل اسم ملف صالحًا."
+status: translated
+
+<dl_noCaption>
+source: "No enabled subtitles in this language."
+target: "لا تسميات مفعلة بهذه اللغة."
+status: translated
+
+<dl_noSource>
+source: "No visible source clips."
+target: "لا مقاطع مصدر ظاهرة."
+status: translated
+
+<dl_captions>
+source: "Export subtitles"
+target: "تصدير التسميات"
+status: translated
+
+<dl_muted>
+source: "Silent"
+target: "صامت"
+status: translated
+
+<dl_live>
+source: "Live render"
+target: "تصيير مباشر"
+status: translated
+
+<dl_noOutput>
+source: "No matching audio or subtitles to export"
+target: "لا صوت أو تسميات مطابقة للتصدير."
+status: translated
+
+<dl_stale>
+source: "The project changed. Add this task again."
+target: "تغير المشروع. أضف المهمة مجددًا."
+status: translated
+
+<dl_stall>
+source: "No new frames for 120 seconds. Check the decoder and encoder."
+target: "لا إطارات جديدة منذ 120 ثانية. تحقق من مفكك الترميز والمرمّز."
+status: translated
+
+<dl_crash>
+source: "The render browser crashed."
+target: "تعطل متصفح التصيير."
+status: translated
+
+<dl_noAudio>
+source: "No audible clips. Check the audio track switches."
+target: "لا مقاطع مسموعة. تحقق من مفاتيح مسارات الصوت."
+status: translated
+
+<dl_timeout>
+source: "The encoder timed out. Check disk space and encoder availability."
+target: "انتهت مهلة المرمّز. تحقق من مساحة القرص وتوفر المرمّز."
+status: translated
+
+<dl_clips>
+source: "Clips"
+target: "المقاطع"
+status: translated
+
+<dl_timeline>
+source: "Timeline"
+target: "المخطط الزمني"
+status: translated
+
+<dl_edit>
+source: "Edit job"
+target: "تحرير المهمة"
+status: translated
+
+<dl_editing>
+source: "Editing"
+target: "التحرير"
+status: translated
+
+<dl_job>
+source: "Job"
+target: "مهمة"
+status: translated
+
+<dl_update>
+source: "Update job"
+target: "تحديث المهمة"
+status: translated
+
+<dl_new>
+source: "Add new job"
+target: "إضافة مهمة جديدة"
+status: translated
+
+<dl_size>
+source: "Estimated size"
+target: "الحجم المقدر"
+status: translated
+
+<dl_chapters>
+source: "Chapters"
+target: "الفصول"
+status: translated
+
+<dl_boardChapters>
+source: "Marked shot titles"
+target: "عناوين اللقطات المعلمة"
+status: translated
+
+<dl_markerChapters>
+source: "Named timeline markers"
+target: "علامات المخطط الزمني المسماة"
+status: translated
+
+<dl_customChapters>
+source: "Supplied titles"
+target: "العناوين المقدمة"
+status: translated
+
+<dl_reviewChapters>
+source: "Review chapter titles before export"
+target: "مراجعة عناوين الفصول قبل التصدير"
+status: translated
+
+<dl_fast>
+source: "Optimize for web"
+target: "تحسين للويب"
+status: translated
+
+<dl_advanced>
+source: "Advanced settings"
+target: "إعدادات متقدمة"
+status: translated
+
+<dl_keyframe>
+source: "Keyframe interval"
+target: "فاصل الإطارات المفتاحية"
+status: translated
+
+<dl_resolution>
+source: "Timeline resolution"
+target: "دقة المخطط الزمني"
+status: translated
+
+<dl_normalize>
+source: "Audio normalization"
+target: "تطبيع الصوت"
+status: translated
+
+<dl_lufs>
+source: "Target loudness"
+target: "الجهارة المستهدفة"
+status: translated
+
+<dl_av1>
+source: "AV1 · MKV"
+target: "AV1 · MKV"
+status: translated
+
+<dl_hevc>
+source: "H.265 · MP4"
+target: "H.265 · MP4"
+status: translated
+
+<dl_gif>
+source: "Animated GIF"
+target: "GIF متحرك"
+status: translated
+
+<dl_render>
+source: "Render"
+target: "تصيير"
+status: translated
+
+<dl_solo>
+source: "Solo"
+target: "منفرد"
+status: translated
+
+<dl_compact>
+source: "Compact tracks"
+target: "ضغط المسارات"
+status: translated
+
+<dl_fit>
+source: "Fit"
+target: "ملاءمة"
+status: translated
+
+<dl_range>
+source: "In and out"
+target: "الدخول والخروج"
+status: translated
+
+<dl_whole>
+source: "Entire timeline"
+target: "المخطط الزمني كله"
+status: translated
+
+<dl_zoom>
+source: "Timeline zoom"
+target: "تكبير المخطط الزمني"
+status: translated
+
+<dl_inZoom>
+source: "Zoom in"
+target: "تكبير"
+status: translated
+
+<dl_outZoom>
+source: "Zoom out"
+target: "تصغير"
+status: translated
+
+<dl_view>
+source: "Viewer magnification"
+target: "تكبير العارض"
+status: translated
+
+<dl_in>
+source: "In"
+target: "نقطة الدخول"
+status: translated
+
+<dl_out>
+source: "Out"
+target: "نقطة الخروج"
+status: translated
+
+<dl_duration>
+source: "Duration"
+target: "المدة"
+status: translated
+
+<dl_previousCut>
+source: "Previous edit"
+target: "التحرير السابق"
+status: translated
+
+<dl_nextCut>
+source: "Next edit"
+target: "التحرير التالي"
+status: translated
+
+<dl_reverse>
+source: "Play reverse"
+target: "تشغيل عكسي"
+status: translated
+
+<dl_loop>
+source: "Loop"
+target: "تشغيل متكرر"
+status: translated
+
+<dl_stop>
+source: "Stop"
+target: "إيقاف"
+status: translated
+
+<dl_noClips>
+source: "No video clips"
+target: "لا مقاطع فيديو"
+status: translated
+
+<dl_simple>
+source: "Simple"
+target: "بسيط"
+status: translated
+
+<dl_advancedMode>
+source: "Advanced"
+target: "متقدم"
+status: translated
+
+<dl_control>
+source: "Rate control and keyframes"
+target: "التحكم بالمعدل والإطارات المفتاحية"
+status: translated
+
+<dl_rateControl>
+source: "Rate control"
+target: "التحكم بالمعدل"
+status: translated
+
+<dl_cqp>
+source: "Constant QP"
+target: "QP ثابت"
+status: translated
+
+<dl_crf>
+source: "Constant quality (CRF)"
+target: "جودة ثابتة (CRF)"
+status: translated
+
+<dl_cbr>
+source: "Constant bit rate (CBR)"
+target: "معدل بت ثابت (CBR)"
+status: translated
+
+<dl_vbr>
+source: "Variable bit rate (VBR)"
+target: "معدل بت متغير (VBR)"
+status: translated
+
+<dl_cqvbr>
+source: "Quality-targeted VBR (CQVBR)"
+target: "VBR بجودة مستهدفة (CQVBR)"
+status: translated
+
+<dl_lossless>
+source: "Lossless encoding"
+target: "ترميز بلا فقدان"
+status: translated
+
+<dl_qp>
+source: "Constant QP"
+target: "QP ثابت"
+status: translated
+
+<dl_quality>
+source: "Quality"
+target: "الجودة"
+status: translated
+
+<dl_lower>
+source: "Lower values retain more detail and usually increase file size."
+target: "تحتفظ القيم الأقل بتفاصيل أكثر وتزيد حجم الملف عادةً."
+status: translated
+
+<dl_maxBitrate>
+source: "Max rate (kb/s)"
+target: "أقصى معدل (kb/s)"
+status: translated
+
+<dl_keySeconds>
+source: "Interval (s)"
+target: "الفاصل (ث)"
+status: translated
+
+<dl_keyHint>
+source: "Use 0 for automatic keyframes. The interval is rounded to whole frames."
+target: "استخدم 0 للإطارات المفتاحية التلقائية. يُقرب الفاصل إلى إطارات كاملة."
+status: translated
+
+<dl_encoderOptions>
+source: "Encoder options"
+target: "خيارات المرمّز"
+status: translated
+
+<dl_profile>
+source: "Profile"
+target: "الملف التعريفي"
+status: translated
+
+<dl_speed>
+source: "Preset"
+target: "إعداد مسبق"
+status: translated
+
+<dl_tune>
+source: "Tuning"
+target: "الضبط"
+status: translated
+
+<dl_hq>
+source: "High quality"
+target: "جودة عالية"
+status: translated
+
+<dl_ll>
+source: "Low latency"
+target: "زمن انتقال منخفض"
+status: translated
+
+<dl_ull>
+source: "Ultra-low latency"
+target: "زمن انتقال فائق الانخفاض"
+status: translated
+
+<dl_film>
+source: "Film"
+target: "فيلم"
+status: translated
+
+<dl_animationTune>
+source: "Animation"
+target: "رسوم متحركة"
+status: translated
+
+<dl_grain>
+source: "Film grain"
+target: "حبيبات الفيلم"
+status: translated
+
+<dl_stillimage>
+source: "Still image"
+target: "صورة ثابتة"
+status: translated
+
+<dl_fastdecode>
+source: "Fast decode"
+target: "فك ترميز سريع"
+status: translated
+
+<dl_zerolatency>
+source: "Zero latency"
+target: "زمن انتقال صفري"
+status: translated
+
+<dl_multipass>
+source: "Multipass"
+target: "متعدد الجولات"
+status: translated
+
+<dl_disabled>
+source: "Single pass"
+target: "جولة واحدة"
+status: translated
+
+<dl_qres>
+source: "Two passes (quarter resolution)"
+target: "جولتان (ربع الدقة)"
+status: translated
+
+<dl_fullres>
+source: "Two passes (full resolution)"
+target: "جولتان (الدقة الكاملة)"
+status: translated
+
+<dl_legacy>
+source: "Two passes"
+target: "جولتان"
+status: translated
+
+<dl_twopass>
+source: "Two passes (full video)"
+target: "جولتان (الفيديو كله)"
+status: translated
+
+<dl_passHint>
+source: "Renders twice to distribute the target bit rate across the video."
+target: "يصيّر مرتين لتوزيع معدل البت المستهدف على الفيديو."
+status: translated
+
+<dl_bFrames>
+source: "B-frames"
+target: "إطارات B"
+status: translated
+
+<dl_lookahead>
+source: "Look-ahead"
+target: "استشراف"
+status: translated
+
+<dl_customLookahead>
+source: "Override look-ahead depth"
+target: "تجاوز عمق الاستشراف"
+status: translated
+
+<dl_lookaheadFrames>
+source: "Look-ahead frames"
+target: "إطارات الاستشراف"
+status: translated
+
+<dl_aq>
+source: "Adaptive quantization"
+target: "تكميم تكيفي"
+status: translated
+
+<dl_spatialAQ>
+source: "Spatial adaptive quantization"
+target: "تكميم مكاني تكيفي"
+status: translated
+
+<dl_temporalAQ>
+source: "Temporal adaptive quantization"
+target: "تكميم زمني تكيفي"
+status: translated
+
+<dl_aqStrength>
+source: "AQ strength"
+target: "قوة AQ"
+status: translated
+
+<dl_p1>
+source: "Fastest"
+target: "الأسرع"
+status: translated
+
+<dl_p2>
+source: "Faster"
+target: "أسرع"
+status: translated
+
+<dl_p3>
+source: "Fast"
+target: "سريع"
+status: translated
+
+<dl_p4>
+source: "Balanced"
+target: "متوازن"
+status: translated
+
+<dl_p5>
+source: "Slow (high quality)"
+target: "بطيء (جودة عالية)"
+status: translated
+
+<dl_p6>
+source: "Slower"
+target: "أبطأ"
+status: translated
+
+<dl_p7>
+source: "Slowest (best quality)"
+target: "الأبطأ (أفضل جودة)"
+status: translated
+
+<dl_audioRate>
+source: "Target bit rate"
+target: "معدل البت المستهدف"
+status: translated
+
+<dl_audioVbr>
+source: "Variable quality mode (VBR)"
+target: "وضع جودة متغيرة (VBR)"
+status: translated
+
+<dl_aacCoder>
+source: "AAC coder"
+target: "مرمّز AAC"
+status: translated
+
+<dl_constrained>
+source: "Constrained VBR"
+target: "VBR مقيد"
+status: translated
+
+<dl_application>
+source: "Application"
+target: "التطبيق"
+status: translated
+
+<dl_musicMode>
+source: "Music"
+target: "الموسيقى"
+status: translated
+
+<dl_voip>
+source: "Speech"
+target: "الكلام"
+status: translated
+
+<dl_lowdelay>
+source: "Low delay"
+target: "تأخير منخفض"
+status: translated
+
+<dl_best>
+source: "Highest quality"
+target: "أعلى جودة"
+status: translated
+
+<dl_compression>
+source: "Compression level"
+target: "مستوى الضغط"
+status: translated
+
+<dl_processing>
+source: "Scaling and interpolation"
+target: "التحجيم والاستيفاء"
+status: translated
+
+<dl_sourceFilter>
+source: "Resize footage"
+target: "تغيير حجم اللقطات"
+status: translated
+
+<dl_audioMode>
+source: "Output"
+target: "الإخراج"
+status: translated
+
+<dl_mode_mix>
+source: "Mix only"
+target: "المزيج فقط"
+status: translated
+
+<dl_mode_tracks>
+source: "Separate streams"
+target: "تدفقات منفصلة"
+status: translated
+
+<dl_mode_mixTracks>
+source: "Mix + separate streams"
+target: "المزيج وتدفقات منفصلة"
+status: translated
+
+<dl_mode_files>
+source: "Separate audio files"
+target: "ملفات صوت منفصلة"
+status: translated
+
+<dl_mode_mixFiles>
+source: "Mix + separate files"
+target: "المزيج وملفات منفصلة"
+status: translated
+
+<dl_laneHint>
+source: "Muted tracks and tracks excluded by Solo are skipped."
+target: "تُتخطى المسارات المكتومة والمستبعدة بسبب الوضع المنفرد."
+status: translated
+
+<dl_audioEncoder>
+source: "Audio encoder"
+target: "مرمّز الصوت"
+status: translated
+
+<dl_embed>
+source: "Embed a selectable track"
+target: "تضمين مسار قابل للاختيار"
+status: translated
+
+<dl_textEncoding>
+source: "Text encoding"
+target: "ترميز النص"
+status: translated
+
+<dl_subtitleOffset>
+source: "Offset (ms)"
+target: "الإزاحة (ms)"
+status: translated
+
+<dl_offsetHint>
+source: "Positive values delay subtitles. The offset applies to all subtitle outputs."
+target: "تؤخر القيم الموجبة التسميات. تنطبق الإزاحة على جميع مخرجاتها."
+status: translated
+
+<dl_noLanes>
+source: "Select an audible track."
+target: "حدد مسارًا مسموعًا."
+status: translated
+
+<dl_invalidTuning>
+source: "Check encoder settings"
+target: "تحقق من إعدادات المرمّز"
+status: translated
+
+<lib_welcome>
+source: "Welcome to Scenotion"
+target: "مرحبًا بك في Scenotion"
+status: translated
+
+<lib_new>
+source: "New project"
+target: "مشروع جديد"
+status: translated
+
+<lib_group>
+source: "New group"
+target: "مجموعة جديدة"
+status: translated
+
+<lib_import>
+source: "Import folder"
+target: "استيراد مجلد"
+status: translated
+
+<lib_importHint>
+source: "Select a folder containing project.scenotion or group.scenotion."
+target: "حدد مجلدًا يحتوي على project.scenotion أو group.scenotion."
+status: translated
+
+<lib_recent>
+source: "Recent"
+target: "الأخيرة"
+status: translated
+
+<lib_all>
+source: "All projects"
+target: "جميع المشاريع"
+status: translated
+
+<lib_groups>
+source: "Project groups"
+target: "مجموعات المشاريع"
+status: translated
+
+<lib_library>
+source: "Library"
+target: "المكتبة"
+status: translated
+
+<lib_local>
+source: "Local library"
+target: "المكتبة المحلية"
+status: translated
+
+<lib_sample>
+source: "Sample"
+target: "نموذج"
+status: translated
+
+<lib_preferences>
+source: "Preferences"
+target: "التفضيلات"
+status: translated
+
+<lib_path>
+source: "Location"
+target: "الموقع"
+status: translated
+
+<lib_root>
+source: "Default project folder"
+target: "مجلد المشاريع الافتراضي"
+status: translated
+
+<lib_name>
+source: "Name"
+target: "الاسم"
+status: translated
+
+<lib_rename>
+source: "Rename"
+target: "إعادة تسمية"
+status: translated
+
+<lib_modified>
+source: "Last modified"
+target: "آخر تعديل"
+status: translated
+
+<lib_grid>
+source: "Grid"
+target: "شبكة"
+status: translated
+
+<lib_list>
+source: "List"
+target: "قائمة"
+status: translated
+
+<lib_size>
+source: "Thumbnail size"
+target: "حجم المصغرات"
+status: translated
+
+<lib_manage>
+source: "Manage projects"
+target: "إدارة المشاريع"
+status: translated
+
+<lib_join>
+source: "Add to group"
+target: "إضافة إلى المجموعة"
+status: translated
+
+<lib_members>
+source: "projects"
+target: "مشاريع"
+status: translated
+
+<lib_none>
+source: "No projects here yet"
+target: "لا مشاريع هنا بعد"
+status: translated
+
+<lib_matches>
+source: "No matching results"
+target: "لا نتائج مطابقة"
+status: translated
+
+<lib_emptyRecent>
+source: "Projects you open will appear here."
+target: "ستظهر المشاريع التي تفتحها هنا."
+status: translated
+
+<lib_emptyGroup>
+source: "Add an existing project or create one here."
+target: "أضف مشروعًا موجودًا أو أنشئ واحدًا هنا."
+status: translated
+
+<lib_emptyGroups>
+source: "Groups reference projects without moving them."
+target: "تشير المجموعات إلى المشاريع دون نقلها."
+status: translated
+
+<lib_references>
+source: "Projects stay in their original folders and can belong to multiple groups."
+target: "تبقى المشاريع في مجلداتها الأصلية ويمكن أن تنتمي إلى مجموعات متعددة."
+status: translated
+
+<lib_resolve>
+source: "Register these referenced project folders too?"
+target: "تسجيل مجلدات المشاريع المشار إليها أيضًا؟"
+status: translated
+
+<lib_missing>
+source: "Unavailable. Import the project folder again."
+target: "غير متاح. استورد مجلد المشروع مجددًا."
+status: translated
+
+<lib_forget>
+source: "Remove from library"
+target: "إزالة من المكتبة"
+status: translated
+
+<lib_confirmForget>
+source: "Remove this entry from the library? Files on disk will stay in place."
+target: "إزالة هذا الإدخال من المكتبة؟ ستبقى الملفات على القرص."
+status: translated
+
+<lib_backup>
+source: "Back up project"
+target: "نسخ المشروع احتياطيًا"
+status: translated
+
+<lib_backed>
+source: "Backup saved"
+target: "حُفظت النسخة الاحتياطية"
+status: translated
+
+<lib_backupHint>
+source: "Includes history and local media. Collect linked originals first to move the project to another computer."
+target: "يشمل السجل والوسائط المحلية. اجمع الأصول المرتبطة أولًا لنقل المشروع إلى كمبيوتر آخر."
+status: translated
+
+<lib_history>
+source: "Save points and recovery"
+target: "نقاط الحفظ والاستعادة"
+status: translated
+
+<lib_snapshot>
+source: "Save a checkpoint"
+target: "حفظ نقطة تحقق"
+status: translated
+
+<lib_restore>
+source: "Restore"
+target: "استعادة"
+status: translated
+
+<lib_restoreHint>
+source: "Restore this version? A checkpoint of the current edit will be kept."
+target: "استعادة هذه النسخة؟ ستُحفظ نقطة تحقق للتحرير الحالي."
+status: translated
+
+<lib_auto>
+source: "Automatic save"
+target: "حفظ تلقائي"
+status: translated
+
+<lib_before>
+source: "Before restore"
+target: "قبل الاستعادة"
+status: translated
+
+<lib_upgrade>
+source: "Before upgrade"
+target: "قبل الترقية"
+status: translated
+
+<lib_manual>
+source: "Named checkpoint"
+target: "نقطة تحقق مسماة"
+status: translated
+
+<lib_noHistory>
+source: "No save points yet"
+target: "لا نقاط حفظ بعد"
+status: translated
+
+<lib_minutes>
+source: "Interval (minutes)"
+target: "الفاصل (دقائق)"
+status: translated
+
+<lib_keep>
+source: "Versions to keep"
+target: "النسخ المراد الاحتفاظ بها"
+status: translated
+
+<lib_saveHint>
+source: "Edits are saved immediately. Set the interval to 0 to disable automatic history. Named checkpoints are always kept."
+target: "تُحفظ التعديلات فورًا. اضبط الفاصل على 0 لتعطيل السجل التلقائي. تُحفظ نقاط التحقق المسماة دائمًا."
+status: translated
+
+<lib_general>
+source: "General"
+target: "عام"
+status: translated
+
+<lib_resources>
+source: "Hardware and codecs"
+target: "الأجهزة وبرامج الترميز"
+status: translated
+
+<lib_style>
+source: "Style"
+target: "النمط"
+status: translated
+
+<lib_appearance>
+source: "Appearance"
+target: "المظهر"
+status: translated
+
+<lib_dark>
+source: "Dark"
+target: "داكن"
+status: translated
+
+<lib_light>
+source: "Light"
+target: "فاتح"
+status: translated
+
+<lib_links>
+source: "Manage sources"
+target: "إدارة المصادر"
+status: translated
+
+<lib_link>
+source: "Link original"
+target: "ربط الأصل"
+status: translated
+
+<lib_collect>
+source: "Collect"
+target: "جمع"
+status: translated
+
+<lib_relink>
+source: "Relink"
+target: "إعادة الربط"
+status: translated
+
+<lib_collected>
+source: "In project"
+target: "في المشروع"
+status: translated
+
+<lib_offline>
+source: "Offline"
+target: "غير متصل"
+status: translated
+
+<lib_copy>
+source: "Import working copies"
+target: "استيراد نسخ العمل"
+status: translated
+
+<lib_sourceHint>
+source: "Link originals using the system picker. Collect them before moving the project. Browser uploads keep a transcoded copy only."
+target: "اربط الأصول باستخدام منتقي النظام. اجمعها قبل نقل المشروع. تحتفظ عمليات الرفع من المتصفح بنسخة محولة فقط."
+status: translated
+
+<lib_empty>
+source: "Empty project"
+target: "مشروع فارغ"
+status: translated
+
+<lib_open>
+source: "Open"
+target: "فتح"
+status: translated
+
+<lib_more>
+source: "More actions"
+target: "المزيد من الإجراءات"
+status: translated
+
+<lib_copyPath>
+source: "Copy folder path"
+target: "نسخ مسار المجلد"
+status: translated
+
+<lib_copied>
+source: "Path copied"
+target: "نُسخ المسار"
+status: translated
+
+<lib_migrate>
+source: "Open an editable copy"
+target: "فتح نسخة قابلة للتحرير"
+status: translated
+
+<lib_working>
+source: "Working…"
+target: "جارٍ العمل…"
+status: translated
+
+<lib_source>
+source: "Original"
+target: "الأصلي"
+status: translated
+
+<lib_noMedia>
+source: "No linked media"
+target: "لا وسائط مرتبطة"
+status: translated
+
+<lib_save>
+source: "Save"
+target: "حفظ"
+status: translated
+
+<lib_sampleHint>
+source: "A local copy is created the first time you open this sample."
+target: "تُنشأ نسخة محلية عند فتح هذا النموذج لأول مرة."
+status: translated
+
+<lib_freshSample>
+source: "New copy from built-in sample"
+target: "نسخة جديدة من النموذج المضمن"
+status: translated
+
+<lib_interface>
+source: "Interface"
+target: "الواجهة"
+status: translated
+
+<lib_storage>
+source: "Project storage"
+target: "تخزين المشروع"
+status: translated
+
+<lib_keepHint>
+source: "When this limit is reached, the oldest automatic save is replaced. Named checkpoints are kept."
+target: "عند بلوغ الحد يُستبدل أقدم حفظ تلقائي. تُحفظ النقاط المسماة."
+status: translated
+
+<barLogo>
+source: "Scenotion menu"
+target: "قائمة Scenotion"
+status: translated
+
+<barProjects>
+source: "Projects"
+target: "المشاريع"
+status: translated
+
+<barHome>
+source: "Project library"
+target: "مكتبة المشاريع"
+status: translated
+
+<barImport>
+source: "Import project or group"
+target: "استيراد مشروع أو مجموعة"
+status: translated
+
+<barRename>
+source: "Rename project"
+target: "إعادة تسمية المشروع"
+status: translated
+
+<barView>
+source: "View"
+target: "عرض"
+status: translated
+
+<barPanels>
+source: "Workspace panels"
+target: "لوحات مساحة العمل"
+status: translated
+
+<barLast>
+source: "Keep at least one panel visible"
+target: "أبقِ لوحة واحدة ظاهرة على الأقل"
+status: translated
+
+<barRestore>
+source: "Restore layout"
+target: "استعادة التخطيط"
+status: translated
+
+<barShow>
+source: "Show all panels"
+target: "إظهار جميع اللوحات"
+status: translated
+
+<barMax>
+source: "Maximize"
+target: "تكبير"
+status: translated
+
+<barFull>
+source: "Full screen"
+target: "ملء الشاشة"
+status: translated
+
+<barExit>
+source: "Exit full screen"
+target: "الخروج من ملء الشاشة"
+status: translated
+
+<barHelp>
+source: "Help"
+target: "مساعدة"
+status: translated
+
+<barGuide>
+source: "Quick start"
+target: "بدء سريع"
+status: translated
+
+<barAbout>
+source: "About Scenotion"
+target: "حول Scenotion"
+status: translated
+
+<barFeedback>
+source: "Feedback"
+target: "ملاحظات"
+status: translated
+
+<barCopy>
+source: "Copy feedback"
+target: "نسخ الملاحظات"
+status: translated
+
+<barCopied>
+source: "Feedback copied"
+target: "نُسخت الملاحظات"
+status: translated
+
+<barHint>
+source: "Describe the issue, steps and expected result. Copy your feedback to share it with the team."
+target: "صف المشكلة والخطوات والنتيجة المتوقعة. انسخ ملاحظاتك لمشاركتها مع الفريق."
+status: translated
+
+<barIntro>
+source: "Import media and drag it to the timeline. Use Space to play or pause."
+target: "استورد الوسائط واسحبها إلى المخطط الزمني. استخدم المسافة للتشغيل أو الإيقاف المؤقت."
+status: translated
+
+<barLayout>
+source: "Drag headers to an outer edge for a full row or column, a panel edge to split, or the center to swap. Double-click to maximize or restore."
+target: "اسحب الرؤوس إلى الحافة الخارجية لصف أو عمود كامل، أو حافة اللوحة للتقسيم، أو الوسط للتبديل. انقر مرتين للتكبير أو الاستعادة."
+status: translated
+
+<barFinish>
+source: "Open the project name menu to save. Choose Export in the top right to render your video."
+target: "افتح قائمة اسم المشروع للحفظ. اختر التصدير أعلى اليمين لتصيير الفيديو."
+status: translated
+
+<barSource>
+source: "Use More to relink or collect media"
+target: "استخدم المزيد لإعادة ربط الوسائط أو جمعها"
+status: translated
+
+<barProjectMenu>
+source: "Project menu"
+target: "قائمة المشروع"
+status: translated
+
+<pluginManager>
+source: "Plugins"
+target: "الإضافات"
+status: translated
+
+<pluginProject>
+source: "This project"
+target: "هذا المشروع"
+status: translated
+
+<pluginGlobal>
+source: "Global"
+target: "عام"
+status: translated
+
+<pluginInherit>
+source: "Use global settings"
+target: "استخدام الإعدادات العامة"
+status: translated
+
+<pluginOverride>
+source: "Project override"
+target: "تجاوز المشروع"
+status: translated
+
+<pluginFolder>
+source: "Add folder"
+target: "إضافة مجلد"
+status: translated
+
+<pluginZip>
+source: "Import ZIP"
+target: "استيراد ZIP"
+status: translated
+
+<pluginCategories>
+source: "All categories"
+target: "جميع الفئات"
+status: translated
+
+<pluginFind>
+source: "Name, feature, ID or author"
+target: "الاسم أو الميزة أو المعرّف أو المؤلف"
+status: translated
+
+<pluginSave>
+source: "Save and reload"
+target: "حفظ وإعادة تحميل"
+status: translated
+
+<pluginDefault>
+source: "System default"
+target: "افتراضي النظام"
+status: translated
+
+<pluginProfile>
+source: "Combinations"
+target: "التوليفات"
+status: translated
+
+<pluginNew>
+source: "Save combination"
+target: "حفظ التوليفة"
+status: translated
+
+<pluginName>
+source: "Combination name"
+target: "اسم التوليفة"
+status: translated
+
+<pluginRemove>
+source: "Uninstall"
+target: "إلغاء التثبيت"
+status: translated
+
+<pluginRemoveHint>
+source: "Uninstall this plugin globally? Projects keep their settings."
+target: "إلغاء تثبيت هذه الإضافة على مستوى النظام؟ تحتفظ المشاريع بإعداداتها."
+status: translated
+
+<pluginApply>
+source: "Apply"
+target: "تطبيق"
+status: translated
+
+<pluginEnabled>
+source: "Enabled"
+target: "مفعّل"
+status: translated
+
+<pluginBuiltIn>
+source: "Built-in"
+target: "مضمن"
+status: translated
+
+<pluginLocal>
+source: "Local"
+target: "محلي"
+status: translated
+
+<pluginMissing>
+source: "Restore these plugins before export. Your data is preserved."
+target: "استعد هذه الإضافات قبل التصدير. بياناتك محفوظة."
+status: translated
+
+<pluginRestore>
+source: "Restore"
+target: "استعادة"
+status: translated
+
+<pluginForget>
+source: "Disable missing plugin"
+target: "تعطيل الإضافة المفقودة"
+status: translated
+
+<pluginRequires>
+source: "Requires"
+target: "يتطلب"
+status: translated
+
+<pluginOptional>
+source: "Optional"
+target: "اختياري"
+status: translated
+
+<pluginConflicts>
+source: "Conflicts"
+target: "تعارضات"
+status: translated
+
+<pluginReview>
+source: "Review local plugin"
+target: "مراجعة الإضافة المحلية"
+status: translated
+
+<pluginInstall>
+source: "Install"
+target: "تثبيت"
+status: translated
+
+<pluginReplace>
+source: "Replace installed version"
+target: "استبدال النسخة المثبتة"
+status: translated
+
+<pluginTrust>
+source: "I trust this exact code. Browser entries can access editor data. Server entries have my local Node.js permissions."
+target: "أثق بهذه الشيفرة تحديدًا. يمكن لإدخالات المتصفح الوصول إلى بيانات المحرر. لإدخالات الخادم أذونات Node.js المحلية الخاصة بي."
+status: translated
+
+<pluginInactive>
+source: "New installations start disabled. Enable them after review."
+target: "تبدأ التثبيتات الجديدة معطلة. فعّلها بعد المراجعة."
+status: translated
+
+<pluginResources>
+source: "Resource pack"
+target: "حزمة موارد"
+status: translated
+
+<pluginCommands>
+source: "Commands"
+target: "الأوامر"
+status: translated
+
+<pluginReload>
+source: "Plugin configuration changed. Reload the page."
+target: "تغير إعداد الإضافة. أعد تحميل الصفحة."
+status: translated
+
+<inspectorHint>
+source: "Click a track to view properties."
+target: "انقر على مسار لعرض خصائصه."
+status: translated
+
+<pluginFont>
+source: "Interface font"
+target: "خط الواجهة"
+status: translated
+
+<pluginMotion>
+source: "Interface animations"
+target: "رسوم الواجهة المتحركة"
+status: translated
+
+<pluginLarge>
+source: "Select up to 256 files totaling at most 8 MiB."
+target: "حدد حتى 256 ملفًا بإجمالي لا يتجاوز 8 MiB."
+status: translated
+
+<pluginNone>
+source: "No matches"
+target: "لا مطابقات"
+status: translated
+
+<pluginDirty>
+source: "Save changes before installing or uninstalling."
+target: "احفظ التغييرات قبل التثبيت أو إزالته."
+status: translated
+
+<pluginToggle>
+source: "Toggle group"
+target: "تبديل المجموعة"
+status: translated
+
+<pluginDefaults>
+source: "Built-in defaults"
+target: "الافتراضيات المضمنة"
+status: translated
+
+<pluginDiscard>
+source: "Discard unsaved changes?"
+target: "تجاهل التغييرات غير المحفوظة؟"
+status: translated
+
+<pluginAll>
+source: "All"
+target: "الكل"
+status: translated
+
+<pluginZoom>
+source: "Enlarge preview"
+target: "تكبير المعاينة"
+status: translated
+
+<pluginOverwrite>
+source: "Replace this saved combination?"
+target: "استبدال هذه التوليفة المحفوظة؟"
+status: translated
+
+<pluginOverview>
+source: "Overview"
+target: "نظرة عامة"
+status: translated
+
+<pluginSettings>
+source: "Settings"
+target: "الإعدادات"
+status: translated
+
+<pluginDependencies>
+source: "Dependencies"
+target: "الاعتماديات"
+status: translated
+
+<pluginProvides>
+source: "Provides"
+target: "يوفر"
+status: translated
+
+<pluginIndependent>
+source: "None"
+target: "لا شيء"
+status: translated
+
+<pluginPrevious>
+source: "Previous image"
+target: "الصورة السابقة"
+status: translated
+
+<pluginNext>
+source: "Next image"
+target: "الصورة التالية"
+status: translated
+
+<pluginImageError>
+source: "Preview unavailable"
+target: "المعاينة غير متاحة"
+status: translated
+
+<pluginNoDescription>
+source: "No description provided."
+target: "لم يُقدم وصف."
+status: translated
+
+<pluginBrowser>
+source: "Browser preferences · All projects"
+target: "تفضيلات المتصفح · جميع المشاريع"
+status: translated
+
+<pluginEnableFirst>
+source: "Enable this plugin and reload to edit its settings."
+target: "فعّل هذه الإضافة وأعد التحميل لتحرير إعداداتها."
+status: translated
+
+<pluginOpenProject>
+source: "Open a project to edit these settings."
+target: "افتح مشروعًا لتحرير هذه الإعدادات."
+status: translated
+
+<pluginNoSettings>
+source: "This plugin has no separate settings."
+target: "لا توجد إعدادات منفصلة لهذه الإضافة."
+status: translated
+
+<pluginReset>
+source: "Reset to default"
+target: "إعادة التعيين للافتراضي"
+status: translated
+
+<pluginFieldHint>
+source: "Values follow global settings until you change them. Reset a field to follow global settings again."
+target: "تتبع القيم الإعدادات العامة حتى تغيرها. أعد تعيين الحقل لاتباع الإعدادات العامة مجددًا."
+status: translated
+
+<pluginDisabled>
+source: "Disabled"
+target: "معطل"
+status: translated
+
+<pluginCustom>
+source: "Custom"
+target: "مخصص"
+status: translated
+
+<pluginDeleteProfile>
+source: "Remove combination"
+target: "إزالة التوليفة"
+status: translated
+
+<pluginLimit>
+source: "Save up to 100 combinations."
+target: "احفظ حتى 100 توليفة."
+status: translated
+
+<pluginPending>
+source: "Unsaved changes"
+target: "تغييرات غير محفوظة"
+status: translated
+
+<pluginSame>
+source: "No switch changes"
+target: "لا تغييرات في المفاتيح"
+status: translated
+
+<pluginSaved>
+source: "No pending changes"
+target: "لا تغييرات معلقة"
+status: translated
+
+<pluginSaveFirst>
+source: "Save pending changes before opening preferences."
+target: "احفظ التغييرات المعلقة قبل فتح التفضيلات."
+status: translated
+
+<checkProject>
+source: "Project checks"
+target: "فحوص المشروع"
+status: translated
+
+<checkReview>
+source: "Review"
+target: "مراجعة"
+status: translated
+
+<checkClear>
+source: "No issues found"
+target: "لم تُعثر على مشكلات"
+status: translated
+
+<checkScope>
+source: "Checks the full cut in all languages at the chosen frame rate. Click a time to review the current language."
+target: "يفحص النسخة كاملة بكل اللغات بمعدل الإطارات المختار. انقر على وقت لمراجعة اللغة الحالية."
+status: translated
+
+<checkSource>
+source: "Compared with source"
+target: "قورن بالمصدر"
+status: translated
+
+<checkBoard>
+source: "Compared with storyboard"
+target: "قورن بالقصة المصورة"
+status: translated
+
+<checkTail>
+source: "Audio beyond picture"
+target: "صوت يتجاوز الصورة"
+status: translated
+
+<checkCaptions>
+source: "cues"
+target: "إشارات"
+status: translated
+
+<checkFrames>
+source: "frames"
+target: "إطارات"
+status: translated
+
+<checkShort>
+source: "Caption under 0.8 s"
+target: "تسمية أقل من 0.8 ثانية"
+status: translated
+
+<checkTransition>
+source: "Shortened transition"
+target: "انتقال مختصر"
+status: translated
+
+<checkShot>
+source: "Nearest cut from planned shot"
+target: "أقرب قطع للّقطة المخططة"
+status: translated
+
+<checkNumbers>
+source: "Check translated numbers"
+target: "تحقق من الأرقام المترجمة"
+status: translated
+
+<checkOverlap>
+source: "Overlapping captions"
+target: "تسميات متداخلة"
+status: translated
+
+<checkSwitch>
+source: "Select this video language to jump to a time."
+target: "حدد لغة الفيديو هذه للانتقال إلى وقت."
+status: translated
+
+<checkLimit>
+source: "Showing the first eight items per category."
+target: "تُعرض أول ثمانية عناصر لكل فئة."
+status: translated
+
+<checkMeasure>
+source: "Compare mix levels"
+target: "مقارنة مستويات المزيج"
+status: translated
+
+<checkMeasuring>
+source: "Measuring mixes…"
+target: "جارٍ قياس المزيجات…"
+status: translated
+
+<checkMixScope>
+source: "Measures full timelines before export normalization or encoding."
+target: "يقيس المخططات كاملة قبل تطبيع التصدير أو ترميزه."
+status: translated
+
+<checkMixFailed>
+source: "Measurement failed. Check audio sources and refresh the project."
+target: "فشل القياس. تحقق من مصادر الصوت وحدّث المشروع."
+status: translated
+
+<checkMixTarget>
+source: "Target"
+target: "الهدف"
+status: translated
+
+<checkMixGap>
+source: "Loudness spread"
+target: "تفاوت الجهارة"
+status: translated
+
+<checkMixEmpty>
+source: "No measurable sound"
+target: "لا صوت قابل للقياس"
+status: translated
+
+<checkPace>
+source: "Mean caption density"
+target: "متوسط كثافة التسميات"
+status: translated
+
+<checkCps>
+source: "char/s"
+target: "حرف/ث"
+status: translated
+
+<checkFastest>
+source: "Densest pages in this language, excluding spaces"
+target: "الصفحات الأكثر كثافة بهذه اللغة دون المسافات"
+status: translated
+
+<checkOverrun>
+source: "Voice exceeds picture-first line"
+target: "يتجاوز الصوت سطر الصورة أولًا"
+status: translated
+
+<checkMixCurve>
+source: "Momentary loudness · seek in mix"
+target: "الجهارة اللحظية · الانتقال في المزيج"
+status: translated
+
+<checkMixPeak>
+source: "True peak"
+target: "الذروة الحقيقية"
+status: translated
+
+<checkMixLoudest>
+source: "Loudest 400 ms"
+target: "أعلى 400 ms جهارة"
+status: translated
+
+<checkCopy>
+source: "Copy report for AI"
+target: "نسخ التقرير للذكاء الاصطناعي"
+status: translated
+
+<checkManual>
+source: "Select and copy the report below."
+target: "حدد التقرير أدناه وانسخه."
+status: translated
+
+<checkCopied>
+source: "Report copied."
+target: "نُسخ التقرير."
+status: translated
+
+<cachePrepare>
+source: "Pre-render from the playhead up to the preview cache limit"
+target: "التصيير المسبق من رأس التشغيل حتى حد ذاكرة المعاينة"
+status: translated
+
+<cacheCancel>
+source: "Cancel pre-render"
+target: "إلغاء التصيير المسبق"
+status: translated
+
+<pluginReplaceView>
+source: "Replace view"
+target: "استبدال العرض"
+status: translated
+
+<cacheLocation>
+source: "Adjust this computer's cache in Hardware acceleration settings."
+target: "اضبط ذاكرة هذا الكمبيوتر المؤقتة في إعدادات تسريع الأجهزة."
+status: translated
+
+<editRange>
+source: "Mark a range"
+target: "تحديد نطاق"
+status: translated
+
+<rangeLength>
+source: "Duration"
+target: "المدة"
+status: translated
+
+<markClip>
+source: "Mark clip under playhead"
+target: "تحديد المقطع تحت رأس التشغيل"
+status: translated
+
+<markSelection>
+source: "Mark selection"
+target: "تحديد المنطقة المختارة"
+status: translated
+
+<clearIn>
+source: "Clear in point"
+target: "مسح نقطة الدخول"
+status: translated
+
+<clearOut>
+source: "Clear out point"
+target: "مسح نقطة الخروج"
+status: translated
+
+<clearRange>
+source: "Clear in and out"
+target: "مسح الدخول والخروج"
+status: translated
+
+<gotoIn>
+source: "Go to in point"
+target: "الانتقال لنقطة الدخول"
+status: translated
+
+<gotoOut>
+source: "Go to out point"
+target: "الانتقال لنقطة الخروج"
+status: translated
+
+<deliverRange>
+source: "Open range in Delivery"
+target: "فتح النطاق في التسليم"
+status: translated
+
+<editMarker>
+source: "Edit marker"
+target: "تحرير العلامة"
+status: translated
+
+<addEditMarker>
+source: "Add and edit marker"
+target: "إضافة علامة وتحريرها"
+status: translated
+
+<selectAllClips>
+source: "Select all timeline clips"
+target: "تحديد جميع مقاطع المخطط الزمني"
+status: translated
+
+<deselectClips>
+source: "Deselect clips"
+target: "إلغاء تحديد المقاطع"
+status: translated
+
+<gotoTimecode>
+source: "Go to timecode"
+target: "الانتقال إلى رمز الوقت"
+status: translated
+
+<toggleTimelineFit>
+source: "Toggle full timeline"
+target: "تبديل عرض المخطط الكامل"
+status: translated
+
+<shortcutMarkers>
+source: "Markers"
+target: "العلامات"
+status: translated
+
+<shortcutZoom>
+source: "Timeline zoom"
+target: "تكبير المخطط الزمني"
+status: translated
+
+<copyClips>
+source: "Copy clips and captions"
+target: "نسخ المقاطع والتسميات"
+status: translated
+
+<cutClips>
+source: "Cut media clips"
+target: "قص مقاطع الوسائط"
+status: translated
+
+<pasteClips>
+source: "Paste and overwrite at playhead"
+target: "لصق والكتابة عند رأس التشغيل"
+status: translated
+
+<clipboardMediaOnly>
+source: "Select a picture, sound or caption. To reuse narration, copy its caption and choose Paste to."
+target: "حدد صورة أو صوتًا أو تسمية. لإعادة استخدام السرد انسخ تسميته واختر اللصق إلى."
+status: translated
+
+<copyCaptionOnly>
+source: "Copy captions to keep the original translations and recordings. Drag to move them."
+target: "انسخ التسميات للاحتفاظ بالترجمات والتسجيلات الأصلية. اسحب لنقلها."
+status: translated
+
+<pasteCaptionHint>
+source: "Each caption gets a new script line. Translations keep their duration. Copied sounds keep their caption links."
+target: "تحصل كل تسمية على سطر نص جديد. تحتفظ الترجمات بمدتها والأصوات المنسوخة بروابط التسميات."
+status: translated
+
+<pasteLinkVoice>
+source: "Follow the original active recordings and their timing"
+target: "اتباع التسجيلات الأصلية النشطة وتوقيتها"
+status: translated
+
+<pasteCaptionLimit>
+source: "The paste would exceed the script limit of 2,000 lines or 24 hours."
+target: "ستتجاوز عملية اللصق حد النص البالغ 2,000 سطر أو 24 ساعة."
+status: translated
+
+<clipboardEmpty>
+source: "Copy media in this project first."
+target: "انسخ الوسائط في هذا المشروع أولًا."
+status: translated
+
+<clipboardBoundCaption>
+source: "Unlink captions before cutting this audio, or move the linked clips by dragging."
+target: "ألغِ ربط التسميات قبل قص الصوت أو انقل المقاطع المرتبطة بالسحب."
+status: translated
+
+<clipsCopied>
+source: "Copied %count% clips"
+target: "نُسخ %count% مقاطع"
+status: translated
+
+<clipsCut>
+source: "Cut %count% clips"
+target: "قُص %count% مقاطع"
+status: translated
+
+<clipClipboard>
+source: "Media clipboard"
+target: "حافظة الوسائط"
+status: translated
+
+<insertClips>
+source: "Paste insert"
+target: "لصق بالإدراج"
+status: translated
+
+<pasteAttributes>
+source: "Paste attributes"
+target: "لصق السمات"
+status: translated
+
+<pasteTo>
+source: "Paste to tracks"
+target: "لصق إلى المسارات"
+status: translated
+
+<pasteConfirm>
+source: "Paste"
+target: "لصق"
+status: translated
+
+<pasteNoTrack>
+source: "No unlocked track available"
+target: "لا مسار مفتوح القفل"
+status: translated
+
+<pasteLocked>
+source: "Locked"
+target: "مقفل"
+status: translated
+
+<pasteMethod>
+source: "Placement"
+target: "الموضع"
+status: translated
+
+<pasteTrackHint>
+source: "Choose the first destination track for each type. The other clips keep their relative positions."
+target: "اختر أول مسار وجهة لكل نوع. تحتفظ المقاطع الأخرى بمواضعها النسبية."
+status: translated
+
+<attributeHint>
+source: "Replace only the checked groups on selected clips. Source files and timing stay intact."
+target: "استبدل المجموعات المحددة فقط في المقاطع المختارة. تبقى ملفات المصدر والتوقيت سليمة."
+status: translated
+
+<attributeKeys>
+source: "Fit keyframes to target duration"
+target: "ملاءمة الإطارات المفتاحية لمدة الهدف"
+status: translated
+
+<attributeSelection>
+source: "Copy one picture or an audio clip, then select matching destination clips."
+target: "انسخ صورة أو مقطع صوت ثم حدد مقاطع الوجهة المطابقة."
+status: translated
+
+<attributeSource>
+source: "Source channel"
+target: "قناة المصدر"
+status: translated
+
+<pasteStale>
+source: "The timeline has changed. Open the paste options again."
+target: "تغير المخطط الزمني. افتح خيارات اللصق مجددًا."
+status: translated
+
+<insertShortEdge>
+source: "The insert would leave a fragment shorter than the minimum. Move the playhead to the cut."
+target: "سيترك الإدراج جزءًا أقصر من الحد الأدنى. انقل رأس التشغيل إلى القطع."
+status: translated
+
+<trimTool>
+source: "Trim edit mode"
+target: "وضع تحرير القص"
+status: translated
+
+<trimToolHint>
+source: "Drag a shared edge to roll. Drag a clip to slip, or Shift-drag it to slide."
+target: "اسحب حافة مشتركة لتحريك القطع. اسحب مقطعًا لإزاحة المصدر أو اسحبه مع Shift لتحريكه."
+status: translated
+
+<trim_roll>
+source: "Roll edit"
+target: "تحرير تدحرج"
+status: translated
+
+<trim_slip>
+source: "Slip source"
+target: "إزاحة المصدر"
+status: translated
+
+<trim_slide>
+source: "Slide clip"
+target: "تحريك المقطع"
+status: translated
+
+<trimNeighbors>
+source: "Use a shared edge for a roll or a clip with adjacent clips on both sides for a slide."
+target: "استخدم حافة مشتركة للتدحرج أو مقطعًا له جاران للتحريك."
+status: translated
+
+<trimLimit>
+source: "Trim limit reached"
+target: "تم بلوغ حد القص"
+status: translated
+
+<trimFrames>
+source: "frames"
+target: "إطارات"
+status: translated
+
+<trimCancel>
+source: "Esc to cancel"
+target: "اضغط Esc للإلغاء"
+status: translated
+
+<trackDisplay>
+source: "Timeline display"
+target: "عرض المخطط الزمني"
+status: translated
+
+<showFilmstrip>
+source: "Show video thumbnails"
+target: "إظهار مصغرات الفيديو"
+status: translated
+
+<showCurves>
+source: "Keyframe curve"
+target: "منحنى الإطارات المفتاحية"
+status: translated
+
+<waveScale>
+source: "Waveform height"
+target: "ارتفاع شكل الموجة"
+status: translated
+
+<waveScaleHint>
+source: "Display only. Monitoring and exports are unchanged."
+target: "للعرض فقط. لا تتغير المراقبة والتصدير."
+status: translated
+
+<resetWaveScale>
+source: "Reset waveform to 100%"
+target: "إعادة الموجة إلى 100%"
+status: translated
+
+<curveField>
+source: "Curve parameter"
+target: "معلمة المنحنى"
+status: translated
+
+<curveHint>
+source: "Double-click to add a keyframe. Drag to edit. Shift locks the value. Drag a box or Ctrl-click to select several keys, then drag to shift them together. Delete removes the focused keyframe."
+target: "انقر مرتين لإضافة إطار مفتاحي. اسحب للتحرير. يثبت Shift القيمة. اسحب مربعًا أو انقر مع Ctrl لتحديد عدة إطارات ثم اسحبها معًا. يحذف Delete الإطار النشط."
+status: translated
+
+<sourceMonitor>
+source: "Source monitor"
+target: "مراقب المصدر"
+status: translated
+
+<sourceBounds>
+source: "Choose at least one complete frame of available media."
+target: "اختر إطارًا كاملًا واحدًا على الأقل من الوسائط المتاحة."
+status: translated
+
+<sourceStream>
+source: "Source stream"
+target: "تدفق المصدر"
+status: translated
+
+<sourceNoAudio>
+source: "No audio in this range. Choose picture only."
+target: "لا صوت في هذا النطاق. اختر الصورة فقط."
+status: translated
+
+<sourceSelect>
+source: "Select a video clip on the timeline first."
+target: "حدد مقطع فيديو على المخطط أولًا."
+status: translated
+
+<sourceTooShort>
+source: "Choose enough frames to replace the entire selected clip."
+target: "اختر إطارات تكفي لاستبدال المقطع المحدد كله."
+status: translated
+
+<sourceRegional>
+source: "This picture has regional overrides. Update the assets in video localization."
+target: "لهذه الصورة تجاوزات إقليمية. حدّث الأصول في توطين الفيديو."
+status: translated
+
+<sourceKeyBounds>
+source: "The new in point would discard source keyframes. Choose a later in point."
+target: "ستؤدي نقطة الدخول الجديدة إلى إسقاط إطارات المصدر المفتاحية. اختر نقطة لاحقة."
+status: translated
+
+<pictureOnly>
+source: "Picture only"
+target: "الصورة فقط"
+status: translated
+
+<replacePicture>
+source: "Replace selected picture"
+target: "استبدال الصورة المحددة"
+status: translated
+
+<replaceHint>
+source: "Keep the selected clip's timing and original audio. Use the new source from its in point."
+target: "احتفظ بتوقيت المقطع وصوته الأصلي. استخدم المصدر الجديد من نقطة دخوله."
+status: translated
+
+<curveSelectionHint>
+source: "Select a video or motion clip to edit its keyframes."
+target: "حدد مقطع فيديو أو حركة لتحرير إطاراته المفتاحية."
+status: translated
+
+<sourceStale>
+source: "The timeline changed. Reopen the source monitor."
+target: "تغير المخطط الزمني. أعد فتح مراقب المصدر."
+status: translated
+
+<dockMove>
+source: "Drag to dock"
+target: "اسحب للإرساء"
+status: translated
+
+<dockSwap>
+source: "Swap panels"
+target: "تبديل اللوحات"
+status: translated
+
+<dockPlace>
+source: "Dock here"
+target: "إرساء هنا"
+status: translated
+
+<firstFrame>
+source: "First frame"
+target: "الإطار الأول"
+status: translated
+
+<lastFrame>
+source: "Last frame"
+target: "الإطار الأخير"
+status: translated
+
+<keyConflict>
+source: "Already assigned"
+target: "معين بالفعل"
+status: translated
+
+<keyUnsupported>
+source: "Unsupported key combination"
+target: "تركيبة مفاتيح غير مدعومة"
+status: translated
+
+<keyChange>
+source: "Change shortcut"
+target: "تغيير الاختصار"
+status: translated
+
+<keyAdd>
+source: "Add shortcut"
+target: "إضافة اختصار"
+status: translated
+
+<keyListening>
+source: "Press keys…"
+target: "اضغط المفاتيح…"
+status: translated
+
+<keyRemove>
+source: "Remove shortcut"
+target: "إزالة الاختصار"
+status: translated
+
+<keyReset>
+source: "Restore shortcut"
+target: "استعادة الاختصار"
+status: translated
+
+<keyMouse>
+source: "Mouse gestures"
+target: "إيماءات الماوس"
+status: translated
+
+<keySearch>
+source: "Search commands or shortcuts"
+target: "البحث عن أوامر أو اختصارات"
+status: translated
+
+<keyNoMatch>
+source: "No matching commands"
+target: "لا أوامر مطابقة"
+status: translated
+
+<keyResetAll>
+source: "Restore defaults"
+target: "استعادة الافتراضيات"
+status: translated
+
+<keyCancel>
+source: "Press Esc to cancel"
+target: "اضغط Esc للإلغاء"
+status: translated
+
+<keyEditHint>
+source: "Select a shortcut to change it"
+target: "حدد اختصارًا لتغييره"
+status: translated
+
+<historyTools>
+source: "Project actions"
+target: "إجراءات المشروع"
+status: translated
+
+<captionBinding>
+source: "Caption and audio links"
+target: "روابط التسميات والصوت"
+status: translated
+
+<captureFrame>
+source: "Use current frame"
+target: "استخدام الإطار الحالي"
+status: translated
+
+<showPlayheadSplit>
+source: "Show split button on playhead"
+target: "إظهار زر التقسيم عند رأس التشغيل"
+status: translated
+
+<playheadSplitHint>
+source: "Click to split · Drag to move the playhead"
+target: "انقر للتقسيم · اسحب لنقل رأس التشغيل"
+status: translated

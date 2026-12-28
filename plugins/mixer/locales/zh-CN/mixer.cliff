@@ -1,0 +1,632 @@
+CLIFF 1.2
+namespace: scenotion
+clan: mixer
+source-language: en-US
+target-language: zh-CN
+format: mf2
+
+[Workspace]
+type: label
+
+<mx_mixer>
+source: "Mixer"
+target: "调音台"
+status: final
+
+<mx_bus>
+source: "Master"
+target: "主总线"
+status: final
+
+<mx_monitor>
+source: "Monitor processed mic · Use headphones to prevent feedback"
+target: "耳返 · 请先戴好耳机，避免啸叫"
+status: final
+
+<mx_momentary>
+source: "Momentary"
+target: "瞬时"
+status: final
+
+<mx_short>
+source: "Short-term"
+target: "短时"
+status: final
+
+<mx_integrated>
+source: "Integrated"
+target: "综合"
+status: final
+
+<mx_resetMeter>
+source: "Reset meters"
+target: "重置响度计"
+status: final
+
+<mx_ess>
+source: "Ess reduction"
+target: "齿音衰减"
+status: final
+
+<mx_gr>
+source: "Gain reduction"
+target: "增益衰减"
+status: final
+
+<mx_deEss>
+source: "De-esser"
+target: "齿音消除器"
+status: final
+
+<mx_dynamics>
+source: "Dynamics"
+target: "动态"
+status: final
+
+<mx_eq>
+source: "EQ"
+target: "均衡器"
+status: final
+
+<mx_pan>
+source: "Pan"
+target: "声像"
+status: final
+
+<mx_normalize>
+source: "Normalize"
+target: "响度归一化"
+status: final
+
+<mx_listen>
+source: "Listen to sibilance"
+target: "仅听齿音"
+status: final
+
+<mx_gate>
+source: "Gate"
+target: "噪声门"
+status: final
+
+<mx_compressor>
+source: "Compressor"
+target: "压缩器"
+status: final
+
+<mx_limiter>
+source: "Limiter"
+target: "限幅器"
+status: final
+
+<mx_trim>
+source: "Gain"
+target: "增益"
+status: final
+
+<mx_frequency>
+source: "Frequency"
+target: "频率"
+status: final
+
+<mx_amount>
+source: "Amount"
+target: "强度"
+status: final
+
+<mx_range>
+source: "Band"
+target: "频带"
+status: final
+
+<mx_narrow>
+source: "Narrow"
+target: "窄带"
+status: final
+
+<mx_wide>
+source: "Wide"
+target: "宽带"
+status: final
+
+<mx_high>
+source: "High pass"
+target: "高通"
+status: final
+
+<mx_response>
+source: "Response"
+target: "反应时间"
+status: final
+
+<mx_slow>
+source: "Slow"
+target: "慢速"
+status: final
+
+<mx_medium>
+source: "Medium"
+target: "中速"
+status: final
+
+<mx_fast>
+source: "Fast"
+target: "快速"
+status: final
+
+<mx_threshold>
+source: "Threshold"
+target: "阈值"
+status: final
+
+<mx_ratio>
+source: "Ratio"
+target: "压缩比"
+status: final
+
+<mx_attack>
+source: "Attack"
+target: "启动时间"
+status: final
+
+<mx_release>
+source: "Release"
+target: "释放时间"
+status: final
+
+<mx_hold>
+source: "Hold"
+target: "保持时间"
+status: final
+
+<mx_knee>
+source: "Knee"
+target: "拐点"
+status: final
+
+<mx_dry>
+source: "Dry mix"
+target: "干声比例"
+status: final
+
+<mx_makeup>
+source: "Makeup"
+target: "补偿增益"
+status: final
+
+<mx_floor>
+source: "Gate threshold"
+target: "门限"
+status: final
+
+<mx_ceiling>
+source: "Ceiling"
+target: "限幅"
+status: final
+
+<mx_mono>
+source: "Panning requires stereo output. Switch to stereo in project settings."
+target: "单声道输出不使用声像。可在项目设置中切换为立体声。"
+status: final
+
+<mx_depth>
+source: "Depth"
+target: "前后"
+status: final
+
+<mx_width>
+source: "Width"
+target: "宽度"
+status: final
+
+<mx_rotation>
+source: "Rotation"
+target: "旋转"
+status: final
+
+<mx_stereo>
+source: "Drag the dot. Depth uses stereo distance attenuation."
+target: "拖动声像点。前后通过立体声距离衰减模拟。"
+status: final
+
+<mx_adaptive>
+source: "Smoothly correct recent loudness by up to ±12 dB."
+target: "根据近期响度自动平滑调整增益，最大修正 ±12 dB。"
+status: final
+
+<mx_name>
+source: "Global preset name"
+target: "全局预设名称"
+status: final
+
+<mx_replace>
+source: "Replace this global preset? Existing tracks will keep their settings."
+target: "覆盖同名的全局预设？已套用的轨道不会改变。"
+status: final
+
+<mx_saved>
+source: "Saved to the global library"
+target: "已存入全局预设库"
+status: final
+
+<mx_vo>
+source: "Speech preset"
+target: "人声预设"
+status: final
+
+<mx_loudness>
+source: "Loudness statistics"
+target: "响度统计"
+status: final
+
+<mx_solo>
+source: "Solo · Monitor only"
+target: "独奏 · 仅监听"
+status: final
+
+<mx_chain>
+source: "Effect presets"
+target: "效果器预设"
+status: final
+
+<mx_library>
+source: "Load global preset"
+target: "套用全局预设"
+status: final
+
+<mx_saveAs>
+source: "Save preset"
+target: "存为预设"
+status: final
+
+<mx_applied>
+source: "Applied"
+target: "已套用"
+status: final
+
+<mx_enableEffects>
+source: "Enable effects"
+target: "启用效果"
+status: final
+
+<mx_disableEffects>
+source: "Disable effects"
+target: "禁用效果"
+status: final
+
+<mx_enableEffect>
+source: "Enable effect"
+target: "启用效果"
+status: final
+
+<mx_disableEffect>
+source: "Disable effect"
+target: "禁用效果"
+status: final
+
+<mx_effectDisabled>
+source: "Disabled"
+target: "已禁用"
+status: final
+
+<mx_reset>
+source: "Reset parameters"
+target: "恢复默认参数"
+status: final
+
+<ps_loudness>
+source: "Audio & loudness"
+target: "音频与响度"
+status: final
+
+<ps_standard>
+source: "Loudness standard"
+target: "响度标准"
+status: final
+
+<ps_target>
+source: "Target loudness (LUFS)"
+target: "目标响度 (LUFS)"
+status: final
+
+<ps_targetRange>
+source: "Enter a target loudness between −40 and −5 LUFS."
+target: "请输入 −40 至 −5 LUFS 之间的目标响度。"
+status: final
+
+<ps_audioNote>
+source: "Set the target loudness independently of the measurement standard. Enable normalization in the mixer."
+target: "目标响度和测量标准可分别设置。响度归一化可在调音台开启。"
+status: final
+
+<mx_dynamic>
+source: "Dynamic EQ · Δ sets the maximum cut in dB. Set to 0 to disable. T sets the threshold in dB."
+target: "动态 EQ · Δ 为最大衰减量，0 关闭。T 为触发阈值，单位 dB。"
+status: final
+
+<mx_volume>
+source: "Volume"
+target: "音量"
+status: final
+
+<mx_retry>
+source: "Retry"
+target: "重试"
+status: final
+
+<mx_restoreEdit>
+source: "Revert edits"
+target: "还原本次调整"
+status: final
+
+<mx_detachEdit>
+source: "Open effect in a separate window"
+target: "在独立窗口打开效果器"
+status: final
+
+<mx_popupBlocked>
+source: "Allow pop-ups for this site to open a separate effect window."
+target: "请允许此站点打开弹出窗口，再打开独立效果器窗口。"
+status: final
+
+<mx_add>
+source: "Add effect"
+target: "添加效果器"
+status: final
+
+<mx_builtin>
+source: "Built-in effects"
+target: "内置效果器"
+status: final
+
+<mx_savedPresets>
+source: "Saved presets"
+target: "已保存的预设"
+status: final
+
+<mx_deEssDescription>
+source: "Soften harsh S and SH sounds in speech."
+target: "减轻人声中刺耳的齿音"
+status: final
+
+<mx_dynamicsDescription>
+source: "Tame loud peaks and reduce background noise."
+target: "压低突出的音量峰值，减少底噪"
+status: final
+
+<mx_eqDescription>
+source: "Boost or cut frequency ranges to shape the tone."
+target: "提升或衰减不同频段，调整音色"
+status: final
+
+<mx_panDescription>
+source: "Position sound and adjust stereo width."
+target: "调整声音方位和立体声宽度"
+status: final
+
+<mx_normalizeDescription>
+source: "Smoothly adjust loudness toward the project target."
+target: "平滑调整音量，接近项目目标响度"
+status: final
+
+<mx_remove>
+source: "Remove effect"
+target: "删除效果器"
+status: final
+
+<mx_reorder>
+source: "Drag or use arrow keys to reorder"
+target: "拖动或按上下方向键排序"
+status: final
+
+<mx_list>
+source: "Effects"
+target: "效果器"
+status: final
+
+<mx_expander>
+source: "Expander"
+target: "扩展器"
+status: final
+
+<mx_gateRange>
+source: "Range"
+target: "范围"
+status: final
+
+<mx_gateRatio>
+source: "Ratio"
+target: "比例"
+status: final
+
+<mx_gateAttack>
+source: "Attack"
+target: "启动时间"
+status: final
+
+<mx_gateHold>
+source: "Hold"
+target: "保持时间"
+status: final
+
+<mx_gateRelease>
+source: "Release"
+target: "释放时间"
+status: final
+
+<mx_limitAttack>
+source: "Attack"
+target: "启动时间"
+status: final
+
+<mx_limitHold>
+source: "Hold"
+target: "保持时间"
+status: final
+
+<mx_limitRelease>
+source: "Release"
+target: "释放时间"
+status: final
+
+<mx_input>
+source: "Input"
+target: "输入"
+status: final
+
+<mx_output>
+source: "Output"
+target: "输出"
+status: final
+
+<mx_spread>
+source: "Spread"
+target: "发散"
+status: final
+
+<mx_extend>
+source: "Extension"
+target: "声场延伸"
+status: final
+
+<mx_gain>
+source: "Gain"
+target: "增益"
+status: final
+
+<mx_quality>
+source: "Quality factor"
+target: "品质因数"
+status: final
+
+<mx_lr>
+source: "Left / right"
+target: "左 / 右"
+status: final
+
+<mx_region>
+source: "Frequency range"
+target: "频率范围"
+status: final
+
+<mx_ab>
+source: "Copy A to B"
+target: "复制 A 到 B"
+status: final
+
+<mx_key>
+source: "Sidechain"
+target: "侧链"
+status: final
+
+<mx_keyListen>
+source: "Listen"
+target: "监听"
+status: final
+
+<mx_internal>
+source: "Internal"
+target: "内部"
+status: final
+
+<mx_peak>
+source: "Bell"
+target: "钟形"
+status: final
+
+<mx_lowShelf>
+source: "Low shelf"
+target: "低频搁架"
+status: final
+
+<mx_highShelf>
+source: "High shelf"
+target: "高频搁架"
+status: final
+
+<mx_highPass>
+source: "High pass"
+target: "高通"
+status: final
+
+<mx_lowPass>
+source: "Low pass"
+target: "低通"
+status: final
+
+<mx_eqType>
+source: "EQ type"
+target: "均衡器类型"
+status: final
+
+<mx_digital>
+source: "Digital"
+target: "数字"
+status: final
+
+<mx_ssl4k>
+source: "SSL 4K"
+target: "SSL 4K"
+status: final
+
+<mx_nevev>
+source: "Neve V"
+target: "Neve V"
+status: final
+
+<mx_focusrite>
+source: "Focusrite"
+target: "Focusrite"
+status: final
+
+<mx_variable>
+source: "Proportional Q"
+target: "比例 Q"
+status: final
+
+<mx_fixed>
+source: "Constant Q"
+target: "恒定 Q"
+status: final
+
+<mx_perspective>
+source: "Perspective view (stereo output)"
+target: "透视视图（立体声输出）"
+status: final
+
+<pluginShot_equalizer>
+source: "Six-band equalizer and frequency response"
+target: "六段均衡器与频率响应曲线"
+status: final
+
+<pluginShot_mixer>
+source: "Track levels and effects during playback"
+target: "播放时监听音轨电平与效果链"
+status: final
+
+<pluginAbout_audio>
+source: "Click an **audio track header** to open the mixer. Solo a track, set gain and pan, then bypass the EQ or dynamics processor to compare the result. Set the project target under **Audio & loudness**."
+target: "点击**音频轨道标题栏**打开调音台。将一条轨道设为独奏，调整增益和声像。添加均衡器或动态处理器后，切换旁路开关，对比处理前后的声音。在**音频与响度**中设置项目的目标响度。"
+status: final
+
+[Manifest]
+type: label
+
+<name>
+source: "Audio track extensions"
+target: "音频轨道扩展"
+status: final
+
+<category>
+source: "Audio"
+target: "音频"
+status: final
+
+<group>
+source: "Production"
+target: "创作工具"
+status: final
+
+<description>
+source: "Balance voice, source audio and music while watching levels"
+target: "平衡旁白、原声和音乐，监听混音电平"
+status: final

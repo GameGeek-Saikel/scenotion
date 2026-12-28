@@ -1,0 +1,147 @@
+CLIFF 1.2
+namespace: scenotion
+clan: three
+source-language: en-US
+target-language: de-DE
+format: mf2
+
+[Workspace]
+type: label
+
+<motion_mesh>
+source: "3D mesh"
+target: "3D-Mesh"
+status: translated
+
+<motion_light>
+source: "Light"
+target: "Licht"
+status: translated
+
+<motion_box>
+source: "Box"
+target: "Quader"
+status: translated
+
+<motion_sphere>
+source: "Sphere"
+target: "Kugel"
+status: translated
+
+<motion_cone>
+source: "Cone"
+target: "Kegel"
+status: translated
+
+<motion_cylinder>
+source: "Cylinder"
+target: "Zylinder"
+status: translated
+
+<motion_torus>
+source: "Torus"
+target: "Torus"
+status: translated
+
+<motion_torusKnot>
+source: "Torus knot"
+target: "Torusknoten"
+status: translated
+
+<motion_plane>
+source: "Plane"
+target: "Ebene"
+status: translated
+
+<motion_icosahedron>
+source: "Icosahedron"
+target: "Ikosaeder"
+status: translated
+
+<motionParam_dimensions>
+source: "Dimensions (XYZ)"
+target: "Abmessungen (XYZ)"
+status: translated
+
+<motionParam_roughness>
+source: "Roughness"
+target: "Rauheit"
+status: translated
+
+<motionParam_metalness>
+source: "Metalness"
+target: "Metallizität"
+status: translated
+
+<motionParam_wireframe>
+source: "Wireframe"
+target: "Drahtgitter"
+status: translated
+
+<motionParam_intensity>
+source: "Intensity"
+target: "Intensität"
+status: translated
+
+<motionParam_cameraPosition>
+source: "Camera position"
+target: "Kameraposition"
+status: translated
+
+<motionParam_lookAt>
+source: "Look at"
+target: "Blickziel"
+status: translated
+
+<motionParam_fov>
+source: "Field of view (°)"
+target: "Sichtfeld (°)"
+status: translated
+
+<motionChoice_ambient>
+source: "Ambient"
+target: "Umgebungslicht"
+status: translated
+
+<motionChoice_directional>
+source: "Directional"
+target: "Gerichtet"
+status: translated
+
+<motionChoice_point>
+source: "Point"
+target: "Punkt"
+status: translated
+
+<pluginShot_three>
+source: "Geometry and material settings for a torus knot"
+target: "Geometrie- und Materialeinstellungen für einen Torusknoten"
+status: translated
+
+<pluginAbout_three>
+source: "Create a scene in **Project media → Motion** and add geometry and lights. In **JSON**, use object IDs to animate rotations or camera moves. Scrub the preview before saving. The renderer uses WebGPU when available and falls back to WebGL 2."
+target: "Erstelle unter **Projektmedien → Bewegung** eine Szene und füge Geometrie und Lichtquellen hinzu. Verwende in **JSON** Objekt-IDs für animierte Drehungen oder Kamerafahrten. Prüfe die Vorschau durch Vor- und Zurückspulen, bevor du speicherst. Der Renderer nutzt nach Möglichkeit WebGPU, sonst WebGL 2."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "3D Motion Extension"
+target: "Erweiterung für 3D-Bewegung"
+status: translated
+
+<category>
+source: "Motion"
+target: "Bewegung"
+status: translated
+
+<group>
+source: "Production"
+target: "Produktion"
+status: translated
+
+<description>
+source: "Animate geometry, lighting and cameras with Three.js"
+target: "Geometrie, Beleuchtung und Kameras mit Three.js animieren"
+status: translated

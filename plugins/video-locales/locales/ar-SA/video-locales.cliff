@@ -1,0 +1,227 @@
+CLIFF 1.2
+namespace: scenotion
+clan: video-locales
+source-language: en-US
+target-language: ar-SA
+format: mf2
+
+[Workspace]
+type: label
+
+<ps_burn>
+source: "Captions"
+target: "التسميات التوضيحية"
+status: translated
+
+<videoLanguage>
+source: "Video language"
+target: "لغة الفيديو"
+status: translated
+
+<workflow>
+source: "Language workflow"
+target: "سير عمل اللغات"
+status: translated
+
+<scriptPlan>
+source: "Plan scenes and motion from the script. Adapt to the actual recording when it arrives."
+target: "خطط المشاهد والحركة من النص. كيّفها مع التسجيل الفعلي عند وصوله."
+status: translated
+
+<picturePlan>
+source: "Keep motion timing fixed when replacing narration. Check overlaps before delivery."
+target: "ثبّت توقيت الحركة عند استبدال السرد. تحقق من التداخلات قبل التسليم."
+status: translated
+
+<voicePlan>
+source: "Use the linked audio for picture timing. Camera footage stays at its original speed."
+target: "استخدم الصوت المرتبط لضبط توقيت الصورة. تبقى لقطات الكاميرا بسرعتها الأصلية."
+status: translated
+
+<ps_local>
+source: "Localization"
+target: "التوطين"
+status: translated
+
+<ps_sourceLanguage>
+source: "Source language"
+target: "لغة المصدر"
+status: translated
+
+<ps_languageExample>
+source: "BCP 47 tag, e.g. en-US"
+target: "وسم BCP 47، مثل en-US"
+status: translated
+
+<ps_addLanguage>
+source: "Add language"
+target: "إضافة لغة"
+status: translated
+
+<ps_removeLanguage>
+source: "Remove localization"
+target: "إزالة التوطين"
+status: translated
+
+<ps_languageExists>
+source: "This language has already been added."
+target: "أُضيفت هذه اللغة بالفعل."
+status: translated
+
+<ps_invalidLanguageTag>
+source: "Enter a BCP 47 language tag."
+target: "أدخل وسم لغة BCP 47."
+status: translated
+
+<ps_texts>
+source: "lines"
+target: "أسطر"
+status: translated
+
+<ps_takes>
+source: "takes"
+target: "تسجيلات"
+status: translated
+
+<pluginShot_video>
+source: "Side-by-side Chinese and English previews, captions and timelines"
+target: "معاينات وتسميات توضيحية ومخططات زمنية بالصينية والإنجليزية جنبًا إلى جنب"
+status: translated
+
+<pluginAbout_video>
+source: "In **Project settings → Localization**, add a language, import CLIFF translations and link regional media. Use the **viewer** language menu to compare two versions side by side and check caption wrapping, motion text and narration timing."
+target: "في **إعدادات المشروع → التوطين** أضف لغة واستورد ترجمات CLIFF واربط الوسائط الإقليمية. استخدم قائمة اللغة في **العارض** لمقارنة نسختين والتحقق من التفاف التسميات والنص المتحرك وتوقيت السرد."
+status: translated
+
+<compareLink>
+source: "Linked"
+target: "مرتبط"
+status: translated
+
+<compareSolo>
+source: "Independent"
+target: "مستقل"
+status: translated
+
+<compareLinkHint>
+source: "Link matching edits · Hold Ctrl+Shift for this language only"
+target: "ربط التعديلات المتطابقة · اضغط Ctrl+Shift لهذه اللغة فقط"
+status: translated
+
+<compareCommon>
+source: "Shared"
+target: "مشترك"
+status: translated
+
+<compareAssign>
+source: "Media language"
+target: "لغة الوسائط"
+status: translated
+
+<compareImport>
+source: "Import into"
+target: "الاستيراد إلى"
+status: translated
+
+<compareGroup>
+source: "Group selected clips"
+target: "تجميع المقاطع المحددة"
+status: translated
+
+<compareUngroup>
+source: "Ungroup clips"
+target: "فك تجميع المقاطع"
+status: translated
+
+<compareGroupHint>
+source: "Ctrl-click video and audio clips on either side to group them"
+target: "انقر مع Ctrl على مقاطع الفيديو والصوت في أي جانب لتجميعها."
+status: translated
+
+<compare>
+source: "Compare"
+target: "مقارنة"
+status: translated
+
+<compareClose>
+source: "Exit"
+target: "خروج"
+status: translated
+
+<compareLanguages>
+source: "Compare languages"
+target: "مقارنة اللغات"
+status: translated
+
+<compareExit>
+source: "Exit language comparison"
+target: "إنهاء مقارنة اللغات"
+status: translated
+
+<comparePair>
+source: "Side by side"
+target: "جنبًا إلى جنب"
+status: translated
+
+<compareWipe>
+source: "Wipe comparison"
+target: "مقارنة بالمسح"
+status: translated
+
+<compareRight>
+source: "Right language"
+target: "لغة اليمين"
+status: translated
+
+<compareLeft>
+source: "Left language"
+target: "لغة اليسار"
+status: translated
+
+<compareEdit>
+source: "Edit"
+target: "تحرير"
+status: translated
+
+<compareEditing>
+source: "Editing"
+target: "التحرير"
+status: translated
+
+<compareListen>
+source: "Edit and monitor this language"
+target: "تحرير هذه اللغة ومراقبتها"
+status: translated
+
+<compareSwap>
+source: "Swap sides"
+target: "تبديل الجانبين"
+status: translated
+
+<compareDivider>
+source: "Comparison divider · Double-click to center"
+target: "فاصل المقارنة · انقر مرتين للتوسيط"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Video localization"
+target: "توطين الفيديو"
+status: translated
+
+<category>
+source: "Video"
+target: "فيديو"
+status: translated
+
+<group>
+source: "Localization"
+target: "التوطين"
+status: translated
+
+<description>
+source: "Compare language versions on a shared timeline"
+target: "مقارنة نسخ اللغات على مخطط زمني مشترك"
+status: translated

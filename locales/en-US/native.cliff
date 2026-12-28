@@ -1,0 +1,504 @@
+CLIFF 1.2
+namespace: scenotion
+clan: native
+source-language: en-US
+target-language: en-US
+format: mf2
+
+[MotionCanvas]
+type: label
+
+<Project_Selection>
+source: "Project Selection"
+target: "Project Selection"
+status: final
+
+<Projects>
+source: "Projects"
+target: "Projects"
+status: final
+
+<Video_Settings>
+source: "Video Settings"
+target: "Video Settings"
+status: final
+
+<Scene_Graph>
+source: "Scene Graph"
+target: "Scene Graph"
+status: final
+
+<Threads>
+source: "Threads"
+target: "Threads"
+status: final
+
+<Thread_Debugger>
+source: "Thread Debugger"
+target: "Thread Debugger"
+status: final
+
+<Console>
+source: "Console"
+target: "Console"
+status: final
+
+<Settings>
+source: "Settings"
+target: "Settings"
+status: final
+
+<Timeline>
+source: "Timeline"
+target: "Timeline"
+status: final
+
+<Docs>
+source: "Docs"
+target: "Docs"
+status: final
+
+<Narration>
+source: "Narration"
+target: "Narration"
+status: final
+
+<Experimental_features_enabled>
+source: "Experimental features enabled"
+target: "Experimental features enabled"
+status: final
+
+<Render>
+source: "Render"
+target: "Render"
+status: final
+
+<Present>
+source: "Present"
+target: "Present"
+status: final
+
+<Abort>
+source: "Abort"
+target: "Abort"
+status: final
+
+<Aborting>
+source: "Aborting"
+target: "Aborting"
+status: final
+
+<Output_Directory>
+source: "Output Directory"
+target: "Output Directory"
+status: final
+
+<Reveal_the_output_directory_in_file_explorer>
+source: "Reveal the output directory in file explorer"
+target: "Reveal the output directory in file explorer"
+status: final
+
+<General>
+source: "General"
+target: "General"
+status: final
+
+<background>
+source: "background"
+target: "background"
+status: final
+
+<range>
+source: "range"
+target: "range"
+status: final
+
+<end>
+source: "end"
+target: "end"
+status: final
+
+<resolution>
+source: "resolution"
+target: "resolution"
+status: final
+
+<Preview>
+source: "Preview"
+target: "Preview"
+status: final
+
+<frame_rate>
+source: "frame rate"
+target: "frame rate"
+status: final
+
+<scale>
+source: "scale"
+target: "scale"
+status: final
+
+<Rendering>
+source: "Rendering"
+target: "Rendering"
+status: final
+
+<color_space>
+source: "color space"
+target: "color space"
+status: final
+
+<exporter>
+source: "exporter"
+target: "exporter"
+status: final
+
+<fast_start>
+source: "fast start"
+target: "fast start"
+status: final
+
+<include_audio>
+source: "include audio"
+target: "include audio"
+status: final
+
+<audio_offset>
+source: "audio offset"
+target: "audio offset"
+status: final
+
+<label30_FPS>
+source: "30 FPS"
+target: "30 FPS"
+status: final
+
+<label60_FPS>
+source: "60 FPS"
+target: "60 FPS"
+status: final
+
+<label0_25x_Quarter>
+source: "0.25x (Quarter)"
+target: "0.25x (Quarter)"
+status: final
+
+<label0_5x_Half>
+source: "0.5x (Half)"
+target: "0.5x (Half)"
+status: final
+
+<label1_0x_Full>
+source: "1.0x (Full)"
+target: "1.0x (Full)"
+status: final
+
+<label2_0x_Double>
+source: "2.0x (Double)"
+target: "2.0x (Double)"
+status: final
+
+<sRGB>
+source: "sRGB"
+target: "sRGB"
+status: final
+
+<DCI_P3>
+source: "DCI-P3"
+target: "DCI-P3"
+status: final
+
+<Image_sequence>
+source: "Image sequence"
+target: "Image sequence"
+status: final
+
+<Video_FFmpeg>
+source: "Video (FFmpeg)"
+target: "Video (FFmpeg)"
+status: final
+
+<Current_time_HH_MM_SS_FF>
+source: "Current time [HH:MM:SS:FF]"
+target: "Current time [HH:MM:SS:FF]"
+status: final
+
+<Current_frame>
+source: "Current frame"
+target: "Current frame"
+status: final
+
+<Playback_speed>
+source: "Playback speed"
+target: "Playback speed"
+status: final
+
+<Mute_audio_M>
+source: "Mute audio [M]"
+target: "Mute audio [M]"
+status: final
+
+<Unmute_audio_M>
+source: "Unmute audio [M]"
+target: "Unmute audio [M]"
+status: final
+
+<Start_Shift_Left_arrow>
+source: "Start [Shift + Left arrow]"
+target: "Start [Shift + Left arrow]"
+status: final
+
+<Previous_frame_Left_arrow>
+source: "Previous frame [Left arrow]"
+target: "Previous frame [Left arrow]"
+status: final
+
+<Play_Space>
+source: "Play [Space]"
+target: "Play [Space]"
+status: final
+
+<Pause_Space>
+source: "Pause [Space]"
+target: "Pause [Space]"
+status: final
+
+<Next_frame_Right_arrow>
+source: "Next frame [Right arrow]"
+target: "Next frame [Right arrow]"
+status: final
+
+<End_Shift_Right_arrow>
+source: "End [Shift + Right arrow]"
+target: "End [Shift + Right arrow]"
+status: final
+
+<Enable_looping_L>
+source: "Enable looping [L]"
+target: "Enable looping [L]"
+status: final
+
+<Disable_looping_L>
+source: "Disable looping [L]"
+target: "Disable looping [L]"
+status: final
+
+<Current_framerate>
+source: "Current framerate"
+target: "Current framerate"
+status: final
+
+<Save_snapshot>
+source: "Save snapshot"
+target: "Save snapshot"
+status: final
+
+<Duration_in_frames>
+source: "Duration in frames"
+target: "Duration in frames"
+status: final
+
+<Duration_HH_MM_SS_FF>
+source: "Duration [HH:MM:SS:FF]"
+target: "Duration [HH:MM:SS:FF]"
+status: final
+
+<Go_to_source>
+source: "Go to source"
+target: "Go to source"
+status: final
+
+<Copy_version_information>
+source: "Copy version information"
+target: "Copy version information"
+status: final
+
+<Change_zoom>
+source: "Change zoom"
+target: "Change zoom"
+status: final
+
+<Recenter>
+source: "Recenter"
+target: "Recenter"
+status: final
+
+<Toggle_grid>
+source: "Toggle grid [']"
+target: "Toggle grid [']"
+status: final
+
+<Use_color_picker_I>
+source: "Use color picker [I]"
+target: "Use color picker [I]"
+status: final
+
+<Coordinates>
+source: "Coordinates"
+target: "Coordinates"
+status: final
+
+<Show_inspector>
+source: "Show inspector"
+target: "Show inspector"
+status: final
+
+<Clear_console>
+source: "Clear console"
+target: "Clear console"
+status: final
+
+<Related_object>
+source: "Related object:"
+target: "Related object:"
+status: final
+
+<Select_related_node>
+source: "Select related node"
+target: "Select related node"
+status: final
+
+<The_problem_occurred_here>
+source: "The problem occurred here:"
+target: "The problem occurred here:"
+status: final
+
+<Zoom_to_fit>
+source: "Zoom to fit"
+target: "Zoom to fit"
+status: final
+
+<PAUSED>
+source: "PAUSED"
+target: "PAUSED"
+status: final
+
+<Elapsed>
+source: "Elapsed"
+target: "Elapsed"
+status: final
+
+<ETA>
+source: "ETA:"
+target: "ETA:"
+status: final
+
+<Duration>
+source: "Duration"
+target: "Duration"
+status: final
+
+<Appearance>
+source: "Appearance"
+target: "Appearance"
+status: final
+
+<Defaults>
+source: "Defaults"
+target: "Defaults"
+status: final
+
+<Application_Settings>
+source: "Application Settings"
+target: "Application Settings"
+status: final
+
+<accent_color>
+source: "accent color"
+target: "accent color"
+status: final
+
+<legacy_font>
+source: "legacy font"
+target: "legacy font"
+status: final
+
+<coordinates>
+source: "coordinates"
+target: "coordinates"
+status: final
+
+<The_current_scene_doesn_t_support_threading>
+source: "The current scene doesn't support threading"
+target: "The current scene doesn't support threading"
+status: final
+
+<UPDATE_AVAILABLE>
+source: "UPDATE AVAILABLE"
+target: "UPDATE AVAILABLE"
+status: final
+
+<See_what_s_new>
+source: "See what's new"
+target: "See what's new"
+status: final
+
+<SLIDES>
+source: "SLIDES"
+target: "SLIDES"
+status: final
+
+<none>
+source: "none"
+target: "none"
+status: final
+
+<alpha>
+source: "alpha"
+target: "alpha"
+status: final
+
+<red>
+source: "red"
+target: "red"
+status: final
+
+<green>
+source: "green"
+target: "green"
+status: final
+
+<blue>
+source: "blue"
+target: "blue"
+status: final
+
+<top>
+source: "top"
+target: "top"
+status: final
+
+<right>
+source: "right"
+target: "right"
+status: final
+
+<bottom>
+source: "bottom"
+target: "bottom"
+status: final
+
+<left>
+source: "left"
+target: "left"
+status: final
+
+<Version>
+source: "Version"
+target: "Version"
+status: final
+
+<consoleCount>
+source: "Console ({$count})"
+target: "Console ({$count})"
+status: final
+
+<elapsedTime>
+source: "Elapsed: {$time}"
+target: "Elapsed: {$time}"
+status: final
+
+<remainingTime>
+source: "ETA: {$time}"
+target: "ETA: {$time}"
+status: final

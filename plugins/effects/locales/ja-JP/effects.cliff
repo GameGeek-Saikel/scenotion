@@ -1,0 +1,227 @@
+CLIFF 1.2
+namespace: scenotion
+clan: effects
+source-language: en-US
+target-language: ja-JP
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_effects>
+source: "Wipe transition at the cut and its settings"
+target: "カット位置のワイプとその設定"
+status: translated
+
+<pluginAbout_effects>
+source: "Hover over a video preset in the **Effects library** to preview it. Drag it to a cut or select a clip and click the preset. Trim the transition edges to change its duration. In the **Inspector**, adjust parameters or override them for one language."
+target: "**エフェクトライブラリ**の動画プリセットにポインターを合わせてプレビューします。カットにドラッグするか、クリップを選択してプリセットをクリックします。トランジションの端をトリミングして長さを変更します。**インスペクター**でパラメーターを調整したり、言語ごとに上書きしたりできます。"
+status: translated
+
+<fxLibrary>
+source: "Effects library"
+target: "エフェクトライブラリ"
+status: translated
+
+<fxVideo>
+source: "Video transitions"
+target: "動画トランジション"
+status: translated
+
+<fxAudio>
+source: "Audio transitions"
+target: "オーディオトランジション"
+status: translated
+
+<fxTransition>
+source: "Transition"
+target: "トランジション"
+status: translated
+
+<fxDissolve>
+source: "Cross dissolve"
+target: "クロスディゾルブ"
+status: translated
+
+<fxBlack>
+source: "Dip to black"
+target: "黒へフェード"
+status: translated
+
+<fxWhite>
+source: "Dip to white"
+target: "白へフェード"
+status: translated
+
+<fxWipe>
+source: "Wipe"
+target: "ワイプ"
+status: translated
+
+<fxPush>
+source: "Push"
+target: "プッシュ"
+status: translated
+
+<fxPowerFade>
+source: "Equal power crossfade"
+target: "等電力クロスフェード"
+status: translated
+
+<fxLinearFade>
+source: "Linear crossfade"
+target: "リニアクロスフェード"
+status: translated
+
+<fxDirection>
+source: "Direction"
+target: "方向"
+status: translated
+
+<fxLeft>
+source: "Left"
+target: "左へ"
+status: translated
+
+<fxRight>
+source: "Right"
+target: "右へ"
+status: translated
+
+<fxUp>
+source: "Up"
+target: "上へ"
+status: translated
+
+<fxDown>
+source: "Down"
+target: "下へ"
+status: translated
+
+<fxSoftness>
+source: "Soft edge (%)"
+target: "エッジの柔らかさ (%)"
+status: translated
+
+<fxHint>
+source: "Drag to a cut between adjacent clips on one track, or select a clip and click a preset."
+target: "同じトラックの隣接クリップ間のカットにドラッグするか、クリップを選択してプリセットをクリックします。"
+status: translated
+
+<fxSearch>
+source: "Search transitions"
+target: "トランジションを検索"
+status: translated
+
+<fxEmpty>
+source: "No matching transitions"
+target: "一致するトランジションなし"
+status: translated
+
+<fxShared>
+source: "All languages"
+target: "すべての言語"
+status: translated
+
+<fxOverride>
+source: "This language"
+target: "この言語"
+status: translated
+
+<fxScope>
+source: "Switch the scope for new transitions"
+target: "新しいトランジションの適用範囲を切り替え"
+status: translated
+
+<fxFollow>
+source: "Use shared"
+target: "共有設定に戻す"
+status: translated
+
+<fxRestore>
+source: "Clear this language’s override and follow shared settings"
+target: "この言語の上書きを解除し、共有設定を使用"
+status: translated
+
+<fxHardCut>
+source: "Hard cut"
+target: "ハードカット"
+status: translated
+
+<fxHardCutHint>
+source: "This language cuts directly between clips. Restore sharing to use the shared transition."
+target: "この言語ではクリップ間がハードカットになります。共有設定に戻すと、共通のトランジションが適用されます。"
+status: translated
+
+<fxRemove>
+source: "Remove transition"
+target: "トランジションを削除"
+status: translated
+
+<fxPreset>
+source: "Preset"
+target: "プリセット"
+status: translated
+
+<fxDuration>
+source: "Duration (s)"
+target: "デュレーション (秒)"
+status: translated
+
+<fxLimited>
+source: "Limited by adjacent clips or transitions"
+target: "隣接するクリップまたはトランジションにより制限"
+status: translated
+
+<fxEase>
+source: "Easing"
+target: "イージング"
+status: translated
+
+<fxIn>
+source: "Ease in"
+target: "イーズイン"
+status: translated
+
+<fxOut>
+source: "Ease out"
+target: "イーズアウト"
+status: translated
+
+<fxOverlap>
+source: "Using extra source audio for a crossfade across the cut."
+target: "追加のソース音声でカットをまたぐクロスフェードを作成します。"
+status: translated
+
+<fxSeparate>
+source: "Insufficient source audio for overlap. Fading out and in within each clip."
+target: "重ね合わせに必要なソース音声が不足しています。各クリップ内でフェードアウトとフェードインを行います。"
+status: translated
+
+<fxReset>
+source: "Reset transition"
+target: "トランジションをリセット"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Effects library"
+target: "エフェクトライブラリ"
+status: translated
+
+<category>
+source: "Video"
+target: "ビデオ"
+status: translated
+
+<group>
+source: "Production"
+target: "制作"
+status: translated
+
+<description>
+source: "Add video transitions and audio fades at cuts"
+target: "カット位置に動画トランジションと音声フェードを追加"
+status: translated

@@ -1,0 +1,240 @@
+CLIFF 1.2
+namespace: scenotion
+clan: code
+source-language: en-US
+target-language: ja-JP
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginCodeSettings>
+source: "Select a code clip on the timeline to edit its properties in the inspector."
+target: "タイムラインのコードクリップを選択し、インスペクターでプロパティを編集します。"
+status: translated
+
+<pluginShot_code>
+source: "Line highlighting in a code scene"
+target: "コードシーンの行ハイライト"
+status: translated
+
+<pluginShot_code_inspector>
+source: "Code clip and scene parameters on the timeline"
+target: "タイムライン上のコードクリップとシーンパラメーター"
+status: translated
+
+<pluginAbout_code>
+source: "Drag a preset from **Project media → Motion** to a video track. Select the clip to adjust its title in the **Inspector**. Disabling these presets leaves custom Motion Canvas TSX scenes available. Three.js scenes require the 3D extension."
+target: "**プロジェクトメディア → モーション**からプリセットをビデオトラックへドラッグします。クリップを選び、**インスペクター**でタイトルを調整します。プリセットを無効にしても、カスタムの Motion Canvas TSX シーンは利用できます。Three.js シーンには 3D 拡張機能が必要です。"
+status: translated
+
+[Scenes]
+type: label
+
+<status__source>
+source: "SOURCE"
+target: "ソース"
+status: translated
+
+<status__edited>
+source: "EDITED"
+target: "編集済み"
+status: translated
+
+<status__before>
+source: "BEFORE"
+target: "変更前"
+status: translated
+
+<status__after>
+source: "AFTER"
+target: "変更後"
+status: translated
+
+<codeWorkflow__index>
+source: "00 / CODE"
+target: "00 / コード"
+status: translated
+
+<codeWorkflow__label>
+source: "CODE WORKFLOW"
+target: "コードのワークフロー"
+status: translated
+
+<codeWorkflow__title>
+source: "Code is a timeline."
+target: "コードはタイムライン。"
+status: translated
+
+<codeWorkflow__subtitle>
+source: "A generic code scene: syntax highlighting, line numbers, selection, a code transition and a code-bound callout."
+target: "構文ハイライト、行番号、選択、コード遷移、コードに固定された注釈を含む汎用コードシーン。"
+status: translated
+
+<codeWorkflow__footer>
+source: "scenotion / code-workflow"
+target: "scenotion / code-workflow"
+status: translated
+
+<codeWorkflow__annotation>
+source: "trim + fallback"
+target: "トリミング + フォールバック"
+status: translated
+
+<codeDiff__index>
+source: "01 / CODE"
+target: "01 / コード"
+status: translated
+
+<codeDiff__label>
+source: "CODE DIFF"
+target: "コード差分"
+status: translated
+
+<codeDiff__title>
+source: "Show the change."
+target: "変更を表示。"
+status: translated
+
+<codeDiff__subtitle>
+source: "Two synchronized code panes. The changed line is selected, while the rest of the code stays visible for comparison."
+target: "同期した 2 つのコードペイン。変更行を選択し、比較用に残りのコードも表示します。"
+status: translated
+
+<codeDiff__footer>
+source: "scenotion / code-diff"
+target: "scenotion / code-diff"
+status: translated
+
+<codeScroll__index>
+source: "02 / CODE"
+target: "02 / コード"
+status: translated
+
+<codeScroll__label>
+source: "CODE VIEWPORT"
+target: "コード表示領域"
+status: translated
+
+<codeScroll__title>
+source: "Scroll the window."
+target: "ウィンドウをスクロール。"
+status: translated
+
+<codeScroll__subtitle>
+source: "A long code file stays inside a fixed viewport while the gutter keeps the original line numbers."
+target: "長いコードファイルを固定領域に表示し、ガターには元の行番号を保持します。"
+status: translated
+
+<codeScroll__footer>
+source: "scenotion / code-scroll"
+target: "scenotion / code-scroll"
+status: translated
+
+<codeTabs__index>
+source: "03 / CODE"
+target: "03 / コード"
+status: translated
+
+<codeTabs__label>
+source: "FILE TABS"
+target: "ファイルタブ"
+status: translated
+
+<codeTabs__title>
+source: "Files are a timeline."
+target: "ファイルをタイムラインに。"
+status: translated
+
+<codeTabs__subtitle>
+source: "Switch files without losing continuity. Tabs lead with their own spring; code wipes on a separate track."
+target: "連続性を保ってファイルを切り替えます。タブは独自のスプリングで先行し、コードは別トラックでワイプします。"
+status: translated
+
+<codeTabs__footer>
+source: "scenotion / code-tabs"
+target: "scenotion / code-tabs"
+status: translated
+
+<codeAnnotations__index>
+source: "04 / CODE"
+target: "04 / コード"
+status: translated
+
+<codeAnnotations__label>
+source: "ANNOTATIONS"
+target: "注釈"
+status: translated
+
+<codeAnnotations__title>
+source: "Annotations follow the code."
+target: "注釈はコードに追従。"
+status: translated
+
+<codeAnnotations__subtitle>
+source: "Callout, error underline, bracket pair and line note all re-anchor after the edit."
+target: "吹き出し、エラー下線、括弧のペア、行メモは編集後に再固定されます。"
+status: translated
+
+<codeAnnotations__footer>
+source: "scenotion / code-annotations"
+target: "scenotion / code-annotations"
+status: translated
+
+<codeAnnotations__fallback>
+source: "fallback path"
+target: "フォールバック経路"
+status: translated
+
+<codeAnnotations__target>
+source: "target branch"
+target: "対象ブランチ"
+status: translated
+
+<codeTransitionDebug__index>
+source: "05 / CODE"
+target: "05 / コード"
+status: translated
+
+<codeTransitionDebug__label>
+source: "/ TRANSITION DEBUG"
+target: "/ 遷移デバッグ"
+status: translated
+
+<codeTransitionDebug__title>
+source: "Five transitions, one API."
+target: "5 つの遷移、1 つの API。"
+status: translated
+
+<codeTransitionDebug__subtitle>
+source: "Fixed validation: snappy, smooth, cinematic, wipe and quick."
+target: "固定検証：キビキビ、スムーズ、シネマティック、ワイプ、クイック。"
+status: translated
+
+<codeTransitionDebug__footer>
+source: "scenotion / code-transition-debug"
+target: "scenotion / code-transition-debug"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Code demonstration presets"
+target: "コードデモプリセット"
+status: translated
+
+<category>
+source: "Motion"
+target: "モーション"
+status: translated
+
+<group>
+source: "Production"
+target: "制作"
+status: translated
+
+<description>
+source: "Seven presets for code highlighting, diffs, scrolling, file switching and annotations"
+target: "コードの強調、差分、スクロール、ファイル切り替え、注釈用の 7 つのプリセット"
+status: translated

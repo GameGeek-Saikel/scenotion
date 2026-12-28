@@ -1,0 +1,462 @@
+CLIFF 1.2
+namespace: scenotion
+clan: storyboard
+source-language: en-US
+target-language: ko-KR
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_storyboard>
+source: "Outline, shot notes and storyboard thumbnails"
+target: "개요, 샷 메모, 스토리보드 썸네일"
+status: translated
+
+<pluginShot_storyboard_capture>
+source: "Assigning a captured frame to a shot"
+target: "캡처한 프레임을 샷에 할당"
+status: translated
+
+<pluginShot_storyboard_marker>
+source: "Shot reference on the timeline ruler"
+target: "타임라인 눈금자의 샷 참조"
+status: translated
+
+<pluginShot_storyboard_view>
+source: "Script panels in the View menu"
+target: "보기 메뉴의 대본 패널"
+status: translated
+
+<sbScript>
+source: "Script"
+target: "대본"
+status: translated
+
+<pluginAbout_storyboard>
+source: "Open **Script** to outline a sequence and set each shot’s timing, dialogue and sound. Capture a frame in the viewer for the shot thumbnail. Pin a shot to the ruler and hover over its marker while editing. All languages share the same board."
+target: "**대본**을 열어 시퀀스를 구성하고 각 샷의 타이밍, 대사, 소리를 설정합니다. 뷰어에서 프레임을 캡처해 썸네일로 사용합니다. 샷을 눈금자에 고정하고 편집 중 마커에 포인터를 올립니다. 모든 언어가 같은 보드를 공유합니다."
+status: translated
+
+<sb_outline>
+source: "Outline"
+target: "개요"
+status: translated
+
+<sb_draft>
+source: "Draft"
+target: "초안"
+status: translated
+
+<sb_music>
+source: "Music"
+target: "음악"
+status: translated
+
+<sb_hint_outline>
+source: "What should the audience take away?\n\nSketch the opening, turning points and ending. Separate beats with a blank line to turn them into shots."
+target: "관객이 무엇을 얻어가야 하나요?\n\n시작, 전환점, 결말을 구상합니다. 공백 줄로 구분해 샷으로 만듭니다."
+status: translated
+
+<sb_hint_draft>
+source: "Start writing here…\n\nSelect a passage to turn it into shots, or separate paragraphs with a blank line."
+target: "여기에 작성을 시작하세요…\n\n샷으로 만들 부분을 선택하거나 빈 줄로 문단을 구분하세요."
+status: translated
+
+<sb_hint_music>
+source: "Describe the rhythm, instrumentation or a cue for a cut. You can link audio before writing the script."
+target: "리듬, 악기 구성 또는 컷 신호를 설명합니다. 대본 작성 전에 오디오를 연결할 수 있습니다."
+status: translated
+
+<sb_hint_scene>
+source: "Scene or location"
+target: "장면 또는 장소"
+status: translated
+
+<sb_hint_visual>
+source: "What is in frame? Describe action, framing and camera movement."
+target: "화면에 무엇이 있나요? 동작, 구도, 카메라 움직임을 설명합니다."
+status: translated
+
+<sb_hint_dialogue>
+source: "Voice-over, dialogue or on-screen text"
+target: "보이스오버, 대사 또는 화면 텍스트"
+status: translated
+
+<sb_hint_sound>
+source: "Ambience, effects or music cues"
+target: "환경음, 효과 또는 음악 신호"
+status: translated
+
+<sb_visual>
+source: "Picture & camera"
+target: "영상 및 카메라"
+status: translated
+
+<sb_dialogue>
+source: "Dialogue & narration"
+target: "대사 및 내레이션"
+status: translated
+
+<sb_sound>
+source: "Sound"
+target: "소리"
+status: translated
+
+<sbImages>
+source: "Shot images"
+target: "샷 이미지"
+status: translated
+
+<sbImportImages>
+source: "Add images"
+target: "이미지 추가"
+status: translated
+
+<sbImageDrop>
+source: "Drop images or paste a screenshot"
+target: "이미지를 놓거나 스크린샷 붙여넣기"
+status: translated
+
+<sbImageHint>
+source: "PNG, JPEG or WebP · Up to 20 MiB each · Paste with Ctrl+V"
+target: "PNG, JPEG 또는 WebP · 각 최대 20 MiB · Ctrl+V로 붙여넣기"
+status: translated
+
+<sbImageFormat>
+source: "Use a valid PNG, JPEG or WebP image up to 40 megapixels."
+target: "40메가픽셀 이하의 유효한 PNG, JPEG, WebP 이미지를 사용하세요."
+status: translated
+
+<sbImageSize>
+source: "Select a nonempty image up to 20 MiB."
+target: "20 MiB 이하의 비어 있지 않은 이미지를 선택하세요."
+status: translated
+
+<sbImageLimit>
+source: "A shot can have up to 64 images."
+target: "샷당 이미지를 최대 64개까지 사용할 수 있습니다."
+status: translated
+
+<sbImageBusy>
+source: "Finish saving before adding images."
+target: "저장이 끝난 후 이미지를 추가하세요."
+status: translated
+
+<sbEnlarge>
+source: "View full image"
+target: "전체 이미지 보기"
+status: translated
+
+<sbPreviousImage>
+source: "Previous image"
+target: "이전 이미지"
+status: translated
+
+<sbNextImage>
+source: "Next image"
+target: "다음 이미지"
+status: translated
+
+<sbCover>
+source: "Cover"
+target: "커버"
+status: translated
+
+<sbMakeCover>
+source: "Set as cover"
+target: "커버로 설정"
+status: translated
+
+<sbDetachImage>
+source: "Unlink this image"
+target: "이미지 연결 해제"
+status: translated
+
+<sbCapture>
+source: "Capture a storyboard frame"
+target: "스토리보드 프레임 캡처"
+status: translated
+
+<sbFrame>
+source: "Preview frame"
+target: "프레임 미리 보기"
+status: translated
+
+<sbDestination>
+source: "Target shot"
+target: "대상 샷"
+status: translated
+
+<sbAttach>
+source: "Add to shot"
+target: "샷에 추가"
+status: translated
+
+<sbCaptured>
+source: "Frame added"
+target: "프레임 추가됨"
+status: translated
+
+<sbFrameError>
+source: "Wait for the preview to load and try again."
+target: "미리 보기가 로드되면 다시 시도하세요."
+status: translated
+
+<sb_picture>
+source: "Link video"
+target: "비디오 연결"
+status: translated
+
+<sb_audio>
+source: "Link audio"
+target: "오디오 연결"
+status: translated
+
+<sb_soundtrack>
+source: "Choose music from project media"
+target: "프로젝트 미디어에서 음악 선택"
+status: translated
+
+<sbBlank>
+source: "Untitled shot"
+target: "제목 없는 샷"
+status: translated
+
+<sbFirst>
+source: "Plan your first shot"
+target: "첫 샷 계획"
+status: translated
+
+<sbIntro>
+source: "Add a shot or split a passage from the script."
+target: "샷을 추가하거나 대본의 한 부분을 나눕니다."
+status: translated
+
+<sbWriting>
+source: "Writing"
+target: "작성"
+status: translated
+
+<sbShot>
+source: "Shot"
+target: "샷"
+status: translated
+
+<sbBoard>
+source: "Storyboard"
+target: "스토리보드"
+status: translated
+
+<sbDuration>
+source: "Duration"
+target: "지속 시간"
+status: translated
+
+<sbAdd>
+source: "Add shot"
+target: "샷 추가"
+status: translated
+
+<sbSplit>
+source: "Create shots"
+target: "샷 만들기"
+status: translated
+
+<sbSplitHint>
+source: "Use the selection or the full text. Blank lines separate shots. The original stays intact."
+target: "선택 영역 또는 전체 텍스트를 사용합니다. 빈 줄이 샷을 구분합니다. 원본은 유지됩니다."
+status: translated
+
+<sbChars>
+source: "characters"
+target: "문자"
+status: translated
+
+<sbExpand>
+source: "Expand writing area"
+target: "작성 영역 확장"
+status: translated
+
+<sbCollapse>
+source: "Show storyboard"
+target: "스토리보드 표시"
+status: translated
+
+<sbUp>
+source: "Move shot up"
+target: "샷 위로 이동"
+status: translated
+
+<sbDown>
+source: "Move shot down"
+target: "샷 아래로 이동"
+status: translated
+
+<sbDuplicate>
+source: "Duplicate shot"
+target: "샷 복제"
+status: translated
+
+<sbRemove>
+source: "Remove shot"
+target: "샷 제거"
+status: translated
+
+<sbRemoveHint>
+source: "Remove this shot and its pin?"
+target: "이 샷과 핀을 제거할까요?"
+status: translated
+
+<sbMarkerGroup>
+source: "Overlapping markers. Hover or use the left and right arrow keys to preview."
+target: "마커가 겹칩니다. 포인터를 올리거나 왼쪽 및 오른쪽 화살표 키로 미리 봅니다."
+status: translated
+
+<sbReference>
+source: "Script references"
+target: "대본 참조"
+status: translated
+
+<sbOpen>
+source: "Open in Script"
+target: "대본에서 열기"
+status: translated
+
+<sbPinText>
+source: "Pin this document at the playhead"
+target: "재생 헤드에 문서 고정"
+status: translated
+
+<sbUnpin>
+source: "Remove reference"
+target: "참조 제거"
+status: translated
+
+<sbMarkAll>
+source: "Pin all shots"
+target: "모든 샷 고정"
+status: translated
+
+<sbMarkAllHint>
+source: "Pin unmarked shots at their planned starts. Keep existing pins."
+target: "표시되지 않은 샷을 예정 시작점에 고정합니다. 기존 핀은 유지합니다."
+status: translated
+
+<sbClearMarks>
+source: "Unpin all shots"
+target: "모든 샷 고정 해제"
+status: translated
+
+<sbClearHint>
+source: "Remove shot references only. Keep the script and regular markers."
+target: "샷 참조만 제거합니다. 대본과 일반 마커는 유지합니다."
+status: translated
+
+<sbAuto>
+source: "Follow timing"
+target: "타이밍 따르기"
+status: translated
+
+<sbAutoHint>
+source: "Pin at the planned start. The pin moves as you reorder shots or change durations. Click again to unpin."
+target: "예정 시작점에 고정합니다. 순서나 길이가 바뀌면 핀도 이동합니다. 다시 클릭해 해제합니다."
+status: translated
+
+<sbAtPlayhead>
+source: "At playhead"
+target: "재생 헤드 위치"
+status: translated
+
+<sbPinHint>
+source: "Pin at the current playhead time, independent of shot order. Click again to unpin."
+target: "샷 순서와 관계없이 현재 재생 헤드 시간에 고정합니다. 다시 클릭해 해제합니다."
+status: translated
+
+<sbLocate>
+source: "View on video ruler"
+target: "비디오 눈금자에서 보기"
+status: translated
+
+<sbPlace>
+source: "Add to audio track at playhead"
+target: "재생 헤드의 오디오 트랙에 추가"
+status: translated
+
+<sbPlaced>
+source: "Added to audio track"
+target: "오디오 트랙에 추가됨"
+status: translated
+
+<sbLimit>
+source: "Use up to 2,000 shots, 50,000 characters per shot field and 24 hours in total."
+target: "최대 샷 2,000개, 샷 필드당 50,000자, 총 24시간까지 사용합니다."
+status: translated
+
+<sbTooLong>
+source: "This change exceeds the character limit"
+target: "이 변경은 문자 제한을 초과합니다"
+status: translated
+
+<sbConflict>
+source: "The storyboard changed elsewhere. Copy your draft before loading the current version."
+target: "스토리보드가 다른 곳에서 변경되었습니다. 현재 버전을 불러오기 전에 초안을 복사하세요."
+status: translated
+
+<sbSaved>
+source: "Saved to project"
+target: "프로젝트에 저장됨"
+status: translated
+
+<sbSaving>
+source: "Saving…"
+target: "저장 중…"
+status: translated
+
+<sbUnsaved>
+source: "Unsaved changes"
+target: "저장되지 않은 변경 사항"
+status: translated
+
+<sbRetry>
+source: "Retry"
+target: "다시 시도"
+status: translated
+
+<sbDiscard>
+source: "Load saved version"
+target: "저장된 버전 불러오기"
+status: translated
+
+<sbDiscardHint>
+source: "Discard unsaved script changes and load the saved version?"
+target: "저장되지 않은 대본 변경을 버리고 저장된 버전을 불러올까요?"
+status: translated
+
+<sbBoardEmpty>
+source: "Shots appear here in order"
+target: "샷이 순서대로 여기에 표시됩니다"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Script and storyboard"
+target: "대본 및 스토리보드"
+status: translated
+
+<category>
+source: "Video"
+target: "비디오"
+status: translated
+
+<group>
+source: "Production"
+target: "제작"
+status: translated
+
+<description>
+source: "Turn a script into shots and reference them while editing"
+target: "대본을 샷으로 바꾸고 편집 중 참조"
+status: translated

@@ -1,0 +1,227 @@
+CLIFF 1.2
+namespace: scenotion
+clan: effects
+source-language: en-US
+target-language: ar-SA
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_effects>
+source: "Wipe transition at the cut and its settings"
+target: "انتقال المسح عند القطع وإعداداته"
+status: translated
+
+<pluginAbout_effects>
+source: "Hover over a video preset in the **Effects library** to preview it. Drag it to a cut or select a clip and click the preset. Trim the transition edges to change its duration. In the **Inspector**, adjust parameters or override them for one language."
+target: "مرّر المؤشر فوق إعداد فيديو مسبق في **مكتبة التأثيرات** لمعاينته. اسحبه إلى موضع القطع أو حدد مقطعًا وانقر على الإعداد. قصّ حواف الانتقال لتغيير مدته. اضبط المعلمات في **الفاحص** أو تجاوزها للغة واحدة."
+status: translated
+
+<fxLibrary>
+source: "Effects library"
+target: "مكتبة التأثيرات"
+status: translated
+
+<fxVideo>
+source: "Video transitions"
+target: "انتقالات الفيديو"
+status: translated
+
+<fxAudio>
+source: "Audio transitions"
+target: "انتقالات الصوت"
+status: translated
+
+<fxTransition>
+source: "Transition"
+target: "انتقال"
+status: translated
+
+<fxDissolve>
+source: "Cross dissolve"
+target: "تلاشي متقاطع"
+status: translated
+
+<fxBlack>
+source: "Dip to black"
+target: "تلاشٍ إلى الأسود"
+status: translated
+
+<fxWhite>
+source: "Dip to white"
+target: "تلاشٍ إلى الأبيض"
+status: translated
+
+<fxWipe>
+source: "Wipe"
+target: "مسح"
+status: translated
+
+<fxPush>
+source: "Push"
+target: "دفع"
+status: translated
+
+<fxPowerFade>
+source: "Equal power crossfade"
+target: "تلاشي متقاطع بقدرة ثابتة"
+status: translated
+
+<fxLinearFade>
+source: "Linear crossfade"
+target: "تلاشي متقاطع خطي"
+status: translated
+
+<fxDirection>
+source: "Direction"
+target: "الاتجاه"
+status: translated
+
+<fxLeft>
+source: "Left"
+target: "إلى اليسار"
+status: translated
+
+<fxRight>
+source: "Right"
+target: "إلى اليمين"
+status: translated
+
+<fxUp>
+source: "Up"
+target: "إلى الأعلى"
+status: translated
+
+<fxDown>
+source: "Down"
+target: "إلى الأسفل"
+status: translated
+
+<fxSoftness>
+source: "Soft edge (%)"
+target: "نعومة الحافة (%)"
+status: translated
+
+<fxHint>
+source: "Drag to a cut between adjacent clips on one track, or select a clip and click a preset."
+target: "اسحب إلى نقطة قطع بين مقطعين متجاورين في مسار واحد أو حدد مقطعًا وانقر على إعداد مسبق."
+status: translated
+
+<fxSearch>
+source: "Search transitions"
+target: "البحث عن الانتقالات"
+status: translated
+
+<fxEmpty>
+source: "No matching transitions"
+target: "لا توجد انتقالات مطابقة"
+status: translated
+
+<fxShared>
+source: "All languages"
+target: "جميع اللغات"
+status: translated
+
+<fxOverride>
+source: "This language"
+target: "هذه اللغة"
+status: translated
+
+<fxScope>
+source: "Switch the scope for new transitions"
+target: "تغيير نطاق الانتقالات الجديدة"
+status: translated
+
+<fxFollow>
+source: "Use shared"
+target: "استعادة الإعدادات المشتركة"
+status: translated
+
+<fxRestore>
+source: "Clear this language’s override and follow shared settings"
+target: "إزالة تجاوز هذه اللغة واتباع الإعدادات المشتركة"
+status: translated
+
+<fxHardCut>
+source: "Hard cut"
+target: "قطع مباشر"
+status: translated
+
+<fxHardCutHint>
+source: "This language cuts directly between clips. Restore sharing to use the shared transition."
+target: "يُستخدم قطع مباشر بين المقاطع لهذه اللغة. لاستخدام الانتقال المشترك، استعد الإعدادات المشتركة."
+status: translated
+
+<fxRemove>
+source: "Remove transition"
+target: "إزالة الانتقال"
+status: translated
+
+<fxPreset>
+source: "Preset"
+target: "إعداد مسبق"
+status: translated
+
+<fxDuration>
+source: "Duration (s)"
+target: "المدة (ث)"
+status: translated
+
+<fxLimited>
+source: "Limited by adjacent clips or transitions"
+target: "محدود بالمقاطع أو الانتقالات المجاورة"
+status: translated
+
+<fxEase>
+source: "Easing"
+target: "تدرج الحركة"
+status: translated
+
+<fxIn>
+source: "Ease in"
+target: "تسارع تدريجي"
+status: translated
+
+<fxOut>
+source: "Ease out"
+target: "تباطؤ تدريجي"
+status: translated
+
+<fxOverlap>
+source: "Using extra source audio for a crossfade across the cut."
+target: "يُستخدم صوت إضافي من المصدر لتلاشٍ متقاطع عبر القطع."
+status: translated
+
+<fxSeparate>
+source: "Insufficient source audio for overlap. Fading out and in within each clip."
+target: "لا يكفي صوت المصدر للتداخل. يُطبّق التلاشي للخارج والداخل ضمن كل مقطع."
+status: translated
+
+<fxReset>
+source: "Reset transition"
+target: "إعادة تعيين الانتقال"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Effects library"
+target: "مكتبة التأثيرات"
+status: translated
+
+<category>
+source: "Video"
+target: "فيديو"
+status: translated
+
+<group>
+source: "Production"
+target: "الإنتاج"
+status: translated
+
+<description>
+source: "Add video transitions and audio fades at cuts"
+target: "إضافة انتقالات الفيديو وتلاشي الصوت عند نقاط القطع"
+status: translated

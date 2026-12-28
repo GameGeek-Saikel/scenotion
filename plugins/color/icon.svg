@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <path id="blade" d="M32 3a29 29 0 0 1 25.115 14.5L44.124 39V25Z"/>
+  </defs>
+  <use href="#blade" fill="#f93960"/>
+  <use href="#blade" fill="#ff9226" transform="rotate(60 32 32)"/>
+  <use href="#blade" fill="#ffcf24" transform="rotate(120 32 32)"/>
+  <use href="#blade" fill="#10c58c" transform="rotate(180 32 32)"/>
+  <use href="#blade" fill="#159bff" transform="rotate(240 32 32)"/>
+  <use href="#blade" fill="#8a51f5" transform="rotate(300 32 32)"/>
+</svg>

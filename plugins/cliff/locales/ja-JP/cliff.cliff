@@ -1,0 +1,97 @@
+CLIFF 1.2
+namespace: scenotion
+clan: cliff
+source-language: en-US
+target-language: ja-JP
+format: mf2
+
+[Workspace]
+type: label
+
+<ps_languageTag>
+source: "BCP 47 language tag"
+target: "BCP 47 言語タグ"
+status: translated
+
+<pluginShot_cliff>
+source: "CLIFF translation import and project template download"
+target: "CLIFF 翻訳のインポートとプロジェクトテンプレートのダウンロード"
+status: translated
+
+<pluginAbout_cliff>
+source: "Download a translation template in **Project settings**. Keep the entry IDs and fill in the translations. CLIFF 1.2 validates the file on import. **Interface languages** and **Video localization** both depend on this service and turn off with it."
+target: "**プロジェクト設定**で翻訳テンプレートをダウンロードします。エントリ ID を保持して翻訳を入力します。CLIFF 1.2 はインポート時にファイルを検証します。**インターフェースの言語**と**動画のローカライズ**はこのサービスに依存し、サービスとともに無効になります。"
+status: translated
+
+<cliffReady>
+source: "Ready to save"
+target: "保存の準備完了"
+status: translated
+
+<cliffInvalid>
+source: "Cannot import CLIFF"
+target: "CLIFF をインポートできません"
+status: translated
+
+<cliffVideo>
+source: "Regional resources"
+target: "地域別リソース"
+status: translated
+
+<cliffVideoHint>
+source: "Add a language to download its template. Import captions, scene text and media references by ID. Save to apply."
+target: "言語を追加してテンプレートをダウンロードします。ID を使って字幕、シーンのテキスト、メディア参照をインポートします。保存して適用します。"
+status: translated
+
+<cliffUIHint>
+source: "Import a CLIFF Workspace dictionary. After saving, select its language in Preferences. Missing messages use Chinese."
+target: "CLIFF ワークスペース辞書をインポートします。保存後、環境設定でその言語を選択します。未翻訳のメッセージには中国語が使用されます。"
+status: translated
+
+<cliffImport>
+source: "Import .cliff"
+target: "{{.cliff をインポート}}"
+status: translated
+
+<cliffParams>
+source: "MessageFormat arguments (optional)"
+target: "MessageFormat 引数（任意）"
+status: translated
+
+<cliffParamsHint>
+source: "For CLIFF 1.2 messages marked mf1 or mf2, enter a JSON object before import. Scenotion saves the formatted text."
+target: "mf1 または mf2 とマークされた CLIFF 1.2 メッセージでは、インポート前に JSON オブジェクトを入力します。Scenotion は整形済みのテキストを保存します。"
+status: translated
+
+<cliffTemplate>
+source: "Download template"
+target: "テンプレートをダウンロード"
+status: translated
+
+<cliffAssets>
+source: "Media names and file IDs"
+target: "メディア名とファイル ID"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "CLIFF"
+target: "CLIFF"
+status: translated
+
+<category>
+source: "Core services"
+target: "コアサービス"
+status: translated
+
+<group>
+source: "Localization"
+target: "ローカライズ"
+status: translated
+
+<description>
+source: "Read and validate CLIFF files for the editor and your videos"
+target: "エディターと動画用の CLIFF ファイルを読み取り、検証"
+status: translated

@@ -1,0 +1,240 @@
+CLIFF 1.2
+namespace: scenotion
+clan: code
+source-language: en-US
+target-language: zh-CN
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginCodeSettings>
+source: "Select a code clip on the timeline to edit its properties in the inspector."
+target: "在时间轴上选中代码片段，即可在检查器中编辑片段属性。"
+status: final
+
+<pluginShot_code>
+source: "Line highlighting in a code scene"
+target: "代码动效中的逐行高亮"
+status: final
+
+<pluginShot_code_inspector>
+source: "Code clip and scene parameters on the timeline"
+target: "时间轴上的代码片段与场景参数"
+status: final
+
+<pluginAbout_code>
+source: "Drag a preset from **Project media → Motion** to a video track. Select the clip to adjust its title in the **Inspector**. Disabling these presets leaves custom Motion Canvas TSX scenes available. Three.js scenes require the 3D extension."
+target: "从**项目素材 → 动效**把演示预设拖到视频轨道。选中片段，在**检查器**里调整标题。停用这些预设后，仍可编写、预览和导出自定义 Motion Canvas TSX 场景。使用 Three.js 时需启用三维动效扩展。"
+status: final
+
+[Scenes]
+type: label
+
+<status__source>
+source: "SOURCE"
+target: "源码"
+status: final
+
+<status__edited>
+source: "EDITED"
+target: "已编辑"
+status: final
+
+<status__before>
+source: "BEFORE"
+target: "修改前"
+status: final
+
+<status__after>
+source: "AFTER"
+target: "修改后"
+status: final
+
+<codeWorkflow__index>
+source: "00 / CODE"
+target: "00 / 代码"
+status: final
+
+<codeWorkflow__label>
+source: "CODE WORKFLOW"
+target: "代码工作流"
+status: final
+
+<codeWorkflow__title>
+source: "Code is a timeline."
+target: "代码就是时间轴。"
+status: final
+
+<codeWorkflow__subtitle>
+source: "A generic code scene: syntax highlighting, line numbers, selection, a code transition and a code-bound callout."
+target: "一个通用代码场景：语法高亮、行号、选区、代码切换，以及绑定到代码的 callout。"
+status: final
+
+<codeWorkflow__footer>
+source: "scenotion / code-workflow"
+target: "scenotion / code-workflow"
+status: final
+
+<codeWorkflow__annotation>
+source: "trim + fallback"
+target: "trim + 回退"
+status: final
+
+<codeDiff__index>
+source: "01 / CODE"
+target: "01 / 代码"
+status: final
+
+<codeDiff__label>
+source: "CODE DIFF"
+target: "代码对比"
+status: final
+
+<codeDiff__title>
+source: "Show the change."
+target: "展示变化。"
+status: final
+
+<codeDiff__subtitle>
+source: "Two synchronized code panes. The changed line is selected, while the rest of the code stays visible for comparison."
+target: "两个同步的代码面板。变化的行被选中，其余代码保持可见以便比较。"
+status: final
+
+<codeDiff__footer>
+source: "scenotion / code-diff"
+target: "scenotion / code-diff"
+status: final
+
+<codeScroll__index>
+source: "02 / CODE"
+target: "02 / 代码"
+status: final
+
+<codeScroll__label>
+source: "CODE VIEWPORT"
+target: "代码视口"
+status: final
+
+<codeScroll__title>
+source: "Scroll the window."
+target: "滚动窗口。"
+status: final
+
+<codeScroll__subtitle>
+source: "A long code file stays inside a fixed viewport while the gutter keeps the original line numbers."
+target: "长代码文件保持在固定视口内，行号保留原始编号。"
+status: final
+
+<codeScroll__footer>
+source: "scenotion / code-scroll"
+target: "scenotion / code-scroll"
+status: final
+
+<codeTabs__index>
+source: "03 / CODE"
+target: "03 / 代码"
+status: final
+
+<codeTabs__label>
+source: "FILE TABS"
+target: "文件标签"
+status: final
+
+<codeTabs__title>
+source: "Files are a timeline."
+target: "文件也是时间轴。"
+status: final
+
+<codeTabs__subtitle>
+source: "Switch files without losing continuity. Tabs lead with their own spring; code wipes on a separate track."
+target: "切换文件而不丢失连续性。标签有自己的 spring，代码在独立轨道上擦除。"
+status: final
+
+<codeTabs__footer>
+source: "scenotion / code-tabs"
+target: "scenotion / code-tabs"
+status: final
+
+<codeAnnotations__index>
+source: "04 / CODE"
+target: "04 / 代码"
+status: final
+
+<codeAnnotations__label>
+source: "ANNOTATIONS"
+target: "注释"
+status: final
+
+<codeAnnotations__title>
+source: "Annotations follow the code."
+target: "注释跟随代码。"
+status: final
+
+<codeAnnotations__subtitle>
+source: "Callout, error underline, bracket pair and line note all re-anchor after the edit."
+target: "callout、错误下划线、括号对和行注释在编辑后重新锚定。"
+status: final
+
+<codeAnnotations__footer>
+source: "scenotion / code-annotations"
+target: "scenotion / code-annotations"
+status: final
+
+<codeAnnotations__fallback>
+source: "fallback path"
+target: "回退路径"
+status: final
+
+<codeAnnotations__target>
+source: "target branch"
+target: "目标分支"
+status: final
+
+<codeTransitionDebug__index>
+source: "05 / CODE"
+target: "05 / 代码"
+status: final
+
+<codeTransitionDebug__label>
+source: "/ TRANSITION DEBUG"
+target: "/ 转场调试"
+status: final
+
+<codeTransitionDebug__title>
+source: "Five transitions, one API."
+target: "五种转场，一套 API。"
+status: final
+
+<codeTransitionDebug__subtitle>
+source: "Fixed validation: snappy, smooth, cinematic, wipe and quick."
+target: "固定验证：snappy、smooth、cinematic、wipe 和 quick。"
+status: final
+
+<codeTransitionDebug__footer>
+source: "scenotion / code-transition-debug"
+target: "scenotion / code-transition-debug"
+status: final
+
+[Manifest]
+type: label
+
+<name>
+source: "Code demonstration presets"
+target: "代码演示动效包"
+status: final
+
+<category>
+source: "Motion"
+target: "动效"
+status: final
+
+<group>
+source: "Production"
+target: "创作工具"
+status: final
+
+<description>
+source: "Seven presets for code highlighting, diffs, scrolling, file switching and annotations"
+target: "用七个预设演示代码高亮、差异对比、滚动、文件切换和注释"
+status: final

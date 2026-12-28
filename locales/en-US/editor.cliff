@@ -1,0 +1,5014 @@
+CLIFF 1.2
+namespace: scenotion
+clan: editor
+source-language: en-US
+target-language: en-US
+format: mf2
+
+[Workspace]
+type: label
+
+<editorPages>
+source: "Editors"
+target: "Editors"
+status: final
+
+<openProjects>
+source: "Back to projects"
+target: "Back to projects"
+status: final
+
+<light>
+source: "Light theme"
+target: "Light theme"
+status: final
+
+<dark>
+source: "Dark theme"
+target: "Dark theme"
+status: final
+
+<language>
+source: "Switch interface language"
+target: "Switch interface language"
+status: final
+
+<export>
+source: "Export"
+target: "Export"
+status: final
+
+<exportTitle>
+source: "Export project"
+target: "Export project"
+status: final
+
+<subtitleFiles>
+source: "Subtitle files"
+target: "Subtitle files"
+status: final
+
+<close>
+source: "Close"
+target: "Close"
+status: final
+
+<materials>
+source: "Project media"
+target: "Project media"
+status: final
+
+<all>
+source: "All"
+target: "All"
+status: final
+
+<video>
+source: "Video"
+target: "Video"
+status: final
+
+<caption>
+source: "Captions"
+target: "Captions"
+status: final
+
+<voice>
+source: "Voice"
+target: "Voice"
+status: final
+
+<narrationTrack>
+source: "Narration"
+target: "Narration"
+status: final
+
+<preview>
+source: "Preview"
+target: "Preview"
+status: final
+
+<timeline>
+source: "Timeline"
+target: "Timeline"
+status: final
+
+<clipGainDrag>
+source: "Drag up or down to adjust clip gain"
+target: "Drag up or down to adjust clip gain"
+status: final
+
+<lockTrack>
+source: "Lock track"
+target: "Lock track"
+status: final
+
+<unlockTrack>
+source: "Unlock track"
+target: "Unlock track"
+status: final
+
+<timelineTimecode>
+source: "Enter timecode (HH:MM:SS:FF) and press Enter"
+target: "Enter timecode (HH:MM:SS:FF) and press Enter"
+status: final
+
+<invalidTimelineTimecode>
+source: "Enter a valid timecode in HH:MM:SS:FF format."
+target: "Enter a valid timecode in HH:MM:SS:FF format."
+status: final
+
+<addCaption>
+source: "Add caption"
+target: "Add caption"
+status: final
+
+<captionTrack>
+source: "Caption track"
+target: "Caption track"
+status: final
+
+<showCaptionTrack>
+source: "Enable caption track"
+target: "Enable caption track"
+status: final
+
+<hideCaptionTrack>
+source: "Disable caption track"
+target: "Disable caption track"
+status: final
+
+<showNarrationTrack>
+source: "Add narration track"
+target: "Add narration track"
+status: final
+
+<hideNarrationTrack>
+source: "Disable narration track"
+target: "Disable narration track"
+status: final
+
+<align>
+source: "Position"
+target: "Position"
+status: final
+
+<left>
+source: "Top left"
+target: "Top left"
+status: final
+
+<center>
+source: "Top center"
+target: "Top center"
+status: final
+
+<right>
+source: "Top right"
+target: "Top right"
+status: final
+
+<start>
+source: "Start (s)"
+target: "Start (s)"
+status: final
+
+<end>
+source: "End (s)"
+target: "End (s)"
+status: final
+
+<save>
+source: "Save"
+target: "Save"
+status: final
+
+<record>
+source: "Record"
+target: "Record"
+status: final
+
+<stop>
+source: "Stop recording"
+target: "Stop recording"
+status: final
+
+<noVoice>
+source: "No recordings in this language yet"
+target: "No recordings in this language yet"
+status: final
+
+<noCaption>
+source: "No captions yet"
+target: "No captions yet"
+status: final
+
+<importVideo>
+source: "Import video"
+target: "Import video"
+status: final
+
+<take>
+source: "Take"
+target: "Take"
+status: final
+
+<back>
+source: "Back to media"
+target: "Back to media"
+status: final
+
+<previous>
+source: "Previous frame"
+target: "Previous frame"
+status: final
+
+<next>
+source: "Next frame"
+target: "Next frame"
+status: final
+
+<play>
+source: "Play"
+target: "Play"
+status: final
+
+<pause>
+source: "Pause"
+target: "Pause"
+status: final
+
+<loop>
+source: "Loop playback"
+target: "Loop playback"
+status: final
+
+<previewFps>
+source: "Actual preview frame rate"
+target: "Actual preview frame rate"
+status: final
+
+<previewPlaybackMode>
+source: "Playback mode"
+target: "Playback mode"
+status: final
+
+<previewPlayOnce>
+source: "Play once"
+target: "Play once"
+status: final
+
+<previewPlayReverse>
+source: "Reverse playback"
+target: "Reverse playback"
+status: final
+
+<previewPlayPingPong>
+source: "Ping-pong playback"
+target: "Ping-pong playback"
+status: final
+
+<fullscreen>
+source: "Full screen"
+target: "Full screen"
+status: final
+
+<fullscreenFailed>
+source: "The browser could not switch full screen mode. Bring this window to the front and try again."
+target: "The browser could not switch full screen mode. Bring this window to the front and try again."
+status: final
+
+<fullscreenUnavailable>
+source: "Full screen is unavailable on this page. Check the browser’s full screen permissions."
+target: "Full screen is unavailable on this page. Check the browser’s full screen permissions."
+status: final
+
+<zoom>
+source: "Timeline zoom"
+target: "Timeline zoom"
+status: final
+
+<zoomIn>
+source: "Zoom in"
+target: "Zoom in"
+status: final
+
+<zoomOut>
+source: "Zoom out"
+target: "Zoom out"
+status: final
+
+<fit>
+source: "Fit timeline"
+target: "Fit timeline"
+status: final
+
+<showCaptions>
+source: "Show captions in preview and export"
+target: "Show captions in preview and export"
+status: final
+
+<hideCaptions>
+source: "Hide captions in preview and export"
+target: "Hide captions in preview and export"
+status: final
+
+<search>
+source: "Search projects"
+target: "Search projects"
+status: final
+
+<empty>
+source: "No matching projects"
+target: "No matching projects"
+status: final
+
+<exportVideo>
+source: "Video"
+target: "Video"
+status: final
+
+<cancel>
+source: "Cancel"
+target: "Cancel"
+status: final
+
+<audioOn>
+source: "Unmute"
+target: "Unmute"
+status: final
+
+<audioOff>
+source: "Mute"
+target: "Mute"
+status: final
+
+<noTake>
+source: "No take"
+target: "No take"
+status: final
+
+<editScript>
+source: "Script and voice"
+target: "Script and voice"
+status: final
+
+<sourceVideo>
+source: "Original video"
+target: "Original video"
+status: final
+
+<saveFirst>
+source: "Save or discard the script changes first"
+target: "Save or discard the script changes first"
+status: final
+
+<nothingToUndo>
+source: "No script edit to undo"
+target: "No script edit to undo"
+status: final
+
+<recognizing>
+source: "Recognizing locally…"
+target: "Recognizing locally…"
+status: final
+
+<importing>
+source: "Importing…"
+target: "Importing…"
+status: final
+
+<videoFirst>
+source: "Import footage first"
+target: "Import footage first"
+status: final
+
+<retryChunk>
+source: "Chunk save interrupted. Retrying the full take on stop."
+target: "Chunk save interrupted. Retrying the full take on stop."
+status: final
+
+<interrupted>
+source: "Mic interrupted. Saved chunks remain on disk."
+target: "Mic interrupted. Saved chunks remain on disk."
+status: final
+
+<savedTake>
+source: "Take saved"
+target: "Take saved"
+status: final
+
+<offset>
+source: "Offset (s)"
+target: "Offset (s)"
+status: final
+
+<trimStart>
+source: "Trim in"
+target: "Trim in"
+status: final
+
+<trimEnd>
+source: "Trim out"
+target: "Trim out"
+status: final
+
+<gain>
+source: "Gain (dB)"
+target: "Gain (dB)"
+status: final
+
+<fadeIn>
+source: "Fade in"
+target: "Fade in"
+status: final
+
+<fadeOut>
+source: "Fade out"
+target: "Fade out"
+status: final
+
+<applyMix>
+source: "Apply mix"
+target: "Apply mix"
+status: final
+
+<deleteTakePrompt>
+source: "Delete this take?"
+target: "Delete this take?"
+status: final
+
+<deleteTake>
+source: "Delete take"
+target: "Delete take"
+status: final
+
+<conflict>
+source: "The same field changed elsewhere. Copy your draft, discard it and merge the latest changes."
+target: "The same field changed elsewhere. Copy your draft, discard it and merge the latest changes."
+status: final
+
+<savedScript>
+source: "Script saved"
+target: "Script saved"
+status: final
+
+<scriptHint>
+source: "Write a script or record to transcribe"
+target: "Write a script or record to transcribe"
+status: final
+
+<scene>
+source: "Scene"
+target: "Scene"
+status: final
+
+<cueStart>
+source: "Cue start (s)"
+target: "Cue start (s)"
+status: final
+
+<linkedDuration>
+source: "Linked duration (s)"
+target: "Linked duration (s)"
+status: final
+
+<unsaved>
+source: "Unsaved changes"
+target: "Unsaved changes"
+status: final
+
+<saveBoth>
+source: "Save script"
+target: "Save script"
+status: final
+
+<discard>
+source: "Discard"
+target: "Discard"
+status: final
+
+<undo>
+source: "Undo"
+target: "Undo"
+status: final
+
+<removePrompt>
+source: "Remove this line in all languages? Recordings stay on disk."
+target: "Remove this line in all languages? Recordings stay on disk."
+status: final
+
+<remove>
+source: "Remove"
+target: "Remove"
+status: final
+
+<quality>
+source: "Project quality"
+target: "Project quality"
+status: final
+
+<exportBoth>
+source: "Export both"
+target: "Export both"
+status: final
+
+<rendering>
+source: "Rendering"
+target: "Rendering"
+status: final
+
+<exportWarnings>
+source: "Export warnings"
+target: "Export warnings"
+status: final
+
+<missingText>
+source: "No text"
+target: "No text"
+status: final
+
+<missingVoice>
+source: "No voice"
+target: "No voice"
+status: final
+
+<outOfBounds>
+source: "Overlap or negative start"
+target: "Overlap or negative start"
+status: final
+
+<staleVoice>
+source: "Script changed since recording"
+target: "Script changed since recording"
+status: final
+
+<overrun>
+source: "Voice exceeds fixed interval"
+target: "Voice exceeds fixed interval"
+status: final
+
+<mic>
+source: "Microphone"
+target: "Microphone"
+status: final
+
+<defaultMic>
+source: "Default mic"
+target: "Default mic"
+status: final
+
+<countdown>
+source: "3-second count-in"
+target: "3-second count-in"
+status: final
+
+<recordHint>
+source: "Start or stop recording. Chunks save locally. Only blank lines are transcribed."
+target: "Start or stop recording. Chunks save locally. Only blank lines are transcribed."
+status: final
+
+<recover>
+source: "Recover unfinished take"
+target: "Recover unfinished take"
+status: final
+
+<importRecording>
+source: "Import recording"
+target: "Import recording"
+status: final
+
+<speechReview>
+source: "Review transcript · current caption"
+target: "Review transcript · current caption"
+status: final
+
+<speechChanges>
+source: "Differences in the original recognition"
+target: "Differences in the original recognition"
+status: final
+
+<speechNumbers>
+source: "Numbers differ. Check the recording before applying."
+target: "Numbers differ. Check the recording before applying."
+status: final
+
+<speechTruncated>
+source: "Only part of the changes are shown. Read the full text."
+target: "Only part of the changes are shown. Read the full text."
+status: final
+
+<speechCandidate>
+source: "Edit recognition result"
+target: "Edit recognition result"
+status: final
+
+<speechKeep>
+source: "Keep original"
+target: "Keep original"
+status: final
+
+<speechApply>
+source: "Apply caption"
+target: "Apply caption"
+status: final
+
+<transcribe>
+source: "Transcribe"
+target: "Transcribe"
+status: final
+
+<recordKey>
+source: "Start or stop recording"
+target: "Start or stop recording"
+status: final
+
+<level>
+source: "Mic level"
+target: "Mic level"
+status: final
+
+<sourceAudio>
+source: "Original audio"
+target: "Original audio"
+status: final
+
+<noSpeech>
+source: "No speech detected. The audio is saved. Check the Windows speech pack or edit the captions manually."
+target: "No speech detected. The audio is saved. Check the Windows speech pack or edit the captions manually."
+status: final
+
+<badAudio>
+source: "Cannot decode audio. Check for a playable audio stream or try WAV."
+target: "Cannot decode audio. Check for a playable audio stream or try WAV."
+status: final
+
+<changed>
+source: "Project changed. Refresh and retry."
+target: "Project changed. Refresh and retry."
+status: final
+
+<largeFile>
+source: "Import a video smaller than 2 GB."
+target: "Import a video smaller than 2 GB."
+status: final
+
+<requestError>
+source: "Narration request failed."
+target: "Narration request failed."
+status: final
+
+<permission>
+source: "Allow microphone access in your browser to record."
+target: "Allow microphone access in your browser to record."
+status: final
+
+<recordingActive>
+source: "A recording is already in progress."
+target: "A recording is already in progress."
+status: final
+
+<unavailable>
+source: "This browser cannot access the microphone."
+target: "This browser cannot access the microphone."
+status: final
+
+<inactive>
+source: "No recording in progress."
+target: "No recording in progress."
+status: final
+
+<micFailed>
+source: "The microphone recorder failed."
+target: "The microphone recorder failed."
+status: final
+
+<videoError>
+source: "Cannot decode video. Check for a playable video stream or try H.264."
+target: "Cannot decode video. Check for a playable video stream or try H.264."
+status: final
+
+<missingMotion>
+source: "Motion scene unavailable"
+target: "Motion scene unavailable"
+status: final
+
+<audioTail>
+source: "Audio extends past video · Holding last frame"
+target: "Audio extends past video · Holding last frame"
+status: final
+
+<splitHint>
+source: "Move the playhead inside a clip to split it"
+target: "Move the playhead inside a clip to split it"
+status: final
+
+<split>
+source: "Split at playhead"
+target: "Split at playhead"
+status: final
+
+<stretchHint>
+source: "Drag to trim, Shift-drag to change speed"
+target: "Drag to trim, Shift-drag to change speed"
+status: final
+
+<dropVideo>
+source: "Drag video or motion here"
+target: "Drag video or motion here"
+status: final
+
+<freeze>
+source: "Hold frame"
+target: "Hold frame"
+status: final
+
+<original>
+source: "Original"
+target: "Original"
+status: final
+
+<motion>
+source: "Motion"
+target: "Motion"
+status: final
+
+<motionFiles>
+source: "Project scene folder"
+target: "Project scene folder"
+status: final
+
+<assetHint>
+source: "Click to append or drag to the video track"
+target: "Click to append or drag to the video track"
+status: final
+
+<noVideo>
+source: "Import recordings to start editing"
+target: "Import recordings to start editing"
+status: final
+
+<clipEditor>
+source: "Video clip"
+target: "Video clip"
+status: final
+
+<sourceIn>
+source: "In (s)"
+target: "In (s)"
+status: final
+
+<sourceOut>
+source: "Out (s)"
+target: "Out (s)"
+status: final
+
+<speed>
+source: "Speed (×)"
+target: "Speed (×)"
+status: final
+
+<length>
+source: "Duration (s)"
+target: "Duration (s)"
+status: final
+
+<removeClip>
+source: "Remove clip"
+target: "Remove clip"
+status: final
+
+<independentAudio>
+source: "Video edits leave audio and captions in place."
+target: "Video edits leave audio and captions in place."
+status: final
+
+<earlier>
+source: "Move left"
+target: "Move left"
+status: final
+
+<later>
+source: "Move right"
+target: "Move right"
+status: final
+
+<previousKey>
+source: "Previous keyframe"
+target: "Previous keyframe"
+status: final
+
+<nextKey>
+source: "Next keyframe"
+target: "Next keyframe"
+status: final
+
+<interpolation>
+source: "Interpolation"
+target: "Interpolation"
+status: final
+
+<linear>
+source: "Linear"
+target: "Linear"
+status: final
+
+<smooth>
+source: "Smooth"
+target: "Smooth"
+status: final
+
+<hold>
+source: "Hold"
+target: "Hold"
+status: final
+
+<resetTransform>
+source: "Reset picture"
+target: "Reset picture"
+status: final
+
+<resetKeys>
+source: "Reset the settings in this tab and clear their keyframes?"
+target: "Reset the settings in this tab and clear their keyframes?"
+status: final
+
+<returnClip>
+source: "Go to clip start"
+target: "Go to clip start"
+status: final
+
+<deleteKey>
+source: "Remove keyframe"
+target: "Remove keyframe"
+status: final
+
+<addKey>
+source: "Add keyframe"
+target: "Add keyframe"
+status: final
+
+<keyHint>
+source: "Click a diamond to set a keyframe. Move the playhead and edit that value to add another. Time is in source seconds."
+target: "Click a diamond to set a keyframe. Move the playhead and edit that value to add another. Time is in source seconds."
+status: final
+
+<transform>
+source: "Transform"
+target: "Transform"
+status: final
+
+<crop>
+source: "Crop"
+target: "Crop"
+status: final
+
+<perspective>
+source: "Corner offsets (%)"
+target: "Corner offsets (%)"
+status: final
+
+<x>
+source: "Position X (%)"
+target: "Position X (%)"
+status: final
+
+<y>
+source: "Position Y (%)"
+target: "Position Y (%)"
+status: final
+
+<scaleAll>
+source: "Scale (%)"
+target: "Scale (%)"
+status: final
+
+<width>
+source: "Width (%)"
+target: "Width (%)"
+status: final
+
+<height>
+source: "Height (%)"
+target: "Height (%)"
+status: final
+
+<rotate>
+source: "Rotation (°)"
+target: "Rotation (°)"
+status: final
+
+<skewX>
+source: "Skew X (°)"
+target: "Skew X (°)"
+status: final
+
+<skewY>
+source: "Skew Y (°)"
+target: "Skew Y (°)"
+status: final
+
+<opacity>
+source: "Opacity (%)"
+target: "Opacity (%)"
+status: final
+
+<cropLeft>
+source: "Left (%)"
+target: "Left (%)"
+status: final
+
+<cropTop>
+source: "Top (%)"
+target: "Top (%)"
+status: final
+
+<cropRight>
+source: "Right (%)"
+target: "Right (%)"
+status: final
+
+<cropBottom>
+source: "Bottom (%)"
+target: "Bottom (%)"
+status: final
+
+<tlX>
+source: "Top left X"
+target: "Top left X"
+status: final
+
+<tlY>
+source: "Top left Y"
+target: "Top left Y"
+status: final
+
+<trX>
+source: "Top right X"
+target: "Top right X"
+status: final
+
+<trY>
+source: "Top right Y"
+target: "Top right Y"
+status: final
+
+<blX>
+source: "Bottom left X"
+target: "Bottom left X"
+status: final
+
+<blY>
+source: "Bottom left Y"
+target: "Bottom left Y"
+status: final
+
+<brX>
+source: "Bottom right X"
+target: "Bottom right X"
+status: final
+
+<brY>
+source: "Bottom right Y"
+target: "Bottom right Y"
+status: final
+
+<audioOnly>
+source: "Audio only · Black background"
+target: "Audio only · Black background"
+status: final
+
+<recognizeOriginal>
+source: "Transcribe original audio to subtitles"
+target: "Transcribe original audio to subtitles"
+status: final
+
+<captionConflict>
+source: "Transcription overlaps existing lines. Adjust times first."
+target: "Transcription overlaps existing lines. Adjust times first."
+status: final
+
+<inspector>
+source: "Inspector"
+target: "Inspector"
+status: final
+
+<resetLayout>
+source: "Reset layout"
+target: "Reset layout"
+status: final
+
+<audio>
+source: "Audio"
+target: "Audio"
+status: final
+
+<music>
+source: "Music"
+target: "Music"
+status: final
+
+<sfx>
+source: "Sound effects"
+target: "Sound effects"
+status: final
+
+<stream>
+source: "Audio track"
+target: "Audio track"
+status: final
+
+<linkCaption>
+source: "Link at caption start"
+target: "Link at caption start"
+status: final
+
+<linkVoice>
+source: "Link at audio start"
+target: "Link at audio start"
+status: final
+
+<unlink>
+source: "Unlink"
+target: "Unlink"
+status: final
+
+<linkHint>
+source: "Ctrl-select a caption and audio, then link them in the timeline toolbar."
+target: "Ctrl-select a caption and audio, then link them in the timeline toolbar."
+status: final
+
+<linked>
+source: "Linked to audio"
+target: "Linked to audio"
+status: final
+
+<micAccess>
+source: "Allow microphone access and refresh inputs"
+target: "Allow microphone access and refresh inputs"
+status: final
+
+<silent>
+source: "No microphone signal detected. Check the selected input and its volume."
+target: "No microphone signal detected. Check the selected input and its volume."
+status: final
+
+<monitorTake>
+source: "Play recording"
+target: "Play recording"
+status: final
+
+<moveClip>
+source: "Drag to overwrite. Shift-drag to insert at a clip boundary. Hold Alt to bypass snapping."
+target: "Drag to overwrite. Shift-drag to insert at a clip boundary. Hold Alt to bypass snapping."
+status: final
+
+<insertEdit>
+source: "Insert"
+target: "Insert"
+status: final
+
+<overwriteEdit>
+source: "Overwrite"
+target: "Overwrite"
+status: final
+
+<dragClip>
+source: "Drag clip"
+target: "Drag clip"
+status: final
+
+<insertDrag>
+source: "Insert at a clip boundary"
+target: "Insert at a clip boundary"
+status: final
+
+<fitView>
+source: "Fit"
+target: "Fit"
+status: final
+
+<actualViewSize>
+source: "Actual size"
+target: "Actual size"
+status: final
+
+<viewZoom>
+source: "Preview zoom"
+target: "Preview zoom"
+status: final
+
+<editFrame>
+source: "Move or scale"
+target: "Move or scale"
+status: final
+
+<frameTools>
+source: "Viewer tools"
+target: "Viewer tools"
+status: final
+
+<hideHandles>
+source: "Hide controls"
+target: "Hide controls"
+status: final
+
+<resetFrameFields>
+source: "Reset visible parameters at this frame"
+target: "Reset visible parameters at this frame"
+status: final
+
+<micLost>
+source: "Microphone disconnected. Select an available input."
+target: "Microphone disconnected. Select an available input."
+status: final
+
+<audioRole>
+source: "Track"
+target: "Track"
+status: final
+
+<addMusic>
+source: "Add music"
+target: "Add music"
+status: final
+
+<addSfx>
+source: "Add sound effects"
+target: "Add sound effects"
+status: final
+
+<captionDuration>
+source: "Caption duration (s)"
+target: "Caption duration (s)"
+status: final
+
+<independent>
+source: "Independent caption"
+target: "Independent caption"
+status: final
+
+<clipStart>
+source: "Timeline start (s)"
+target: "Timeline start (s)"
+status: final
+
+<zoomHint>
+source: "Wheel to scroll tracks · Ctrl + wheel to scroll horizontally · Shift + wheel to resize tracks in this group · Alt + wheel to zoom at the pointer"
+target: "Wheel to scroll tracks · Ctrl + wheel to scroll horizontally · Shift + wheel to resize tracks in this group · Alt + wheel to zoom at the pointer"
+status: final
+
+<wheel>
+source: "Wheel"
+target: "Wheel"
+status: final
+
+<scrollTracks>
+source: "Scroll tracks vertically"
+target: "Scroll tracks vertically"
+status: final
+
+<trackHeight>
+source: "Adjust track height in this group"
+target: "Adjust track height in this group"
+status: final
+
+<panTimeline>
+source: "Scroll timeline horizontally"
+target: "Scroll timeline horizontally"
+status: final
+
+<autoSpeech>
+source: "Transcribe after recording"
+target: "Transcribe after recording"
+status: final
+
+<lineWorkflow>
+source: "Line workflow"
+target: "Line workflow"
+status: final
+
+<inherit>
+source: "Language default"
+target: "Language default"
+status: final
+
+<scriptFirst>
+source: "Script first"
+target: "Script first"
+status: final
+
+<voiceFirst>
+source: "Voice first"
+target: "Voice first"
+status: final
+
+<pictureFirst>
+source: "Picture first"
+target: "Picture first"
+status: final
+
+<redo>
+source: "Redo"
+target: "Redo"
+status: final
+
+<nothingToRedo>
+source: "No edits to redo"
+target: "No edits to redo"
+status: final
+
+<projectSaved>
+source: "Project saved"
+target: "Project saved"
+status: final
+
+<blade>
+source: "Blade tool"
+target: "Blade tool"
+status: final
+
+<bladeHint>
+source: "Click the dashed line to split. Press A or Esc to exit."
+target: "Click the dashed line to split. Press A or Esc to exit."
+status: final
+
+<bladeEdge>
+source: "Move the blade farther from the clip edge."
+target: "Move the blade farther from the clip edge."
+status: final
+
+<snapping>
+source: "Snapping"
+target: "Snapping"
+status: final
+
+<snapHint>
+source: "Snap across tracks to clip edges and the playhead. Snap to the original time when changing tracks. Hold Alt to bypass."
+target: "Snap across tracks to clip edges and the playhead. Snap to the original time when changing tracks. Hold Alt to bypass."
+status: final
+
+<previousEdit>
+source: "Previous edit"
+target: "Previous edit"
+status: final
+
+<nextEdit>
+source: "Next edit"
+target: "Next edit"
+status: final
+
+<stopPlayback>
+source: "Stop playback"
+target: "Stop playback"
+status: final
+
+<seekPreview>
+source: "Preview position"
+target: "Preview position"
+status: final
+
+<pointerTool>
+source: "Selection tool"
+target: "Selection tool"
+status: final
+
+<toggleClipPick>
+source: "Toggle clip selection"
+target: "Toggle clip selection"
+status: final
+
+<addClipPick>
+source: "Add a clip to the selection"
+target: "Add a clip to the selection"
+status: final
+
+<addMarquee>
+source: "Add a selection box"
+target: "Add a selection box"
+status: final
+
+<clipClick>
+source: "Click"
+target: "Click"
+status: final
+
+<marqueeDrag>
+source: "Drag"
+target: "Drag"
+status: final
+
+<saveProject>
+source: "Save project"
+target: "Save project"
+status: final
+
+<shortcuts>
+source: "Keyboard shortcuts"
+target: "Keyboard shortcuts"
+status: final
+
+<removeSelected>
+source: "Remove selected clip"
+target: "Remove selected clip"
+status: final
+
+<rippleDelete>
+source: "Ripple delete selected clip"
+target: "Ripple delete selected clip"
+status: final
+
+<addAudioTrack>
+source: "Add audio track"
+target: "Add audio track"
+status: final
+
+<audioTrackFormat>
+source: "Audio track format"
+target: "Audio track format"
+status: final
+
+<addVideoTrack>
+source: "Add video track"
+target: "Add video track"
+status: final
+
+<resizeCaptionTracks>
+source: "Resize the caption and narration group and the video tracks"
+target: "Resize the caption and narration group and the video tracks"
+status: final
+
+<resizeTrackLabels>
+source: "Resize track titles"
+target: "Resize track titles"
+status: final
+
+<resizeVideoTracks>
+source: "Resize video and audio tracks"
+target: "Resize video and audio tracks"
+status: final
+
+<importSound>
+source: "Import audio here"
+target: "Import audio here"
+status: final
+
+<importAudio>
+source: "Import audio"
+target: "Import audio"
+status: final
+
+<collapse>
+source: "Collapse"
+target: "Collapse"
+status: final
+
+<expand>
+source: "Expand"
+target: "Expand"
+status: final
+
+<maximizePane>
+source: "Maximize panel"
+target: "Maximize panel"
+status: final
+
+<restorePane>
+source: "Restore panel"
+target: "Restore panel"
+status: final
+
+<trackName>
+source: "Track name"
+target: "Track name"
+status: final
+
+<audioTrack>
+source: "Audio track"
+target: "Audio track"
+status: final
+
+<videoTrack>
+source: "Video track"
+target: "Video track"
+status: final
+
+<muteTrack>
+source: "Mute track"
+target: "Mute track"
+status: final
+
+<unmuteTrack>
+source: "Unmute track"
+target: "Unmute track"
+status: final
+
+<showTrack>
+source: "Show track"
+target: "Show track"
+status: final
+
+<hideTrack>
+source: "Hide track"
+target: "Hide track"
+status: final
+
+<trackLimit>
+source: "Track limit reached"
+target: "Track limit reached"
+status: final
+
+<addTrack>
+source: "Add track"
+target: "Add track"
+status: final
+
+<seekFrame>
+source: "Previous / next frame"
+target: "Previous / next frame"
+status: final
+
+<playPause>
+source: "Play / pause"
+target: "Play / pause"
+status: final
+
+<renameTrackHint>
+source: "Double-click to rename"
+target: "Double-click to rename"
+status: final
+
+<trackSortHint>
+source: "Drag up or down to reorder"
+target: "Drag up or down to reorder"
+status: final
+
+<dragMediaTrack>
+source: "Drag up or down to reorder, or right to delete"
+target: "Drag up or down to reorder, or right to delete"
+status: final
+
+<dragCloseTrack>
+source: "Drag right to close this track"
+target: "Drag right to close this track"
+status: final
+
+<dropDeleteTrack>
+source: "Drag here to delete the track and its clips"
+target: "Drag here to delete the track and its clips"
+status: final
+
+<releaseDeleteTrack>
+source: "Release to delete the track and its clips"
+target: "Release to delete the track and its clips"
+status: final
+
+<dropCloseTrack>
+source: "Drag here to close the track and keep its contents"
+target: "Drag here to close the track and keep its contents"
+status: final
+
+<releaseCloseTrack>
+source: "Release to close the track and keep its contents"
+target: "Release to close the track and keep its contents"
+status: final
+
+<dragCancel>
+source: "Esc to cancel"
+target: "Esc to cancel"
+status: final
+
+<lastVideoTrack>
+source: "Keep at least one video track"
+target: "Keep at least one video track"
+status: final
+
+<lastAudioTrack>
+source: "Keep at least one audio track"
+target: "Keep at least one audio track"
+status: final
+
+<trackChanged>
+source: "The timeline changed. Drag the track again."
+target: "The timeline changed. Drag the track again."
+status: final
+
+<trackMoveLocked>
+source: "Unlock the affected tracks first"
+target: "Unlock the affected tracks first"
+status: final
+
+<clipCollision>
+source: "Move the selection to an open space on these tracks."
+target: "Move the selection to an open space on these tracks."
+status: final
+
+<deleteClips>
+source: "Delete %count% selected clips"
+target: "Delete %count% selected clips"
+status: final
+
+<clipLinks>
+source: "%count% linked clips are outside your selection. Original files will be kept."
+target: "%count% linked clips are outside your selection. Original files will be kept."
+status: final
+
+<deleteTrack>
+source: "Delete track"
+target: "Delete track"
+status: final
+
+<oneTrackClip>
+source: "1 clip"
+target: "1 clip"
+status: final
+
+<trackClipCount>
+source: "%count% clips"
+target: "%count% clips"
+status: final
+
+<linkedTrackCount>
+source: "Linked clips on other tracks (%count%) will be affected. Original media files will be kept."
+target: "Linked clips on other tracks (%count%) will be affected. Original media files will be kept."
+status: final
+
+<unlinkTrack>
+source: "Unlink and keep the other clips"
+target: "Unlink and keep the other clips"
+status: final
+
+<deleteLinkedTrack>
+source: "Also delete linked clips on other tracks"
+target: "Also delete linked clips on other tracks"
+status: final
+
+<effects>
+source: "Effects"
+target: "Effects"
+status: final
+
+<filters>
+source: "Filters"
+target: "Filters"
+status: final
+
+<brightness>
+source: "Brightness (%)"
+target: "Brightness (%)"
+status: final
+
+<contrast>
+source: "Contrast (%)"
+target: "Contrast (%)"
+status: final
+
+<saturation>
+source: "Saturation (%)"
+target: "Saturation (%)"
+status: final
+
+<hue>
+source: "Hue (°)"
+target: "Hue (°)"
+status: final
+
+<blur>
+source: "Blur (px)"
+target: "Blur (px)"
+status: final
+
+<grayscale>
+source: "Grayscale (%)"
+target: "Grayscale (%)"
+status: final
+
+<sepia>
+source: "Sepia (%)"
+target: "Sepia (%)"
+status: final
+
+<invert>
+source: "Invert (%)"
+target: "Invert (%)"
+status: final
+
+<resetFilters>
+source: "Reset filters"
+target: "Reset filters"
+status: final
+
+<resetMotion>
+source: "Reset motion parameters"
+target: "Reset motion parameters"
+status: final
+
+<motionStart>
+source: "Initial scene type"
+target: "Initial scene type"
+status: final
+
+<motionNew>
+source: "New motion scene"
+target: "New motion scene"
+status: final
+
+<motionEdit>
+source: "Edit shared scene"
+target: "Edit shared scene"
+status: final
+
+<motionName>
+source: "Scene name"
+target: "Scene name"
+status: final
+
+<motionTime>
+source: "Source time"
+target: "Source time"
+status: final
+
+<motionDuration>
+source: "Duration (s)"
+target: "Duration (s)"
+status: final
+
+<motionKind>
+source: "Object type"
+target: "Object type"
+status: final
+
+<motionObject>
+source: "Object"
+target: "Object"
+status: final
+
+<motionShape>
+source: "Geometry"
+target: "Geometry"
+status: final
+
+<motionLines>
+source: "LaTeX, one step per line"
+target: "LaTeX, one step per line"
+status: final
+
+<motionStep>
+source: "Animation step"
+target: "Animation step"
+status: final
+
+<motionDropObject>
+source: "Remove object"
+target: "Remove object"
+status: final
+
+<motionShared>
+source: "Clips sharing this scene"
+target: "Clips sharing this scene"
+status: final
+
+<motionHint>
+source: "Use JSON to edit object IDs, camera parameters, data and timing. Click a saved scene in the media bin to add a clip."
+target: "Use JSON to edit object IDs, camera parameters, data and timing. Click a saved scene in the media bin to add a clip."
+status: final
+
+<motionJSON>
+source: "Scene JSON"
+target: "Scene JSON"
+status: final
+
+<motionRemove>
+source: "Remove scene"
+target: "Remove scene"
+status: final
+
+<motionRemoveConfirm>
+source: "Remove this unused scene from the project?"
+target: "Remove this unused scene from the project?"
+status: final
+
+<motionCopy>
+source: "Save a copy"
+target: "Save a copy"
+status: final
+
+<cameraFov>
+source: "Camera field of view (°)"
+target: "Camera field of view (°)"
+status: final
+
+<motion_color>
+source: "Color"
+target: "Color"
+status: final
+
+<motion_scale>
+source: "Scale"
+target: "Scale"
+status: final
+
+<motion_text>
+source: "Text"
+target: "Text"
+status: final
+
+<motionDetails>
+source: "Object and camera settings"
+target: "Object and camera settings"
+status: final
+
+<motionInvalidData>
+source: "Enter a valid JSON array."
+target: "Enter a valid JSON array."
+status: final
+
+<motionParam_type>
+source: "Light type"
+target: "Light type"
+status: final
+
+<motionParam_fontSize>
+source: "Font size"
+target: "Font size"
+status: final
+
+<motionParam_progress>
+source: "Progress (0–1)"
+target: "Progress (0–1)"
+status: final
+
+<motionParam_x>
+source: "X range"
+target: "X range"
+status: final
+
+<motionParam_y>
+source: "Y range"
+target: "Y range"
+status: final
+
+<motionParam_stroke>
+source: "Line width"
+target: "Line width"
+status: final
+
+<motionParam_points>
+source: "Points (JSON)"
+target: "Points (JSON)"
+status: final
+
+<motionParam_closed>
+source: "Close path"
+target: "Close path"
+status: final
+
+<motionParam_from>
+source: "Start point"
+target: "Start point"
+status: final
+
+<motionParam_to>
+source: "End point"
+target: "End point"
+status: final
+
+<motionParam_radius>
+source: "Radius"
+target: "Radius"
+status: final
+
+<motionParam_length>
+source: "Miss length"
+target: "Miss length"
+status: final
+
+<motionParam_size>
+source: "Grid size"
+target: "Grid size"
+status: final
+
+<motionParam_position>
+source: "Position"
+target: "Position"
+status: final
+
+<motionParam_rotation>
+source: "Rotation (°)"
+target: "Rotation (°)"
+status: final
+
+<motionParam_scale>
+source: "Scale"
+target: "Scale"
+status: final
+
+<motionParam_angle>
+source: "Angle (°)"
+target: "Angle (°)"
+status: final
+
+<motionParam_color>
+source: "Color"
+target: "Color"
+status: final
+
+<motionParam_opacity>
+source: "Opacity (0–1)"
+target: "Opacity (0–1)"
+status: final
+
+<motionParam_at>
+source: "Start (s)"
+target: "Start (s)"
+status: final
+
+<motionParam_duration>
+source: "Duration (s)"
+target: "Duration (s)"
+status: final
+
+<motionParam_ease>
+source: "Easing"
+target: "Easing"
+status: final
+
+<motionChoice_linear>
+source: "Linear"
+target: "Linear"
+status: final
+
+<motionChoice_smooth>
+source: "Smooth"
+target: "Smooth"
+status: final
+
+<motionChoice_in>
+source: "Ease in"
+target: "Ease in"
+status: final
+
+<motionChoice_out>
+source: "Ease out"
+target: "Ease out"
+status: final
+
+<motionChoice_hold>
+source: "Hold"
+target: "Hold"
+status: final
+
+<motionParameters>
+source: "Motion parameters"
+target: "Motion parameters"
+status: final
+
+<chapterText>
+source: "Chapter title"
+target: "Chapter title"
+status: final
+
+<seedRadius>
+source: "Moon radius"
+target: "Moon radius"
+status: final
+
+<canvasColor>
+source: "Canvas color"
+target: "Canvas color"
+status: final
+
+<captionStyle>
+source: "Caption style"
+target: "Caption style"
+status: final
+
+<resetStyle>
+source: "Reset style"
+target: "Reset style"
+status: final
+
+<captionFont>
+source: "Font"
+target: "Font"
+status: final
+
+<caption_color>
+source: "Text color"
+target: "Text color"
+status: final
+
+<caption_size>
+source: "Font size (px)"
+target: "Font size (px)"
+status: final
+
+<caption_outline>
+source: "Outline (px)"
+target: "Outline (px)"
+status: final
+
+<caption_outlineColor>
+source: "Outline color"
+target: "Outline color"
+status: final
+
+<caption_bottom>
+source: "Bottom margin (%)"
+target: "Bottom margin (%)"
+status: final
+
+<caption_background>
+source: "Background"
+target: "Background"
+status: final
+
+<caption_backgroundOpacity>
+source: "Background opacity (%)"
+target: "Background opacity (%)"
+status: final
+
+<addMarker>
+source: "Add marker"
+target: "Add marker"
+status: final
+
+<removeMarker>
+source: "Remove marker"
+target: "Remove marker"
+status: final
+
+<nextMarker>
+source: "Next marker"
+target: "Next marker"
+status: final
+
+<previousMarker>
+source: "Previous marker"
+target: "Previous marker"
+status: final
+
+<zoomSelection>
+source: "Zoom to selected clip"
+target: "Zoom to selected clip"
+status: final
+
+<monitorVolume>
+source: "Monitor volume"
+target: "Monitor volume"
+status: final
+
+<dim>
+source: "Dim monitoring by 20 dB"
+target: "Dim monitoring by 20 dB"
+status: final
+
+<marker>
+source: "Timeline marker"
+target: "Timeline marker"
+status: final
+
+<markerTime>
+source: "Time"
+target: "Time"
+status: final
+
+<markerDuration>
+source: "Duration"
+target: "Duration"
+status: final
+
+<markerDuplicateTime>
+source: "A marker already exists at this frame."
+target: "A marker already exists at this frame."
+status: final
+
+<markerInvalidTime>
+source: "Enter a valid timecode within the timeline."
+target: "Enter a valid timecode within the timeline."
+status: final
+
+<markerInvalidDuration>
+source: "Enter a duration of at least one frame within the timeline."
+target: "Enter a duration of at least one frame within the timeline."
+status: final
+
+<markerName>
+source: "Name"
+target: "Name"
+status: final
+
+<markerNotes>
+source: "Notes"
+target: "Notes"
+status: final
+
+<markerKeywords>
+source: "Keywords"
+target: "Keywords"
+status: final
+
+<markerDone>
+source: "Done"
+target: "Done"
+status: final
+
+<markerColor>
+source: "Marker color"
+target: "Marker color"
+status: final
+
+<markerColorBlue>
+source: "Blue"
+target: "Blue"
+status: final
+
+<markerColorCyan>
+source: "Cyan"
+target: "Cyan"
+status: final
+
+<markerColorGreen>
+source: "Green"
+target: "Green"
+status: final
+
+<markerColorYellow>
+source: "Yellow"
+target: "Yellow"
+status: final
+
+<markerColorRed>
+source: "Red"
+target: "Red"
+status: final
+
+<markerColorPink>
+source: "Pink"
+target: "Pink"
+status: final
+
+<markerColorPurple>
+source: "Purple"
+target: "Purple"
+status: final
+
+<markerColorMagenta>
+source: "Magenta"
+target: "Magenta"
+status: final
+
+<markerColorRose>
+source: "Rose"
+target: "Rose"
+status: final
+
+<markerColorLavender>
+source: "Lavender"
+target: "Lavender"
+status: final
+
+<markerColorSky>
+source: "Sky blue"
+target: "Sky blue"
+status: final
+
+<markerColorMint>
+source: "Mint green"
+target: "Mint green"
+status: final
+
+<markerColorLemon>
+source: "Lemon yellow"
+target: "Lemon yellow"
+status: final
+
+<markerColorSand>
+source: "Sand"
+target: "Sand"
+status: final
+
+<markerColorCocoa>
+source: "Cocoa"
+target: "Cocoa"
+status: final
+
+<markerColorCream>
+source: "Cream"
+target: "Cream"
+status: final
+
+<dynamicZoom>
+source: "Dynamic zoom"
+target: "Dynamic zoom"
+status: final
+
+<zoomFrom>
+source: "Start (%)"
+target: "Start (%)"
+status: final
+
+<zoomTo>
+source: "End (%)"
+target: "End (%)"
+status: final
+
+<swapZoom>
+source: "Reverse zoom"
+target: "Reverse zoom"
+status: final
+
+<enableZoom>
+source: "Apply zoom"
+target: "Apply zoom"
+status: final
+
+<clearZoom>
+source: "Remove dynamic zoom"
+target: "Remove dynamic zoom"
+status: final
+
+<quickEffects>
+source: "Quick effects"
+target: "Quick effects"
+status: final
+
+<frameTransform>
+source: "Transform"
+target: "Transform"
+status: final
+
+<voiceSettings>
+source: "Recording settings"
+target: "Recording settings"
+status: final
+
+<linkAV>
+source: "Link video and audio"
+target: "Link video and audio"
+status: final
+
+<unlinkAV>
+source: "Unlink video and audio"
+target: "Unlink video and audio"
+status: final
+
+<linkAVHint>
+source: "Ctrl/⌘-select a video and audio clips, then link them. Unlink to edit independently."
+target: "Ctrl/⌘-select a video and audio clips, then link them. Unlink to edit independently."
+status: final
+
+<linkedAV>
+source: "Linked audio and video move, trim, split and delete together. Use the chain button to unlink."
+target: "Linked audio and video move, trim, split and delete together. Use the chain button to unlink."
+status: final
+
+<linkBounds>
+source: "Linked media would exceed its bounds. Adjust the edit or unlink first."
+target: "Linked media would exceed its bounds. Adjust the edit or unlink first."
+status: final
+
+<switchProject>
+source: "Switch project"
+target: "Switch project"
+status: final
+
+<shortcutEdit>
+source: "Editing"
+target: "Editing"
+status: final
+
+<shortcutPlayback>
+source: "Playback"
+target: "Playback"
+status: final
+
+<shortcutProject>
+source: "Project"
+target: "Project"
+status: final
+
+<jumpEnds>
+source: "Start / end"
+target: "Start / end"
+status: final
+
+<skipSnap>
+source: "Temporarily disable snapping"
+target: "Temporarily disable snapping"
+status: final
+
+<shortcutNavigation>
+source: "Navigation"
+target: "Navigation"
+status: final
+
+<projectSettings>
+source: "Project settings"
+target: "Project settings"
+status: final
+
+<ps_format>
+source: "Timeline format"
+target: "Timeline format"
+status: final
+
+<ps_preset>
+source: "Resolution"
+target: "Resolution"
+status: final
+
+<ps_custom>
+source: "Custom"
+target: "Custom"
+status: final
+
+<ps_width>
+source: "Width (px)"
+target: "Width (px)"
+status: final
+
+<ps_height>
+source: "Height (px)"
+target: "Height (px)"
+status: final
+
+<ps_fps>
+source: "Timeline frame rate"
+target: "Timeline frame rate"
+status: final
+
+<ps_exportFps>
+source: "Output frame rate"
+target: "Output frame rate"
+status: final
+
+<ps_image>
+source: "Scaling & retiming"
+target: "Scaling & retiming"
+status: final
+
+<ps_fit>
+source: "Image scaling"
+target: "Image scaling"
+status: final
+
+<ps_filter>
+source: "Resize filter"
+target: "Resize filter"
+status: final
+
+<ps_retime>
+source: "Frame interpolation"
+target: "Frame interpolation"
+status: final
+
+<ps_contain>
+source: "Fit"
+target: "Fit"
+status: final
+
+<ps_cover>
+source: "Fill"
+target: "Fill"
+status: final
+
+<ps_stretch>
+source: "Stretch"
+target: "Stretch"
+status: final
+
+<ps_nearest>
+source: "Nearest neighbor"
+target: "Nearest neighbor"
+status: final
+
+<ps_bilinear>
+source: "Bilinear"
+target: "Bilinear"
+status: final
+
+<ps_bicubic>
+source: "Bicubic"
+target: "Bicubic"
+status: final
+
+<ps_sample>
+source: "Frame sampling"
+target: "Frame sampling"
+status: final
+
+<ps_blend>
+source: "Frame blending"
+target: "Frame blending"
+status: final
+
+<ps_flow>
+source: "Optical flow"
+target: "Optical flow"
+status: final
+
+<ps_flowNote>
+source: "Optical flow takes longer to preview and export. Fast motion may cause ghosting."
+target: "Optical flow takes longer to preview and export. Fast motion may cause ghosting."
+status: final
+
+<ps_imageNote>
+source: "Scaling and interpolation apply to footage during preview and export."
+target: "Scaling and interpolation apply to footage during preview and export."
+status: final
+
+<ps_quality>
+source: "Preview resolution"
+target: "Preview resolution"
+status: final
+
+<ps_background>
+source: "Background"
+target: "Background"
+status: final
+
+<ps_grid>
+source: "Grid"
+target: "Grid"
+status: final
+
+<ps_guides>
+source: "Safe areas"
+target: "Safe areas"
+status: final
+
+<ps_sampleRate>
+source: "Sample rate"
+target: "Sample rate"
+status: final
+
+<ps_channels>
+source: "Output channels"
+target: "Output channels"
+status: final
+
+<ps_mono>
+source: "Mono"
+target: "Mono"
+status: final
+
+<ps_stereo>
+source: "Stereo"
+target: "Stereo"
+status: final
+
+<ps_defaults>
+source: "Restore defaults"
+target: "Restore defaults"
+status: final
+
+<ps_monitor>
+source: "Video monitoring"
+target: "Video monitoring"
+status: final
+
+<ps_cache>
+source: "Media & render cache"
+target: "Media & render cache"
+status: final
+
+<ps_captureTab>
+source: "Capture & playback"
+target: "Capture & playback"
+status: final
+
+<ps_subtitles>
+source: "Subtitles"
+target: "Subtitles"
+status: final
+
+<ps_zoom>
+source: "Scale (%)"
+target: "Scale (%)"
+status: final
+
+<ps_original>
+source: "Original"
+target: "Original"
+status: final
+
+<ps_off>
+source: "Off"
+target: "Off"
+status: final
+
+<ps_proxy>
+source: "Proxy height limit"
+target: "Proxy height limit"
+status: final
+
+<ps_cacheMB>
+source: "Preview frame cache"
+target: "Preview frame cache"
+status: final
+
+<ps_proxyFormat>
+source: "Proxy and cache format"
+target: "Proxy and cache format"
+status: final
+
+<ps_cacheMode>
+source: "Timeline pre-render"
+target: "Timeline pre-render"
+status: final
+
+<cacheIdle>
+source: "Entire timeline when idle"
+target: "Entire timeline when idle"
+status: final
+
+<cacheManual>
+source: "Manual"
+target: "Manual"
+status: final
+
+<cacheRemaining>
+source: "Estimated time remaining"
+target: "Estimated time remaining"
+status: final
+
+<cacheDisk>
+source: "Pre-render timeline from playhead"
+target: "Pre-render timeline from playhead"
+status: final
+
+<ps_cacheNote>
+source: "ProRes and DNxHR require Format Extensions. A silent H.264 copy supports browser playback. Exports use original media."
+target: "ProRes and DNxHR require Format Extensions. A silent H.264 copy supports browser playback. Exports use original media."
+status: final
+
+<ps_capture>
+source: "Microphone codec"
+target: "Microphone codec"
+status: final
+
+<ps_bitrate>
+source: "Capture bitrate (kb/s)"
+target: "Capture bitrate (kb/s)"
+status: final
+
+<ps_pcm>
+source: "Recording format"
+target: "Recording format"
+status: final
+
+<ps_aac>
+source: "Export AAC (kb/s)"
+target: "Export AAC (kb/s)"
+status: final
+
+<ps_auto>
+source: "Browser default"
+target: "Browser default"
+status: final
+
+<ps_unsupported>
+source: "Unsupported microphone codec. Select the browser default."
+target: "Unsupported microphone codec. Select the browser default."
+status: final
+
+<ps_captureNote>
+source: "Record dry mono WAV at the project rate. Audio decoders follow the source. Enable headphone monitoring in the recording panel."
+target: "Record dry mono WAV at the project rate. Audio decoders follow the source. Enable headphone monitoring in the recording panel."
+status: final
+
+<ps_minChars>
+source: "Preferred minimum characters per line"
+target: "Preferred minimum characters per line"
+status: final
+
+<ps_maxChars>
+source: "Maximum characters per line"
+target: "Maximum characters per line"
+status: final
+
+<ps_linesPerCue>
+source: "Maximum rows per cue"
+target: "Maximum rows per cue"
+status: final
+
+<ps_subtitleNote>
+source: "Balance short last lines and preserve explicit breaks. Extra pages share time by character count in the viewer, video and SRT/VTT files."
+target: "Balance short last lines and preserve explicit breaks. Extra pages share time by character count in the viewer, video and SRT/VTT files."
+status: final
+
+<ps_dimensionError>
+source: "Use even dimensions from 64 to 8192."
+target: "Use even dimensions from 64 to 8192."
+status: final
+
+<ps_limitError>
+source: "The minimum cannot exceed the maximum."
+target: "The minimum cannot exceed the maximum."
+status: final
+
+<armTrack>
+source: "Arm track · Keep microphone on"
+target: "Arm track · Keep microphone on"
+status: final
+
+<disarmTrack>
+source: "Disarm track and release microphone"
+target: "Disarm track and release microphone"
+status: final
+
+<micOpening>
+source: "Opening microphone · Click to cancel"
+target: "Opening microphone · Click to cancel"
+status: final
+
+<micStarting>
+source: "Opening microphone…"
+target: "Opening microphone…"
+status: final
+
+<dl_deliver>
+source: "Deliver"
+target: "Deliver"
+status: final
+
+<dl_back>
+source: "Back to editing"
+target: "Back to editing"
+status: final
+
+<dl_settings>
+source: "Render settings"
+target: "Render settings"
+status: final
+
+<dl_preset>
+source: "Preset"
+target: "Preset"
+status: final
+
+<dl_master>
+source: "Project settings"
+target: "Project settings"
+status: final
+
+<dl_share>
+source: "Web video"
+target: "Web video"
+status: final
+
+<dl_archive>
+source: "Editing master"
+target: "Editing master"
+status: final
+
+<dl_animation>
+source: "Animated image"
+target: "Animated image"
+status: final
+
+<dl_music>
+source: "Audio only"
+target: "Audio only"
+status: final
+
+<dl_name>
+source: "File name"
+target: "File name"
+status: final
+
+<dl_folder>
+source: "Location"
+target: "Location"
+status: final
+
+<dl_choose>
+source: "Choose folder"
+target: "Choose folder"
+status: final
+
+<dl_folder_openError>
+source: "Could not open the system folder picker."
+target: "Could not open the system folder picker."
+status: final
+
+<dl_default>
+source: "Use default folder"
+target: "Use default folder"
+status: final
+
+<dl_single>
+source: "Single clip"
+target: "Single clip"
+status: final
+
+<dl_multiple>
+source: "Individual clips"
+target: "Individual clips"
+status: final
+
+<dl_source>
+source: "Export each visible clip with its transforms, color and linked or source audio."
+target: "Export each visible clip with its transforms, color and linked or source audio."
+status: final
+
+<dl_codec>
+source: "Codec"
+target: "Codec"
+status: final
+
+<dl_container>
+source: "Format"
+target: "Format"
+status: final
+
+<dl_encoder>
+source: "Encoder"
+target: "Encoder"
+status: final
+
+<dl_bitrate>
+source: "Bit rate (kb/s)"
+target: "Bit rate (kb/s)"
+status: final
+
+<dl_auto>
+source: "Automatic"
+target: "Automatic"
+status: final
+
+<dl_video>
+source: "Export video"
+target: "Export video"
+status: final
+
+<dl_audio>
+source: "Export audio"
+target: "Export audio"
+status: final
+
+<dl_burn>
+source: "Burn into video"
+target: "Burn into video"
+status: final
+
+<dl_sidecar>
+source: "Subtitle file"
+target: "Subtitle file"
+status: final
+
+<dl_off>
+source: "Off"
+target: "Off"
+status: final
+
+<dl_images>
+source: "This image format has no audio track."
+target: "This image format has no audio track."
+status: final
+
+<dl_allLanguages>
+source: "All project languages"
+target: "All project languages"
+status: final
+
+<dl_add>
+source: "Add to export queue"
+target: "Add to export queue"
+status: final
+
+<dl_queue>
+source: "Export queue"
+target: "Export queue"
+status: final
+
+<dl_empty>
+source: "No export jobs"
+target: "No export jobs"
+status: final
+
+<dl_hint>
+source: "Choose settings on the left, then add a job."
+target: "Choose settings on the left, then add a job."
+status: final
+
+<dl_run>
+source: "Export selected"
+target: "Export selected"
+status: final
+
+<dl_all>
+source: "Export all"
+target: "Export all"
+status: final
+
+<dl_queued>
+source: "Ready"
+target: "Ready"
+status: final
+
+<dl_waiting>
+source: "Waiting"
+target: "Waiting"
+status: final
+
+<dl_running>
+source: "Rendering"
+target: "Rendering"
+status: final
+
+<dl_cancelRender>
+source: "Cancel export"
+target: "Cancel export"
+status: final
+
+<dl_confirmCancel>
+source: "Cancel this export at the next safe point? Completed files will be kept."
+target: "Cancel this export at the next safe point? Completed files will be kept."
+status: final
+
+<dl_cancelFailed>
+source: "Could not cancel this run. Check the queue for its latest status."
+target: "Could not cancel this run. Check the queue for its latest status."
+status: final
+
+<dl_stopping>
+source: "Stopping…"
+target: "Stopping…"
+status: final
+
+<dl_cancelled>
+source: "Cancelled"
+target: "Cancelled"
+status: final
+
+<dl_publish>
+source: "Saving files"
+target: "Saving files"
+status: final
+
+<dl_done>
+source: "Export complete"
+target: "Export complete"
+status: final
+
+<dl_error>
+source: "Export failed"
+target: "Export failed"
+status: final
+
+<dl_prepare>
+source: "Preparing"
+target: "Preparing"
+status: final
+
+<dl_mix>
+source: "Mixing audio"
+target: "Mixing audio"
+status: final
+
+<dl_frameETA>
+source: "Time left in this pass"
+target: "Time left in this pass"
+status: final
+
+<dl_throughput>
+source: "Rendering speed"
+target: "Rendering speed"
+status: final
+
+<dl_recoveries>
+source: "Resumes"
+target: "Resumes"
+status: final
+
+<dl_frames>
+source: "Rendering frames"
+target: "Rendering frames"
+status: final
+
+<dl_finish>
+source: "Writing files"
+target: "Writing files"
+status: final
+
+<dl_remove>
+source: "Remove job from queue"
+target: "Remove job from queue"
+status: final
+
+<dl_strip>
+source: "Timeline clips"
+target: "Timeline clips"
+status: final
+
+<dl_tracks>
+source: "Delivery timeline"
+target: "Delivery timeline"
+status: final
+
+<dl_local>
+source: "Track switches apply to preview and new jobs only."
+target: "Track switches apply to preview and new jobs only."
+status: final
+
+<dl_hardware>
+source: "Hardware"
+target: "Hardware"
+status: final
+
+<dl_noHardware>
+source: "No compatible hardware encoder detected."
+target: "No compatible hardware encoder detected."
+status: final
+
+<dl_offline>
+source: "Lost connection to the renderer. Reconnecting…"
+target: "Lost connection to the renderer. Reconnecting…"
+status: final
+
+<dl_interrupted>
+source: "The renderer restarted. Check the output folder and add the interrupted job again."
+target: "The renderer restarted. Check the output folder and add the interrupted job again."
+status: final
+
+<dl_invalid>
+source: "Select an output and enter a valid file name."
+target: "Select an output and enter a valid file name."
+status: final
+
+<dl_noCaption>
+source: "No enabled subtitles in this language."
+target: "No enabled subtitles in this language."
+status: final
+
+<dl_noSource>
+source: "No visible source clips."
+target: "No visible source clips."
+status: final
+
+<dl_captions>
+source: "Export subtitles"
+target: "Export subtitles"
+status: final
+
+<dl_muted>
+source: "Silent"
+target: "Silent"
+status: final
+
+<dl_live>
+source: "Live render"
+target: "Live render"
+status: final
+
+<dl_noOutput>
+source: "No matching audio or subtitles to export"
+target: "No matching audio or subtitles to export"
+status: final
+
+<dl_stale>
+source: "The project changed. Add this task again."
+target: "The project changed. Add this task again."
+status: final
+
+<dl_stall>
+source: "No new frames for 120 seconds. Check the decoder and encoder."
+target: "No new frames for 120 seconds. Check the decoder and encoder."
+status: final
+
+<dl_crash>
+source: "The render browser crashed."
+target: "The render browser crashed."
+status: final
+
+<dl_noAudio>
+source: "No audible clips. Check the audio track switches."
+target: "No audible clips. Check the audio track switches."
+status: final
+
+<dl_timeout>
+source: "The encoder timed out. Check disk space and encoder availability."
+target: "The encoder timed out. Check disk space and encoder availability."
+status: final
+
+<dl_clips>
+source: "Clips"
+target: "Clips"
+status: final
+
+<dl_timeline>
+source: "Timeline"
+target: "Timeline"
+status: final
+
+<dl_edit>
+source: "Edit job"
+target: "Edit job"
+status: final
+
+<dl_editing>
+source: "Editing"
+target: "Editing"
+status: final
+
+<dl_job>
+source: "Job"
+target: "Job"
+status: final
+
+<dl_update>
+source: "Update job"
+target: "Update job"
+status: final
+
+<dl_new>
+source: "Add new job"
+target: "Add new job"
+status: final
+
+<dl_size>
+source: "Estimated size"
+target: "Estimated size"
+status: final
+
+<dl_chapters>
+source: "Chapters"
+target: "Chapters"
+status: final
+
+<dl_boardChapters>
+source: "Marked shot titles"
+target: "Marked shot titles"
+status: final
+
+<dl_markerChapters>
+source: "Named timeline markers"
+target: "Named timeline markers"
+status: final
+
+<dl_customChapters>
+source: "Supplied titles"
+target: "Supplied titles"
+status: final
+
+<dl_reviewChapters>
+source: "Review chapter titles before export"
+target: "Review chapter titles before export"
+status: final
+
+<dl_fast>
+source: "Optimize for web"
+target: "Optimize for web"
+status: final
+
+<dl_advanced>
+source: "Advanced settings"
+target: "Advanced settings"
+status: final
+
+<dl_keyframe>
+source: "Keyframe interval"
+target: "Keyframe interval"
+status: final
+
+<dl_resolution>
+source: "Timeline resolution"
+target: "Timeline resolution"
+status: final
+
+<dl_normalize>
+source: "Audio normalization"
+target: "Audio normalization"
+status: final
+
+<dl_lufs>
+source: "Target loudness"
+target: "Target loudness"
+status: final
+
+<dl_av1>
+source: "AV1 · MKV"
+target: "AV1 · MKV"
+status: final
+
+<dl_hevc>
+source: "H.265 · MP4"
+target: "H.265 · MP4"
+status: final
+
+<dl_gif>
+source: "Animated GIF"
+target: "Animated GIF"
+status: final
+
+<dl_render>
+source: "Render"
+target: "Render"
+status: final
+
+<dl_solo>
+source: "Solo"
+target: "Solo"
+status: final
+
+<dl_compact>
+source: "Compact tracks"
+target: "Compact tracks"
+status: final
+
+<dl_fit>
+source: "Fit"
+target: "Fit"
+status: final
+
+<dl_range>
+source: "In and out"
+target: "In and out"
+status: final
+
+<dl_whole>
+source: "Entire timeline"
+target: "Entire timeline"
+status: final
+
+<dl_zoom>
+source: "Timeline zoom"
+target: "Timeline zoom"
+status: final
+
+<dl_inZoom>
+source: "Zoom in"
+target: "Zoom in"
+status: final
+
+<dl_outZoom>
+source: "Zoom out"
+target: "Zoom out"
+status: final
+
+<dl_view>
+source: "Viewer magnification"
+target: "Viewer magnification"
+status: final
+
+<dl_in>
+source: "In"
+target: "In"
+status: final
+
+<dl_out>
+source: "Out"
+target: "Out"
+status: final
+
+<dl_duration>
+source: "Duration"
+target: "Duration"
+status: final
+
+<dl_previousCut>
+source: "Previous edit"
+target: "Previous edit"
+status: final
+
+<dl_nextCut>
+source: "Next edit"
+target: "Next edit"
+status: final
+
+<dl_reverse>
+source: "Play reverse"
+target: "Play reverse"
+status: final
+
+<dl_loop>
+source: "Loop"
+target: "Loop"
+status: final
+
+<dl_stop>
+source: "Stop"
+target: "Stop"
+status: final
+
+<dl_noClips>
+source: "No video clips"
+target: "No video clips"
+status: final
+
+<dl_simple>
+source: "Simple"
+target: "Simple"
+status: final
+
+<dl_advancedMode>
+source: "Advanced"
+target: "Advanced"
+status: final
+
+<dl_control>
+source: "Rate control and keyframes"
+target: "Rate control and keyframes"
+status: final
+
+<dl_rateControl>
+source: "Rate control"
+target: "Rate control"
+status: final
+
+<dl_cqp>
+source: "Constant QP"
+target: "Constant QP"
+status: final
+
+<dl_crf>
+source: "Constant quality (CRF)"
+target: "Constant quality (CRF)"
+status: final
+
+<dl_cbr>
+source: "Constant bit rate (CBR)"
+target: "Constant bit rate (CBR)"
+status: final
+
+<dl_vbr>
+source: "Variable bit rate (VBR)"
+target: "Variable bit rate (VBR)"
+status: final
+
+<dl_cqvbr>
+source: "Quality-targeted VBR (CQVBR)"
+target: "Quality-targeted VBR (CQVBR)"
+status: final
+
+<dl_lossless>
+source: "Lossless encoding"
+target: "Lossless encoding"
+status: final
+
+<dl_qp>
+source: "Constant QP"
+target: "Constant QP"
+status: final
+
+<dl_quality>
+source: "Quality"
+target: "Quality"
+status: final
+
+<dl_lower>
+source: "Lower values retain more detail and usually increase file size."
+target: "Lower values retain more detail and usually increase file size."
+status: final
+
+<dl_maxBitrate>
+source: "Max rate (kb/s)"
+target: "Max rate (kb/s)"
+status: final
+
+<dl_keySeconds>
+source: "Interval (s)"
+target: "Interval (s)"
+status: final
+
+<dl_keyHint>
+source: "Use 0 for automatic keyframes. The interval is rounded to whole frames."
+target: "Use 0 for automatic keyframes. The interval is rounded to whole frames."
+status: final
+
+<dl_encoderOptions>
+source: "Encoder options"
+target: "Encoder options"
+status: final
+
+<dl_profile>
+source: "Profile"
+target: "Profile"
+status: final
+
+<dl_speed>
+source: "Preset"
+target: "Preset"
+status: final
+
+<dl_tune>
+source: "Tuning"
+target: "Tuning"
+status: final
+
+<dl_hq>
+source: "High quality"
+target: "High quality"
+status: final
+
+<dl_ll>
+source: "Low latency"
+target: "Low latency"
+status: final
+
+<dl_ull>
+source: "Ultra-low latency"
+target: "Ultra-low latency"
+status: final
+
+<dl_film>
+source: "Film"
+target: "Film"
+status: final
+
+<dl_animationTune>
+source: "Animation"
+target: "Animation"
+status: final
+
+<dl_grain>
+source: "Film grain"
+target: "Film grain"
+status: final
+
+<dl_stillimage>
+source: "Still image"
+target: "Still image"
+status: final
+
+<dl_fastdecode>
+source: "Fast decode"
+target: "Fast decode"
+status: final
+
+<dl_zerolatency>
+source: "Zero latency"
+target: "Zero latency"
+status: final
+
+<dl_multipass>
+source: "Multipass"
+target: "Multipass"
+status: final
+
+<dl_disabled>
+source: "Single pass"
+target: "Single pass"
+status: final
+
+<dl_qres>
+source: "Two passes (quarter resolution)"
+target: "Two passes (quarter resolution)"
+status: final
+
+<dl_fullres>
+source: "Two passes (full resolution)"
+target: "Two passes (full resolution)"
+status: final
+
+<dl_legacy>
+source: "Two passes"
+target: "Two passes"
+status: final
+
+<dl_twopass>
+source: "Two passes (full video)"
+target: "Two passes (full video)"
+status: final
+
+<dl_passHint>
+source: "Renders twice to distribute the target bit rate across the video."
+target: "Renders twice to distribute the target bit rate across the video."
+status: final
+
+<dl_bFrames>
+source: "B-frames"
+target: "B-frames"
+status: final
+
+<dl_lookahead>
+source: "Look-ahead"
+target: "Look-ahead"
+status: final
+
+<dl_customLookahead>
+source: "Override look-ahead depth"
+target: "Override look-ahead depth"
+status: final
+
+<dl_lookaheadFrames>
+source: "Look-ahead frames"
+target: "Look-ahead frames"
+status: final
+
+<dl_aq>
+source: "Adaptive quantization"
+target: "Adaptive quantization"
+status: final
+
+<dl_spatialAQ>
+source: "Spatial adaptive quantization"
+target: "Spatial adaptive quantization"
+status: final
+
+<dl_temporalAQ>
+source: "Temporal adaptive quantization"
+target: "Temporal adaptive quantization"
+status: final
+
+<dl_aqStrength>
+source: "AQ strength"
+target: "AQ strength"
+status: final
+
+<dl_p1>
+source: "Fastest"
+target: "Fastest"
+status: final
+
+<dl_p2>
+source: "Faster"
+target: "Faster"
+status: final
+
+<dl_p3>
+source: "Fast"
+target: "Fast"
+status: final
+
+<dl_p4>
+source: "Balanced"
+target: "Balanced"
+status: final
+
+<dl_p5>
+source: "Slow (high quality)"
+target: "Slow (high quality)"
+status: final
+
+<dl_p6>
+source: "Slower"
+target: "Slower"
+status: final
+
+<dl_p7>
+source: "Slowest (best quality)"
+target: "Slowest (best quality)"
+status: final
+
+<dl_audioRate>
+source: "Target bit rate"
+target: "Target bit rate"
+status: final
+
+<dl_audioVbr>
+source: "Variable quality mode (VBR)"
+target: "Variable quality mode (VBR)"
+status: final
+
+<dl_aacCoder>
+source: "AAC coder"
+target: "AAC coder"
+status: final
+
+<dl_constrained>
+source: "Constrained VBR"
+target: "Constrained VBR"
+status: final
+
+<dl_application>
+source: "Application"
+target: "Application"
+status: final
+
+<dl_musicMode>
+source: "Music"
+target: "Music"
+status: final
+
+<dl_voip>
+source: "Speech"
+target: "Speech"
+status: final
+
+<dl_lowdelay>
+source: "Low delay"
+target: "Low delay"
+status: final
+
+<dl_best>
+source: "Highest quality"
+target: "Highest quality"
+status: final
+
+<dl_compression>
+source: "Compression level"
+target: "Compression level"
+status: final
+
+<dl_processing>
+source: "Scaling and interpolation"
+target: "Scaling and interpolation"
+status: final
+
+<dl_sourceFilter>
+source: "Resize footage"
+target: "Resize footage"
+status: final
+
+<dl_audioMode>
+source: "Output"
+target: "Output"
+status: final
+
+<dl_mode_mix>
+source: "Mix only"
+target: "Mix only"
+status: final
+
+<dl_mode_tracks>
+source: "Separate streams"
+target: "Separate streams"
+status: final
+
+<dl_mode_mixTracks>
+source: "Mix + separate streams"
+target: "Mix + separate streams"
+status: final
+
+<dl_mode_files>
+source: "Separate audio files"
+target: "Separate audio files"
+status: final
+
+<dl_mode_mixFiles>
+source: "Mix + separate files"
+target: "Mix + separate files"
+status: final
+
+<dl_laneHint>
+source: "Muted tracks and tracks excluded by Solo are skipped."
+target: "Muted tracks and tracks excluded by Solo are skipped."
+status: final
+
+<dl_audioEncoder>
+source: "Audio encoder"
+target: "Audio encoder"
+status: final
+
+<dl_embed>
+source: "Embed a selectable track"
+target: "Embed a selectable track"
+status: final
+
+<dl_textEncoding>
+source: "Text encoding"
+target: "Text encoding"
+status: final
+
+<dl_subtitleOffset>
+source: "Offset (ms)"
+target: "Offset (ms)"
+status: final
+
+<dl_offsetHint>
+source: "Positive values delay subtitles. The offset applies to all subtitle outputs."
+target: "Positive values delay subtitles. The offset applies to all subtitle outputs."
+status: final
+
+<dl_noLanes>
+source: "Select an audible track."
+target: "Select an audible track."
+status: final
+
+<dl_invalidTuning>
+source: "Check encoder settings"
+target: "Check encoder settings"
+status: final
+
+<lib_welcome>
+source: "Welcome to Scenotion"
+target: "Welcome to Scenotion"
+status: final
+
+<lib_new>
+source: "New project"
+target: "New project"
+status: final
+
+<lib_group>
+source: "New group"
+target: "New group"
+status: final
+
+<lib_import>
+source: "Import folder"
+target: "Import folder"
+status: final
+
+<lib_importHint>
+source: "Select a folder containing project.scenotion or group.scenotion."
+target: "Select a folder containing project.scenotion or group.scenotion."
+status: final
+
+<lib_recent>
+source: "Recent"
+target: "Recent"
+status: final
+
+<lib_all>
+source: "All projects"
+target: "All projects"
+status: final
+
+<lib_groups>
+source: "Project groups"
+target: "Project groups"
+status: final
+
+<lib_library>
+source: "Library"
+target: "Library"
+status: final
+
+<lib_local>
+source: "Local library"
+target: "Local library"
+status: final
+
+<lib_sample>
+source: "Sample"
+target: "Sample"
+status: final
+
+<lib_preferences>
+source: "Preferences"
+target: "Preferences"
+status: final
+
+<lib_path>
+source: "Location"
+target: "Location"
+status: final
+
+<lib_root>
+source: "Default project folder"
+target: "Default project folder"
+status: final
+
+<lib_name>
+source: "Name"
+target: "Name"
+status: final
+
+<lib_rename>
+source: "Rename"
+target: "Rename"
+status: final
+
+<lib_modified>
+source: "Last modified"
+target: "Last modified"
+status: final
+
+<lib_grid>
+source: "Grid"
+target: "Grid"
+status: final
+
+<lib_list>
+source: "List"
+target: "List"
+status: final
+
+<lib_size>
+source: "Thumbnail size"
+target: "Thumbnail size"
+status: final
+
+<lib_manage>
+source: "Manage projects"
+target: "Manage projects"
+status: final
+
+<lib_join>
+source: "Add to group"
+target: "Add to group"
+status: final
+
+<lib_members>
+source: "projects"
+target: "projects"
+status: final
+
+<lib_none>
+source: "No projects here yet"
+target: "No projects here yet"
+status: final
+
+<lib_matches>
+source: "No matching results"
+target: "No matching results"
+status: final
+
+<lib_emptyRecent>
+source: "Projects you open will appear here."
+target: "Projects you open will appear here."
+status: final
+
+<lib_emptyGroup>
+source: "Add an existing project or create one here."
+target: "Add an existing project or create one here."
+status: final
+
+<lib_emptyGroups>
+source: "Groups reference projects without moving them."
+target: "Groups reference projects without moving them."
+status: final
+
+<lib_references>
+source: "Projects stay in their original folders and can belong to multiple groups."
+target: "Projects stay in their original folders and can belong to multiple groups."
+status: final
+
+<lib_resolve>
+source: "Register these referenced project folders too?"
+target: "Register these referenced project folders too?"
+status: final
+
+<lib_missing>
+source: "Unavailable. Import the project folder again."
+target: "Unavailable. Import the project folder again."
+status: final
+
+<lib_forget>
+source: "Remove from library"
+target: "Remove from library"
+status: final
+
+<lib_confirmForget>
+source: "Remove this entry from the library? Files on disk will stay in place."
+target: "Remove this entry from the library? Files on disk will stay in place."
+status: final
+
+<lib_backup>
+source: "Back up project"
+target: "Back up project"
+status: final
+
+<lib_backed>
+source: "Backup saved"
+target: "Backup saved"
+status: final
+
+<lib_backupHint>
+source: "Includes history and local media. Collect linked originals first to move the project to another computer."
+target: "Includes history and local media. Collect linked originals first to move the project to another computer."
+status: final
+
+<lib_history>
+source: "Save points and recovery"
+target: "Save points and recovery"
+status: final
+
+<lib_snapshot>
+source: "Save a checkpoint"
+target: "Save a checkpoint"
+status: final
+
+<lib_restore>
+source: "Restore"
+target: "Restore"
+status: final
+
+<lib_restoreHint>
+source: "Restore this version? A checkpoint of the current edit will be kept."
+target: "Restore this version? A checkpoint of the current edit will be kept."
+status: final
+
+<lib_auto>
+source: "Automatic save"
+target: "Automatic save"
+status: final
+
+<lib_before>
+source: "Before restore"
+target: "Before restore"
+status: final
+
+<lib_upgrade>
+source: "Before upgrade"
+target: "Before upgrade"
+status: final
+
+<lib_manual>
+source: "Named checkpoint"
+target: "Named checkpoint"
+status: final
+
+<lib_noHistory>
+source: "No save points yet"
+target: "No save points yet"
+status: final
+
+<lib_minutes>
+source: "Interval (minutes)"
+target: "Interval (minutes)"
+status: final
+
+<lib_keep>
+source: "Versions to keep"
+target: "Versions to keep"
+status: final
+
+<lib_saveHint>
+source: "Edits are saved immediately. Set the interval to 0 to disable automatic history. Named checkpoints are always kept."
+target: "Edits are saved immediately. Set the interval to 0 to disable automatic history. Named checkpoints are always kept."
+status: final
+
+<lib_general>
+source: "General"
+target: "General"
+status: final
+
+<lib_resources>
+source: "Hardware and codecs"
+target: "Hardware and codecs"
+status: final
+
+<lib_style>
+source: "Style"
+target: "Style"
+status: final
+
+<lib_appearance>
+source: "Appearance"
+target: "Appearance"
+status: final
+
+<lib_dark>
+source: "Dark"
+target: "Dark"
+status: final
+
+<lib_light>
+source: "Light"
+target: "Light"
+status: final
+
+<lib_links>
+source: "Manage sources"
+target: "Manage sources"
+status: final
+
+<lib_link>
+source: "Link original"
+target: "Link original"
+status: final
+
+<lib_collect>
+source: "Collect"
+target: "Collect"
+status: final
+
+<lib_relink>
+source: "Relink"
+target: "Relink"
+status: final
+
+<lib_collected>
+source: "In project"
+target: "In project"
+status: final
+
+<lib_offline>
+source: "Offline"
+target: "Offline"
+status: final
+
+<lib_copy>
+source: "Import working copies"
+target: "Import working copies"
+status: final
+
+<lib_sourceHint>
+source: "Link originals using the system picker. Collect them before moving the project. Browser uploads keep a transcoded copy only."
+target: "Link originals using the system picker. Collect them before moving the project. Browser uploads keep a transcoded copy only."
+status: final
+
+<lib_empty>
+source: "Empty project"
+target: "Empty project"
+status: final
+
+<lib_open>
+source: "Open"
+target: "Open"
+status: final
+
+<lib_more>
+source: "More actions"
+target: "More actions"
+status: final
+
+<lib_copyPath>
+source: "Copy folder path"
+target: "Copy folder path"
+status: final
+
+<lib_copied>
+source: "Path copied"
+target: "Path copied"
+status: final
+
+<lib_migrate>
+source: "Open an editable copy"
+target: "Open an editable copy"
+status: final
+
+<lib_working>
+source: "Working…"
+target: "Working…"
+status: final
+
+<lib_source>
+source: "Original"
+target: "Original"
+status: final
+
+<lib_noMedia>
+source: "No linked media"
+target: "No linked media"
+status: final
+
+<lib_save>
+source: "Save"
+target: "Save"
+status: final
+
+<lib_sampleHint>
+source: "A local copy is created the first time you open this sample."
+target: "A local copy is created the first time you open this sample."
+status: final
+
+<lib_freshSample>
+source: "New copy from built-in sample"
+target: "New copy from built-in sample"
+status: final
+
+<lib_interface>
+source: "Interface"
+target: "Interface"
+status: final
+
+<lib_storage>
+source: "Project storage"
+target: "Project storage"
+status: final
+
+<lib_keepHint>
+source: "When this limit is reached, the oldest automatic save is replaced. Named checkpoints are kept."
+target: "When this limit is reached, the oldest automatic save is replaced. Named checkpoints are kept."
+status: final
+
+<barLogo>
+source: "Scenotion menu"
+target: "Scenotion menu"
+status: final
+
+<barProjects>
+source: "Projects"
+target: "Projects"
+status: final
+
+<barHome>
+source: "Project library"
+target: "Project library"
+status: final
+
+<barImport>
+source: "Import project or group"
+target: "Import project or group"
+status: final
+
+<barRename>
+source: "Rename project"
+target: "Rename project"
+status: final
+
+<barView>
+source: "View"
+target: "View"
+status: final
+
+<barPanels>
+source: "Workspace panels"
+target: "Workspace panels"
+status: final
+
+<barLast>
+source: "Keep at least one panel visible"
+target: "Keep at least one panel visible"
+status: final
+
+<barRestore>
+source: "Restore layout"
+target: "Restore layout"
+status: final
+
+<barShow>
+source: "Show all panels"
+target: "Show all panels"
+status: final
+
+<barMax>
+source: "Maximize"
+target: "Maximize"
+status: final
+
+<barFull>
+source: "Full screen"
+target: "Full screen"
+status: final
+
+<barExit>
+source: "Exit full screen"
+target: "Exit full screen"
+status: final
+
+<barHelp>
+source: "Help"
+target: "Help"
+status: final
+
+<barGuide>
+source: "Quick start"
+target: "Quick start"
+status: final
+
+<barAbout>
+source: "About Scenotion"
+target: "About Scenotion"
+status: final
+
+<barFeedback>
+source: "Feedback"
+target: "Feedback"
+status: final
+
+<barCopy>
+source: "Copy feedback"
+target: "Copy feedback"
+status: final
+
+<barCopied>
+source: "Feedback copied"
+target: "Feedback copied"
+status: final
+
+<barHint>
+source: "Describe the issue, steps and expected result. Copy your feedback to share it with the team."
+target: "Describe the issue, steps and expected result. Copy your feedback to share it with the team."
+status: final
+
+<barIntro>
+source: "Import media and drag it to the timeline. Use Space to play or pause."
+target: "Import media and drag it to the timeline. Use Space to play or pause."
+status: final
+
+<barLayout>
+source: "Drag headers to an outer edge for a full row or column, a panel edge to split, or the center to swap. Double-click to maximize or restore."
+target: "Drag headers to an outer edge for a full row or column, a panel edge to split, or the center to swap. Double-click to maximize or restore."
+status: final
+
+<barFinish>
+source: "Open the project name menu to save. Choose Export in the top right to render your video."
+target: "Open the project name menu to save. Choose Export in the top right to render your video."
+status: final
+
+<barSource>
+source: "Use More to relink or collect media"
+target: "Use More to relink or collect media"
+status: final
+
+<barProjectMenu>
+source: "Project menu"
+target: "Project menu"
+status: final
+
+<pluginManager>
+source: "Plugins"
+target: "Plugins"
+status: final
+
+<pluginProject>
+source: "This project"
+target: "This project"
+status: final
+
+<pluginGlobal>
+source: "Global"
+target: "Global"
+status: final
+
+<pluginInherit>
+source: "Use global settings"
+target: "Use global settings"
+status: final
+
+<pluginOverride>
+source: "Project override"
+target: "Project override"
+status: final
+
+<pluginFolder>
+source: "Add folder"
+target: "Add folder"
+status: final
+
+<pluginZip>
+source: "Import ZIP"
+target: "Import ZIP"
+status: final
+
+<pluginCategories>
+source: "All categories"
+target: "All categories"
+status: final
+
+<pluginFind>
+source: "Name, feature, ID or author"
+target: "Name, feature, ID or author"
+status: final
+
+<pluginSave>
+source: "Save and reload"
+target: "Save and reload"
+status: final
+
+<pluginDefault>
+source: "System default"
+target: "System default"
+status: final
+
+<pluginProfile>
+source: "Combinations"
+target: "Combinations"
+status: final
+
+<pluginNew>
+source: "Save combination"
+target: "Save combination"
+status: final
+
+<pluginName>
+source: "Combination name"
+target: "Combination name"
+status: final
+
+<pluginRemove>
+source: "Uninstall"
+target: "Uninstall"
+status: final
+
+<pluginRemoveHint>
+source: "Uninstall this plugin globally? Projects keep their settings."
+target: "Uninstall this plugin globally? Projects keep their settings."
+status: final
+
+<pluginApply>
+source: "Apply"
+target: "Apply"
+status: final
+
+<pluginEnabled>
+source: "Enabled"
+target: "Enabled"
+status: final
+
+<pluginBuiltIn>
+source: "Built-in"
+target: "Built-in"
+status: final
+
+<pluginLocal>
+source: "Local"
+target: "Local"
+status: final
+
+<pluginMissing>
+source: "Restore these plugins before export. Your data is preserved."
+target: "Restore these plugins before export. Your data is preserved."
+status: final
+
+<pluginRestore>
+source: "Restore"
+target: "Restore"
+status: final
+
+<pluginForget>
+source: "Disable missing plugin"
+target: "Disable missing plugin"
+status: final
+
+<pluginRequires>
+source: "Requires"
+target: "Requires"
+status: final
+
+<pluginOptional>
+source: "Optional"
+target: "Optional"
+status: final
+
+<pluginConflicts>
+source: "Conflicts"
+target: "Conflicts"
+status: final
+
+<pluginReview>
+source: "Review local plugin"
+target: "Review local plugin"
+status: final
+
+<pluginInstall>
+source: "Install"
+target: "Install"
+status: final
+
+<pluginReplace>
+source: "Replace installed version"
+target: "Replace installed version"
+status: final
+
+<pluginTrust>
+source: "I trust this exact code. Browser entries can access editor data. Server entries have my local Node.js permissions."
+target: "I trust this exact code. Browser entries can access editor data. Server entries have my local Node.js permissions."
+status: final
+
+<pluginInactive>
+source: "New installations start disabled. Enable them after review."
+target: "New installations start disabled. Enable them after review."
+status: final
+
+<pluginResources>
+source: "Resource pack"
+target: "Resource pack"
+status: final
+
+<pluginCommands>
+source: "Commands"
+target: "Commands"
+status: final
+
+<pluginReload>
+source: "Plugin configuration changed. Reload the page."
+target: "Plugin configuration changed. Reload the page."
+status: final
+
+<inspectorHint>
+source: "Click a track to view properties."
+target: "Click a track to view properties."
+status: final
+
+<pluginFont>
+source: "Interface font"
+target: "Interface font"
+status: final
+
+<pluginMotion>
+source: "Interface animations"
+target: "Interface animations"
+status: final
+
+<pluginLarge>
+source: "Select up to 256 files totaling at most 8 MiB."
+target: "Select up to 256 files totaling at most 8 MiB."
+status: final
+
+<pluginNone>
+source: "No matches"
+target: "No matches"
+status: final
+
+<pluginDirty>
+source: "Save changes before installing or uninstalling."
+target: "Save changes before installing or uninstalling."
+status: final
+
+<pluginToggle>
+source: "Toggle group"
+target: "Toggle group"
+status: final
+
+<pluginDefaults>
+source: "Built-in defaults"
+target: "Built-in defaults"
+status: final
+
+<pluginDiscard>
+source: "Discard unsaved changes?"
+target: "Discard unsaved changes?"
+status: final
+
+<pluginAll>
+source: "All"
+target: "All"
+status: final
+
+<pluginZoom>
+source: "Enlarge preview"
+target: "Enlarge preview"
+status: final
+
+<pluginOverwrite>
+source: "Replace this saved combination?"
+target: "Replace this saved combination?"
+status: final
+
+<pluginOverview>
+source: "Overview"
+target: "Overview"
+status: final
+
+<pluginSettings>
+source: "Settings"
+target: "Settings"
+status: final
+
+<pluginDependencies>
+source: "Dependencies"
+target: "Dependencies"
+status: final
+
+<pluginProvides>
+source: "Provides"
+target: "Provides"
+status: final
+
+<pluginIndependent>
+source: "None"
+target: "None"
+status: final
+
+<pluginPrevious>
+source: "Previous image"
+target: "Previous image"
+status: final
+
+<pluginNext>
+source: "Next image"
+target: "Next image"
+status: final
+
+<pluginImageError>
+source: "Preview unavailable"
+target: "Preview unavailable"
+status: final
+
+<pluginNoDescription>
+source: "No description provided."
+target: "No description provided."
+status: final
+
+<pluginBrowser>
+source: "Browser preferences · All projects"
+target: "Browser preferences · All projects"
+status: final
+
+<pluginEnableFirst>
+source: "Enable this plugin and reload to edit its settings."
+target: "Enable this plugin and reload to edit its settings."
+status: final
+
+<pluginOpenProject>
+source: "Open a project to edit these settings."
+target: "Open a project to edit these settings."
+status: final
+
+<pluginNoSettings>
+source: "This plugin has no separate settings."
+target: "This plugin has no separate settings."
+status: final
+
+<pluginReset>
+source: "Reset to default"
+target: "Reset to default"
+status: final
+
+<pluginFieldHint>
+source: "Values follow global settings until you change them. Reset a field to follow global settings again."
+target: "Values follow global settings until you change them. Reset a field to follow global settings again."
+status: final
+
+<pluginDisabled>
+source: "Disabled"
+target: "Disabled"
+status: final
+
+<pluginCustom>
+source: "Custom"
+target: "Custom"
+status: final
+
+<pluginDeleteProfile>
+source: "Remove combination"
+target: "Remove combination"
+status: final
+
+<pluginLimit>
+source: "Save up to 100 combinations."
+target: "Save up to 100 combinations."
+status: final
+
+<pluginPending>
+source: "Unsaved changes"
+target: "Unsaved changes"
+status: final
+
+<pluginSame>
+source: "No switch changes"
+target: "No switch changes"
+status: final
+
+<pluginSaved>
+source: "No pending changes"
+target: "No pending changes"
+status: final
+
+<pluginSaveFirst>
+source: "Save pending changes before opening preferences."
+target: "Save pending changes before opening preferences."
+status: final
+
+<checkProject>
+source: "Project checks"
+target: "Project checks"
+status: final
+
+<checkReview>
+source: "Review"
+target: "Review"
+status: final
+
+<checkClear>
+source: "No issues found"
+target: "No issues found"
+status: final
+
+<checkScope>
+source: "Checks the full cut in all languages at the chosen frame rate. Click a time to review the current language."
+target: "Checks the full cut in all languages at the chosen frame rate. Click a time to review the current language."
+status: final
+
+<checkSource>
+source: "Compared with source"
+target: "Compared with source"
+status: final
+
+<checkBoard>
+source: "Compared with storyboard"
+target: "Compared with storyboard"
+status: final
+
+<checkTail>
+source: "Audio beyond picture"
+target: "Audio beyond picture"
+status: final
+
+<checkCaptions>
+source: "cues"
+target: "cues"
+status: final
+
+<checkFrames>
+source: "frames"
+target: "frames"
+status: final
+
+<checkShort>
+source: "Caption under 0.8 s"
+target: "Caption under 0.8 s"
+status: final
+
+<checkTransition>
+source: "Shortened transition"
+target: "Shortened transition"
+status: final
+
+<checkShot>
+source: "Nearest cut from planned shot"
+target: "Nearest cut from planned shot"
+status: final
+
+<checkNumbers>
+source: "Check translated numbers"
+target: "Check translated numbers"
+status: final
+
+<checkOverlap>
+source: "Overlapping captions"
+target: "Overlapping captions"
+status: final
+
+<checkSwitch>
+source: "Select this video language to jump to a time."
+target: "Select this video language to jump to a time."
+status: final
+
+<checkLimit>
+source: "Showing the first eight items per category."
+target: "Showing the first eight items per category."
+status: final
+
+<checkMeasure>
+source: "Compare mix levels"
+target: "Compare mix levels"
+status: final
+
+<checkMeasuring>
+source: "Measuring mixes…"
+target: "Measuring mixes…"
+status: final
+
+<checkMixScope>
+source: "Measures full timelines before export normalization or encoding."
+target: "Measures full timelines before export normalization or encoding."
+status: final
+
+<checkMixFailed>
+source: "Measurement failed. Check audio sources and refresh the project."
+target: "Measurement failed. Check audio sources and refresh the project."
+status: final
+
+<checkMixTarget>
+source: "Target"
+target: "Target"
+status: final
+
+<checkMixGap>
+source: "Loudness spread"
+target: "Loudness spread"
+status: final
+
+<checkMixEmpty>
+source: "No measurable sound"
+target: "No measurable sound"
+status: final
+
+<checkPace>
+source: "Mean caption density"
+target: "Mean caption density"
+status: final
+
+<checkCps>
+source: "char/s"
+target: "char/s"
+status: final
+
+<checkFastest>
+source: "Densest pages in this language, excluding spaces"
+target: "Densest pages in this language, excluding spaces"
+status: final
+
+<checkOverrun>
+source: "Voice exceeds picture-first line"
+target: "Voice exceeds picture-first line"
+status: final
+
+<checkMixCurve>
+source: "Momentary loudness · seek in mix"
+target: "Momentary loudness · seek in mix"
+status: final
+
+<checkMixPeak>
+source: "True peak"
+target: "True peak"
+status: final
+
+<checkMixLoudest>
+source: "Loudest 400 ms"
+target: "Loudest 400 ms"
+status: final
+
+<checkCopy>
+source: "Copy report for AI"
+target: "Copy report for AI"
+status: final
+
+<checkManual>
+source: "Select and copy the report below."
+target: "Select and copy the report below."
+status: final
+
+<checkCopied>
+source: "Report copied."
+target: "Report copied."
+status: final
+
+<cachePrepare>
+source: "Pre-render from the playhead up to the preview cache limit"
+target: "Pre-render from the playhead up to the preview cache limit"
+status: final
+
+<cacheCancel>
+source: "Cancel pre-render"
+target: "Cancel pre-render"
+status: final
+
+<pluginReplaceView>
+source: "Replace view"
+target: "Replace view"
+status: final
+
+<cacheLocation>
+source: "Adjust this computer's cache in Hardware acceleration settings."
+target: "Adjust this computer's cache in Hardware acceleration settings."
+status: final
+
+<editRange>
+source: "Mark a range"
+target: "Mark a range"
+status: final
+
+<rangeLength>
+source: "Duration"
+target: "Duration"
+status: final
+
+<markClip>
+source: "Mark clip under playhead"
+target: "Mark clip under playhead"
+status: final
+
+<markSelection>
+source: "Mark selection"
+target: "Mark selection"
+status: final
+
+<clearIn>
+source: "Clear in point"
+target: "Clear in point"
+status: final
+
+<clearOut>
+source: "Clear out point"
+target: "Clear out point"
+status: final
+
+<clearRange>
+source: "Clear in and out"
+target: "Clear in and out"
+status: final
+
+<gotoIn>
+source: "Go to in point"
+target: "Go to in point"
+status: final
+
+<gotoOut>
+source: "Go to out point"
+target: "Go to out point"
+status: final
+
+<deliverRange>
+source: "Open range in Delivery"
+target: "Open range in Delivery"
+status: final
+
+<editMarker>
+source: "Edit marker"
+target: "Edit marker"
+status: final
+
+<addEditMarker>
+source: "Add and edit marker"
+target: "Add and edit marker"
+status: final
+
+<selectAllClips>
+source: "Select all timeline clips"
+target: "Select all timeline clips"
+status: final
+
+<deselectClips>
+source: "Deselect clips"
+target: "Deselect clips"
+status: final
+
+<gotoTimecode>
+source: "Go to timecode"
+target: "Go to timecode"
+status: final
+
+<toggleTimelineFit>
+source: "Toggle full timeline"
+target: "Toggle full timeline"
+status: final
+
+<shortcutMarkers>
+source: "Markers"
+target: "Markers"
+status: final
+
+<shortcutZoom>
+source: "Timeline zoom"
+target: "Timeline zoom"
+status: final
+
+<copyClips>
+source: "Copy clips and captions"
+target: "Copy clips and captions"
+status: final
+
+<cutClips>
+source: "Cut media clips"
+target: "Cut media clips"
+status: final
+
+<pasteClips>
+source: "Paste and overwrite at playhead"
+target: "Paste and overwrite at playhead"
+status: final
+
+<clipboardMediaOnly>
+source: "Select a picture, sound or caption. To reuse narration, copy its caption and choose Paste to."
+target: "Select a picture, sound or caption. To reuse narration, copy its caption and choose Paste to."
+status: final
+
+<copyCaptionOnly>
+source: "Copy captions to keep the original translations and recordings. Drag to move them."
+target: "Copy captions to keep the original translations and recordings. Drag to move them."
+status: final
+
+<pasteCaptionHint>
+source: "Each caption gets a new script line. Translations keep their duration. Copied sounds keep their caption links."
+target: "Each caption gets a new script line. Translations keep their duration. Copied sounds keep their caption links."
+status: final
+
+<pasteLinkVoice>
+source: "Follow the original active recordings and their timing"
+target: "Follow the original active recordings and their timing"
+status: final
+
+<pasteCaptionLimit>
+source: "The paste would exceed the script limit of 2,000 lines or 24 hours."
+target: "The paste would exceed the script limit of 2,000 lines or 24 hours."
+status: final
+
+<clipboardEmpty>
+source: "Copy media in this project first."
+target: "Copy media in this project first."
+status: final
+
+<clipboardBoundCaption>
+source: "Unlink captions before cutting this audio, or move the linked clips by dragging."
+target: "Unlink captions before cutting this audio, or move the linked clips by dragging."
+status: final
+
+<clipsCopied>
+source: "Copied %count% clips"
+target: "Copied %count% clips"
+status: final
+
+<clipsCut>
+source: "Cut %count% clips"
+target: "Cut %count% clips"
+status: final
+
+<clipClipboard>
+source: "Media clipboard"
+target: "Media clipboard"
+status: final
+
+<insertClips>
+source: "Paste insert"
+target: "Paste insert"
+status: final
+
+<pasteAttributes>
+source: "Paste attributes"
+target: "Paste attributes"
+status: final
+
+<pasteTo>
+source: "Paste to tracks"
+target: "Paste to tracks"
+status: final
+
+<pasteConfirm>
+source: "Paste"
+target: "Paste"
+status: final
+
+<pasteNoTrack>
+source: "No unlocked track available"
+target: "No unlocked track available"
+status: final
+
+<pasteLocked>
+source: "Locked"
+target: "Locked"
+status: final
+
+<pasteMethod>
+source: "Placement"
+target: "Placement"
+status: final
+
+<pasteTrackHint>
+source: "Choose the first destination track for each type. The other clips keep their relative positions."
+target: "Choose the first destination track for each type. The other clips keep their relative positions."
+status: final
+
+<attributeHint>
+source: "Replace only the checked groups on selected clips. Source files and timing stay intact."
+target: "Replace only the checked groups on selected clips. Source files and timing stay intact."
+status: final
+
+<attributeKeys>
+source: "Fit keyframes to target duration"
+target: "Fit keyframes to target duration"
+status: final
+
+<attributeSelection>
+source: "Copy one picture or an audio clip, then select matching destination clips."
+target: "Copy one picture or an audio clip, then select matching destination clips."
+status: final
+
+<attributeSource>
+source: "Source channel"
+target: "Source channel"
+status: final
+
+<pasteStale>
+source: "The timeline has changed. Open the paste options again."
+target: "The timeline has changed. Open the paste options again."
+status: final
+
+<insertShortEdge>
+source: "The insert would leave a fragment shorter than the minimum. Move the playhead to the cut."
+target: "The insert would leave a fragment shorter than the minimum. Move the playhead to the cut."
+status: final
+
+<trimTool>
+source: "Trim edit mode"
+target: "Trim edit mode"
+status: final
+
+<trimToolHint>
+source: "Drag a shared edge to roll. Drag a clip to slip, or Shift-drag it to slide."
+target: "Drag a shared edge to roll. Drag a clip to slip, or Shift-drag it to slide."
+status: final
+
+<trim_roll>
+source: "Roll edit"
+target: "Roll edit"
+status: final
+
+<trim_slip>
+source: "Slip source"
+target: "Slip source"
+status: final
+
+<trim_slide>
+source: "Slide clip"
+target: "Slide clip"
+status: final
+
+<trimNeighbors>
+source: "Use a shared edge for a roll or a clip with adjacent clips on both sides for a slide."
+target: "Use a shared edge for a roll or a clip with adjacent clips on both sides for a slide."
+status: final
+
+<trimLimit>
+source: "Trim limit reached"
+target: "Trim limit reached"
+status: final
+
+<trimFrames>
+source: "frames"
+target: "frames"
+status: final
+
+<trimCancel>
+source: "Esc to cancel"
+target: "Esc to cancel"
+status: final
+
+<trackDisplay>
+source: "Timeline display"
+target: "Timeline display"
+status: final
+
+<showFilmstrip>
+source: "Show video thumbnails"
+target: "Show video thumbnails"
+status: final
+
+<showCurves>
+source: "Keyframe curve"
+target: "Keyframe curve"
+status: final
+
+<waveScale>
+source: "Waveform height"
+target: "Waveform height"
+status: final
+
+<waveScaleHint>
+source: "Display only. Monitoring and exports are unchanged."
+target: "Display only. Monitoring and exports are unchanged."
+status: final
+
+<resetWaveScale>
+source: "Reset waveform to 100%"
+target: "Reset waveform to 100%"
+status: final
+
+<curveField>
+source: "Curve parameter"
+target: "Curve parameter"
+status: final
+
+<curveHint>
+source: "Double-click to add a keyframe. Drag to edit. Shift locks the value. Drag a box or Ctrl-click to select several keys, then drag to shift them together. Delete removes the focused keyframe."
+target: "Double-click to add a keyframe. Drag to edit. Shift locks the value. Drag a box or Ctrl-click to select several keys, then drag to shift them together. Delete removes the focused keyframe."
+status: final
+
+<sourceMonitor>
+source: "Source monitor"
+target: "Source monitor"
+status: final
+
+<sourceBounds>
+source: "Choose at least one complete frame of available media."
+target: "Choose at least one complete frame of available media."
+status: final
+
+<sourceStream>
+source: "Source stream"
+target: "Source stream"
+status: final
+
+<sourceNoAudio>
+source: "No audio in this range. Choose picture only."
+target: "No audio in this range. Choose picture only."
+status: final
+
+<sourceSelect>
+source: "Select a video clip on the timeline first."
+target: "Select a video clip on the timeline first."
+status: final
+
+<sourceTooShort>
+source: "Choose enough frames to replace the entire selected clip."
+target: "Choose enough frames to replace the entire selected clip."
+status: final
+
+<sourceRegional>
+source: "This picture has regional overrides. Update the assets in video localization."
+target: "This picture has regional overrides. Update the assets in video localization."
+status: final
+
+<sourceKeyBounds>
+source: "The new in point would discard source keyframes. Choose a later in point."
+target: "The new in point would discard source keyframes. Choose a later in point."
+status: final
+
+<pictureOnly>
+source: "Picture only"
+target: "Picture only"
+status: final
+
+<replacePicture>
+source: "Replace selected picture"
+target: "Replace selected picture"
+status: final
+
+<replaceHint>
+source: "Keep the selected clip's timing and original audio. Use the new source from its in point."
+target: "Keep the selected clip's timing and original audio. Use the new source from its in point."
+status: final
+
+<curveSelectionHint>
+source: "Select a video or motion clip to edit its keyframes."
+target: "Select a video or motion clip to edit its keyframes."
+status: final
+
+<sourceStale>
+source: "The timeline changed. Reopen the source monitor."
+target: "The timeline changed. Reopen the source monitor."
+status: final
+
+<dockMove>
+source: "Drag to dock"
+target: "Drag to dock"
+status: final
+
+<dockSwap>
+source: "Swap panels"
+target: "Swap panels"
+status: final
+
+<dockPlace>
+source: "Dock here"
+target: "Dock here"
+status: final
+
+<firstFrame>
+source: "First frame"
+target: "First frame"
+status: final
+
+<lastFrame>
+source: "Last frame"
+target: "Last frame"
+status: final
+
+<keyConflict>
+source: "Already assigned"
+target: "Already assigned"
+status: final
+
+<keyUnsupported>
+source: "Unsupported key combination"
+target: "Unsupported key combination"
+status: final
+
+<keyChange>
+source: "Change shortcut"
+target: "Change shortcut"
+status: final
+
+<keyAdd>
+source: "Add shortcut"
+target: "Add shortcut"
+status: final
+
+<keyListening>
+source: "Press keys…"
+target: "Press keys…"
+status: final
+
+<keyRemove>
+source: "Remove shortcut"
+target: "Remove shortcut"
+status: final
+
+<keyReset>
+source: "Restore shortcut"
+target: "Restore shortcut"
+status: final
+
+<keyMouse>
+source: "Mouse gestures"
+target: "Mouse gestures"
+status: final
+
+<keySearch>
+source: "Search commands or shortcuts"
+target: "Search commands or shortcuts"
+status: final
+
+<keyNoMatch>
+source: "No matching commands"
+target: "No matching commands"
+status: final
+
+<keyResetAll>
+source: "Restore defaults"
+target: "Restore defaults"
+status: final
+
+<keyCancel>
+source: "Press Esc to cancel"
+target: "Press Esc to cancel"
+status: final
+
+<keyEditHint>
+source: "Select a shortcut to change it"
+target: "Select a shortcut to change it"
+status: final
+
+<historyTools>
+source: "Project actions"
+target: "Project actions"
+status: final
+
+<captionBinding>
+source: "Caption and audio links"
+target: "Caption and audio links"
+status: final
+
+<captureFrame>
+source: "Use current frame"
+target: "Use current frame"
+status: final
+
+<showPlayheadSplit>
+source: "Show split button on playhead"
+target: "Show split button on playhead"
+status: final
+
+<playheadSplitHint>
+source: "Click to split · Drag to move the playhead"
+target: "Click to split · Drag to move the playhead"
+status: final

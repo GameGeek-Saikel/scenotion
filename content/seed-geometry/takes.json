@@ -1,0 +1,1062 @@
+{
+  "zh-CN": {
+    "seed-0": {
+      "takes": [
+        {
+          "id": "take-e20d3a2bd844c1e43225fa60",
+          "lineId": "seed-0",
+          "locale": "zh-CN",
+          "file": "take-seed-0.wav",
+          "mimeType": "audio/wav",
+          "duration": 6.033792,
+          "size": 579322,
+          "scriptText": "看一眼向日葵的中心。你的目光，先沿着哪条弧线走？",
+          "createdAt": "2026-12-27T08:12:20.788Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 6.033792,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-1": {
+      "takes": [
+        {
+          "id": "take-797787120c6dfa9812734ac3",
+          "lineId": "seed-1",
+          "locale": "zh-CN",
+          "file": "take-seed-1.wav",
+          "mimeType": "audio/wav",
+          "duration": 6.344042,
+          "size": 609106,
+          "scriptText": "试着反过来看。同一片花盘，又出现了朝另一边弯的螺线。",
+          "createdAt": "2026-12-27T08:12:21.184Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 6.344042,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-2": {
+      "takes": [
+        {
+          "id": "take-ac61c8399adda52eb7004daf",
+          "lineId": "seed-2",
+          "locale": "zh-CN",
+          "file": "take-seed-2.wav",
+          "mimeType": "audio/wav",
+          "duration": 4.9725,
+          "size": 477438,
+          "scriptText": "我们说的一朵向日葵，其实是许多小花挤在一起。",
+          "createdAt": "2026-12-27T08:12:21.659Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 4.9725,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-3": {
+      "takes": [
+        {
+          "id": "take-dbd9bcd27b1420981e93347d",
+          "lineId": "seed-3",
+          "locale": "zh-CN",
+          "file": "take-seed-3.wav",
+          "mimeType": "audio/wav",
+          "duration": 5.746125,
+          "size": 551706,
+          "scriptText": "把花盘倾斜一点。每一个隆起，都占着自己的位置。",
+          "createdAt": "2026-12-27T08:12:22.020Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 5.746125,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-4": {
+      "takes": [
+        {
+          "id": "take-2cc0aa4f5c9e2c3561d52526",
+          "lineId": "seed-4",
+          "locale": "zh-CN",
+          "file": "take-seed-4.wav",
+          "mimeType": "audio/wav",
+          "duration": 6.627958,
+          "size": 636362,
+          "scriptText": "现在，拿掉花瓣和颜色。用一个点，代替一朵小花。",
+          "createdAt": "2026-12-27T08:12:22.329Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 6.627958,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-5": {
+      "takes": [
+        {
+          "id": "take-93db3f3be4f63c027d78364b",
+          "lineId": "seed-5",
+          "locale": "zh-CN",
+          "file": "take-seed-5.wav",
+          "mimeType": "audio/wav",
+          "duration": 7.314667,
+          "size": 702286,
+          "scriptText": "做一个小实验。每放下一个点，就转过相同的角度，再向外移。",
+          "createdAt": "2026-12-27T08:12:22.677Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 7.314667,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-6": {
+      "takes": [
+        {
+          "id": "take-92cdf3101775a57b579fae88",
+          "lineId": "seed-6",
+          "locale": "zh-CN",
+          "file": "take-seed-6.wav",
+          "mimeType": "audio/wav",
+          "duration": 5.293833,
+          "size": 508286,
+          "scriptText": "如果每次转半圈，第三个点就会回到第一个点的方向。",
+          "createdAt": "2026-12-27T08:12:23.374Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 5.293833,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-7": {
+      "takes": [
+        {
+          "id": "take-800786c6aa88716286aa5cd6",
+          "lineId": "seed-7",
+          "locale": "zh-CN",
+          "file": "take-seed-7.wav",
+          "mimeType": "audio/wav",
+          "duration": 6.229375,
+          "size": 598098,
+          "scriptText": "换成一百二十度。三步走完一圈，纸上只留下三条射线。",
+          "createdAt": "2026-12-27T08:12:23.855Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 6.229375,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-8": {
+      "takes": [
+        {
+          "id": "take-098ccf4b810d89302ab5002d",
+          "lineId": "seed-8",
+          "locale": "zh-CN",
+          "file": "take-seed-8.wav",
+          "mimeType": "audio/wav",
+          "duration": 6.131792,
+          "size": 588730,
+          "scriptText": "再试试一百四十四度。五步正好转两圈，空隙依然很大。",
+          "createdAt": "2026-12-27T08:12:24.263Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 6.131792,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-9": {
+      "takes": [
+        {
+          "id": "take-91a3c18a2e1ee79e799f2389",
+          "lineId": "seed-9",
+          "locale": "zh-CN",
+          "file": "take-seed-9.wav",
+          "mimeType": "audio/wav",
+          "duration": 6.124417,
+          "size": 588022,
+          "scriptText": "让每一步都少转一点。偏差逐渐累积，直线开始弯了。",
+          "createdAt": "2026-12-27T08:12:24.717Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 6.124417,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-10": {
+      "takes": [
+        {
+          "id": "take-906c3a621367d5bd59b149a3",
+          "lineId": "seed-10",
+          "locale": "zh-CN",
+          "file": "take-seed-10.wav",
+          "mimeType": "audio/wav",
+          "duration": 6.85075,
+          "size": 657750,
+          "scriptText": "把一个圆分成长短两段，让整圈和长段的比，等于长段和短段的比。",
+          "createdAt": "2026-12-27T08:12:25.124Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 6.85075,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-11": {
+      "takes": [
+        {
+          "id": "take-ad1b4985f7409bf7340833b1",
+          "lineId": "seed-11",
+          "locale": "zh-CN",
+          "file": "take-seed-11.wav",
+          "mimeType": "audio/wav",
+          "duration": 6.156042,
+          "size": 591058,
+          "scriptText": "短弧对应的角，约为一百三十七点五度。这就是黄金角。",
+          "createdAt": "2026-12-27T08:12:25.562Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 6.156042,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-12": {
+      "takes": [
+        {
+          "id": "take-04ce8e4c09a2352ba9d57cb7",
+          "lineId": "seed-12",
+          "locale": "zh-CN",
+          "file": "take-seed-12.wav",
+          "mimeType": "audio/wav",
+          "duration": 6.44725,
+          "size": 619014,
+          "scriptText": "方向有了。可如果每次向外走一样远，边缘的点会越来越稀。",
+          "createdAt": "2026-12-27T08:12:26.046Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 6.44725,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-13": {
+      "takes": [
+        {
+          "id": "take-a7e3474ea18dbae3c93969b9",
+          "lineId": "seed-13",
+          "locale": "zh-CN",
+          "file": "take-seed-13.wav",
+          "mimeType": "audio/wav",
+          "duration": 6.607917,
+          "size": 634438,
+          "scriptText": "圆的面积和半径的平方成正比。半径翻倍，面积就变成四倍。",
+          "createdAt": "2026-12-27T08:12:26.394Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 6.607917,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-14": {
+      "takes": [
+        {
+          "id": "take-979570a2bb85a9647b2c7c74",
+          "lineId": "seed-14",
+          "locale": "zh-CN",
+          "file": "take-seed-14.wav",
+          "mimeType": "audio/wav",
+          "duration": 6.622042,
+          "size": 635794,
+          "scriptText": "让半径跟着编号的平方根增长，每个新点就能分到相同的新增面积。",
+          "createdAt": "2026-12-27T08:12:26.691Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 6.622042,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-15": {
+      "takes": [
+        {
+          "id": "take-9a7c536df7a76939509dcb24",
+          "lineId": "seed-15",
+          "locale": "zh-CN",
+          "file": "take-seed-15.wav",
+          "mimeType": "audio/wav",
+          "duration": 5.549833,
+          "size": 532862,
+          "scriptText": "把角度和半径写进循环。每一步都能算出一个新的坐标。",
+          "createdAt": "2026-12-27T08:12:26.982Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 5.549833,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-16": {
+      "takes": [
+        {
+          "id": "take-19e7b47f0b182f96f71eddfe",
+          "lineId": "seed-16",
+          "locale": "zh-CN",
+          "file": "take-seed-16.wav",
+          "mimeType": "audio/wav",
+          "duration": 5.565375,
+          "size": 534354,
+          "scriptText": "注意，程序里没有画螺线的指令。我们只画了点。",
+          "createdAt": "2026-12-27T08:12:27.310Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 5.565375,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-17": {
+      "takes": [
+        {
+          "id": "take-926c46af42ffe62187fdd7cb",
+          "lineId": "seed-17",
+          "locale": "zh-CN",
+          "file": "take-seed-17.wav",
+          "mimeType": "audio/wav",
+          "duration": 7.531333,
+          "size": 723086,
+          "scriptText": "选中一个点，向后数十三个。重复这个动作，看亮点连成了什么。",
+          "createdAt": "2026-12-27T08:12:27.748Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 7.531333,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-18": {
+      "takes": [
+        {
+          "id": "take-26bb9305ee7605989cd95f7c",
+          "lineId": "seed-18",
+          "locale": "zh-CN",
+          "file": "take-seed-18.wav",
+          "mimeType": "audio/wav",
+          "duration": 6.360292,
+          "size": 610666,
+          "scriptText": "把间隔换成二十一。另一条弧线，正好朝着相反的方向绕。",
+          "createdAt": "2026-12-27T08:12:28.013Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 6.360292,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-19": {
+      "takes": [
+        {
+          "id": "take-c3c134db706c146ac787edfd",
+          "lineId": "seed-19",
+          "locale": "zh-CN",
+          "file": "take-seed-19.wav",
+          "mimeType": "audio/wav",
+          "duration": 7.736833,
+          "size": 742814,
+          "scriptText": "八加十三是二十一。十三加二十一是三十四。这些数在斐波那契数列里相邻。",
+          "createdAt": "2026-12-27T08:12:28.358Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 7.736833,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-20": {
+      "takes": [
+        {
+          "id": "take-3b84a0fd30da6a9c604d9ebc",
+          "lineId": "seed-20",
+          "locale": "zh-CN",
+          "file": "take-seed-20.wav",
+          "mimeType": "audio/wav",
+          "duration": 6.449,
+          "size": 619182,
+          "scriptText": "把这些点分布在球面上。改变间距，依然可以沿用黄金角。",
+          "createdAt": "2026-12-27T08:12:28.670Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 6.449,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-21": {
+      "takes": [
+        {
+          "id": "take-fa2de14df19ea872729cbe0b",
+          "lineId": "seed-21",
+          "locale": "zh-CN",
+          "file": "take-seed-21.wav",
+          "mimeType": "audio/wav",
+          "duration": 7.229542,
+          "size": 694114,
+          "scriptText": "这是一种排布模型。真实的花盘有些螺线会分叉，有些甚至很难数清。",
+          "createdAt": "2026-12-27T08:12:29.032Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 7.229542,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-22": {
+      "takes": [
+        {
+          "id": "take-58d10c5231c07215e101e6fd",
+          "lineId": "seed-22",
+          "locale": "zh-CN",
+          "file": "take-seed-22.wav",
+          "mimeType": "audio/wav",
+          "duration": 7.060875,
+          "size": 677922,
+          "scriptText": "下次遇见向日葵，选一圈小花。分别数一数两个方向上的螺线。",
+          "createdAt": "2026-12-27T08:12:29.289Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 7.060875,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-23": {
+      "takes": [
+        {
+          "id": "take-5991e4520322bed89c4862e1",
+          "lineId": "seed-23",
+          "locale": "zh-CN",
+          "file": "take-seed-23.wav",
+          "mimeType": "audio/wav",
+          "duration": 6.124875,
+          "size": 588066,
+          "scriptText": "你看到的是两个数字，还是一条简单规则，留下的痕迹？",
+          "createdAt": "2026-12-27T08:12:29.514Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 6.124875,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    }
+  },
+  "en-US": {
+    "seed-0": {
+      "takes": [
+        {
+          "id": "take-6227a0bbc1f650732c9d3fb1",
+          "lineId": "seed-0",
+          "locale": "en-US",
+          "file": "take-seed-0.wav",
+          "mimeType": "audio/wav",
+          "duration": 4.923833,
+          "size": 472766,
+          "scriptText": "Look into the heart of a sunflower. Which curve does your eye follow first?",
+          "createdAt": "2026-12-27T08:12:29.739Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 4.923833,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-1": {
+      "takes": [
+        {
+          "id": "take-2df2f1437d48f10a4e1b12b0",
+          "lineId": "seed-1",
+          "locale": "en-US",
+          "file": "take-seed-1.wav",
+          "mimeType": "audio/wav",
+          "duration": 5.66575,
+          "size": 543990,
+          "scriptText": "Now follow the curve the other way. A second family of spirals comes into focus.",
+          "createdAt": "2026-12-27T08:12:29.973Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 5.66575,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-2": {
+      "takes": [
+        {
+          "id": "take-aeefc617de43d49aa246195a",
+          "lineId": "seed-2",
+          "locale": "en-US",
+          "file": "take-seed-2.wav",
+          "mimeType": "audio/wav",
+          "duration": 4.494125,
+          "size": 431514,
+          "scriptText": "What we call one sunflower is a crowd of tiny flowers, packed together.",
+          "createdAt": "2026-12-27T08:12:30.187Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 4.494125,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-3": {
+      "takes": [
+        {
+          "id": "take-3704eb76c5154bf22584077d",
+          "lineId": "seed-3",
+          "locale": "en-US",
+          "file": "take-seed-3.wav",
+          "mimeType": "audio/wav",
+          "duration": 4.644583,
+          "size": 445958,
+          "scriptText": "Tilt the flower head a little. Each bump occupies a place of its own.",
+          "createdAt": "2026-12-27T08:12:30.401Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 4.644583,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-4": {
+      "takes": [
+        {
+          "id": "take-c43b7b0e828a514a38331aed",
+          "lineId": "seed-4",
+          "locale": "en-US",
+          "file": "take-seed-4.wav",
+          "mimeType": "audio/wav",
+          "duration": 5.291375,
+          "size": 508050,
+          "scriptText": "Strip away the petals and the color. Let a single dot stand for each little flower.",
+          "createdAt": "2026-12-27T08:12:30.643Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 5.291375,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-5": {
+      "takes": [
+        {
+          "id": "take-5b8aaa309c02487955ddb4f0",
+          "lineId": "seed-5",
+          "locale": "en-US",
+          "file": "take-seed-5.wav",
+          "mimeType": "audio/wav",
+          "duration": 5.765625,
+          "size": 553578,
+          "scriptText": "Try a small experiment. For every new dot, turn by a fixed angle and move outward.",
+          "createdAt": "2026-12-27T08:12:30.860Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 5.765625,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-6": {
+      "takes": [
+        {
+          "id": "take-8e1220871d5f6a26024c82bf",
+          "lineId": "seed-6",
+          "locale": "en-US",
+          "file": "take-seed-6.wav",
+          "mimeType": "audio/wav",
+          "duration": 5.695042,
+          "size": 546802,
+          "scriptText": "Turn halfway around each time. The third dot points in the same direction as the first.",
+          "createdAt": "2026-12-27T08:12:31.046Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 5.695042,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-7": {
+      "takes": [
+        {
+          "id": "take-a4f720bb084d90b8b1b34d08",
+          "lineId": "seed-7",
+          "locale": "en-US",
+          "file": "take-seed-7.wav",
+          "mimeType": "audio/wav",
+          "duration": 5.894667,
+          "size": 565966,
+          "scriptText": "Try a hundred and twenty degrees. Three steps complete a circle, leaving just three rays.",
+          "createdAt": "2026-12-27T08:12:31.225Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 5.894667,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-8": {
+      "takes": [
+        {
+          "id": "take-bc9561859200b4656570a30d",
+          "lineId": "seed-8",
+          "locale": "en-US",
+          "file": "take-seed-8.wav",
+          "mimeType": "audio/wav",
+          "duration": 6.340833,
+          "size": 608798,
+          "scriptText": "At a hundred and forty-four degrees, five steps make two full turns. Wide gaps remain.",
+          "createdAt": "2026-12-27T08:12:31.412Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 6.340833,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-9": {
+      "takes": [
+        {
+          "id": "take-2b1e1518e9f10593219824b7",
+          "lineId": "seed-9",
+          "locale": "en-US",
+          "file": "take-seed-9.wav",
+          "mimeType": "audio/wav",
+          "duration": 5.90175,
+          "size": 566646,
+          "scriptText": "Turn a little less at every step. The differences add up, and the straight lines begin to bend.",
+          "createdAt": "2026-12-27T08:12:31.595Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 5.90175,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-10": {
+      "takes": [
+        {
+          "id": "take-4c05965d4a218aed50d69678",
+          "lineId": "seed-10",
+          "locale": "en-US",
+          "file": "take-seed-10.wav",
+          "mimeType": "audio/wav",
+          "duration": 7.392042,
+          "size": 709714,
+          "scriptText": "Divide a circle into two arcs. Match the ratio of the whole to the longer arc with that of the longer to the shorter.",
+          "createdAt": "2026-12-27T08:12:31.785Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 7.392042,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-11": {
+      "takes": [
+        {
+          "id": "take-4c0c08d57ebb0d0a4e56ec46",
+          "lineId": "seed-11",
+          "locale": "en-US",
+          "file": "take-seed-11.wav",
+          "mimeType": "audio/wav",
+          "duration": 6.359125,
+          "size": 610554,
+          "scriptText": "The shorter arc spans about a hundred and thirty-seven and a half degrees. This is the golden angle.",
+          "createdAt": "2026-12-27T08:12:31.982Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 6.359125,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-12": {
+      "takes": [
+        {
+          "id": "take-525153493ea88a10f64896d6",
+          "lineId": "seed-12",
+          "locale": "en-US",
+          "file": "take-seed-12.wav",
+          "mimeType": "audio/wav",
+          "duration": 5.6785,
+          "size": 545214,
+          "scriptText": "We have an angle. But equal steps outward leave the dots farther apart near the rim.",
+          "createdAt": "2026-12-27T08:12:32.167Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 5.6785,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-13": {
+      "takes": [
+        {
+          "id": "take-aafe708de7a2a58f6970a145",
+          "lineId": "seed-13",
+          "locale": "en-US",
+          "file": "take-seed-13.wav",
+          "mimeType": "audio/wav",
+          "duration": 6.724417,
+          "size": 645622,
+          "scriptText": "The area of a disk grows with the square of its radius. Double the radius and the area quadruples.",
+          "createdAt": "2026-12-27T08:12:32.383Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 6.724417,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-14": {
+      "takes": [
+        {
+          "id": "take-d8cbf12955b33692b8685ff1",
+          "lineId": "seed-14",
+          "locale": "en-US",
+          "file": "take-seed-14.wav",
+          "mimeType": "audio/wav",
+          "duration": 6.632917,
+          "size": 636838,
+          "scriptText": "Grow the radius with the square root of the index. Each new dot adds the same amount of disk area.",
+          "createdAt": "2026-12-27T08:12:32.615Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 6.632917,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-15": {
+      "takes": [
+        {
+          "id": "take-102ebb835c7931fb5003a396",
+          "lineId": "seed-15",
+          "locale": "en-US",
+          "file": "take-seed-15.wav",
+          "mimeType": "audio/wav",
+          "duration": 5.865458,
+          "size": 563162,
+          "scriptText": "Put the angle and radius inside a loop. Each pass gives us a new pair of coordinates.",
+          "createdAt": "2026-12-27T08:12:32.812Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 5.865458,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-16": {
+      "takes": [
+        {
+          "id": "take-70fd7810c6c96cf9bb78a9ce",
+          "lineId": "seed-16",
+          "locale": "en-US",
+          "file": "take-seed-16.wav",
+          "mimeType": "audio/wav",
+          "duration": 6.489167,
+          "size": 623038,
+          "scriptText": "Notice what the program never does. It never draws a spiral. It only places dots.",
+          "createdAt": "2026-12-27T08:12:33.006Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 6.489167,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-17": {
+      "takes": [
+        {
+          "id": "take-850311501565511fcf162d5b",
+          "lineId": "seed-17",
+          "locale": "en-US",
+          "file": "take-seed-17.wav",
+          "mimeType": "audio/wav",
+          "duration": 6.784542,
+          "size": 651394,
+          "scriptText": "Pick a dot and skip ahead thirteen places. Repeat that jump and watch the bright dots trace a curve.",
+          "createdAt": "2026-12-27T08:12:33.231Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 6.784542,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-18": {
+      "takes": [
+        {
+          "id": "take-37e4396f4cc586304df185eb",
+          "lineId": "seed-18",
+          "locale": "en-US",
+          "file": "take-seed-18.wav",
+          "mimeType": "audio/wav",
+          "duration": 5.34675,
+          "size": 513366,
+          "scriptText": "Change the jump to twenty-one. A second curve bends in the opposite direction.",
+          "createdAt": "2026-12-27T08:12:33.421Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 5.34675,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-19": {
+      "takes": [
+        {
+          "id": "take-bc7b929d4ec6b4152da37fa4",
+          "lineId": "seed-19",
+          "locale": "en-US",
+          "file": "take-seed-19.wav",
+          "mimeType": "audio/wav",
+          "duration": 7.864,
+          "size": 755022,
+          "scriptText": "Eight plus thirteen gives twenty-one. Add thirteen again to get thirty-four. These are neighboring Fibonacci numbers.",
+          "createdAt": "2026-12-27T08:12:33.617Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 7.864,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-20": {
+      "takes": [
+        {
+          "id": "take-cf6fe6c4586444fb811772e5",
+          "lineId": "seed-20",
+          "locale": "en-US",
+          "file": "take-seed-20.wav",
+          "mimeType": "audio/wav",
+          "duration": 6.240208,
+          "size": 599138,
+          "scriptText": "Lift the dots onto a sphere. With a different spacing rule, we can still use the same turning angle.",
+          "createdAt": "2026-12-27T08:12:33.818Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 6.240208,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-21": {
+      "takes": [
+        {
+          "id": "take-b8c34eb9b38228b7f291ffa9",
+          "lineId": "seed-21",
+          "locale": "en-US",
+          "file": "take-seed-21.wav",
+          "mimeType": "audio/wav",
+          "duration": 6.288792,
+          "size": 603802,
+          "scriptText": "This is a model. In real flower heads, spirals can split, or become difficult to count.",
+          "createdAt": "2026-12-27T08:12:34.017Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 6.288792,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-22": {
+      "takes": [
+        {
+          "id": "take-d4051c7b674a8865c89cc650",
+          "lineId": "seed-22",
+          "locale": "en-US",
+          "file": "take-seed-22.wav",
+          "mimeType": "audio/wav",
+          "duration": 5.903042,
+          "size": 566770,
+          "scriptText": "Next time you see a sunflower, choose a ring of florets. Count the spirals in each direction.",
+          "createdAt": "2026-12-27T08:12:34.211Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 5.903042,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    },
+    "seed-23": {
+      "takes": [
+        {
+          "id": "take-25430dd750326310235c3440",
+          "lineId": "seed-23",
+          "locale": "en-US",
+          "file": "take-seed-23.wav",
+          "mimeType": "audio/wav",
+          "duration": 4.900542,
+          "size": 470530,
+          "scriptText": "What do you see now? A pair of numbers, or the traces of a simple rule?",
+          "createdAt": "2026-12-27T08:12:34.450Z",
+          "offset": 0,
+          "trimStart": 0,
+          "trimEnd": 4.900542,
+          "gainDb": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "active": true
+        }
+      ]
+    }
+  }
+}

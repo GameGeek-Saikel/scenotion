@@ -1,0 +1,977 @@
+CLIFF 1.2
+namespace: scenotion
+clan: cover
+source-language: en-US
+target-language: ko-KR
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_cover>
+source: "Cover canvas, layers and type controls"
+target: "커버 캔버스, 레이어, 글꼴 제어"
+status: translated
+
+<pluginShot_cover_export>
+source: "Crop preview and export sizes"
+target: "자르기 미리 보기 및 내보내기 크기"
+status: translated
+
+<pluginShot_cover_guides>
+source: "Aspect ratio guides on a square canvas"
+target: "정사각형 캔버스의 종횡비 가이드"
+status: translated
+
+<pluginShot_cover_encoding>
+source: "AVIF encoding options for covers"
+target: "커버용 AVIF 인코딩 옵션"
+status: translated
+
+<pluginAbout_cover>
+source: "Open **Cover**, import an image or capture a frame, then arrange text and graphics on separate layers. Use **aspect ratio guides** to check crops. Choose sizes and formats in **Export → Cover**. The design is saved with your project."
+target: "**커버**를 열고 이미지를 가져오거나 프레임을 캡처한 뒤 텍스트와 그래픽을 별도 레이어에 배치합니다. **종횡비 가이드**로 자르기를 확인합니다. **내보내기 → 커버**에서 크기와 형식을 선택합니다. 디자인은 프로젝트와 함께 저장됩니다."
+status: translated
+
+<cvCover>
+source: "Cover"
+target: "커버"
+status: translated
+
+<cvCanvas>
+source: "Canvas"
+target: "캔버스"
+status: translated
+
+<cvLayers>
+source: "Layers"
+target: "레이어"
+status: translated
+
+<cvTools>
+source: "Tools"
+target: "도구"
+status: translated
+
+<cvProperties>
+source: "Properties"
+target: "속성"
+status: translated
+
+<cvExport>
+source: "Export cover"
+target: "커버 내보내기"
+status: translated
+
+<cvImport>
+source: "Import images"
+target: "이미지 가져오기"
+status: translated
+
+<cvCapture>
+source: "Use current frame as a cover layer"
+target: "현재 프레임을 커버 레이어로 사용"
+status: translated
+
+<cvCustom>
+source: "Custom size"
+target: "사용자 지정 크기"
+status: translated
+
+<cvAspectGuides>
+source: "Aspect ratio guides"
+target: "종횡비 가이드"
+status: translated
+
+<cvSafe>
+source: "Safe area"
+target: "안전 영역"
+status: translated
+
+<cvGrid>
+source: "Rule of thirds"
+target: "삼분할 법칙"
+status: translated
+
+<cvFit>
+source: "Fit canvas"
+target: "캔버스에 맞추기"
+status: translated
+
+<cvZoom>
+source: "Canvas zoom"
+target: "캔버스 확대/축소"
+status: translated
+
+<cvSize>
+source: "Canvas size"
+target: "캔버스 크기"
+status: translated
+
+<cvRatio>
+source: "Aspect ratio"
+target: "종횡비"
+status: translated
+
+<cvBili>
+source: "Bilibili"
+target: "Bilibili"
+status: translated
+
+<cvImage>
+source: "Image"
+target: "이미지"
+status: translated
+
+<cvText>
+source: "Text"
+target: "텍스트"
+status: translated
+
+<cvShape>
+source: "Shape"
+target: "도형"
+status: translated
+
+<cvRect>
+source: "Rectangle"
+target: "사각형"
+status: translated
+
+<cvEllipse>
+source: "Ellipse"
+target: "타원"
+status: translated
+
+<cvMove>
+source: "Move"
+target: "이동"
+status: translated
+
+<cvHand>
+source: "Pan"
+target: "캔버스 이동"
+status: translated
+
+<cvGradient>
+source: "Gradient"
+target: "그라데이션"
+status: translated
+
+<cvSolid>
+source: "Solid color"
+target: "단색"
+status: translated
+
+<cvTransparent>
+source: "Transparent"
+target: "투명"
+status: translated
+
+<cvBackground>
+source: "Background"
+target: "배경"
+status: translated
+
+<cvGroup>
+source: "Group"
+target: "그룹화"
+status: translated
+
+<cvNewGroup>
+source: "New group"
+target: "새 그룹"
+status: translated
+
+<cvUngroup>
+source: "Ungroup"
+target: "그룹 해제"
+status: translated
+
+<cvFold>
+source: "Collapse or expand"
+target: "접기 또는 펼치기"
+status: translated
+
+<cvNoGroup>
+source: "Outside groups"
+target: "그룹 외부"
+status: translated
+
+<cvPaint>
+source: "New paint layer"
+target: "새 페인트 레이어"
+status: translated
+
+<cvShow>
+source: "Show layer"
+target: "레이어 표시"
+status: translated
+
+<cvHide>
+source: "Hide layer"
+target: "레이어 숨기기"
+status: translated
+
+<cvLock>
+source: "Lock layer"
+target: "레이어 잠금"
+status: translated
+
+<cvUnlock>
+source: "Unlock layer"
+target: "레이어 잠금 해제"
+status: translated
+
+<cvUp>
+source: "Move layer up"
+target: "레이어 위로 이동"
+status: translated
+
+<cvDown>
+source: "Move layer down"
+target: "레이어 아래로 이동"
+status: translated
+
+<cvDelete>
+source: "Delete layer"
+target: "레이어 삭제"
+status: translated
+
+<cvDuplicate>
+source: "Duplicate layer"
+target: "레이어 복제"
+status: translated
+
+<cvName>
+source: "Layer name"
+target: "레이어 이름"
+status: translated
+
+<cvMask>
+source: "Layer mask"
+target: "레이어 마스크"
+status: translated
+
+<cvBlend>
+source: "Blend mode"
+target: "혼합 모드"
+status: translated
+
+<cvBlend0>
+source: "Normal"
+target: "표준"
+status: translated
+
+<cvBlend1>
+source: "Multiply"
+target: "곱하기"
+status: translated
+
+<cvBlend2>
+source: "Screen"
+target: "스크린"
+status: translated
+
+<cvBlend3>
+source: "Overlay"
+target: "오버레이"
+status: translated
+
+<cvBlend4>
+source: "Darken"
+target: "어둡게 하기"
+status: translated
+
+<cvBlend5>
+source: "Lighten"
+target: "밝게 하기"
+status: translated
+
+<cvBlend6>
+source: "Color dodge"
+target: "색상 닷지"
+status: translated
+
+<cvBlend7>
+source: "Color burn"
+target: "색상 번"
+status: translated
+
+<cvBlend8>
+source: "Hard light"
+target: "하드 라이트"
+status: translated
+
+<cvBlend9>
+source: "Soft light"
+target: "소프트 라이트"
+status: translated
+
+<cvBlend10>
+source: "Difference"
+target: "차이"
+status: translated
+
+<cvBlend11>
+source: "Exclusion"
+target: "제외"
+status: translated
+
+<cvBlend12>
+source: "Hue"
+target: "색조"
+status: translated
+
+<cvBlend13>
+source: "Saturation"
+target: "채도"
+status: translated
+
+<cvBlend14>
+source: "Color"
+target: "색상"
+status: translated
+
+<cvBlend15>
+source: "Luminosity"
+target: "광도"
+status: translated
+
+<cvEmpty>
+source: "Or drop or paste an image"
+target: "또는 이미지 놓기나 붙여넣기"
+status: translated
+
+<cvTransform>
+source: "Transform"
+target: "변형"
+status: translated
+
+<cvFlipX>
+source: "Flip horizontally"
+target: "가로 뒤집기"
+status: translated
+
+<cvFlipY>
+source: "Flip vertically"
+target: "세로 뒤집기"
+status: translated
+
+<cvCenterX>
+source: "Center horizontally"
+target: "가로 가운데 정렬"
+status: translated
+
+<cvCenterY>
+source: "Center vertically"
+target: "세로 가운데 정렬"
+status: translated
+
+<cvFillCanvas>
+source: "Fill canvas"
+target: "캔버스 채우기"
+status: translated
+
+<cvFont>
+source: "Font family"
+target: "글꼴 모음"
+status: translated
+
+<cvBold>
+source: "Bold"
+target: "굵게"
+status: translated
+
+<cvItalic>
+source: "Italic"
+target: "기울임꼴"
+status: translated
+
+<cvAlign0>
+source: "Align left"
+target: "왼쪽 정렬"
+status: translated
+
+<cvAlign1>
+source: "Center text"
+target: "텍스트 가운데 정렬"
+status: translated
+
+<cvAlign2>
+source: "Align right"
+target: "오른쪽 정렬"
+status: translated
+
+<cvFill>
+source: "Fill"
+target: "채우기"
+status: translated
+
+<cvEndColor>
+source: "End color"
+target: "끝 색상"
+status: translated
+
+<cvDirection>
+source: "Angle"
+target: "각도"
+status: translated
+
+<cvRadius>
+source: "Corner radius"
+target: "모서리 반경"
+status: translated
+
+<cvStroke>
+source: "Stroke"
+target: "윤곽선"
+status: translated
+
+<cvEffects>
+source: "Adjustments and filters"
+target: "조정 및 필터"
+status: translated
+
+<cvFx_brightness>
+source: "Brightness"
+target: "밝기"
+status: translated
+
+<cvFx_contrast>
+source: "Contrast"
+target: "대비"
+status: translated
+
+<cvFx_saturation>
+source: "Saturation"
+target: "채도"
+status: translated
+
+<cvFx_hue>
+source: "Hue"
+target: "색조"
+status: translated
+
+<cvFx_blur>
+source: "Blur"
+target: "흐림"
+status: translated
+
+<cvResetFx>
+source: "Reset adjustments"
+target: "조정 초기화"
+status: translated
+
+<cvShadow>
+source: "Drop shadow"
+target: "그림자 효과"
+status: translated
+
+<cvCode>
+source: "Edit source"
+target: "원본 편집"
+status: translated
+
+<cvSandbox>
+source: "Use inline styles and local graphics. Scripts and external resources are blocked."
+target: "인라인 스타일과 로컬 그래픽을 사용하세요. 스크립트와 외부 리소스는 차단됩니다."
+status: translated
+
+<cvTime>
+source: "Frame time (s)"
+target: "프레임 시간(초)"
+status: translated
+
+<cvMaskRect>
+source: "Rectangle mask"
+target: "사각형 마스크"
+status: translated
+
+<cvMaskEllipse>
+source: "Ellipse mask"
+target: "타원 마스크"
+status: translated
+
+<cvDeselect>
+source: "Deselect"
+target: "선택 해제"
+status: translated
+
+<cvInvert>
+source: "Invert mask"
+target: "마스크 반전"
+status: translated
+
+<cvClearMask>
+source: "Remove mask"
+target: "마스크 제거"
+status: translated
+
+<cvClearCrop>
+source: "Reset crop"
+target: "자르기 초기화"
+status: translated
+
+<cvReplace>
+source: "Replace image"
+target: "이미지 교체"
+status: translated
+
+<cvLocalImage>
+source: "Replace for this language"
+target: "이 언어에서 교체"
+status: translated
+
+<cvRevertLocale>
+source: "Use source content"
+target: "원본 콘텐츠 사용"
+status: translated
+
+<cvImageFit>
+source: "Image fit"
+target: "이미지 맞추기"
+status: translated
+
+<cvCropFit>
+source: "Fill and crop"
+target: "채우고 자르기"
+status: translated
+
+<cvContain>
+source: "Fit entire image"
+target: "전체 이미지 맞추기"
+status: translated
+
+<cvInk>
+source: "Foreground"
+target: "전경"
+status: translated
+
+<cvBrushSize>
+source: "Brush size"
+target: "브러시 크기"
+status: translated
+
+<cvTool_move>
+source: "Move"
+target: "이동"
+status: translated
+
+<cvTool_pan>
+source: "Pan"
+target: "손 도구"
+status: translated
+
+<cvTool_select>
+source: "Select region"
+target: "영역 선택"
+status: translated
+
+<cvTool_brush>
+source: "Brush"
+target: "브러시"
+status: translated
+
+<cvTool_erase>
+source: "Eraser"
+target: "지우개"
+status: translated
+
+<cvTool_mask>
+source: "Paint mask"
+target: "마스크 칠하기"
+status: translated
+
+<cvTool_reveal>
+source: "Restore mask"
+target: "마스크 복원"
+status: translated
+
+<cvTool_pick>
+source: "Eyedropper"
+target: "스포이트"
+status: translated
+
+<cvHint_brush>
+source: "Paint on the selected layer. Drag inside a selection to limit strokes."
+target: "선택한 레이어에 칠합니다. 선택 영역 안에서 끌어 획을 제한합니다."
+status: translated
+
+<cvHint_erase>
+source: "Erase pixels on this layer only."
+target: "이 레이어의 픽셀만 지웁니다."
+status: translated
+
+<cvHint_mask>
+source: "Brush over areas to hide them."
+target: "영역을 칠해 숨깁니다."
+status: translated
+
+<cvHint_reveal>
+source: "Brush over the mask to reveal hidden areas."
+target: "마스크를 칠해 숨은 영역을 표시합니다."
+status: translated
+
+<cvHint_pick>
+source: "Sample the canvas to set the foreground and the selected shape or text fill."
+target: "캔버스에서 색상을 추출해 전경과 선택한 도형 또는 텍스트 채우기를 설정합니다."
+status: translated
+
+<cvSelectHint>
+source: "Select a layer, then drag on the canvas to make a selection."
+target: "레이어를 선택한 뒤 캔버스에서 끌어 영역을 선택합니다."
+status: translated
+
+<cvCanvasHint>
+source: "Drop or paste images here. Select a layer to change its properties. Drag a layer onto a group to add it."
+target: "여기에 이미지를 놓거나 붙여넣으세요. 레이어를 선택해 속성을 바꿉니다. 그룹으로 끌어 추가합니다."
+status: translated
+
+<cvChooseLayer>
+source: "Select an unlocked layer first."
+target: "먼저 잠금 해제된 레이어를 선택하세요."
+status: translated
+
+<cvMinus>
+source: "Zoom out"
+target: "축소"
+status: translated
+
+<cvPlus>
+source: "Zoom in"
+target: "확대"
+status: translated
+
+<cvCodeError>
+source: "Enter an SVG element."
+target: "SVG 요소를 입력하세요."
+status: translated
+
+<cvEncodeError>
+source: "Could not encode the cover."
+target: "커버를 인코딩할 수 없습니다."
+status: translated
+
+<cvRenderError>
+source: "Unable to draw this cover. Check images and source layers."
+target: "커버를 그릴 수 없습니다. 이미지와 원본 레이어를 확인하세요."
+status: translated
+
+<cvConflict>
+source: "The cover or its translations changed elsewhere. Load the saved version before continuing."
+target: "커버 또는 번역이 다른 곳에서 변경되었습니다. 저장된 버전을 불러온 뒤 계속하세요."
+status: translated
+
+<cvLimit>
+source: "Use at most 16 layouts and 256 layers per canvas."
+target: "캔버스당 최대 레이아웃 16개와 레이어 256개를 사용하세요."
+status: translated
+
+<cvDiscard>
+source: "Discard unsaved cover changes and load the saved version?"
+target: "저장되지 않은 커버 변경을 버리고 저장된 버전을 불러올까요?"
+status: translated
+
+<cvNeedFormats>
+source: "Enable Extended formats for AVIF and JPEG XL. PNG is available without it."
+target: "AVIF와 JPEG XL에는 확장 형식을 활성화하세요. PNG는 없이도 사용할 수 있습니다."
+status: translated
+
+<cvPreviewSize>
+source: "Preview size"
+target: "미리 보기 크기"
+status: translated
+
+<cvResolution>
+source: "Resolution"
+target: "해상도"
+status: translated
+
+<cvShortEdge>
+source: "Short edge"
+target: "짧은 변"
+status: translated
+
+<cvCustomLayout>
+source: "Custom"
+target: "사용자 지정"
+status: translated
+
+<cvPixelLimit>
+source: "Cover exceeds 8192 px per side or 32 MP. Lower the resolution or deselect the layout."
+target: "커버가 한 변 8192px 또는 32MP를 초과합니다. 해상도를 낮추거나 레이아웃 선택을 해제하세요."
+status: translated
+
+<cvFormat>
+source: "Image format"
+target: "이미지 형식"
+status: translated
+
+<cvWhite>
+source: "JPEG uses a white background for transparent pixels."
+target: "JPEG는 투명 픽셀에 흰색 배경을 사용합니다."
+status: translated
+
+<cvQuality>
+source: "Quality"
+target: "품질"
+status: translated
+
+<cvInterlaced>
+source: "Adam7 interlacing"
+target: "Adam7 인터레이싱"
+status: translated
+
+<cvCompressionHint>
+source: "PNG is lossless. Level 0 skips compression. Higher levels usually produce smaller files and take longer."
+target: "PNG는 무손실입니다. 레벨 0은 압축을 건너뜁니다. 높은 레벨은 보통 파일이 작고 시간이 더 걸립니다."
+status: translated
+
+<cvSubsampling>
+source: "Chroma sampling"
+target: "색차 샘플링"
+status: translated
+
+<cvProgressive>
+source: "Progressive encoding"
+target: "프로그레시브 인코딩"
+status: translated
+
+<cvAlphaQuality>
+source: "Alpha quality"
+target: "알파 품질"
+status: translated
+
+<cvEncodeSpeed>
+source: "Encoding speed"
+target: "인코딩 속도"
+status: translated
+
+<cvDecodeSpeed>
+source: "Decoding speed"
+target: "디코딩 속도"
+status: translated
+
+<cvEffort>
+source: "Encoding effort"
+target: "인코딩 노력"
+status: translated
+
+<cvSpeedHint>
+source: "Higher speeds shorten export time but can increase file size."
+target: "속도가 높으면 내보내기가 빨라지지만 파일이 커질 수 있습니다."
+status: translated
+
+<cvChromaHint>
+source: "4:4:4 preserves colored text edges. 4:2:0 usually produces smaller files."
+target: "4:4:4는 컬러 텍스트 가장자리를 보존합니다. 4:2:0은 보통 파일이 작습니다."
+status: translated
+
+<cvEffortHint>
+source: "Higher effort spends more time encoding to reduce file size."
+target: "노력을 높이면 인코딩 시간을 늘려 파일 크기를 줄입니다."
+status: translated
+
+<cvWidth>
+source: "Width (px)"
+target: "너비(px)"
+status: translated
+
+<cvHeight>
+source: "Height (px)"
+target: "높이(px)"
+status: translated
+
+<cvDimensions>
+source: "Preview size only. Use 16–8192 pixels per side, up to 32 megapixels. Set the resolution in Export → Cover."
+target: "미리 보기 크기 전용입니다. 한 변 16–8192픽셀, 최대 32메가픽셀을 사용하세요. 해상도는 내보내기 → 커버에서 설정합니다."
+status: translated
+
+<cvApply>
+source: "Apply size"
+target: "크기 적용"
+status: translated
+
+<cvMode>
+source: "Composition mode"
+target: "구성 모드"
+status: translated
+
+<cvUnified>
+source: "Shared layout"
+target: "공유 레이아웃"
+status: translated
+
+<cvSplit>
+source: "Separate layouts"
+target: "개별 레이아웃"
+status: translated
+
+<cvUnifiedHint>
+source: "The same layers adapt to every selected aspect ratio. Select the eye to preview the composition."
+target: "같은 레이어가 선택한 모든 종횡비에 맞춰집니다. 눈 아이콘으로 구성을 미리 봅니다."
+status: translated
+
+<cvSplitHint>
+source: "Each layout uses its own layers. The star marks the main layout."
+target: "각 레이아웃은 자체 레이어를 사용합니다. 별은 기본 레이아웃을 표시합니다."
+status: translated
+
+<cvMain>
+source: "Main layout"
+target: "기본 레이아웃"
+status: translated
+
+<cvSetMain>
+source: "Use this layout as the project cover"
+target: "이 레이아웃을 프로젝트 커버로 사용"
+status: translated
+
+<cvSource>
+source: "Source"
+target: "원본 언어"
+status: translated
+
+<cvDetachHint>
+source: "Edit shared layers or detach to edit this language independently."
+target: "공유 레이어를 편집하거나 연결을 해제해 이 언어를 독립적으로 편집합니다."
+status: translated
+
+<cvLinkHint>
+source: "Follow the source cover. Your independent design will be retained."
+target: "원본 커버를 따릅니다. 독립 디자인은 유지됩니다."
+status: translated
+
+<cvFollow>
+source: "Linked"
+target: "원본 언어와 연동"
+status: translated
+
+<cvIndependent>
+source: "Independent"
+target: "개별 커버"
+status: translated
+
+<cvReset>
+source: "Remove this cover"
+target: "이 커버 제거"
+status: translated
+
+<cvResetHint>
+source: "Remove this design? A linked language will fall back to its source. The library uses frame 0 if the source has no cover."
+target: "이 디자인을 제거할까요? 연결된 언어는 원본으로 돌아갑니다. 원본 커버가 없으면 라이브러리는 프레임 0을 사용합니다."
+status: translated
+
+<cvVideo>
+source: "Open Video to capture a frame"
+target: "비디오를 열어 프레임 캡처"
+status: translated
+
+<cvNoMotion>
+source: "Enable a motion plugin or add a project scene first."
+target: "먼저 모션 플러그인을 활성화하거나 프로젝트 장면을 추가하세요."
+status: translated
+
+<cvEmptyCrop>
+source: "Select some of the image to crop it."
+target: "이미지 일부를 선택해 자릅니다."
+status: translated
+
+<cvVariables>
+source: "Custom scene variables"
+target: "사용자 지정 장면 변수"
+status: translated
+
+<cvVariableHint>
+source: "Enter a variable name used in the scene TSX. Start with a letter. Use letters, numbers and underscores."
+target: "장면 TSX에서 쓰는 변수 이름을 입력하세요. 문자로 시작하고 문자, 숫자, 밑줄을 사용하세요."
+status: translated
+
+<cvVariableName>
+source: "Variable name"
+target: "변수 이름"
+status: translated
+
+<cvVariableType>
+source: "Value type"
+target: "값 유형"
+status: translated
+
+<cvNumber>
+source: "Number"
+target: "숫자"
+status: translated
+
+<cvAddVar>
+source: "Add variable"
+target: "변수 추가"
+status: translated
+
+<cvDeleteVar>
+source: "Remove variable"
+target: "변수 제거"
+status: translated
+
+<cvOutputSizes>
+source: "Aspect ratios"
+target: "종횡비"
+status: translated
+
+<cvCoverOnly>
+source: "Cover only"
+target: "커버만"
+status: translated
+
+<cvImageCount>
+source: "images"
+target: "이미지"
+status: translated
+
+<cvPreview>
+source: "Cover preview"
+target: "커버 미리 보기"
+status: translated
+
+<cvPreviewLocale>
+source: "Preview language"
+target: "미리 보기 언어"
+status: translated
+
+<cvZip>
+source: "Download covers as ZIP"
+target: "커버를 ZIP으로 다운로드"
+status: translated
+
+<cvNoDesign>
+source: "Design a cover in the Cover workspace first."
+target: "먼저 커버 작업 영역에서 커버를 디자인하세요."
+status: translated
+
+<cvSharedOutputs>
+source: "Linked languages share output settings. Independent covers can use their own resolution, format and aspect ratios."
+target: "연결된 언어는 출력 설정을 공유합니다. 독립 커버는 자체 해상도, 형식, 종횡비를 사용할 수 있습니다."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Cover designer"
+target: "커버 디자이너"
+status: translated
+
+<category>
+source: "Video"
+target: "비디오"
+status: translated
+
+<group>
+source: "Production"
+target: "제작"
+status: translated
+
+<description>
+source: "Design layered covers for multiple aspect ratios"
+target: "여러 종횡비용 레이어 커버 디자인"
+status: translated

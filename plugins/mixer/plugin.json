@@ -1,0 +1,27 @@
+{
+  "id": "scenotion.mixer",
+  "name": "音频轨道拓展",
+  "author": "Saikel-Orado-Liu",
+  "category": "音频",
+  "group": "创作工具",
+  "description": "平衡旁白、原声和音乐，监听混音电平",
+  "version": "1.0.0",
+  "api": "^1.0.0",
+  "entries": {
+    "editor": "src/editor.ts",
+    "mix": "src/mix.ts",
+    "worklet": "src/worklet.ts"
+  },
+  "provides": [
+    "audio"
+  ],
+  "icon": "icon.svg",
+  "previews": [
+    "previews/equalizer.png",
+    "previews/mixer.png"
+  ],
+  "builtin": {
+    "key": "audio",
+    "order": 0
+  }
+}

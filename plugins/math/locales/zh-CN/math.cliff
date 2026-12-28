@@ -1,0 +1,192 @@
+CLIFF 1.2
+namespace: scenotion
+clan: math
+source-language: en-US
+target-language: zh-CN
+format: mf2
+
+[Workspace]
+type: label
+
+<motionMath>
+source: "Math"
+target: "数学"
+status: final
+
+<motion_formula>
+source: "Equation"
+target: "公式"
+status: final
+
+<motion_axes>
+source: "Axes"
+target: "坐标轴"
+status: final
+
+<motion_function>
+source: "Function"
+target: "函数图"
+status: final
+
+<motion_plot>
+source: "Path"
+target: "折线与多边形"
+status: final
+
+<motion_vector>
+source: "Vector"
+target: "向量"
+status: final
+
+<motion_circle>
+source: "Circle"
+target: "圆"
+status: final
+
+<motion_matrix>
+source: "Matrix"
+target: "矩阵"
+status: final
+
+<motion_array>
+source: "Array"
+target: "数组"
+status: final
+
+<motion_fft>
+source: "FFT butterflies"
+target: "FFT 蝶形运算"
+status: final
+
+<motion_ray>
+source: "Ray tracing"
+target: "光线追踪"
+status: final
+
+<motion_voxels>
+source: "Voxel traversal"
+target: "体素遍历"
+status: final
+
+<motionParam_unit>
+source: "Pixels per unit"
+target: "单位像素数"
+status: final
+
+<motionParam_grid>
+source: "Show grid"
+target: "显示网格"
+status: final
+
+<motionParam_fn>
+source: "Function"
+target: "函数"
+status: final
+
+<motionParam_domain>
+source: "Domain"
+target: "定义域"
+status: final
+
+<motionParam_coefficients>
+source: "Coefficients (ascending)"
+target: "系数（按升幂排列）"
+status: final
+
+<motionParam_frequency>
+source: "Frequency factor"
+target: "频率系数"
+status: final
+
+<motionParam_amplitude>
+source: "Amplitude"
+target: "振幅"
+status: final
+
+<motionParam_phase>
+source: "Phase (rad)"
+target: "相位（弧度）"
+status: final
+
+<motionParam_values>
+source: "Values (JSON)"
+target: "数值（JSON）"
+status: final
+
+<motionParam_samples>
+source: "Samples (JSON)"
+target: "采样值（JSON）"
+status: final
+
+<motionParam_origin>
+source: "Ray origin"
+target: "光线起点"
+status: final
+
+<motionParam_direction>
+source: "Direction"
+target: "方向"
+status: final
+
+<motionParam_spheres>
+source: "Spheres (JSON)"
+target: "球体（JSON）"
+status: final
+
+<motionParam_bounces>
+source: "Max reflections"
+target: "最多反射次数"
+status: final
+
+<motionChoice_sin>
+source: "Sine"
+target: "正弦"
+status: final
+
+<motionChoice_cos>
+source: "Cosine"
+target: "余弦"
+status: final
+
+<motionChoice_exp>
+source: "Exponential"
+target: "指数函数"
+status: final
+
+<motionChoice_polynomial>
+source: "Polynomial"
+target: "多项式"
+status: final
+
+<pluginShot_math>
+source: "Sine and cosine curves on shared axes"
+target: "在同一坐标系中对照正弦与余弦曲线"
+status: final
+
+<pluginAbout_math>
+source: "Add axes and curves to a **motion scene**, or build a proof with equations, vectors and matrices. Animate progress in source time. Enable **3D Motion Extension** for ray reflections and voxel traversal."
+target: "在**动效场景**中添加坐标轴和函数曲线，或用公式、向量和矩阵分步演示推导。按源时间设置演示进度。启用**三维动效扩展**后，还能展示光线反射和体素遍历。"
+status: final
+
+[Manifest]
+type: label
+
+<name>
+source: "Math and algorithms"
+target: "数学与算法动效包"
+status: final
+
+<category>
+source: "Motion"
+target: "动效"
+status: final
+
+<group>
+source: "Production"
+target: "创作工具"
+status: final
+
+<description>
+source: "Animate equations, graphs and algorithm steps"
+target: "把公式、函数图和算法步骤做成可播放的演示"
+status: final

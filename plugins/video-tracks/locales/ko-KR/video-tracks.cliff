@@ -1,0 +1,67 @@
+CLIFF 1.2
+namespace: scenotion
+clan: video-tracks
+source-language: en-US
+target-language: ko-KR
+format: mf2
+
+[Workspace]
+type: label
+
+<vtBus>
+source: "Video bus"
+target: "비디오 버스"
+status: translated
+
+<vtAll>
+source: "All video tracks"
+target: "모든 비디오 트랙"
+status: translated
+
+<vtShared>
+source: "These settings apply to all languages. Clip settings stay intact."
+target: "이 설정은 모든 언어에 적용됩니다. 클립 설정은 그대로 유지됩니다."
+status: translated
+
+<vtReset>
+source: "Reset all transforms"
+target: "모든 변형 초기화"
+status: translated
+
+<vtResetField>
+source: "Reset"
+target: "초기화"
+status: translated
+
+<pluginShot_video_tracks>
+source: "Video track transforms in the Inspector"
+target: "인스펙터의 비디오 트랙 변형"
+status: translated
+
+<pluginAbout_videoTracks>
+source: "Click **V1** or another video track header to set position, scale, rotation and opacity. Click empty track space to adjust the **video bus** after compositing. Changes apply across languages and leave captions in place. Enable the plugin again before exporting with saved transforms."
+target: "**V1** 또는 다른 비디오 트랙 헤더를 클릭하여 위치, 크기, 회전, 불투명도를 설정합니다. 트랙의 빈 공간을 클릭하면 합성 후 **비디오 버스**를 조정할 수 있습니다. 변경 사항은 모든 언어에 적용되며 자막 위치는 유지됩니다. 저장된 변형으로 내보내기 전에 플러그인을 다시 활성화하세요."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Video track extensions"
+target: "비디오 트랙 확장 기능"
+status: translated
+
+<category>
+source: "Video"
+target: "비디오"
+status: translated
+
+<group>
+source: "Production"
+target: "제작"
+status: translated
+
+<description>
+source: "Reframe a whole track or the final composite"
+target: "전체 트랙 또는 최종 합성의 구도 조정"
+status: translated

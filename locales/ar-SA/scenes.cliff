@@ -1,0 +1,64 @@
+CLIFF 1.2
+namespace: scenotion
+clan: scenes
+source-language: en-US
+target-language: ar-SA
+format: mf2
+
+[Scenes]
+type: label
+
+<frame__meta>
+source: "MOTION CANVAS / 4K60 READY"
+target: "MOTION CANVAS / 4K60 READY"
+status: translated
+
+<architectureMap__source__title>
+source: "Source"
+target: "المصدر"
+status: translated
+
+<architectureMap__source__detail>
+source: "code / data"
+target: "الشيفرة / البيانات"
+status: translated
+
+<architectureMap__transform__title>
+source: "Transform"
+target: "تحويل"
+status: translated
+
+<architectureMap__transform__detail>
+source: "rules + context"
+target: "القواعد + السياق"
+status: translated
+
+<architectureMap__render__title>
+source: "Render"
+target: "تصيير"
+status: translated
+
+<architectureMap__render__detail>
+source: "frames / video"
+target: "إطارات / فيديو"
+status: translated
+
+<architectureMap__caption>
+source: "abstract pipeline / one possible decomposition"
+target: "خط معالجة مجرد / أحد أشكال التقسيم الممكنة"
+status: translated
+
+<algorithmBars__header>
+source: "array / active index"
+target: "مصفوفة / الفهرس النشط"
+status: translated
+
+<algorithmBars__complexity>
+source: "O(n log n)"
+target: "O(n log n)"
+status: translated
+
+<algorithmBars__footer>
+source: "visualization layer / deterministic trace goes here"
+target: "طبقة العرض المرئي / يظهر هنا التتبع الحتمي"
+status: translated

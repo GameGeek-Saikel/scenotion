@@ -1,0 +1,52 @@
+CLIFF 1.2
+namespace: scenotion
+clan: ui-locales
+source-language: en-US
+target-language: zh-CN
+format: mf2
+
+[Workspace]
+type: label
+
+<lib_lang>
+source: "Interface language"
+target: "界面语言"
+status: final
+
+<pluginShot_language>
+source: "Importing a project UI dictionary"
+target: "在项目中导入界面翻译词典"
+status: final
+
+<pluginAbout_ui>
+source: "Choose the editor language in **Preferences → General**. Import a CLIFF dictionary under **Project UI translations** for this project. Missing labels fall back to Simplified Chinese. Captions and narration stay in their original languages."
+target: "在**偏好设置 → 常规**选择界面语言。要给当前项目添加译文，打开**项目界面翻译**并导入 CLIFF 词典。未翻译的标签显示简体中文，视频字幕和旁白保持原样。"
+status: final
+
+<ps_uiLanguages>
+source: "Project UI translations"
+target: "项目界面翻译"
+status: final
+
+[Manifest]
+type: label
+
+<name>
+source: "Interface languages"
+target: "界面语言"
+status: final
+
+<category>
+source: "Interface"
+target: "界面"
+status: final
+
+<group>
+source: "Localization"
+target: "本地化"
+status: final
+
+<description>
+source: "Choose an editor language and import project UI translations"
+target: "单独切换编辑器语言，为项目补充界面译文"
+status: final

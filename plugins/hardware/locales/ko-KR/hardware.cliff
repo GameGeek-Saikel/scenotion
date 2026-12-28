@@ -1,0 +1,147 @@
+CLIFF 1.2
+namespace: scenotion
+clan: hardware
+source-language: en-US
+target-language: ko-KR
+format: mf2
+
+[Workspace]
+type: label
+
+<ps_resources>
+source: "System resources"
+target: "시스템 리소스"
+status: translated
+
+<ps_gpuSelection>
+source: "GPU selection"
+target: "GPU 선택"
+status: translated
+
+<ps_automatic>
+source: "Automatic"
+target: "자동"
+status: translated
+
+<ps_adapter>
+source: "Graphics card"
+target: "그래픽 카드"
+status: translated
+
+<ps_vram>
+source: "VRAM"
+target: "VRAM"
+status: translated
+
+<ps_displayActive>
+source: "Display active"
+target: "디스플레이 활성"
+status: translated
+
+<ps_decoding>
+source: "Decoding"
+target: "디코딩"
+status: translated
+
+<ps_encoding>
+source: "Encoding"
+target: "인코딩"
+status: translated
+
+<ps_gpuHint>
+source: "Turn off automatic selection to pick GPUs. Each task uses one compatible card. Clear all selections to use the CPU."
+target: "자동 선택을 꺼서 GPU를 고릅니다. 각 작업은 호환 카드 하나를 사용합니다. 모두 선택 해제하면 CPU를 사용합니다."
+status: translated
+
+<ps_hardware>
+source: "Hardware (GPU)"
+target: "하드웨어(GPU)"
+status: translated
+
+<ps_systemMemory>
+source: "System memory"
+target: "시스템 메모리"
+status: translated
+
+<ps_memoryPreset>
+source: "Preview cache budget"
+target: "미리 보기 캐시 한도"
+status: translated
+
+<ps_cpuOnly>
+source: "No GPU selected. All stages use software codecs."
+target: "선택된 GPU가 없습니다. 모든 단계에서 소프트웨어 코덱을 사용합니다."
+status: translated
+
+<ps_decodeMode>
+source: "Decoding mode"
+target: "디코딩 모드"
+status: translated
+
+<ps_decodeScope>
+source: "Applies to import, proxy generation, timeline preview and export."
+target: "가져오기, 프록시 생성, 타임라인 미리 보기, 내보내기에 적용됩니다."
+status: translated
+
+<ps_oldDecoders>
+source: "Previous per-stage settings"
+target: "이전 단계별 설정"
+status: translated
+
+<ps_missingDevice>
+source: "Device unavailable"
+target: "장치를 사용할 수 없음"
+status: translated
+
+<ps_reselect>
+source: "Choose an available device that supports the selected format."
+target: "선택한 형식을 지원하는 사용 가능한 장치를 선택합니다."
+status: translated
+
+<ps_noGpu>
+source: "No supported hardware codecs detected."
+target: "지원되는 하드웨어 코덱을 찾지 못했습니다."
+status: translated
+
+<ps_ramHint>
+source: "Limits the memory used to cache preview frames. Editing clears the frame cache."
+target: "미리 보기 프레임 캐시에 쓰는 메모리를 제한합니다. 편집하면 프레임 캐시가 지워집니다."
+status: translated
+
+<pluginShot_hardware>
+source: "Detected GPUs and hardware codec options"
+target: "감지된 GPU 및 하드웨어 코덱 옵션"
+status: translated
+
+<pluginAbout_hardware>
+source: "Open **Preferences → Hardware and codecs** to check your GPUs and supported codecs. Choose how to process proxies, previews and exports. For demanding clips, use the timeline to pre-render frames ahead of the playhead."
+target: "**환경 설정 → 하드웨어 및 코덱**에서 GPU와 지원 코덱을 확인합니다. 프록시, 미리 보기, 내보내기 처리 방식을 선택합니다. 부하가 큰 클립은 타임라인에서 재생 헤드 앞의 프레임을 미리 렌더링합니다."
+status: translated
+
+<pluginHardwareOff>
+source: "Hardware acceleration is disabled. Video processing uses the CPU."
+target: "하드웨어 가속이 비활성화되었습니다. 비디오 처리에 CPU를 사용합니다."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Hardware acceleration"
+target: "하드웨어 가속"
+status: translated
+
+<category>
+source: "Media"
+target: "미디어"
+status: translated
+
+<group>
+source: "Media processing"
+target: "미디어 처리"
+status: translated
+
+<description>
+source: "Choose GPUs for decoding, transcoding and export"
+target: "디코딩, 트랜스코딩, 내보내기용 GPU 선택"
+status: translated

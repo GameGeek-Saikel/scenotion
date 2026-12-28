@@ -1,0 +1,142 @@
+CLIFF 1.2
+namespace: scenotion
+clan: appearance
+source-language: en-US
+target-language: ru-RU
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_dark>
+source: "Dark theme with raised panels"
+target: "Тёмная тема с приподнятыми панелями"
+status: translated
+
+<pluginShot_light>
+source: "Light theme with flat panels"
+target: "Светлая тема с плоскими панелями"
+status: translated
+
+<pluginShot_style>
+source: "Style preview in Preferences"
+target: "Предпросмотр стиля в настройках"
+status: translated
+
+<pluginAbout_appearance>
+source: "Drag a **panel header** to a highlighted area to swap or dock panels. Choose a theme, shadows and motion in **Preferences → Style**. Remap keys in **Help → Keyboard shortcuts**. Disabling this plugin opens projects in the Motion Canvas editor."
+target: "Перетащите **заголовок панели** в выделенную область, чтобы поменять панели местами или закрепить их. Выберите тему, тени и движение в разделе **Настройки → Стиль**. Измените назначение клавиш в разделе **Справка → Сочетания клавиш**. При отключении плагина проекты открываются в редакторе Motion Canvas."
+status: translated
+
+<style_density>
+source: "Control density"
+target: "Плотность элементов управления"
+status: translated
+
+<style_compact>
+source: "Compact"
+target: "Компактно"
+status: translated
+
+<style_comfortable>
+source: "Comfortable"
+target: "Просторно"
+status: translated
+
+<style_cards>
+source: "Panel style"
+target: "Стиль панелей"
+status: translated
+
+<style_raised>
+source: "Raised"
+target: "Приподнятый"
+status: translated
+
+<style_flat>
+source: "Flat"
+target: "Плоский"
+status: translated
+
+<style_inspectorSide>
+source: "Inspector position"
+target: "Положение инспектора"
+status: translated
+
+<style_right>
+source: "Right"
+target: "Справа"
+status: translated
+
+<style_left>
+source: "Left"
+target: "Слева"
+status: translated
+
+<style_controls>
+source: "Header controls"
+target: "Элементы заголовка"
+status: translated
+
+<style_start>
+source: "Default order"
+target: "Порядок по умолчанию"
+status: translated
+
+<style_end>
+source: "Reverse order"
+target: "Обратный порядок"
+status: translated
+
+<style_keys>
+source: "Keyboard layout"
+target: "Раскладка клавиатуры"
+status: translated
+
+<style_resolve>
+source: "Scenotion default"
+target: "По умолчанию в Scenotion"
+status: translated
+
+<style_classic>
+source: "Classic"
+target: "Классический"
+status: translated
+
+<style_maximize>
+source: "Maximize panel"
+target: "Развернуть панель"
+status: translated
+
+<style_doubleClick>
+source: "Double-click header"
+target: "Дважды нажать заголовок"
+status: translated
+
+<style_disabled>
+source: "Disabled"
+target: "Отключено"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Appearance"
+target: "Оформление"
+status: translated
+
+<category>
+source: "Interface"
+target: "Интерфейс"
+status: translated
+
+<group>
+source: "Workspace"
+target: "Рабочая область"
+status: translated
+
+<description>
+source: "Arrange panels, controls and shortcuts around your workflow"
+target: "Расположите панели, элементы управления и сочетания клавиш под свой рабочий процесс"
+status: translated

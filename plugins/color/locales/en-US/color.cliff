@@ -1,0 +1,817 @@
+CLIFF 1.2
+namespace: scenotion
+clan: color
+source-language: en-US
+target-language: en-US
+format: mf2
+
+[Workspace]
+type: label
+
+<ps_color>
+source: "Color management"
+target: "Color management"
+status: final
+
+<ps_gamut>
+source: "Working primaries"
+target: "Working primaries"
+status: final
+
+<ps_hdrMode>
+source: "Working dynamic range"
+target: "Working dynamic range"
+status: final
+
+<ps_defaultSpace>
+source: "Untagged input space"
+target: "Untagged input space"
+status: final
+
+<ps_sourceTransfer>
+source: "Input transfer"
+target: "Input transfer"
+status: final
+
+<ps_defaultRange>
+source: "Untagged input transfer"
+target: "Untagged input transfer"
+status: final
+
+<ps_outputRange>
+source: "Output transfer"
+target: "Output transfer"
+status: final
+
+<ps_detectColor>
+source: "Auto"
+target: "Auto"
+status: final
+
+<ps_wideNote>
+source: "SDR displays use tone mapping. PQ and HLG exports require HEVC Main 10 or ProRes. Automatic output uses sRGB for SDR and working primaries for HDR."
+target: "SDR displays use tone mapping. PQ and HLG exports require HEVC Main 10 or ProRes. Automatic output uses sRGB for SDR and working primaries for HDR."
+status: final
+
+<ps_autoOutput>
+source: "Automatic"
+target: "Automatic"
+status: final
+
+<ps_managedLut>
+source: "LUTs operate on working RGB values. HDR uses PQ with 203 nit graphics white."
+target: "LUTs operate on working RGB values. HDR uses PQ with 203 nit graphics white."
+status: final
+
+<ps_space>
+source: "Input color space"
+target: "Input color space"
+status: final
+
+<ps_lut>
+source: "Conversion LUT"
+target: "Conversion LUT"
+status: final
+
+<ps_lutMix>
+source: "LUT strength (%)"
+target: "LUT strength (%)"
+status: final
+
+<ps_importLut>
+source: "Import 3D LUT"
+target: "Import 3D LUT"
+status: final
+
+<ps_chooseLut>
+source: "Choose a .cube file"
+target: "Choose a .cube file"
+status: final
+
+<ps_warm>
+source: "Warm"
+target: "Warm"
+status: final
+
+<ps_bw>
+source: "Monochrome"
+target: "Monochrome"
+status: final
+
+<ps_contrast>
+source: "Contrast"
+target: "Contrast"
+status: final
+
+<ps_badLut>
+source: "Check the .cube size, domain and data."
+target: "Check the .cube size, domain and data."
+status: final
+
+<pluginShot_grading>
+source: "Nodes, color wheels, curves and RGB parade"
+target: "Nodes, color wheels, curves and RGB parade"
+status: final
+
+<pluginShot_color>
+source: "Project color spaces and 3D LUT settings"
+target: "Project color spaces and 3D LUT settings"
+status: final
+
+<pluginAbout_color>
+source: "Open **Color** and choose a shot in the clip strip. Combine wheels, curves and LUTs in serial nodes, then check exposure and color balance on the scopes. Switch to **Timeline** to grade all shots. Set working and output spaces in **Color management**."
+target: "Open **Color** and choose a shot in the clip strip. Combine wheels, curves and LUTs in serial nodes, then check exposure and color balance on the scopes. Switch to **Timeline** to grade all shots. Set working and output spaces in **Color management**."
+status: final
+
+<ps_adobeOutput>
+source: "Adobe RGB (1998) · untagged primaries"
+target: "Adobe RGB (1998) · untagged primaries"
+status: final
+
+<ps_outputSpace>
+source: "Export color space"
+target: "Export color space"
+status: final
+
+<ps_sourceColors>
+source: "Source primaries, transfer and matrix"
+target: "Source primaries, transfer and matrix"
+status: final
+
+<ps_unspecified>
+source: "Unspecified"
+target: "Unspecified"
+status: final
+
+<cgPage>
+source: "Color"
+target: "Color"
+status: final
+
+<cgPrimary>
+source: "Primary correction"
+target: "Primary correction"
+status: final
+
+<cgWheels>
+source: "Color wheels"
+target: "Color wheels"
+status: final
+
+<cgSliders>
+source: "Sliders"
+target: "Sliders"
+status: final
+
+<cgResetPrimary>
+source: "Reset primary correction"
+target: "Reset primary correction"
+status: final
+
+<cg_lift>
+source: "Lift"
+target: "Lift"
+status: final
+
+<cg_gamma>
+source: "Gamma"
+target: "Gamma"
+status: final
+
+<cg_gain>
+source: "Gain"
+target: "Gain"
+status: final
+
+<cg_offset>
+source: "Offset"
+target: "Offset"
+status: final
+
+<cg_temperature>
+source: "Temp"
+target: "Temp"
+status: final
+
+<cg_tint>
+source: "Tint"
+target: "Tint"
+status: final
+
+<cg_exposure>
+source: "Exposure"
+target: "Exposure"
+status: final
+
+<cg_contrast>
+source: "Contrast"
+target: "Contrast"
+status: final
+
+<cg_pivot>
+source: "Pivot"
+target: "Pivot"
+status: final
+
+<cg_vibrance>
+source: "Vibrance"
+target: "Vibrance"
+status: final
+
+<cg_shadows>
+source: "Shadows"
+target: "Shadows"
+status: final
+
+<cg_highlights>
+source: "Highlights"
+target: "Highlights"
+status: final
+
+<cg_saturation>
+source: "Saturation"
+target: "Saturation"
+status: final
+
+<cg_hue>
+source: "Hue"
+target: "Hue"
+status: final
+
+<cg_lightness>
+source: "Lightness"
+target: "Lightness"
+status: final
+
+<cg_softness>
+source: "Softness"
+target: "Softness"
+status: final
+
+<cgDrag>
+source: "Drag to adjust, hold Shift for finer control"
+target: "Drag to adjust, hold Shift for finer control"
+status: final
+
+<cgWheelHint>
+source: "Drag to change color. Hold Shift for fine control or double-click to center."
+target: "Drag to change color. Hold Shift for fine control or double-click to center."
+status: final
+
+<cgReset>
+source: "Reset"
+target: "Reset"
+status: final
+
+<cgScopes>
+source: "Scopes"
+target: "Scopes"
+status: final
+
+<cg_wave>
+source: "Waveform"
+target: "Waveform"
+status: final
+
+<cg_parade>
+source: "RGB parade"
+target: "RGB parade"
+status: final
+
+<cg_vector>
+source: "Vectorscope"
+target: "Vectorscope"
+status: final
+
+<cg_histogram>
+source: "Histogram"
+target: "Histogram"
+status: final
+
+<cg_curves>
+source: "Curves"
+target: "Curves"
+status: final
+
+<cg_hsl>
+source: "HSL"
+target: "HSL"
+status: final
+
+<cg_key>
+source: "Qualifier"
+target: "Qualifier"
+status: final
+
+<cg_window>
+source: "Window"
+target: "Window"
+status: final
+
+<cgRemovePoint>
+source: "Remove point"
+target: "Remove point"
+status: final
+
+<cgResetCurve>
+source: "Reset this curve"
+target: "Reset this curve"
+status: final
+
+<cgCurveHint>
+source: "Click to add a point. Drag to move it or select it and press Delete."
+target: "Click to add a point. Drag to move it or select it and press Delete."
+status: final
+
+<cg_red>
+source: "Red"
+target: "Red"
+status: final
+
+<cg_orange>
+source: "Orange"
+target: "Orange"
+status: final
+
+<cg_yellow>
+source: "Yellow"
+target: "Yellow"
+status: final
+
+<cg_green>
+source: "Green"
+target: "Green"
+status: final
+
+<cg_cyan>
+source: "Cyan"
+target: "Cyan"
+status: final
+
+<cg_blue>
+source: "Blue"
+target: "Blue"
+status: final
+
+<cg_purple>
+source: "Purple"
+target: "Purple"
+status: final
+
+<cg_magenta>
+source: "Magenta"
+target: "Magenta"
+status: final
+
+<cgResetBands>
+source: "Reset all HSL bands"
+target: "Reset all HSL bands"
+status: final
+
+<cgEllipse>
+source: "Ellipse"
+target: "Ellipse"
+status: final
+
+<cgRectangle>
+source: "Rectangle"
+target: "Rectangle"
+status: final
+
+<cgPick>
+source: "Pick color"
+target: "Pick color"
+status: final
+
+<cgPickHint>
+source: "Pick a color in the viewer"
+target: "Pick a color in the viewer"
+status: final
+
+<cgInvert>
+source: "Invert selection"
+target: "Invert selection"
+status: final
+
+<cgMatte>
+source: "Show matte"
+target: "Show matte"
+status: final
+
+<cgWindowHint>
+source: "Choose a shape, then drag it in the viewer to move it. Drag a corner to resize."
+target: "Choose a shape, then drag it in the viewer to move it. Drag a corner to resize."
+status: final
+
+<cgKeyHint>
+source: "Pick a color in the viewer to limit this node to similar colors."
+target: "Pick a color in the viewer to limit this node to similar colors."
+status: final
+
+<cg_x>
+source: "Center X"
+target: "Center X"
+status: final
+
+<cg_y>
+source: "Center Y"
+target: "Center Y"
+status: final
+
+<cg_width>
+source: "Width"
+target: "Width"
+status: final
+
+<cg_height>
+source: "Height"
+target: "Height"
+status: final
+
+<cg_feather>
+source: "Feather"
+target: "Feather"
+status: final
+
+<cgNodes>
+source: "Nodes"
+target: "Nodes"
+status: final
+
+<cgNode>
+source: "Node"
+target: "Node"
+status: final
+
+<cgClip>
+source: "Clip"
+target: "Clip"
+status: final
+
+<cgTimeline>
+source: "Timeline"
+target: "Timeline"
+status: final
+
+<cgEnable>
+source: "Enable node"
+target: "Enable node"
+status: final
+
+<cgName>
+source: "Node name"
+target: "Node name"
+status: final
+
+<cgCopy>
+source: "Copy grade"
+target: "Copy grade"
+status: final
+
+<cgPaste>
+source: "Paste grade"
+target: "Paste grade"
+status: final
+
+<cgMix>
+source: "Strength"
+target: "Strength"
+status: final
+
+<cgAdd>
+source: "Add node"
+target: "Add node"
+status: final
+
+<cgEarlier>
+source: "Move earlier"
+target: "Move earlier"
+status: final
+
+<cgLater>
+source: "Move later"
+target: "Move later"
+status: final
+
+<cgResetNode>
+source: "Reset node"
+target: "Reset node"
+status: final
+
+<cgRemoveNode>
+source: "Remove node"
+target: "Remove node"
+status: final
+
+<cgGallery>
+source: "Gallery"
+target: "Gallery"
+status: final
+
+<cgLuts>
+source: "LUTs"
+target: "LUTs"
+status: final
+
+<cgGrab>
+source: "Grab still"
+target: "Grab still"
+status: final
+
+<cgNoStills>
+source: "Grab a still to compare shots or reuse a grade."
+target: "Grab a still to compare shots or reuse a grade."
+status: final
+
+<cgCompareStill>
+source: "Wipe with still"
+target: "Wipe with still"
+status: final
+
+<cgApplyStill>
+source: "Apply saved grade"
+target: "Apply saved grade"
+status: final
+
+<cgRemoveStill>
+source: "Remove from gallery"
+target: "Remove from gallery"
+status: final
+
+<cgNoLut>
+source: "No LUT"
+target: "No LUT"
+status: final
+
+<cgLutMix>
+source: "LUT mix"
+target: "LUT mix"
+status: final
+
+<cgMissing>
+source: "This clip is no longer on the timeline."
+target: "This clip is no longer on the timeline."
+status: final
+
+<cgBypass>
+source: "Bypass clip and timeline grades"
+target: "Bypass clip and timeline grades"
+status: final
+
+<cgWipe>
+source: "Drag to compare"
+target: "Drag to compare"
+status: final
+
+<cgBefore>
+source: "Before grading"
+target: "Before grading"
+status: final
+
+<cgEmpty>
+source: "Add a visible video clip to begin grading."
+target: "Add a visible video clip to begin grading."
+status: final
+
+<cgLibrary>
+source: "Gallery and LUTs"
+target: "Gallery and LUTs"
+status: final
+
+<cgLocked>
+source: "Track locked"
+target: "Track locked"
+status: final
+
+<cgDisabled>
+source: "Node bypassed"
+target: "Node bypassed"
+status: final
+
+<cgGap>
+source: "No clip at playhead"
+target: "No clip at playhead"
+status: final
+
+<cgNoSample>
+source: "No usable frame at the playhead."
+target: "No usable frame at the playhead."
+status: final
+
+<cgAuto>
+source: "Auto color from current frame"
+target: "Auto color from current frame"
+status: final
+
+<cgWhite>
+source: "White balance picker"
+target: "White balance picker"
+status: final
+
+<cgWhiteHint>
+source: "Pick a neutral gray or white area"
+target: "Pick a neutral gray or white area"
+status: final
+
+<cgNeutral>
+source: "Pick a lighter neutral area for white balance."
+target: "Pick a lighter neutral area for white balance."
+status: final
+
+<cgBars>
+source: "Primary bars"
+target: "Primary bars"
+status: final
+
+<cgCurveType>
+source: "Curve type"
+target: "Curve type"
+status: final
+
+<cg_custom>
+source: "Custom"
+target: "Custom"
+status: final
+
+<cg_hueHue>
+source: "Hue vs Hue"
+target: "Hue vs Hue"
+status: final
+
+<cg_hueSat>
+source: "Hue vs Sat"
+target: "Hue vs Sat"
+status: final
+
+<cg_hueLum>
+source: "Hue vs Lum"
+target: "Hue vs Lum"
+status: final
+
+<cg_lumSat>
+source: "Lum vs Sat"
+target: "Lum vs Sat"
+status: final
+
+<cg_satSat>
+source: "Sat vs Sat"
+target: "Sat vs Sat"
+status: final
+
+<cg_satLum>
+source: "Sat vs Lum"
+target: "Sat vs Lum"
+status: final
+
+<cgCurvePick>
+source: "Pick a range in the viewer"
+target: "Pick a range in the viewer"
+status: final
+
+<cgPickRange>
+source: "Pick a color or add a point"
+target: "Pick a color or add a point"
+status: final
+
+<cgInput>
+source: "Input"
+target: "Input"
+status: final
+
+<cgOutput>
+source: "Output"
+target: "Output"
+status: final
+
+<cgCenter>
+source: "Center"
+target: "Center"
+status: final
+
+<cgRadius>
+source: "Radius"
+target: "Radius"
+status: final
+
+<cgLow>
+source: "Low"
+target: "Low"
+status: final
+
+<cgHigh>
+source: "High"
+target: "High"
+status: final
+
+<cgBandHint>
+source: "Drag the range or either edge. Hold Shift for fine control."
+target: "Drag the range or either edge. Hold Shift for fine control."
+status: final
+
+<cgAddSample>
+source: "Add to selection"
+target: "Add to selection"
+status: final
+
+<cgSubtractSample>
+source: "Subtract from selection"
+target: "Subtract from selection"
+status: final
+
+<cgRemoveSample>
+source: "Remove selected sample"
+target: "Remove selected sample"
+status: final
+
+<cgRefine>
+source: "Matte finesse"
+target: "Matte finesse"
+status: final
+
+<cg_denoise>
+source: "Denoise"
+target: "Denoise"
+status: final
+
+<cg_black>
+source: "Clean black"
+target: "Clean black"
+status: final
+
+<cg_white>
+source: "Clean white"
+target: "Clean white"
+status: final
+
+<cg_blur>
+source: "Blur radius"
+target: "Blur radius"
+status: final
+
+<cgLock>
+source: "Lock node"
+target: "Lock node"
+status: final
+
+<cgUnlock>
+source: "Unlock node"
+target: "Unlock node"
+status: final
+
+<cgNodeLocked>
+source: "Node locked"
+target: "Node locked"
+status: final
+
+<cgRename>
+source: "Node label"
+target: "Node label"
+status: final
+
+<cgDisable>
+source: "Disable node"
+target: "Disable node"
+status: final
+
+<cgSerial>
+source: "Add serial node"
+target: "Add serial node"
+status: final
+
+<cgBeforeNode>
+source: "Add serial node before"
+target: "Add serial node before"
+status: final
+
+<cgDuplicate>
+source: "Duplicate node"
+target: "Duplicate node"
+status: final
+
+<cgSecondary>
+source: "Secondary correction"
+target: "Secondary correction"
+status: final
+
+[Manifest]
+type: label
+
+<name>
+source: "Color management"
+target: "Color management"
+status: final
+
+<category>
+source: "Video"
+target: "Video"
+status: final
+
+<group>
+source: "Media processing"
+target: "Media processing"
+status: final
+
+<description>
+source: "Grade individual shots and match the timeline"
+target: "Grade individual shots and match the timeline"
+status: final

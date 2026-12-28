@@ -1,0 +1,977 @@
+CLIFF 1.2
+namespace: scenotion
+clan: cover
+source-language: en-US
+target-language: pt-BR
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_cover>
+source: "Cover canvas, layers and type controls"
+target: "Tela de capa, camadas e controles tipográficos"
+status: translated
+
+<pluginShot_cover_export>
+source: "Crop preview and export sizes"
+target: "Prévia de corte e tamanhos de exportação"
+status: translated
+
+<pluginShot_cover_guides>
+source: "Aspect ratio guides on a square canvas"
+target: "Guias de proporção em uma tela quadrada"
+status: translated
+
+<pluginShot_cover_encoding>
+source: "AVIF encoding options for covers"
+target: "Opções de codificação AVIF para capas"
+status: translated
+
+<pluginAbout_cover>
+source: "Open **Cover**, import an image or capture a frame, then arrange text and graphics on separate layers. Use **aspect ratio guides** to check crops. Choose sizes and formats in **Export → Cover**. The design is saved with your project."
+target: "Abra **Capa**, importe uma imagem ou capture um quadro e organize texto e gráficos em camadas separadas. Use **guias de proporção** para verificar cortes. Escolha tamanhos e formatos em **Exportar → Capa**. O design é salvo com o projeto."
+status: translated
+
+<cvCover>
+source: "Cover"
+target: "Capa"
+status: translated
+
+<cvCanvas>
+source: "Canvas"
+target: "Tela"
+status: translated
+
+<cvLayers>
+source: "Layers"
+target: "Camadas"
+status: translated
+
+<cvTools>
+source: "Tools"
+target: "Ferramentas"
+status: translated
+
+<cvProperties>
+source: "Properties"
+target: "Propriedades"
+status: translated
+
+<cvExport>
+source: "Export cover"
+target: "Exportar capa"
+status: translated
+
+<cvImport>
+source: "Import images"
+target: "Importar imagens"
+status: translated
+
+<cvCapture>
+source: "Use current frame as a cover layer"
+target: "Usar o quadro atual como camada de capa"
+status: translated
+
+<cvCustom>
+source: "Custom size"
+target: "Tamanho personalizado"
+status: translated
+
+<cvAspectGuides>
+source: "Aspect ratio guides"
+target: "Guias de proporção"
+status: translated
+
+<cvSafe>
+source: "Safe area"
+target: "Área segura"
+status: translated
+
+<cvGrid>
+source: "Rule of thirds"
+target: "Regra dos terços"
+status: translated
+
+<cvFit>
+source: "Fit canvas"
+target: "Ajustar à tela"
+status: translated
+
+<cvZoom>
+source: "Canvas zoom"
+target: "Zoom da tela"
+status: translated
+
+<cvSize>
+source: "Canvas size"
+target: "Tamanho da tela"
+status: translated
+
+<cvRatio>
+source: "Aspect ratio"
+target: "Proporção"
+status: translated
+
+<cvBili>
+source: "Bilibili"
+target: "Bilibili"
+status: translated
+
+<cvImage>
+source: "Image"
+target: "Imagem"
+status: translated
+
+<cvText>
+source: "Text"
+target: "Texto"
+status: translated
+
+<cvShape>
+source: "Shape"
+target: "Forma"
+status: translated
+
+<cvRect>
+source: "Rectangle"
+target: "Retângulo"
+status: translated
+
+<cvEllipse>
+source: "Ellipse"
+target: "Elipse"
+status: translated
+
+<cvMove>
+source: "Move"
+target: "Mover"
+status: translated
+
+<cvHand>
+source: "Pan"
+target: "Mover a tela"
+status: translated
+
+<cvGradient>
+source: "Gradient"
+target: "Degradê"
+status: translated
+
+<cvSolid>
+source: "Solid color"
+target: "Cor sólida"
+status: translated
+
+<cvTransparent>
+source: "Transparent"
+target: "Transparente"
+status: translated
+
+<cvBackground>
+source: "Background"
+target: "Fundo"
+status: translated
+
+<cvGroup>
+source: "Group"
+target: "Agrupar"
+status: translated
+
+<cvNewGroup>
+source: "New group"
+target: "Novo grupo"
+status: translated
+
+<cvUngroup>
+source: "Ungroup"
+target: "Desagrupar"
+status: translated
+
+<cvFold>
+source: "Collapse or expand"
+target: "Recolher ou expandir"
+status: translated
+
+<cvNoGroup>
+source: "Outside groups"
+target: "Fora de grupos"
+status: translated
+
+<cvPaint>
+source: "New paint layer"
+target: "Nova camada de pintura"
+status: translated
+
+<cvShow>
+source: "Show layer"
+target: "Mostrar camada"
+status: translated
+
+<cvHide>
+source: "Hide layer"
+target: "Ocultar camada"
+status: translated
+
+<cvLock>
+source: "Lock layer"
+target: "Bloquear camada"
+status: translated
+
+<cvUnlock>
+source: "Unlock layer"
+target: "Desbloquear camada"
+status: translated
+
+<cvUp>
+source: "Move layer up"
+target: "Mover camada para cima"
+status: translated
+
+<cvDown>
+source: "Move layer down"
+target: "Mover camada para baixo"
+status: translated
+
+<cvDelete>
+source: "Delete layer"
+target: "Excluir camada"
+status: translated
+
+<cvDuplicate>
+source: "Duplicate layer"
+target: "Duplicar camada"
+status: translated
+
+<cvName>
+source: "Layer name"
+target: "Nome da camada"
+status: translated
+
+<cvMask>
+source: "Layer mask"
+target: "Máscara de camada"
+status: translated
+
+<cvBlend>
+source: "Blend mode"
+target: "Modo de mesclagem"
+status: translated
+
+<cvBlend0>
+source: "Normal"
+target: "Normal"
+status: translated
+
+<cvBlend1>
+source: "Multiply"
+target: "Multiplicar"
+status: translated
+
+<cvBlend2>
+source: "Screen"
+target: "Tela"
+status: translated
+
+<cvBlend3>
+source: "Overlay"
+target: "Sobrepor"
+status: translated
+
+<cvBlend4>
+source: "Darken"
+target: "Escurecer"
+status: translated
+
+<cvBlend5>
+source: "Lighten"
+target: "Clarear"
+status: translated
+
+<cvBlend6>
+source: "Color dodge"
+target: "Subexposição de cor"
+status: translated
+
+<cvBlend7>
+source: "Color burn"
+target: "Superexposição de cor"
+status: translated
+
+<cvBlend8>
+source: "Hard light"
+target: "Luz forte"
+status: translated
+
+<cvBlend9>
+source: "Soft light"
+target: "Luz suave"
+status: translated
+
+<cvBlend10>
+source: "Difference"
+target: "Diferença"
+status: translated
+
+<cvBlend11>
+source: "Exclusion"
+target: "Exclusão"
+status: translated
+
+<cvBlend12>
+source: "Hue"
+target: "Matiz"
+status: translated
+
+<cvBlend13>
+source: "Saturation"
+target: "Saturação"
+status: translated
+
+<cvBlend14>
+source: "Color"
+target: "Cor"
+status: translated
+
+<cvBlend15>
+source: "Luminosity"
+target: "Luminosidade"
+status: translated
+
+<cvEmpty>
+source: "Or drop or paste an image"
+target: "Ou solte ou cole uma imagem"
+status: translated
+
+<cvTransform>
+source: "Transform"
+target: "Transformar"
+status: translated
+
+<cvFlipX>
+source: "Flip horizontally"
+target: "Espelhar horizontalmente"
+status: translated
+
+<cvFlipY>
+source: "Flip vertically"
+target: "Espelhar verticalmente"
+status: translated
+
+<cvCenterX>
+source: "Center horizontally"
+target: "Centralizar horizontalmente"
+status: translated
+
+<cvCenterY>
+source: "Center vertically"
+target: "Centralizar verticalmente"
+status: translated
+
+<cvFillCanvas>
+source: "Fill canvas"
+target: "Preencher tela"
+status: translated
+
+<cvFont>
+source: "Font family"
+target: "Família de fontes"
+status: translated
+
+<cvBold>
+source: "Bold"
+target: "Negrito"
+status: translated
+
+<cvItalic>
+source: "Italic"
+target: "Itálico"
+status: translated
+
+<cvAlign0>
+source: "Align left"
+target: "Alinhar à esquerda"
+status: translated
+
+<cvAlign1>
+source: "Center text"
+target: "Centralizar texto"
+status: translated
+
+<cvAlign2>
+source: "Align right"
+target: "Alinhar à direita"
+status: translated
+
+<cvFill>
+source: "Fill"
+target: "Preenchimento"
+status: translated
+
+<cvEndColor>
+source: "End color"
+target: "Cor final"
+status: translated
+
+<cvDirection>
+source: "Angle"
+target: "Ângulo"
+status: translated
+
+<cvRadius>
+source: "Corner radius"
+target: "Raio do canto"
+status: translated
+
+<cvStroke>
+source: "Stroke"
+target: "Traçado"
+status: translated
+
+<cvEffects>
+source: "Adjustments and filters"
+target: "Ajustes e filtros"
+status: translated
+
+<cvFx_brightness>
+source: "Brightness"
+target: "Brilho"
+status: translated
+
+<cvFx_contrast>
+source: "Contrast"
+target: "Contraste"
+status: translated
+
+<cvFx_saturation>
+source: "Saturation"
+target: "Saturação"
+status: translated
+
+<cvFx_hue>
+source: "Hue"
+target: "Matiz"
+status: translated
+
+<cvFx_blur>
+source: "Blur"
+target: "Desfoque"
+status: translated
+
+<cvResetFx>
+source: "Reset adjustments"
+target: "Redefinir ajustes"
+status: translated
+
+<cvShadow>
+source: "Drop shadow"
+target: "Sombra projetada"
+status: translated
+
+<cvCode>
+source: "Edit source"
+target: "Editar origem"
+status: translated
+
+<cvSandbox>
+source: "Use inline styles and local graphics. Scripts and external resources are blocked."
+target: "Use estilos inline e gráficos locais. Scripts e recursos externos são bloqueados."
+status: translated
+
+<cvTime>
+source: "Frame time (s)"
+target: "Tempo do quadro (s)"
+status: translated
+
+<cvMaskRect>
+source: "Rectangle mask"
+target: "Máscara retangular"
+status: translated
+
+<cvMaskEllipse>
+source: "Ellipse mask"
+target: "Máscara elíptica"
+status: translated
+
+<cvDeselect>
+source: "Deselect"
+target: "Desmarcar"
+status: translated
+
+<cvInvert>
+source: "Invert mask"
+target: "Inverter máscara"
+status: translated
+
+<cvClearMask>
+source: "Remove mask"
+target: "Remover máscara"
+status: translated
+
+<cvClearCrop>
+source: "Reset crop"
+target: "Redefinir corte"
+status: translated
+
+<cvReplace>
+source: "Replace image"
+target: "Substituir imagem"
+status: translated
+
+<cvLocalImage>
+source: "Replace for this language"
+target: "Substituir neste idioma"
+status: translated
+
+<cvRevertLocale>
+source: "Use source content"
+target: "Usar conteúdo de origem"
+status: translated
+
+<cvImageFit>
+source: "Image fit"
+target: "Ajuste da imagem"
+status: translated
+
+<cvCropFit>
+source: "Fill and crop"
+target: "Preencher e cortar"
+status: translated
+
+<cvContain>
+source: "Fit entire image"
+target: "Ajustar imagem inteira"
+status: translated
+
+<cvInk>
+source: "Foreground"
+target: "Primeiro plano"
+status: translated
+
+<cvBrushSize>
+source: "Brush size"
+target: "Tamanho do pincel"
+status: translated
+
+<cvTool_move>
+source: "Move"
+target: "Mover"
+status: translated
+
+<cvTool_pan>
+source: "Pan"
+target: "Ferramenta Mão"
+status: translated
+
+<cvTool_select>
+source: "Select region"
+target: "Selecionar região"
+status: translated
+
+<cvTool_brush>
+source: "Brush"
+target: "Pincel"
+status: translated
+
+<cvTool_erase>
+source: "Eraser"
+target: "Borracha"
+status: translated
+
+<cvTool_mask>
+source: "Paint mask"
+target: "Pintar máscara"
+status: translated
+
+<cvTool_reveal>
+source: "Restore mask"
+target: "Restaurar máscara"
+status: translated
+
+<cvTool_pick>
+source: "Eyedropper"
+target: "Conta-gotas"
+status: translated
+
+<cvHint_brush>
+source: "Paint on the selected layer. Drag inside a selection to limit strokes."
+target: "Pinte na camada selecionada. Arraste dentro de uma seleção para limitar os traços."
+status: translated
+
+<cvHint_erase>
+source: "Erase pixels on this layer only."
+target: "Apague pixels apenas nesta camada."
+status: translated
+
+<cvHint_mask>
+source: "Brush over areas to hide them."
+target: "Pinte sobre áreas para ocultá-las."
+status: translated
+
+<cvHint_reveal>
+source: "Brush over the mask to reveal hidden areas."
+target: "Pinte sobre a máscara para revelar áreas ocultas."
+status: translated
+
+<cvHint_pick>
+source: "Sample the canvas to set the foreground and the selected shape or text fill."
+target: "Amostre a tela para definir o primeiro plano e o preenchimento da forma ou texto selecionado."
+status: translated
+
+<cvSelectHint>
+source: "Select a layer, then drag on the canvas to make a selection."
+target: "Selecione uma camada e arraste na tela para criar uma seleção."
+status: translated
+
+<cvCanvasHint>
+source: "Drop or paste images here. Select a layer to change its properties. Drag a layer onto a group to add it."
+target: "Solte ou cole imagens aqui. Selecione uma camada para alterar propriedades. Arraste-a até um grupo para adicioná-la."
+status: translated
+
+<cvChooseLayer>
+source: "Select an unlocked layer first."
+target: "Selecione primeiro uma camada desbloqueada."
+status: translated
+
+<cvMinus>
+source: "Zoom out"
+target: "Reduzir"
+status: translated
+
+<cvPlus>
+source: "Zoom in"
+target: "Ampliar"
+status: translated
+
+<cvCodeError>
+source: "Enter an SVG element."
+target: "Insira um elemento SVG."
+status: translated
+
+<cvEncodeError>
+source: "Could not encode the cover."
+target: "Não foi possível codificar a capa."
+status: translated
+
+<cvRenderError>
+source: "Unable to draw this cover. Check images and source layers."
+target: "Não foi possível desenhar a capa. Verifique imagens e camadas de origem."
+status: translated
+
+<cvConflict>
+source: "The cover or its translations changed elsewhere. Load the saved version before continuing."
+target: "A capa ou suas traduções mudaram em outro lugar. Carregue a versão salva antes de continuar."
+status: translated
+
+<cvLimit>
+source: "Use at most 16 layouts and 256 layers per canvas."
+target: "Use no máximo 16 layouts e 256 camadas por tela."
+status: translated
+
+<cvDiscard>
+source: "Discard unsaved cover changes and load the saved version?"
+target: "Descartar alterações não salvas da capa e carregar a versão salva?"
+status: translated
+
+<cvNeedFormats>
+source: "Enable Extended formats for AVIF and JPEG XL. PNG is available without it."
+target: "Ative Formatos estendidos para AVIF e JPEG XL. PNG está disponível sem eles."
+status: translated
+
+<cvPreviewSize>
+source: "Preview size"
+target: "Tamanho da prévia"
+status: translated
+
+<cvResolution>
+source: "Resolution"
+target: "Resolução"
+status: translated
+
+<cvShortEdge>
+source: "Short edge"
+target: "Lado curto"
+status: translated
+
+<cvCustomLayout>
+source: "Custom"
+target: "Personalizado"
+status: translated
+
+<cvPixelLimit>
+source: "Cover exceeds 8192 px per side or 32 MP. Lower the resolution or deselect the layout."
+target: "A capa excede 8192 px por lado ou 32 MP. Reduza a resolução ou desmarque o layout."
+status: translated
+
+<cvFormat>
+source: "Image format"
+target: "Formato da imagem"
+status: translated
+
+<cvWhite>
+source: "JPEG uses a white background for transparent pixels."
+target: "JPEG usa fundo branco para pixels transparentes."
+status: translated
+
+<cvQuality>
+source: "Quality"
+target: "Qualidade"
+status: translated
+
+<cvInterlaced>
+source: "Adam7 interlacing"
+target: "Entrelaçamento Adam7"
+status: translated
+
+<cvCompressionHint>
+source: "PNG is lossless. Level 0 skips compression. Higher levels usually produce smaller files and take longer."
+target: "PNG é sem perdas. O nível 0 ignora a compressão. Níveis maiores geralmente geram arquivos menores e demoram mais."
+status: translated
+
+<cvSubsampling>
+source: "Chroma sampling"
+target: "Amostragem de croma"
+status: translated
+
+<cvProgressive>
+source: "Progressive encoding"
+target: "Codificação progressiva"
+status: translated
+
+<cvAlphaQuality>
+source: "Alpha quality"
+target: "Qualidade alfa"
+status: translated
+
+<cvEncodeSpeed>
+source: "Encoding speed"
+target: "Velocidade de codificação"
+status: translated
+
+<cvDecodeSpeed>
+source: "Decoding speed"
+target: "Velocidade de decodificação"
+status: translated
+
+<cvEffort>
+source: "Encoding effort"
+target: "Esforço de codificação"
+status: translated
+
+<cvSpeedHint>
+source: "Higher speeds shorten export time but can increase file size."
+target: "Velocidades maiores reduzem o tempo de exportação, mas podem aumentar o arquivo."
+status: translated
+
+<cvChromaHint>
+source: "4:4:4 preserves colored text edges. 4:2:0 usually produces smaller files."
+target: "4:4:4 preserva as bordas de texto colorido. 4:2:0 geralmente gera arquivos menores."
+status: translated
+
+<cvEffortHint>
+source: "Higher effort spends more time encoding to reduce file size."
+target: "Um esforço maior dedica mais tempo à codificação para reduzir o tamanho."
+status: translated
+
+<cvWidth>
+source: "Width (px)"
+target: "Largura (px)"
+status: translated
+
+<cvHeight>
+source: "Height (px)"
+target: "Altura (px)"
+status: translated
+
+<cvDimensions>
+source: "Preview size only. Use 16–8192 pixels per side, up to 32 megapixels. Set the resolution in Export → Cover."
+target: "Apenas tamanho da prévia. Use 16–8192 pixels por lado, até 32 megapixels. Defina a resolução em Exportar → Capa."
+status: translated
+
+<cvApply>
+source: "Apply size"
+target: "Aplicar tamanho"
+status: translated
+
+<cvMode>
+source: "Composition mode"
+target: "Modo de composição"
+status: translated
+
+<cvUnified>
+source: "Shared layout"
+target: "Layout compartilhado"
+status: translated
+
+<cvSplit>
+source: "Separate layouts"
+target: "Layouts separados"
+status: translated
+
+<cvUnifiedHint>
+source: "The same layers adapt to every selected aspect ratio. Select the eye to preview the composition."
+target: "As mesmas camadas se adaptam a cada proporção selecionada. Selecione o olho para pré-visualizar a composição."
+status: translated
+
+<cvSplitHint>
+source: "Each layout uses its own layers. The star marks the main layout."
+target: "Cada layout usa suas próprias camadas. A estrela marca o principal."
+status: translated
+
+<cvMain>
+source: "Main layout"
+target: "Layout principal"
+status: translated
+
+<cvSetMain>
+source: "Use this layout as the project cover"
+target: "Usar este layout como capa do projeto"
+status: translated
+
+<cvSource>
+source: "Source"
+target: "Idioma de origem"
+status: translated
+
+<cvDetachHint>
+source: "Edit shared layers or detach to edit this language independently."
+target: "Edite as camadas compartilhadas ou desvincule para editar este idioma separadamente."
+status: translated
+
+<cvLinkHint>
+source: "Follow the source cover. Your independent design will be retained."
+target: "Seguir a capa de origem. Seu design independente será mantido."
+status: translated
+
+<cvFollow>
+source: "Linked"
+target: "Usar capa original"
+status: translated
+
+<cvIndependent>
+source: "Independent"
+target: "Capa independente"
+status: translated
+
+<cvReset>
+source: "Remove this cover"
+target: "Remover esta capa"
+status: translated
+
+<cvResetHint>
+source: "Remove this design? A linked language will fall back to its source. The library uses frame 0 if the source has no cover."
+target: "Remover este design? Um idioma vinculado voltará à origem. Sem capa de origem, a biblioteca usa o quadro 0."
+status: translated
+
+<cvVideo>
+source: "Open Video to capture a frame"
+target: "Abrir Vídeo para capturar um quadro"
+status: translated
+
+<cvNoMotion>
+source: "Enable a motion plugin or add a project scene first."
+target: "Ative um plugin de movimento ou adicione primeiro uma cena."
+status: translated
+
+<cvEmptyCrop>
+source: "Select some of the image to crop it."
+target: "Selecione parte da imagem para cortá-la."
+status: translated
+
+<cvVariables>
+source: "Custom scene variables"
+target: "Variáveis de cena personalizadas"
+status: translated
+
+<cvVariableHint>
+source: "Enter a variable name used in the scene TSX. Start with a letter. Use letters, numbers and underscores."
+target: "Insira um nome de variável usado no TSX da cena. Comece com uma letra. Use letras, números e sublinhados."
+status: translated
+
+<cvVariableName>
+source: "Variable name"
+target: "Nome da variável"
+status: translated
+
+<cvVariableType>
+source: "Value type"
+target: "Tipo de valor"
+status: translated
+
+<cvNumber>
+source: "Number"
+target: "Número"
+status: translated
+
+<cvAddVar>
+source: "Add variable"
+target: "Adicionar variável"
+status: translated
+
+<cvDeleteVar>
+source: "Remove variable"
+target: "Remover variável"
+status: translated
+
+<cvOutputSizes>
+source: "Aspect ratios"
+target: "Proporções"
+status: translated
+
+<cvCoverOnly>
+source: "Cover only"
+target: "Somente capa"
+status: translated
+
+<cvImageCount>
+source: "images"
+target: "imagens"
+status: translated
+
+<cvPreview>
+source: "Cover preview"
+target: "Prévia da capa"
+status: translated
+
+<cvPreviewLocale>
+source: "Preview language"
+target: "Idioma da prévia"
+status: translated
+
+<cvZip>
+source: "Download covers as ZIP"
+target: "Baixar capas como ZIP"
+status: translated
+
+<cvNoDesign>
+source: "Design a cover in the Cover workspace first."
+target: "Crie primeiro uma capa na área de trabalho Capa."
+status: translated
+
+<cvSharedOutputs>
+source: "Linked languages share output settings. Independent covers can use their own resolution, format and aspect ratios."
+target: "Idiomas vinculados compartilham configurações de saída. Capas independentes podem usar resolução, formato e proporções próprios."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Cover designer"
+target: "Designer de capas"
+status: translated
+
+<category>
+source: "Video"
+target: "Vídeo"
+status: translated
+
+<group>
+source: "Production"
+target: "Produção"
+status: translated
+
+<description>
+source: "Design layered covers for multiple aspect ratios"
+target: "Criar capas em camadas para várias proporções"
+status: translated

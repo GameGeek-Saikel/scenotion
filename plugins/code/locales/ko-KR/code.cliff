@@ -1,0 +1,240 @@
+CLIFF 1.2
+namespace: scenotion
+clan: code
+source-language: en-US
+target-language: ko-KR
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginCodeSettings>
+source: "Select a code clip on the timeline to edit its properties in the inspector."
+target: "타임라인에서 코드 클립을 선택해 인스펙터에서 속성을 편집합니다."
+status: translated
+
+<pluginShot_code>
+source: "Line highlighting in a code scene"
+target: "코드 장면의 줄 강조 표시"
+status: translated
+
+<pluginShot_code_inspector>
+source: "Code clip and scene parameters on the timeline"
+target: "타임라인의 코드 클립 및 장면 매개변수"
+status: translated
+
+<pluginAbout_code>
+source: "Drag a preset from **Project media → Motion** to a video track. Select the clip to adjust its title in the **Inspector**. Disabling these presets leaves custom Motion Canvas TSX scenes available. Three.js scenes require the 3D extension."
+target: "**프로젝트 미디어 → 모션**에서 비디오 트랙으로 사전 설정을 끕니다. 클립을 선택해 **인스펙터**에서 제목을 조정합니다. 사전 설정을 비활성화해도 사용자 지정 Motion Canvas TSX 장면은 사용할 수 있습니다. Three.js 장면에는 3D 확장 기능이 필요합니다."
+status: translated
+
+[Scenes]
+type: label
+
+<status__source>
+source: "SOURCE"
+target: "원본"
+status: translated
+
+<status__edited>
+source: "EDITED"
+target: "편집됨"
+status: translated
+
+<status__before>
+source: "BEFORE"
+target: "이전"
+status: translated
+
+<status__after>
+source: "AFTER"
+target: "이후"
+status: translated
+
+<codeWorkflow__index>
+source: "00 / CODE"
+target: "00 / 코드"
+status: translated
+
+<codeWorkflow__label>
+source: "CODE WORKFLOW"
+target: "코드 작업 흐름"
+status: translated
+
+<codeWorkflow__title>
+source: "Code is a timeline."
+target: "코드는 타임라인입니다."
+status: translated
+
+<codeWorkflow__subtitle>
+source: "A generic code scene: syntax highlighting, line numbers, selection, a code transition and a code-bound callout."
+target: "구문 강조, 줄 번호, 선택, 코드 전환, 코드에 연결된 주석이 있는 일반 코드 장면."
+status: translated
+
+<codeWorkflow__footer>
+source: "scenotion / code-workflow"
+target: "scenotion / code-workflow"
+status: translated
+
+<codeWorkflow__annotation>
+source: "trim + fallback"
+target: "트리밍 + 대체 경로"
+status: translated
+
+<codeDiff__index>
+source: "01 / CODE"
+target: "01 / 코드"
+status: translated
+
+<codeDiff__label>
+source: "CODE DIFF"
+target: "코드 차이"
+status: translated
+
+<codeDiff__title>
+source: "Show the change."
+target: "변경 사항 표시."
+status: translated
+
+<codeDiff__subtitle>
+source: "Two synchronized code panes. The changed line is selected, while the rest of the code stays visible for comparison."
+target: "동기화된 코드 창 두 개. 변경된 줄을 선택하고 비교를 위해 나머지 코드를 표시합니다."
+status: translated
+
+<codeDiff__footer>
+source: "scenotion / code-diff"
+target: "scenotion / code-diff"
+status: translated
+
+<codeScroll__index>
+source: "02 / CODE"
+target: "02 / 코드"
+status: translated
+
+<codeScroll__label>
+source: "CODE VIEWPORT"
+target: "코드 뷰포트"
+status: translated
+
+<codeScroll__title>
+source: "Scroll the window."
+target: "창 스크롤."
+status: translated
+
+<codeScroll__subtitle>
+source: "A long code file stays inside a fixed viewport while the gutter keeps the original line numbers."
+target: "긴 코드 파일은 고정된 뷰포트 안에 표시되고 여백에는 원래 줄 번호가 유지됩니다."
+status: translated
+
+<codeScroll__footer>
+source: "scenotion / code-scroll"
+target: "scenotion / code-scroll"
+status: translated
+
+<codeTabs__index>
+source: "03 / CODE"
+target: "03 / 코드"
+status: translated
+
+<codeTabs__label>
+source: "FILE TABS"
+target: "파일 탭"
+status: translated
+
+<codeTabs__title>
+source: "Files are a timeline."
+target: "파일은 타임라인입니다."
+status: translated
+
+<codeTabs__subtitle>
+source: "Switch files without losing continuity. Tabs lead with their own spring; code wipes on a separate track."
+target: "연속성을 유지하며 파일을 전환합니다. 탭은 자체 스프링으로 앞서 움직이고 코드는 별도 트랙에서 와이프됩니다."
+status: translated
+
+<codeTabs__footer>
+source: "scenotion / code-tabs"
+target: "scenotion / code-tabs"
+status: translated
+
+<codeAnnotations__index>
+source: "04 / CODE"
+target: "04 / 코드"
+status: translated
+
+<codeAnnotations__label>
+source: "ANNOTATIONS"
+target: "주석"
+status: translated
+
+<codeAnnotations__title>
+source: "Annotations follow the code."
+target: "주석이 코드를 따라갑니다."
+status: translated
+
+<codeAnnotations__subtitle>
+source: "Callout, error underline, bracket pair and line note all re-anchor after the edit."
+target: "설명, 오류 밑줄, 괄호 쌍, 줄 메모는 편집 후 모두 다시 고정됩니다."
+status: translated
+
+<codeAnnotations__footer>
+source: "scenotion / code-annotations"
+target: "scenotion / code-annotations"
+status: translated
+
+<codeAnnotations__fallback>
+source: "fallback path"
+target: "대체 경로"
+status: translated
+
+<codeAnnotations__target>
+source: "target branch"
+target: "대상 브랜치"
+status: translated
+
+<codeTransitionDebug__index>
+source: "05 / CODE"
+target: "05 / 코드"
+status: translated
+
+<codeTransitionDebug__label>
+source: "/ TRANSITION DEBUG"
+target: "/ 전환 디버그"
+status: translated
+
+<codeTransitionDebug__title>
+source: "Five transitions, one API."
+target: "다섯 전환, 하나의 API."
+status: translated
+
+<codeTransitionDebug__subtitle>
+source: "Fixed validation: snappy, smooth, cinematic, wipe and quick."
+target: "고정 검증: 경쾌하게, 부드럽게, 영화처럼, 와이프, 빠르게."
+status: translated
+
+<codeTransitionDebug__footer>
+source: "scenotion / code-transition-debug"
+target: "scenotion / code-transition-debug"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Code demonstration presets"
+target: "코드 시연 사전 설정"
+status: translated
+
+<category>
+source: "Motion"
+target: "모션"
+status: translated
+
+<group>
+source: "Production"
+target: "제작"
+status: translated
+
+<description>
+source: "Seven presets for code highlighting, diffs, scrolling, file switching and annotations"
+target: "코드 강조, 차이, 스크롤, 파일 전환, 주석을 위한 사전 설정 7개"
+status: translated

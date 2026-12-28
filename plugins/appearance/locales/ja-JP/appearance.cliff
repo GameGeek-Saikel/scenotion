@@ -1,0 +1,142 @@
+CLIFF 1.2
+namespace: scenotion
+clan: appearance
+source-language: en-US
+target-language: ja-JP
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_dark>
+source: "Dark theme with raised panels"
+target: "浮き上がったパネルのダークテーマ"
+status: translated
+
+<pluginShot_light>
+source: "Light theme with flat panels"
+target: "フラットなパネルのライトテーマ"
+status: translated
+
+<pluginShot_style>
+source: "Style preview in Preferences"
+target: "環境設定のスタイルプレビュー"
+status: translated
+
+<pluginAbout_appearance>
+source: "Drag a **panel header** to a highlighted area to swap or dock panels. Choose a theme, shadows and motion in **Preferences → Style**. Remap keys in **Help → Keyboard shortcuts**. Disabling this plugin opens projects in the Motion Canvas editor."
+target: "**パネルのヘッダー**を強調表示された領域にドラッグして、パネルを交換またはドッキングします。**環境設定 → スタイル** でテーマ、影、動きを選択します。**ヘルプ → キーボードショートカット** でキーを再割り当てできます。このプラグインを無効にすると、プロジェクトは Motion Canvas エディターで開きます。"
+status: translated
+
+<style_density>
+source: "Control density"
+target: "コントロール密度"
+status: translated
+
+<style_compact>
+source: "Compact"
+target: "コンパクト"
+status: translated
+
+<style_comfortable>
+source: "Comfortable"
+target: "ゆったり"
+status: translated
+
+<style_cards>
+source: "Panel style"
+target: "パネルスタイル"
+status: translated
+
+<style_raised>
+source: "Raised"
+target: "立体"
+status: translated
+
+<style_flat>
+source: "Flat"
+target: "フラット"
+status: translated
+
+<style_inspectorSide>
+source: "Inspector position"
+target: "インスペクターの位置"
+status: translated
+
+<style_right>
+source: "Right"
+target: "右"
+status: translated
+
+<style_left>
+source: "Left"
+target: "左"
+status: translated
+
+<style_controls>
+source: "Header controls"
+target: "ヘッダーのコントロール"
+status: translated
+
+<style_start>
+source: "Default order"
+target: "既定の順序"
+status: translated
+
+<style_end>
+source: "Reverse order"
+target: "逆順"
+status: translated
+
+<style_keys>
+source: "Keyboard layout"
+target: "キーボード配列"
+status: translated
+
+<style_resolve>
+source: "Scenotion default"
+target: "Scenotion の既定値"
+status: translated
+
+<style_classic>
+source: "Classic"
+target: "クラシック"
+status: translated
+
+<style_maximize>
+source: "Maximize panel"
+target: "パネルを最大化"
+status: translated
+
+<style_doubleClick>
+source: "Double-click header"
+target: "ヘッダーをダブルクリック"
+status: translated
+
+<style_disabled>
+source: "Disabled"
+target: "無効"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Appearance"
+target: "外観"
+status: translated
+
+<category>
+source: "Interface"
+target: "インターフェース"
+status: translated
+
+<group>
+source: "Workspace"
+target: "ワークスペース"
+status: translated
+
+<description>
+source: "Arrange panels, controls and shortcuts around your workflow"
+target: "作業の流れに合わせてパネル、コントロール、ショートカットを配置"
+status: translated

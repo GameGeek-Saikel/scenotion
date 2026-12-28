@@ -1,0 +1,167 @@
+CLIFF 1.2
+namespace: scenotion
+clan: ai
+source-language: en-US
+target-language: zh-CN
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_ai>
+source: "AI client tier, approvals and review resolution"
+target: "AI 接入档位、授权方式与审片分辨率"
+status: final
+
+<pluginAbout_ai>
+source: "Open **Settings** for the MCP connection example and approval mode. A connected client can plan shots, edit the timeline and review exports. Select **MCP** in the library or editor toolbar to review requests. Your client manages models and credentials."
+target: "在**设置**中查看 MCP 连接示例，选择授权方式。连接后可让客户端编写分镜、调整时间轴或检查导出结果。点击项目库或编辑器顶栏的 **MCP** 可查看并处理请求。模型和凭据由客户端管理。"
+status: final
+
+<aiTier_pro>
+source: "Pro"
+target: "Pro"
+status: final
+
+<aiTier_flash>
+source: "Flash"
+target: "Flash"
+status: final
+
+<aiHint_pro>
+source: "Pro starts with four tools and a guide index. The client looks up other tools and guides as needed."
+target: "Pro 注册 4 个入口和文档索引，按需查找工具和指南。"
+status: final
+
+<aiHint_flash>
+source: "Flash registers all 24 tools with detailed instructions, 12 guides and 12 prompt templates."
+target: "Flash 注册全部 24 个工具，附详细调用说明、12 篇分步指南和 12 个提示模板。"
+status: final
+
+<aiGlobalTier>
+source: "Change the AI tier in global preferences."
+target: "请在全局偏好设置中更改 AI 档位。"
+status: final
+
+<aiReconnect>
+source: "Reconnect your MCP client after saving. SCENOTION_CONTEXT in the client takes precedence."
+target: "保存后请重连 MCP 客户端。客户端显式设置的 SCENOTION_CONTEXT 优先。"
+status: final
+
+<aiMode_standard>
+source: "Standard"
+target: "默认"
+status: final
+
+<aiMode_auto>
+source: "Autonomous"
+target: "自主"
+status: final
+
+<aiMode_step>
+source: "Approve each step"
+target: "逐步确认"
+status: final
+
+<aiModes>
+source: "Standard asks before replacing the script or exporting a final cut. Step mode asks before each write or render. Autonomous runs without prompts. Reading and previews are always available. Projects can only narrow global access."
+target: "默认模式在整稿覆盖和正式导出前确认。逐步模式在每次写入和渲染前确认。自主模式自动执行。三档都允许读取与预演。项目权限不能超过全局授权。"
+status: final
+
+<aiReview>
+source: "Review"
+target: "查看请求"
+status: final
+
+<aiRequests>
+source: "Pending requests on this computer"
+target: "本机待确认请求"
+status: final
+
+<aiEmpty>
+source: "No pending requests. This list refreshes automatically."
+target: "暂无请求，列表会自动刷新。"
+status: final
+
+<aiExpiry>
+source: "Expires"
+target: "过期时间"
+status: final
+
+<aiArguments>
+source: "Inspect the full request"
+target: "查看完整请求参数"
+status: final
+
+<aiDecline>
+source: "Decline"
+target: "拒绝"
+status: final
+
+<aiAllow>
+source: "Allow once"
+target: "允许一次"
+status: final
+
+<aiCopyConfig>
+source: "Copy MCP configuration"
+target: "复制 MCP 配置"
+status: final
+
+<aiCopiedConfig>
+source: "Configuration copied."
+target: "配置已复制。"
+status: final
+
+<aiManualCopy>
+source: "Select and copy the configuration below."
+target: "请选中下方配置并手动复制。"
+status: final
+
+<aiConnect>
+source: "Merge this entry into your MCP client and reconnect. Copy it again if the port changes. Connected clients can access local media and project text."
+target: "合并到客户端的 MCP 配置后重新连接。端口变化时请重新复制。连接的客户端可以读取本地媒体和项目文本。"
+status: final
+
+[Manifest]
+type: label
+
+<name>
+source: "AI video production"
+target: "AI 视频制作"
+status: final
+
+<category>
+source: "Video"
+target: "视频"
+status: final
+
+<group>
+source: "Production"
+target: "创作工具"
+status: final
+
+<description>
+source: "Connect an AI client over MCP for planning, editing and review"
+target: "通过 MCP 让外部 AI 协助分镜、剪辑和审片"
+status: final
+
+<setting_tier>
+source: "Connected AI"
+target: "接入的 AI"
+status: final
+
+<setting_mode>
+source: "Approval mode"
+target: "授权方式"
+status: final
+
+<setting_budget>
+source: "Context characters per page"
+target: "每页上下文字数"
+status: final
+
+<setting_height>
+source: "Maximum review height"
+target: "审片代理高度上限"
+status: final

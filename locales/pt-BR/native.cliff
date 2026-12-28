@@ -1,0 +1,504 @@
+CLIFF 1.2
+namespace: scenotion
+clan: native
+source-language: en-US
+target-language: pt-BR
+format: mf2
+
+[MotionCanvas]
+type: label
+
+<Project_Selection>
+source: "Project Selection"
+target: "Seleção de projeto"
+status: translated
+
+<Projects>
+source: "Projects"
+target: "Projetos"
+status: translated
+
+<Video_Settings>
+source: "Video Settings"
+target: "Configurações de vídeo"
+status: translated
+
+<Scene_Graph>
+source: "Scene Graph"
+target: "Grafo de cena"
+status: translated
+
+<Threads>
+source: "Threads"
+target: "Threads"
+status: translated
+
+<Thread_Debugger>
+source: "Thread Debugger"
+target: "Depurador de threads"
+status: translated
+
+<Console>
+source: "Console"
+target: "Console"
+status: translated
+
+<Settings>
+source: "Settings"
+target: "Configurações"
+status: translated
+
+<Timeline>
+source: "Timeline"
+target: "Linha do tempo"
+status: translated
+
+<Docs>
+source: "Docs"
+target: "Documentação"
+status: translated
+
+<Narration>
+source: "Narration"
+target: "Narração"
+status: translated
+
+<Experimental_features_enabled>
+source: "Experimental features enabled"
+target: "Recursos experimentais ativados"
+status: translated
+
+<Render>
+source: "Render"
+target: "Renderizar"
+status: translated
+
+<Present>
+source: "Present"
+target: "Apresentar"
+status: translated
+
+<Abort>
+source: "Abort"
+target: "Abortar"
+status: translated
+
+<Aborting>
+source: "Aborting"
+target: "Abortando"
+status: translated
+
+<Output_Directory>
+source: "Output Directory"
+target: "Diretório de saída"
+status: translated
+
+<Reveal_the_output_directory_in_file_explorer>
+source: "Reveal the output directory in file explorer"
+target: "Mostrar o diretório de saída no explorador de arquivos"
+status: translated
+
+<General>
+source: "General"
+target: "Geral"
+status: translated
+
+<background>
+source: "background"
+target: "fundo"
+status: translated
+
+<range>
+source: "range"
+target: "intervalo"
+status: translated
+
+<end>
+source: "end"
+target: "fim"
+status: translated
+
+<resolution>
+source: "resolution"
+target: "resolução"
+status: translated
+
+<Preview>
+source: "Preview"
+target: "Prévia"
+status: translated
+
+<frame_rate>
+source: "frame rate"
+target: "taxa de quadros"
+status: translated
+
+<scale>
+source: "scale"
+target: "escala"
+status: translated
+
+<Rendering>
+source: "Rendering"
+target: "Renderização"
+status: translated
+
+<color_space>
+source: "color space"
+target: "espaço de cor"
+status: translated
+
+<exporter>
+source: "exporter"
+target: "exportador"
+status: translated
+
+<fast_start>
+source: "fast start"
+target: "início rápido"
+status: translated
+
+<include_audio>
+source: "include audio"
+target: "incluir áudio"
+status: translated
+
+<audio_offset>
+source: "audio offset"
+target: "deslocamento de áudio"
+status: translated
+
+<label30_FPS>
+source: "30 FPS"
+target: "30 FPS"
+status: translated
+
+<label60_FPS>
+source: "60 FPS"
+target: "60 FPS"
+status: translated
+
+<label0_25x_Quarter>
+source: "0.25x (Quarter)"
+target: "0,25x (Um quarto)"
+status: translated
+
+<label0_5x_Half>
+source: "0.5x (Half)"
+target: "0,5x (Metade)"
+status: translated
+
+<label1_0x_Full>
+source: "1.0x (Full)"
+target: "1,0x (Normal)"
+status: translated
+
+<label2_0x_Double>
+source: "2.0x (Double)"
+target: "2,0x (Dobro)"
+status: translated
+
+<sRGB>
+source: "sRGB"
+target: "sRGB"
+status: translated
+
+<DCI_P3>
+source: "DCI-P3"
+target: "DCI-P3"
+status: translated
+
+<Image_sequence>
+source: "Image sequence"
+target: "Sequência de imagens"
+status: translated
+
+<Video_FFmpeg>
+source: "Video (FFmpeg)"
+target: "Vídeo (FFmpeg)"
+status: translated
+
+<Current_time_HH_MM_SS_FF>
+source: "Current time [HH:MM:SS:FF]"
+target: "Tempo atual [HH:MM:SS:FF]"
+status: translated
+
+<Current_frame>
+source: "Current frame"
+target: "Quadro atual"
+status: translated
+
+<Playback_speed>
+source: "Playback speed"
+target: "Velocidade de reprodução"
+status: translated
+
+<Mute_audio_M>
+source: "Mute audio [M]"
+target: "Silenciar áudio [M]"
+status: translated
+
+<Unmute_audio_M>
+source: "Unmute audio [M]"
+target: "Ativar áudio [M]"
+status: translated
+
+<Start_Shift_Left_arrow>
+source: "Start [Shift + Left arrow]"
+target: "Início [Shift + Seta esquerda]"
+status: translated
+
+<Previous_frame_Left_arrow>
+source: "Previous frame [Left arrow]"
+target: "Quadro anterior [Seta esquerda]"
+status: translated
+
+<Play_Space>
+source: "Play [Space]"
+target: "Reproduzir [Espaço]"
+status: translated
+
+<Pause_Space>
+source: "Pause [Space]"
+target: "Pausar [Espaço]"
+status: translated
+
+<Next_frame_Right_arrow>
+source: "Next frame [Right arrow]"
+target: "Próximo quadro [Seta direita]"
+status: translated
+
+<End_Shift_Right_arrow>
+source: "End [Shift + Right arrow]"
+target: "Fim [Shift + Seta direita]"
+status: translated
+
+<Enable_looping_L>
+source: "Enable looping [L]"
+target: "Ativar repetição [L]"
+status: translated
+
+<Disable_looping_L>
+source: "Disable looping [L]"
+target: "Desativar repetição [L]"
+status: translated
+
+<Current_framerate>
+source: "Current framerate"
+target: "Taxa de quadros atual"
+status: translated
+
+<Save_snapshot>
+source: "Save snapshot"
+target: "Salvar captura"
+status: translated
+
+<Duration_in_frames>
+source: "Duration in frames"
+target: "Duração em quadros"
+status: translated
+
+<Duration_HH_MM_SS_FF>
+source: "Duration [HH:MM:SS:FF]"
+target: "Duração [HH:MM:SS:FF]"
+status: translated
+
+<Go_to_source>
+source: "Go to source"
+target: "Ir à origem"
+status: translated
+
+<Copy_version_information>
+source: "Copy version information"
+target: "Copiar informações da versão"
+status: translated
+
+<Change_zoom>
+source: "Change zoom"
+target: "Alterar zoom"
+status: translated
+
+<Recenter>
+source: "Recenter"
+target: "Recentralizar"
+status: translated
+
+<Toggle_grid>
+source: "Toggle grid [']"
+target: "Alternar grade [']"
+status: translated
+
+<Use_color_picker_I>
+source: "Use color picker [I]"
+target: "Usar seletor de cor [I]"
+status: translated
+
+<Coordinates>
+source: "Coordinates"
+target: "Coordenadas"
+status: translated
+
+<Show_inspector>
+source: "Show inspector"
+target: "Mostrar Inspetor"
+status: translated
+
+<Clear_console>
+source: "Clear console"
+target: "Limpar console"
+status: translated
+
+<Related_object>
+source: "Related object:"
+target: "Objeto relacionado:"
+status: translated
+
+<Select_related_node>
+source: "Select related node"
+target: "Selecionar nó relacionado"
+status: translated
+
+<The_problem_occurred_here>
+source: "The problem occurred here:"
+target: "O problema ocorreu aqui:"
+status: translated
+
+<Zoom_to_fit>
+source: "Zoom to fit"
+target: "Ajustar à vista"
+status: translated
+
+<PAUSED>
+source: "PAUSED"
+target: "PAUSADO"
+status: translated
+
+<Elapsed>
+source: "Elapsed"
+target: "Decorrido"
+status: translated
+
+<ETA>
+source: "ETA:"
+target: "Tempo estimado:"
+status: translated
+
+<Duration>
+source: "Duration"
+target: "Duração"
+status: translated
+
+<Appearance>
+source: "Appearance"
+target: "Aparência"
+status: translated
+
+<Defaults>
+source: "Defaults"
+target: "Padrões"
+status: translated
+
+<Application_Settings>
+source: "Application Settings"
+target: "Configurações do aplicativo"
+status: translated
+
+<accent_color>
+source: "accent color"
+target: "cor de destaque"
+status: translated
+
+<legacy_font>
+source: "legacy font"
+target: "fonte legada"
+status: translated
+
+<coordinates>
+source: "coordinates"
+target: "coordenadas"
+status: translated
+
+<The_current_scene_doesn_t_support_threading>
+source: "The current scene doesn't support threading"
+target: "A cena atual não suporta threads"
+status: translated
+
+<UPDATE_AVAILABLE>
+source: "UPDATE AVAILABLE"
+target: "ATUALIZAÇÃO DISPONÍVEL"
+status: translated
+
+<See_what_s_new>
+source: "See what's new"
+target: "Ver novidades"
+status: translated
+
+<SLIDES>
+source: "SLIDES"
+target: "SLIDES"
+status: translated
+
+<none>
+source: "none"
+target: "nenhum"
+status: translated
+
+<alpha>
+source: "alpha"
+target: "alfa"
+status: translated
+
+<red>
+source: "red"
+target: "vermelho"
+status: translated
+
+<green>
+source: "green"
+target: "verde"
+status: translated
+
+<blue>
+source: "blue"
+target: "azul"
+status: translated
+
+<top>
+source: "top"
+target: "topo"
+status: translated
+
+<right>
+source: "right"
+target: "direita"
+status: translated
+
+<bottom>
+source: "bottom"
+target: "baixo"
+status: translated
+
+<left>
+source: "left"
+target: "esquerda"
+status: translated
+
+<Version>
+source: "Version"
+target: "Versão"
+status: translated
+
+<consoleCount>
+source: "Console ({$count})"
+target: "Console ({$count})"
+status: translated
+
+<elapsedTime>
+source: "Elapsed: {$time}"
+target: "Decorrido: {$time}"
+status: translated
+
+<remainingTime>
+source: "ETA: {$time}"
+target: "Tempo estimado: {$time}"
+status: translated

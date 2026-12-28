@@ -1,0 +1,977 @@
+CLIFF 1.2
+namespace: scenotion
+clan: cover
+source-language: en-US
+target-language: en-US
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_cover>
+source: "Cover canvas, layers and type controls"
+target: "Cover canvas, layers and type controls"
+status: final
+
+<pluginShot_cover_export>
+source: "Crop preview and export sizes"
+target: "Crop preview and export sizes"
+status: final
+
+<pluginShot_cover_guides>
+source: "Aspect ratio guides on a square canvas"
+target: "Aspect ratio guides on a square canvas"
+status: final
+
+<pluginShot_cover_encoding>
+source: "AVIF encoding options for covers"
+target: "AVIF encoding options for covers"
+status: final
+
+<pluginAbout_cover>
+source: "Open **Cover**, import an image or capture a frame, then arrange text and graphics on separate layers. Use **aspect ratio guides** to check crops. Choose sizes and formats in **Export → Cover**. The design is saved with your project."
+target: "Open **Cover**, import an image or capture a frame, then arrange text and graphics on separate layers. Use **aspect ratio guides** to check crops. Choose sizes and formats in **Export → Cover**. The design is saved with your project."
+status: final
+
+<cvCover>
+source: "Cover"
+target: "Cover"
+status: final
+
+<cvCanvas>
+source: "Canvas"
+target: "Canvas"
+status: final
+
+<cvLayers>
+source: "Layers"
+target: "Layers"
+status: final
+
+<cvTools>
+source: "Tools"
+target: "Tools"
+status: final
+
+<cvProperties>
+source: "Properties"
+target: "Properties"
+status: final
+
+<cvExport>
+source: "Export cover"
+target: "Export cover"
+status: final
+
+<cvImport>
+source: "Import images"
+target: "Import images"
+status: final
+
+<cvCapture>
+source: "Use current frame as a cover layer"
+target: "Use current frame as a cover layer"
+status: final
+
+<cvCustom>
+source: "Custom size"
+target: "Custom size"
+status: final
+
+<cvAspectGuides>
+source: "Aspect ratio guides"
+target: "Aspect ratio guides"
+status: final
+
+<cvSafe>
+source: "Safe area"
+target: "Safe area"
+status: final
+
+<cvGrid>
+source: "Rule of thirds"
+target: "Rule of thirds"
+status: final
+
+<cvFit>
+source: "Fit canvas"
+target: "Fit canvas"
+status: final
+
+<cvZoom>
+source: "Canvas zoom"
+target: "Canvas zoom"
+status: final
+
+<cvSize>
+source: "Canvas size"
+target: "Canvas size"
+status: final
+
+<cvRatio>
+source: "Aspect ratio"
+target: "Aspect ratio"
+status: final
+
+<cvBili>
+source: "Bilibili"
+target: "Bilibili"
+status: final
+
+<cvImage>
+source: "Image"
+target: "Image"
+status: final
+
+<cvText>
+source: "Text"
+target: "Text"
+status: final
+
+<cvShape>
+source: "Shape"
+target: "Shape"
+status: final
+
+<cvRect>
+source: "Rectangle"
+target: "Rectangle"
+status: final
+
+<cvEllipse>
+source: "Ellipse"
+target: "Ellipse"
+status: final
+
+<cvMove>
+source: "Move"
+target: "Move"
+status: final
+
+<cvHand>
+source: "Pan"
+target: "Pan"
+status: final
+
+<cvGradient>
+source: "Gradient"
+target: "Gradient"
+status: final
+
+<cvSolid>
+source: "Solid color"
+target: "Solid color"
+status: final
+
+<cvTransparent>
+source: "Transparent"
+target: "Transparent"
+status: final
+
+<cvBackground>
+source: "Background"
+target: "Background"
+status: final
+
+<cvGroup>
+source: "Group"
+target: "Group"
+status: final
+
+<cvNewGroup>
+source: "New group"
+target: "New group"
+status: final
+
+<cvUngroup>
+source: "Ungroup"
+target: "Ungroup"
+status: final
+
+<cvFold>
+source: "Collapse or expand"
+target: "Collapse or expand"
+status: final
+
+<cvNoGroup>
+source: "Outside groups"
+target: "Outside groups"
+status: final
+
+<cvPaint>
+source: "New paint layer"
+target: "New paint layer"
+status: final
+
+<cvShow>
+source: "Show layer"
+target: "Show layer"
+status: final
+
+<cvHide>
+source: "Hide layer"
+target: "Hide layer"
+status: final
+
+<cvLock>
+source: "Lock layer"
+target: "Lock layer"
+status: final
+
+<cvUnlock>
+source: "Unlock layer"
+target: "Unlock layer"
+status: final
+
+<cvUp>
+source: "Move layer up"
+target: "Move layer up"
+status: final
+
+<cvDown>
+source: "Move layer down"
+target: "Move layer down"
+status: final
+
+<cvDelete>
+source: "Delete layer"
+target: "Delete layer"
+status: final
+
+<cvDuplicate>
+source: "Duplicate layer"
+target: "Duplicate layer"
+status: final
+
+<cvName>
+source: "Layer name"
+target: "Layer name"
+status: final
+
+<cvMask>
+source: "Layer mask"
+target: "Layer mask"
+status: final
+
+<cvBlend>
+source: "Blend mode"
+target: "Blend mode"
+status: final
+
+<cvBlend0>
+source: "Normal"
+target: "Normal"
+status: final
+
+<cvBlend1>
+source: "Multiply"
+target: "Multiply"
+status: final
+
+<cvBlend2>
+source: "Screen"
+target: "Screen"
+status: final
+
+<cvBlend3>
+source: "Overlay"
+target: "Overlay"
+status: final
+
+<cvBlend4>
+source: "Darken"
+target: "Darken"
+status: final
+
+<cvBlend5>
+source: "Lighten"
+target: "Lighten"
+status: final
+
+<cvBlend6>
+source: "Color dodge"
+target: "Color dodge"
+status: final
+
+<cvBlend7>
+source: "Color burn"
+target: "Color burn"
+status: final
+
+<cvBlend8>
+source: "Hard light"
+target: "Hard light"
+status: final
+
+<cvBlend9>
+source: "Soft light"
+target: "Soft light"
+status: final
+
+<cvBlend10>
+source: "Difference"
+target: "Difference"
+status: final
+
+<cvBlend11>
+source: "Exclusion"
+target: "Exclusion"
+status: final
+
+<cvBlend12>
+source: "Hue"
+target: "Hue"
+status: final
+
+<cvBlend13>
+source: "Saturation"
+target: "Saturation"
+status: final
+
+<cvBlend14>
+source: "Color"
+target: "Color"
+status: final
+
+<cvBlend15>
+source: "Luminosity"
+target: "Luminosity"
+status: final
+
+<cvEmpty>
+source: "Or drop or paste an image"
+target: "Or drop or paste an image"
+status: final
+
+<cvTransform>
+source: "Transform"
+target: "Transform"
+status: final
+
+<cvFlipX>
+source: "Flip horizontally"
+target: "Flip horizontally"
+status: final
+
+<cvFlipY>
+source: "Flip vertically"
+target: "Flip vertically"
+status: final
+
+<cvCenterX>
+source: "Center horizontally"
+target: "Center horizontally"
+status: final
+
+<cvCenterY>
+source: "Center vertically"
+target: "Center vertically"
+status: final
+
+<cvFillCanvas>
+source: "Fill canvas"
+target: "Fill canvas"
+status: final
+
+<cvFont>
+source: "Font family"
+target: "Font family"
+status: final
+
+<cvBold>
+source: "Bold"
+target: "Bold"
+status: final
+
+<cvItalic>
+source: "Italic"
+target: "Italic"
+status: final
+
+<cvAlign0>
+source: "Align left"
+target: "Align left"
+status: final
+
+<cvAlign1>
+source: "Center text"
+target: "Center text"
+status: final
+
+<cvAlign2>
+source: "Align right"
+target: "Align right"
+status: final
+
+<cvFill>
+source: "Fill"
+target: "Fill"
+status: final
+
+<cvEndColor>
+source: "End color"
+target: "End color"
+status: final
+
+<cvDirection>
+source: "Angle"
+target: "Angle"
+status: final
+
+<cvRadius>
+source: "Corner radius"
+target: "Corner radius"
+status: final
+
+<cvStroke>
+source: "Stroke"
+target: "Stroke"
+status: final
+
+<cvEffects>
+source: "Adjustments and filters"
+target: "Adjustments and filters"
+status: final
+
+<cvFx_brightness>
+source: "Brightness"
+target: "Brightness"
+status: final
+
+<cvFx_contrast>
+source: "Contrast"
+target: "Contrast"
+status: final
+
+<cvFx_saturation>
+source: "Saturation"
+target: "Saturation"
+status: final
+
+<cvFx_hue>
+source: "Hue"
+target: "Hue"
+status: final
+
+<cvFx_blur>
+source: "Blur"
+target: "Blur"
+status: final
+
+<cvResetFx>
+source: "Reset adjustments"
+target: "Reset adjustments"
+status: final
+
+<cvShadow>
+source: "Drop shadow"
+target: "Drop shadow"
+status: final
+
+<cvCode>
+source: "Edit source"
+target: "Edit source"
+status: final
+
+<cvSandbox>
+source: "Use inline styles and local graphics. Scripts and external resources are blocked."
+target: "Use inline styles and local graphics. Scripts and external resources are blocked."
+status: final
+
+<cvTime>
+source: "Frame time (s)"
+target: "Frame time (s)"
+status: final
+
+<cvMaskRect>
+source: "Rectangle mask"
+target: "Rectangle mask"
+status: final
+
+<cvMaskEllipse>
+source: "Ellipse mask"
+target: "Ellipse mask"
+status: final
+
+<cvDeselect>
+source: "Deselect"
+target: "Deselect"
+status: final
+
+<cvInvert>
+source: "Invert mask"
+target: "Invert mask"
+status: final
+
+<cvClearMask>
+source: "Remove mask"
+target: "Remove mask"
+status: final
+
+<cvClearCrop>
+source: "Reset crop"
+target: "Reset crop"
+status: final
+
+<cvReplace>
+source: "Replace image"
+target: "Replace image"
+status: final
+
+<cvLocalImage>
+source: "Replace for this language"
+target: "Replace for this language"
+status: final
+
+<cvRevertLocale>
+source: "Use source content"
+target: "Use source content"
+status: final
+
+<cvImageFit>
+source: "Image fit"
+target: "Image fit"
+status: final
+
+<cvCropFit>
+source: "Fill and crop"
+target: "Fill and crop"
+status: final
+
+<cvContain>
+source: "Fit entire image"
+target: "Fit entire image"
+status: final
+
+<cvInk>
+source: "Foreground"
+target: "Foreground"
+status: final
+
+<cvBrushSize>
+source: "Brush size"
+target: "Brush size"
+status: final
+
+<cvTool_move>
+source: "Move"
+target: "Move"
+status: final
+
+<cvTool_pan>
+source: "Pan"
+target: "Pan"
+status: final
+
+<cvTool_select>
+source: "Select region"
+target: "Select region"
+status: final
+
+<cvTool_brush>
+source: "Brush"
+target: "Brush"
+status: final
+
+<cvTool_erase>
+source: "Eraser"
+target: "Eraser"
+status: final
+
+<cvTool_mask>
+source: "Paint mask"
+target: "Paint mask"
+status: final
+
+<cvTool_reveal>
+source: "Restore mask"
+target: "Restore mask"
+status: final
+
+<cvTool_pick>
+source: "Eyedropper"
+target: "Eyedropper"
+status: final
+
+<cvHint_brush>
+source: "Paint on the selected layer. Drag inside a selection to limit strokes."
+target: "Paint on the selected layer. Drag inside a selection to limit strokes."
+status: final
+
+<cvHint_erase>
+source: "Erase pixels on this layer only."
+target: "Erase pixels on this layer only."
+status: final
+
+<cvHint_mask>
+source: "Brush over areas to hide them."
+target: "Brush over areas to hide them."
+status: final
+
+<cvHint_reveal>
+source: "Brush over the mask to reveal hidden areas."
+target: "Brush over the mask to reveal hidden areas."
+status: final
+
+<cvHint_pick>
+source: "Sample the canvas to set the foreground and the selected shape or text fill."
+target: "Sample the canvas to set the foreground and the selected shape or text fill."
+status: final
+
+<cvSelectHint>
+source: "Select a layer, then drag on the canvas to make a selection."
+target: "Select a layer, then drag on the canvas to make a selection."
+status: final
+
+<cvCanvasHint>
+source: "Drop or paste images here. Select a layer to change its properties. Drag a layer onto a group to add it."
+target: "Drop or paste images here. Select a layer to change its properties. Drag a layer onto a group to add it."
+status: final
+
+<cvChooseLayer>
+source: "Select an unlocked layer first."
+target: "Select an unlocked layer first."
+status: final
+
+<cvMinus>
+source: "Zoom out"
+target: "Zoom out"
+status: final
+
+<cvPlus>
+source: "Zoom in"
+target: "Zoom in"
+status: final
+
+<cvCodeError>
+source: "Enter an SVG element."
+target: "Enter an SVG element."
+status: final
+
+<cvEncodeError>
+source: "Could not encode the cover."
+target: "Could not encode the cover."
+status: final
+
+<cvRenderError>
+source: "Unable to draw this cover. Check images and source layers."
+target: "Unable to draw this cover. Check images and source layers."
+status: final
+
+<cvConflict>
+source: "The cover or its translations changed elsewhere. Load the saved version before continuing."
+target: "The cover or its translations changed elsewhere. Load the saved version before continuing."
+status: final
+
+<cvLimit>
+source: "Use at most 16 layouts and 256 layers per canvas."
+target: "Use at most 16 layouts and 256 layers per canvas."
+status: final
+
+<cvDiscard>
+source: "Discard unsaved cover changes and load the saved version?"
+target: "Discard unsaved cover changes and load the saved version?"
+status: final
+
+<cvNeedFormats>
+source: "Enable Extended formats for AVIF and JPEG XL. PNG is available without it."
+target: "Enable Extended formats for AVIF and JPEG XL. PNG is available without it."
+status: final
+
+<cvPreviewSize>
+source: "Preview size"
+target: "Preview size"
+status: final
+
+<cvResolution>
+source: "Resolution"
+target: "Resolution"
+status: final
+
+<cvShortEdge>
+source: "Short edge"
+target: "Short edge"
+status: final
+
+<cvCustomLayout>
+source: "Custom"
+target: "Custom"
+status: final
+
+<cvPixelLimit>
+source: "Cover exceeds 8192 px per side or 32 MP. Lower the resolution or deselect the layout."
+target: "Cover exceeds 8192 px per side or 32 MP. Lower the resolution or deselect the layout."
+status: final
+
+<cvFormat>
+source: "Image format"
+target: "Image format"
+status: final
+
+<cvWhite>
+source: "JPEG uses a white background for transparent pixels."
+target: "JPEG uses a white background for transparent pixels."
+status: final
+
+<cvQuality>
+source: "Quality"
+target: "Quality"
+status: final
+
+<cvInterlaced>
+source: "Adam7 interlacing"
+target: "Adam7 interlacing"
+status: final
+
+<cvCompressionHint>
+source: "PNG is lossless. Level 0 skips compression. Higher levels usually produce smaller files and take longer."
+target: "PNG is lossless. Level 0 skips compression. Higher levels usually produce smaller files and take longer."
+status: final
+
+<cvSubsampling>
+source: "Chroma sampling"
+target: "Chroma sampling"
+status: final
+
+<cvProgressive>
+source: "Progressive encoding"
+target: "Progressive encoding"
+status: final
+
+<cvAlphaQuality>
+source: "Alpha quality"
+target: "Alpha quality"
+status: final
+
+<cvEncodeSpeed>
+source: "Encoding speed"
+target: "Encoding speed"
+status: final
+
+<cvDecodeSpeed>
+source: "Decoding speed"
+target: "Decoding speed"
+status: final
+
+<cvEffort>
+source: "Encoding effort"
+target: "Encoding effort"
+status: final
+
+<cvSpeedHint>
+source: "Higher speeds shorten export time but can increase file size."
+target: "Higher speeds shorten export time but can increase file size."
+status: final
+
+<cvChromaHint>
+source: "4:4:4 preserves colored text edges. 4:2:0 usually produces smaller files."
+target: "4:4:4 preserves colored text edges. 4:2:0 usually produces smaller files."
+status: final
+
+<cvEffortHint>
+source: "Higher effort spends more time encoding to reduce file size."
+target: "Higher effort spends more time encoding to reduce file size."
+status: final
+
+<cvWidth>
+source: "Width (px)"
+target: "Width (px)"
+status: final
+
+<cvHeight>
+source: "Height (px)"
+target: "Height (px)"
+status: final
+
+<cvDimensions>
+source: "Preview size only. Use 16–8192 pixels per side, up to 32 megapixels. Set the resolution in Export → Cover."
+target: "Preview size only. Use 16–8192 pixels per side, up to 32 megapixels. Set the resolution in Export → Cover."
+status: final
+
+<cvApply>
+source: "Apply size"
+target: "Apply size"
+status: final
+
+<cvMode>
+source: "Composition mode"
+target: "Composition mode"
+status: final
+
+<cvUnified>
+source: "Shared layout"
+target: "Shared layout"
+status: final
+
+<cvSplit>
+source: "Separate layouts"
+target: "Separate layouts"
+status: final
+
+<cvUnifiedHint>
+source: "The same layers adapt to every selected aspect ratio. Select the eye to preview the composition."
+target: "The same layers adapt to every selected aspect ratio. Select the eye to preview the composition."
+status: final
+
+<cvSplitHint>
+source: "Each layout uses its own layers. The star marks the main layout."
+target: "Each layout uses its own layers. The star marks the main layout."
+status: final
+
+<cvMain>
+source: "Main layout"
+target: "Main layout"
+status: final
+
+<cvSetMain>
+source: "Use this layout as the project cover"
+target: "Use this layout as the project cover"
+status: final
+
+<cvSource>
+source: "Source"
+target: "Source"
+status: final
+
+<cvDetachHint>
+source: "Edit shared layers or detach to edit this language independently."
+target: "Edit shared layers or detach to edit this language independently."
+status: final
+
+<cvLinkHint>
+source: "Follow the source cover. Your independent design will be retained."
+target: "Follow the source cover. Your independent design will be retained."
+status: final
+
+<cvFollow>
+source: "Linked"
+target: "Linked"
+status: final
+
+<cvIndependent>
+source: "Independent"
+target: "Independent"
+status: final
+
+<cvReset>
+source: "Remove this cover"
+target: "Remove this cover"
+status: final
+
+<cvResetHint>
+source: "Remove this design? A linked language will fall back to its source. The library uses frame 0 if the source has no cover."
+target: "Remove this design? A linked language will fall back to its source. The library uses frame 0 if the source has no cover."
+status: final
+
+<cvVideo>
+source: "Open Video to capture a frame"
+target: "Open Video to capture a frame"
+status: final
+
+<cvNoMotion>
+source: "Enable a motion plugin or add a project scene first."
+target: "Enable a motion plugin or add a project scene first."
+status: final
+
+<cvEmptyCrop>
+source: "Select some of the image to crop it."
+target: "Select some of the image to crop it."
+status: final
+
+<cvVariables>
+source: "Custom scene variables"
+target: "Custom scene variables"
+status: final
+
+<cvVariableHint>
+source: "Enter a variable name used in the scene TSX. Start with a letter. Use letters, numbers and underscores."
+target: "Enter a variable name used in the scene TSX. Start with a letter. Use letters, numbers and underscores."
+status: final
+
+<cvVariableName>
+source: "Variable name"
+target: "Variable name"
+status: final
+
+<cvVariableType>
+source: "Value type"
+target: "Value type"
+status: final
+
+<cvNumber>
+source: "Number"
+target: "Number"
+status: final
+
+<cvAddVar>
+source: "Add variable"
+target: "Add variable"
+status: final
+
+<cvDeleteVar>
+source: "Remove variable"
+target: "Remove variable"
+status: final
+
+<cvOutputSizes>
+source: "Aspect ratios"
+target: "Aspect ratios"
+status: final
+
+<cvCoverOnly>
+source: "Cover only"
+target: "Cover only"
+status: final
+
+<cvImageCount>
+source: "images"
+target: "images"
+status: final
+
+<cvPreview>
+source: "Cover preview"
+target: "Cover preview"
+status: final
+
+<cvPreviewLocale>
+source: "Preview language"
+target: "Preview language"
+status: final
+
+<cvZip>
+source: "Download covers as ZIP"
+target: "Download covers as ZIP"
+status: final
+
+<cvNoDesign>
+source: "Design a cover in the Cover workspace first."
+target: "Design a cover in the Cover workspace first."
+status: final
+
+<cvSharedOutputs>
+source: "Linked languages share output settings. Independent covers can use their own resolution, format and aspect ratios."
+target: "Linked languages share output settings. Independent covers can use their own resolution, format and aspect ratios."
+status: final
+
+[Manifest]
+type: label
+
+<name>
+source: "Cover designer"
+target: "Cover designer"
+status: final
+
+<category>
+source: "Video"
+target: "Video"
+status: final
+
+<group>
+source: "Production"
+target: "Production"
+status: final
+
+<description>
+source: "Design layered covers for multiple aspect ratios"
+target: "Design layered covers for multiple aspect ratios"
+status: final

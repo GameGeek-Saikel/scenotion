@@ -1,0 +1,27 @@
+{
+  "id": "scenotion.video-locales",
+  "name": "视频本地化",
+  "author": "Saikel-Orado-Liu",
+  "category": "视频",
+  "group": "本地化",
+  "description": "在同一条时间线上对照不同语言的成片",
+  "version": "1.0.0",
+  "api": "^1.0.0",
+  "entries": {
+    "render": "src/render.ts"
+  },
+  "provides": [
+    "video"
+  ],
+  "requires": {
+    "scenotion.cliff": "^1.0.0"
+  },
+  "icon": "icon.svg",
+  "previews": [
+    "previews/video.png"
+  ],
+  "builtin": {
+    "key": "video",
+    "order": 8
+  }
+}

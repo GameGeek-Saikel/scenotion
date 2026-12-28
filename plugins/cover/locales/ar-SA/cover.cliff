@@ -1,0 +1,977 @@
+CLIFF 1.2
+namespace: scenotion
+clan: cover
+source-language: en-US
+target-language: ar-SA
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_cover>
+source: "Cover canvas, layers and type controls"
+target: "لوحة الغلاف والطبقات وعناصر تنسيق النص"
+status: translated
+
+<pluginShot_cover_export>
+source: "Crop preview and export sizes"
+target: "معاينة القص وأحجام التصدير"
+status: translated
+
+<pluginShot_cover_guides>
+source: "Aspect ratio guides on a square canvas"
+target: "أدلة نسبة العرض إلى الارتفاع على لوحة مربعة"
+status: translated
+
+<pluginShot_cover_encoding>
+source: "AVIF encoding options for covers"
+target: "خيارات ترميز AVIF للأغلفة"
+status: translated
+
+<pluginAbout_cover>
+source: "Open **Cover**, import an image or capture a frame, then arrange text and graphics on separate layers. Use **aspect ratio guides** to check crops. Choose sizes and formats in **Export → Cover**. The design is saved with your project."
+target: "افتح **الغلاف** واستورد صورة أو التقط إطارًا ثم رتّب النص والرسومات في طبقات منفصلة. استخدم **أدلة نسبة الأبعاد** لفحص القص. اختر الأحجام والتنسيقات في **التصدير → الغلاف**. يُحفظ التصميم مع المشروع."
+status: translated
+
+<cvCover>
+source: "Cover"
+target: "الغلاف"
+status: translated
+
+<cvCanvas>
+source: "Canvas"
+target: "لوحة الرسم"
+status: translated
+
+<cvLayers>
+source: "Layers"
+target: "الطبقات"
+status: translated
+
+<cvTools>
+source: "Tools"
+target: "الأدوات"
+status: translated
+
+<cvProperties>
+source: "Properties"
+target: "الخصائص"
+status: translated
+
+<cvExport>
+source: "Export cover"
+target: "تصدير الغلاف"
+status: translated
+
+<cvImport>
+source: "Import images"
+target: "استيراد الصور"
+status: translated
+
+<cvCapture>
+source: "Use current frame as a cover layer"
+target: "استخدام الإطار الحالي كطبقة غلاف"
+status: translated
+
+<cvCustom>
+source: "Custom size"
+target: "حجم مخصص"
+status: translated
+
+<cvAspectGuides>
+source: "Aspect ratio guides"
+target: "أدلة نسبة الأبعاد"
+status: translated
+
+<cvSafe>
+source: "Safe area"
+target: "المنطقة الآمنة"
+status: translated
+
+<cvGrid>
+source: "Rule of thirds"
+target: "قاعدة الأثلاث"
+status: translated
+
+<cvFit>
+source: "Fit canvas"
+target: "ملاءمة اللوحة"
+status: translated
+
+<cvZoom>
+source: "Canvas zoom"
+target: "تكبير اللوحة"
+status: translated
+
+<cvSize>
+source: "Canvas size"
+target: "حجم اللوحة"
+status: translated
+
+<cvRatio>
+source: "Aspect ratio"
+target: "نسبة الأبعاد"
+status: translated
+
+<cvBili>
+source: "Bilibili"
+target: "Bilibili"
+status: translated
+
+<cvImage>
+source: "Image"
+target: "صورة"
+status: translated
+
+<cvText>
+source: "Text"
+target: "النص"
+status: translated
+
+<cvShape>
+source: "Shape"
+target: "شكل"
+status: translated
+
+<cvRect>
+source: "Rectangle"
+target: "مستطيل"
+status: translated
+
+<cvEllipse>
+source: "Ellipse"
+target: "قطع ناقص"
+status: translated
+
+<cvMove>
+source: "Move"
+target: "نقل"
+status: translated
+
+<cvHand>
+source: "Pan"
+target: "تحريك اللوحة"
+status: translated
+
+<cvGradient>
+source: "Gradient"
+target: "تدرج"
+status: translated
+
+<cvSolid>
+source: "Solid color"
+target: "لون خالص"
+status: translated
+
+<cvTransparent>
+source: "Transparent"
+target: "شفاف"
+status: translated
+
+<cvBackground>
+source: "Background"
+target: "الخلفية"
+status: translated
+
+<cvGroup>
+source: "Group"
+target: "تجميع"
+status: translated
+
+<cvNewGroup>
+source: "New group"
+target: "مجموعة جديدة"
+status: translated
+
+<cvUngroup>
+source: "Ungroup"
+target: "فك التجميع"
+status: translated
+
+<cvFold>
+source: "Collapse or expand"
+target: "طي أو توسيع"
+status: translated
+
+<cvNoGroup>
+source: "Outside groups"
+target: "خارج المجموعات"
+status: translated
+
+<cvPaint>
+source: "New paint layer"
+target: "طبقة رسم جديدة"
+status: translated
+
+<cvShow>
+source: "Show layer"
+target: "إظهار الطبقة"
+status: translated
+
+<cvHide>
+source: "Hide layer"
+target: "إخفاء الطبقة"
+status: translated
+
+<cvLock>
+source: "Lock layer"
+target: "قفل الطبقة"
+status: translated
+
+<cvUnlock>
+source: "Unlock layer"
+target: "فتح قفل الطبقة"
+status: translated
+
+<cvUp>
+source: "Move layer up"
+target: "نقل الطبقة لأعلى"
+status: translated
+
+<cvDown>
+source: "Move layer down"
+target: "نقل الطبقة لأسفل"
+status: translated
+
+<cvDelete>
+source: "Delete layer"
+target: "حذف الطبقة"
+status: translated
+
+<cvDuplicate>
+source: "Duplicate layer"
+target: "تكرار الطبقة"
+status: translated
+
+<cvName>
+source: "Layer name"
+target: "اسم الطبقة"
+status: translated
+
+<cvMask>
+source: "Layer mask"
+target: "قناع الطبقة"
+status: translated
+
+<cvBlend>
+source: "Blend mode"
+target: "وضع المزج"
+status: translated
+
+<cvBlend0>
+source: "Normal"
+target: "عادي"
+status: translated
+
+<cvBlend1>
+source: "Multiply"
+target: "ضرب"
+status: translated
+
+<cvBlend2>
+source: "Screen"
+target: "شاشة"
+status: translated
+
+<cvBlend3>
+source: "Overlay"
+target: "تراكب"
+status: translated
+
+<cvBlend4>
+source: "Darken"
+target: "تعتيم"
+status: translated
+
+<cvBlend5>
+source: "Lighten"
+target: "تفتيح"
+status: translated
+
+<cvBlend6>
+source: "Color dodge"
+target: "تفتيح اللون"
+status: translated
+
+<cvBlend7>
+source: "Color burn"
+target: "حرق اللون"
+status: translated
+
+<cvBlend8>
+source: "Hard light"
+target: "ضوء صلب"
+status: translated
+
+<cvBlend9>
+source: "Soft light"
+target: "ضوء ناعم"
+status: translated
+
+<cvBlend10>
+source: "Difference"
+target: "فرق"
+status: translated
+
+<cvBlend11>
+source: "Exclusion"
+target: "استبعاد"
+status: translated
+
+<cvBlend12>
+source: "Hue"
+target: "درجة اللون"
+status: translated
+
+<cvBlend13>
+source: "Saturation"
+target: "التشبع"
+status: translated
+
+<cvBlend14>
+source: "Color"
+target: "اللون"
+status: translated
+
+<cvBlend15>
+source: "Luminosity"
+target: "إضاءة"
+status: translated
+
+<cvEmpty>
+source: "Or drop or paste an image"
+target: "أو أفلت صورة أو الصقها"
+status: translated
+
+<cvTransform>
+source: "Transform"
+target: "تحويل"
+status: translated
+
+<cvFlipX>
+source: "Flip horizontally"
+target: "قلب أفقي"
+status: translated
+
+<cvFlipY>
+source: "Flip vertically"
+target: "قلب عمودي"
+status: translated
+
+<cvCenterX>
+source: "Center horizontally"
+target: "توسيط أفقي"
+status: translated
+
+<cvCenterY>
+source: "Center vertically"
+target: "توسيط عمودي"
+status: translated
+
+<cvFillCanvas>
+source: "Fill canvas"
+target: "ملء اللوحة"
+status: translated
+
+<cvFont>
+source: "Font family"
+target: "عائلة الخط"
+status: translated
+
+<cvBold>
+source: "Bold"
+target: "عريض"
+status: translated
+
+<cvItalic>
+source: "Italic"
+target: "مائل"
+status: translated
+
+<cvAlign0>
+source: "Align left"
+target: "محاذاة لليسار"
+status: translated
+
+<cvAlign1>
+source: "Center text"
+target: "توسيط النص"
+status: translated
+
+<cvAlign2>
+source: "Align right"
+target: "محاذاة لليمين"
+status: translated
+
+<cvFill>
+source: "Fill"
+target: "تعبئة"
+status: translated
+
+<cvEndColor>
+source: "End color"
+target: "لون النهاية"
+status: translated
+
+<cvDirection>
+source: "Angle"
+target: "الزاوية"
+status: translated
+
+<cvRadius>
+source: "Corner radius"
+target: "نصف قطر الزاوية"
+status: translated
+
+<cvStroke>
+source: "Stroke"
+target: "حد"
+status: translated
+
+<cvEffects>
+source: "Adjustments and filters"
+target: "التعديلات والمرشحات"
+status: translated
+
+<cvFx_brightness>
+source: "Brightness"
+target: "السطوع"
+status: translated
+
+<cvFx_contrast>
+source: "Contrast"
+target: "التباين"
+status: translated
+
+<cvFx_saturation>
+source: "Saturation"
+target: "التشبع"
+status: translated
+
+<cvFx_hue>
+source: "Hue"
+target: "درجة اللون"
+status: translated
+
+<cvFx_blur>
+source: "Blur"
+target: "تمويه"
+status: translated
+
+<cvResetFx>
+source: "Reset adjustments"
+target: "إعادة تعيين التعديلات"
+status: translated
+
+<cvShadow>
+source: "Drop shadow"
+target: "ظل مسقط"
+status: translated
+
+<cvCode>
+source: "Edit source"
+target: "تحرير المصدر"
+status: translated
+
+<cvSandbox>
+source: "Use inline styles and local graphics. Scripts and external resources are blocked."
+target: "استخدم الأنماط المضمنة والرسومات المحلية. تُحظر البرامج النصية والموارد الخارجية."
+status: translated
+
+<cvTime>
+source: "Frame time (s)"
+target: "وقت الإطار (ث)"
+status: translated
+
+<cvMaskRect>
+source: "Rectangle mask"
+target: "قناع مستطيل"
+status: translated
+
+<cvMaskEllipse>
+source: "Ellipse mask"
+target: "قناع ناقص"
+status: translated
+
+<cvDeselect>
+source: "Deselect"
+target: "إلغاء التحديد"
+status: translated
+
+<cvInvert>
+source: "Invert mask"
+target: "عكس القناع"
+status: translated
+
+<cvClearMask>
+source: "Remove mask"
+target: "إزالة القناع"
+status: translated
+
+<cvClearCrop>
+source: "Reset crop"
+target: "إعادة تعيين القص"
+status: translated
+
+<cvReplace>
+source: "Replace image"
+target: "استبدال الصورة"
+status: translated
+
+<cvLocalImage>
+source: "Replace for this language"
+target: "استبدال لهذه اللغة"
+status: translated
+
+<cvRevertLocale>
+source: "Use source content"
+target: "استخدام محتوى المصدر"
+status: translated
+
+<cvImageFit>
+source: "Image fit"
+target: "ملاءمة الصورة"
+status: translated
+
+<cvCropFit>
+source: "Fill and crop"
+target: "ملء وقص"
+status: translated
+
+<cvContain>
+source: "Fit entire image"
+target: "ملاءمة الصورة كاملة"
+status: translated
+
+<cvInk>
+source: "Foreground"
+target: "المقدمة"
+status: translated
+
+<cvBrushSize>
+source: "Brush size"
+target: "حجم الفرشاة"
+status: translated
+
+<cvTool_move>
+source: "Move"
+target: "نقل"
+status: translated
+
+<cvTool_pan>
+source: "Pan"
+target: "أداة اليد"
+status: translated
+
+<cvTool_select>
+source: "Select region"
+target: "تحديد منطقة"
+status: translated
+
+<cvTool_brush>
+source: "Brush"
+target: "فرشاة"
+status: translated
+
+<cvTool_erase>
+source: "Eraser"
+target: "ممحاة"
+status: translated
+
+<cvTool_mask>
+source: "Paint mask"
+target: "رسم القناع"
+status: translated
+
+<cvTool_reveal>
+source: "Restore mask"
+target: "استعادة القناع"
+status: translated
+
+<cvTool_pick>
+source: "Eyedropper"
+target: "قطارة"
+status: translated
+
+<cvHint_brush>
+source: "Paint on the selected layer. Drag inside a selection to limit strokes."
+target: "ارسم على الطبقة المحددة. اسحب داخل التحديد لتقييد الضربات."
+status: translated
+
+<cvHint_erase>
+source: "Erase pixels on this layer only."
+target: "امسح البكسلات في هذه الطبقة فقط."
+status: translated
+
+<cvHint_mask>
+source: "Brush over areas to hide them."
+target: "ارسم فوق المناطق لإخفائها."
+status: translated
+
+<cvHint_reveal>
+source: "Brush over the mask to reveal hidden areas."
+target: "ارسم فوق القناع لإظهار المناطق المخفية."
+status: translated
+
+<cvHint_pick>
+source: "Sample the canvas to set the foreground and the selected shape or text fill."
+target: "خذ عينة من اللوحة لتحديد لون المقدمة وتعبئة الشكل أو النص المحدد."
+status: translated
+
+<cvSelectHint>
+source: "Select a layer, then drag on the canvas to make a selection."
+target: "حدد طبقة ثم اسحب على اللوحة لإنشاء تحديد."
+status: translated
+
+<cvCanvasHint>
+source: "Drop or paste images here. Select a layer to change its properties. Drag a layer onto a group to add it."
+target: "أفلت الصور أو الصقها هنا. حدد طبقة لتغيير خصائصها. اسحب طبقة إلى مجموعة لإضافتها."
+status: translated
+
+<cvChooseLayer>
+source: "Select an unlocked layer first."
+target: "حدد طبقة غير مقفلة أولًا."
+status: translated
+
+<cvMinus>
+source: "Zoom out"
+target: "تصغير"
+status: translated
+
+<cvPlus>
+source: "Zoom in"
+target: "تكبير"
+status: translated
+
+<cvCodeError>
+source: "Enter an SVG element."
+target: "أدخل عنصر SVG."
+status: translated
+
+<cvEncodeError>
+source: "Could not encode the cover."
+target: "تعذر ترميز الغلاف."
+status: translated
+
+<cvRenderError>
+source: "Unable to draw this cover. Check images and source layers."
+target: "تعذر رسم الغلاف. تحقق من الصور وطبقات المصدر."
+status: translated
+
+<cvConflict>
+source: "The cover or its translations changed elsewhere. Load the saved version before continuing."
+target: "تغير الغلاف أو ترجماته في مكان آخر. حمّل النسخة المحفوظة قبل المتابعة."
+status: translated
+
+<cvLimit>
+source: "Use at most 16 layouts and 256 layers per canvas."
+target: "استخدم 16 تخطيطًا و256 طبقة كحد أقصى لكل لوحة."
+status: translated
+
+<cvDiscard>
+source: "Discard unsaved cover changes and load the saved version?"
+target: "هل تريد تجاهل تغييرات الغلاف غير المحفوظة وتحميل النسخة المحفوظة؟"
+status: translated
+
+<cvNeedFormats>
+source: "Enable Extended formats for AVIF and JPEG XL. PNG is available without it."
+target: "فعّل التنسيقات الموسعة لـ AVIF وJPEG XL. يتوفر PNG دونها."
+status: translated
+
+<cvPreviewSize>
+source: "Preview size"
+target: "حجم المعاينة"
+status: translated
+
+<cvResolution>
+source: "Resolution"
+target: "الدقة"
+status: translated
+
+<cvShortEdge>
+source: "Short edge"
+target: "الضلع القصير"
+status: translated
+
+<cvCustomLayout>
+source: "Custom"
+target: "مخصص"
+status: translated
+
+<cvPixelLimit>
+source: "Cover exceeds 8192 px per side or 32 MP. Lower the resolution or deselect the layout."
+target: "يتجاوز الغلاف 8192 بكسل لكل ضلع أو 32 ميغابكسل. خفّض الدقة أو ألغِ تحديد التخطيط."
+status: translated
+
+<cvFormat>
+source: "Image format"
+target: "تنسيق الصورة"
+status: translated
+
+<cvWhite>
+source: "JPEG uses a white background for transparent pixels."
+target: "يستخدم JPEG خلفية بيضاء للبكسلات الشفافة."
+status: translated
+
+<cvQuality>
+source: "Quality"
+target: "الجودة"
+status: translated
+
+<cvInterlaced>
+source: "Adam7 interlacing"
+target: "التشابك Adam7"
+status: translated
+
+<cvCompressionHint>
+source: "PNG is lossless. Level 0 skips compression. Higher levels usually produce smaller files and take longer."
+target: "PNG بلا فقدان. يتجاوز المستوى 0 الضغط. تنتج المستويات الأعلى عادة ملفات أصغر وتستغرق وقتًا أطول."
+status: translated
+
+<cvSubsampling>
+source: "Chroma sampling"
+target: "أخذ عينات اللون"
+status: translated
+
+<cvProgressive>
+source: "Progressive encoding"
+target: "الترميز التدريجي"
+status: translated
+
+<cvAlphaQuality>
+source: "Alpha quality"
+target: "جودة ألفا"
+status: translated
+
+<cvEncodeSpeed>
+source: "Encoding speed"
+target: "سرعة الترميز"
+status: translated
+
+<cvDecodeSpeed>
+source: "Decoding speed"
+target: "سرعة فك الترميز"
+status: translated
+
+<cvEffort>
+source: "Encoding effort"
+target: "جهد الترميز"
+status: translated
+
+<cvSpeedHint>
+source: "Higher speeds shorten export time but can increase file size."
+target: "تقلل السرعات الأعلى وقت التصدير لكنها قد تزيد حجم الملف."
+status: translated
+
+<cvChromaHint>
+source: "4:4:4 preserves colored text edges. 4:2:0 usually produces smaller files."
+target: "يحافظ 4:4:4 على حواف النص الملون. ينتج 4:2:0 عادة ملفات أصغر."
+status: translated
+
+<cvEffortHint>
+source: "Higher effort spends more time encoding to reduce file size."
+target: "يستغرق الجهد الأعلى وقتًا أطول للترميز لتقليل حجم الملف."
+status: translated
+
+<cvWidth>
+source: "Width (px)"
+target: "العرض (px)"
+status: translated
+
+<cvHeight>
+source: "Height (px)"
+target: "الارتفاع (px)"
+status: translated
+
+<cvDimensions>
+source: "Preview size only. Use 16–8192 pixels per side, up to 32 megapixels. Set the resolution in Export → Cover."
+target: "حجم المعاينة فقط. استخدم 16–8192 بكسل لكل ضلع حتى 32 ميغابكسل. اضبط الدقة في التصدير → الغلاف."
+status: translated
+
+<cvApply>
+source: "Apply size"
+target: "تطبيق الحجم"
+status: translated
+
+<cvMode>
+source: "Composition mode"
+target: "وضع التكوين"
+status: translated
+
+<cvUnified>
+source: "Shared layout"
+target: "تخطيط مشترك"
+status: translated
+
+<cvSplit>
+source: "Separate layouts"
+target: "تخطيطات منفصلة"
+status: translated
+
+<cvUnifiedHint>
+source: "The same layers adapt to every selected aspect ratio. Select the eye to preview the composition."
+target: "تتكيف الطبقات نفسها مع كل نسبة أبعاد محددة. اختر رمز العين لمعاينة التكوين."
+status: translated
+
+<cvSplitHint>
+source: "Each layout uses its own layers. The star marks the main layout."
+target: "يستخدم كل تخطيط طبقاته الخاصة. تميز النجمة التخطيط الرئيسي."
+status: translated
+
+<cvMain>
+source: "Main layout"
+target: "التخطيط الرئيسي"
+status: translated
+
+<cvSetMain>
+source: "Use this layout as the project cover"
+target: "استخدام هذا التخطيط كغلاف المشروع"
+status: translated
+
+<cvSource>
+source: "Source"
+target: "اللغة الأصلية"
+status: translated
+
+<cvDetachHint>
+source: "Edit shared layers or detach to edit this language independently."
+target: "حرر الطبقات المشتركة أو افصلها لتحرير هذه اللغة بشكل مستقل."
+status: translated
+
+<cvLinkHint>
+source: "Follow the source cover. Your independent design will be retained."
+target: "اتبع غلاف المصدر. سيُحتفظ بتصميمك المستقل."
+status: translated
+
+<cvFollow>
+source: "Linked"
+target: "استخدام غلاف اللغة الأصلية"
+status: translated
+
+<cvIndependent>
+source: "Independent"
+target: "غلاف مستقل"
+status: translated
+
+<cvReset>
+source: "Remove this cover"
+target: "إزالة هذا الغلاف"
+status: translated
+
+<cvResetHint>
+source: "Remove this design? A linked language will fall back to its source. The library uses frame 0 if the source has no cover."
+target: "هل تريد إزالة التصميم؟ ستعود اللغة المرتبطة إلى مصدرها. تستخدم المكتبة الإطار 0 إن لم يكن للمصدر غلاف."
+status: translated
+
+<cvVideo>
+source: "Open Video to capture a frame"
+target: "افتح الفيديو لالتقاط إطار"
+status: translated
+
+<cvNoMotion>
+source: "Enable a motion plugin or add a project scene first."
+target: "فعّل ملحق حركة أو أضف مشهدًا للمشروع أولًا."
+status: translated
+
+<cvEmptyCrop>
+source: "Select some of the image to crop it."
+target: "حدد جزءًا من الصورة لقصه."
+status: translated
+
+<cvVariables>
+source: "Custom scene variables"
+target: "متغيرات مشهد مخصصة"
+status: translated
+
+<cvVariableHint>
+source: "Enter a variable name used in the scene TSX. Start with a letter. Use letters, numbers and underscores."
+target: "أدخل اسم متغير مستخدم في TSX للمشهد. ابدأ بحرف واستخدم الحروف والأرقام والشرطات السفلية."
+status: translated
+
+<cvVariableName>
+source: "Variable name"
+target: "اسم المتغير"
+status: translated
+
+<cvVariableType>
+source: "Value type"
+target: "نوع القيمة"
+status: translated
+
+<cvNumber>
+source: "Number"
+target: "رقم"
+status: translated
+
+<cvAddVar>
+source: "Add variable"
+target: "إضافة متغير"
+status: translated
+
+<cvDeleteVar>
+source: "Remove variable"
+target: "إزالة المتغير"
+status: translated
+
+<cvOutputSizes>
+source: "Aspect ratios"
+target: "نسب الأبعاد"
+status: translated
+
+<cvCoverOnly>
+source: "Cover only"
+target: "الغلاف فقط"
+status: translated
+
+<cvImageCount>
+source: "images"
+target: "صور"
+status: translated
+
+<cvPreview>
+source: "Cover preview"
+target: "معاينة الغلاف"
+status: translated
+
+<cvPreviewLocale>
+source: "Preview language"
+target: "لغة المعاينة"
+status: translated
+
+<cvZip>
+source: "Download covers as ZIP"
+target: "تنزيل الأغلفة كملف ZIP"
+status: translated
+
+<cvNoDesign>
+source: "Design a cover in the Cover workspace first."
+target: "صمم غلافًا أولًا في مساحة الغلاف."
+status: translated
+
+<cvSharedOutputs>
+source: "Linked languages share output settings. Independent covers can use their own resolution, format and aspect ratios."
+target: "تشارك اللغات المرتبطة إعدادات الإخراج. يمكن للأغلفة المستقلة استخدام دقتها وتنسيقها ونسب أبعادها الخاصة."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Cover designer"
+target: "مصمم الأغلفة"
+status: translated
+
+<category>
+source: "Video"
+target: "فيديو"
+status: translated
+
+<group>
+source: "Production"
+target: "الإنتاج"
+status: translated
+
+<description>
+source: "Design layered covers for multiple aspect ratios"
+target: "تصميم أغلفة متعددة الطبقات لنسب أبعاد مختلفة"
+status: translated

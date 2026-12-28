@@ -1,0 +1,147 @@
+CLIFF 1.2
+namespace: scenotion
+clan: hardware
+source-language: en-US
+target-language: ru-RU
+format: mf2
+
+[Workspace]
+type: label
+
+<ps_resources>
+source: "System resources"
+target: "Ресурсы системы"
+status: translated
+
+<ps_gpuSelection>
+source: "GPU selection"
+target: "Выбор GPU"
+status: translated
+
+<ps_automatic>
+source: "Automatic"
+target: "Автоматически"
+status: translated
+
+<ps_adapter>
+source: "Graphics card"
+target: "Видеокарта"
+status: translated
+
+<ps_vram>
+source: "VRAM"
+target: "Видеопамять"
+status: translated
+
+<ps_displayActive>
+source: "Display active"
+target: "Дисплей активен"
+status: translated
+
+<ps_decoding>
+source: "Decoding"
+target: "Декодирование"
+status: translated
+
+<ps_encoding>
+source: "Encoding"
+target: "Кодирование"
+status: translated
+
+<ps_gpuHint>
+source: "Turn off automatic selection to pick GPUs. Each task uses one compatible card. Clear all selections to use the CPU."
+target: "Отключите автоматический выбор, чтобы выбрать GPU. Каждая задача использует одну совместимую карту. Снимите все отметки для работы на CPU."
+status: translated
+
+<ps_hardware>
+source: "Hardware (GPU)"
+target: "Аппаратное (GPU)"
+status: translated
+
+<ps_systemMemory>
+source: "System memory"
+target: "Оперативная память"
+status: translated
+
+<ps_memoryPreset>
+source: "Preview cache budget"
+target: "Лимит кэша предпросмотра"
+status: translated
+
+<ps_cpuOnly>
+source: "No GPU selected. All stages use software codecs."
+target: "GPU не выбран. На всех этапах используются программные кодеки."
+status: translated
+
+<ps_decodeMode>
+source: "Decoding mode"
+target: "Режим декодирования"
+status: translated
+
+<ps_decodeScope>
+source: "Applies to import, proxy generation, timeline preview and export."
+target: "Применяется к импорту, созданию прокси, предпросмотру и экспорту."
+status: translated
+
+<ps_oldDecoders>
+source: "Previous per-stage settings"
+target: "Прежние настройки по этапам"
+status: translated
+
+<ps_missingDevice>
+source: "Device unavailable"
+target: "Устройство недоступно"
+status: translated
+
+<ps_reselect>
+source: "Choose an available device that supports the selected format."
+target: "Выберите доступное устройство с поддержкой выбранного формата."
+status: translated
+
+<ps_noGpu>
+source: "No supported hardware codecs detected."
+target: "Поддерживаемые аппаратные кодеки не обнаружены."
+status: translated
+
+<ps_ramHint>
+source: "Limits the memory used to cache preview frames. Editing clears the frame cache."
+target: "Ограничивает память для кэширования кадров предпросмотра. Редактирование очищает кэш кадров."
+status: translated
+
+<pluginShot_hardware>
+source: "Detected GPUs and hardware codec options"
+target: "Обнаруженные GPU и параметры аппаратных кодеков"
+status: translated
+
+<pluginAbout_hardware>
+source: "Open **Preferences → Hardware and codecs** to check your GPUs and supported codecs. Choose how to process proxies, previews and exports. For demanding clips, use the timeline to pre-render frames ahead of the playhead."
+target: "Откройте **Настройки → Оборудование и кодеки**, чтобы проверить GPU и поддерживаемые кодеки. Выберите обработку прокси, предпросмотра и экспорта. Для сложных клипов предварительно рендерьте кадры впереди курсора на таймлайне."
+status: translated
+
+<pluginHardwareOff>
+source: "Hardware acceleration is disabled. Video processing uses the CPU."
+target: "Аппаратное ускорение отключено. Видео обрабатывается на CPU."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Hardware acceleration"
+target: "Аппаратное ускорение"
+status: translated
+
+<category>
+source: "Media"
+target: "Медиа"
+status: translated
+
+<group>
+source: "Media processing"
+target: "Обработка медиа"
+status: translated
+
+<description>
+source: "Choose GPUs for decoding, transcoding and export"
+target: "Выбрать GPU для декодирования, перекодирования и экспорта"
+status: translated

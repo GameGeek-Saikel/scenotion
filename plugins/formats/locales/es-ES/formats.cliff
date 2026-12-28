@@ -1,0 +1,152 @@
+CLIFF 1.2
+namespace: scenotion
+clan: formats
+source-language: en-US
+target-language: es-ES
+format: mf2
+
+[Workspace]
+type: label
+
+<ps_codecs>
+source: "Hardware & codecs"
+target: "Hardware y códecs"
+status: translated
+
+<ps_videoFormat>
+source: "MP4 video codec"
+target: "Códec de vídeo MP4"
+status: translated
+
+<ps_exportEncoder>
+source: "Export encoder"
+target: "Codificador de exportación"
+status: translated
+
+<ps_exportDecoder>
+source: "Export decoder"
+target: "Decodificador de exportación"
+status: translated
+
+<ps_previewDecoder>
+source: "Timeline decoder"
+target: "Decodificador de línea de tiempo"
+status: translated
+
+<ps_importDecoder>
+source: "Import decoder"
+target: "Decodificador de importación"
+status: translated
+
+<ps_importEncoder>
+source: "Import encoder"
+target: "Codificador de importación"
+status: translated
+
+<ps_proxyDecoder>
+source: "Proxy decoder"
+target: "Decodificador de proxy"
+status: translated
+
+<ps_proxyEncoder>
+source: "Proxy encoder"
+target: "Codificador de proxy"
+status: translated
+
+<ps_browser>
+source: "Automatic (browser)"
+target: "Automático (navegador)"
+status: translated
+
+<ps_software>
+source: "Software (CPU)"
+target: "Software (CPU)"
+status: translated
+
+<ps_probing>
+source: "Checking devices"
+target: "Comprobando dispositivos"
+status: translated
+
+<ps_refresh>
+source: "Rescan"
+target: "Volver a buscar"
+status: translated
+
+<ps_intermediate>
+source: "Import and proxy creation · H.264 output"
+target: "Importación y creación de proxies · salida H.264"
+status: translated
+
+<ps_codecNote>
+source: "Available hardware encoders depend on the GPU, driver and FFmpeg build."
+target: "Los codificadores de hardware disponibles dependen de la GPU, el controlador y la compilación de FFmpeg."
+status: translated
+
+<ps_probeFailed>
+source: "Hardware scan failed. Check FFmpeg and rescan."
+target: "Falló la búsqueda de hardware. Comprueba FFmpeg y vuelve a buscar."
+status: translated
+
+<ps_decodeFailed>
+source: "Video decoding failed. Check the GPU or select software decoding in Project Settings → Video codecs."
+target: "Falló la decodificación de vídeo. Comprueba la GPU o elige la decodificación por software en Ajustes del proyecto → Códecs de vídeo."
+status: translated
+
+<ps_transcodeFailed>
+source: "The selected device could not transcode this clip. Check the format and GPU or choose software codecs."
+target: "El dispositivo seleccionado no pudo transcodificar este clip. Comprueba el formato y la GPU o elige códecs de software."
+status: translated
+
+<ps_processing>
+source: "Video codecs"
+target: "Códecs de vídeo"
+status: translated
+
+<pluginShot_formats>
+source: "ProRes 422 editing master in the export workspace"
+target: "Máster de edición ProRes 422 en el espacio de exportación"
+status: translated
+
+<pluginFormatSettings>
+source: "Select GPUs and configure decoding, transcoding and the default encoder. Choose the output format in Delivery."
+target: "Selecciona GPU y configura la decodificación, la transcodificación y el codificador predeterminado. Elige el formato de salida en Entrega."
+status: translated
+
+<pluginAbout_formats>
+source: "In **Export**, choose a container and codec such as HEVC, AV1 or ProRes for the intended delivery. **Cover designer** can also read and write AVIF and JPEG XL images. Existing imports remain available if you disable this plugin."
+target: "En **Exportar**, elige un contenedor y un códec como HEVC, AV1 o ProRes según la entrega. **Diseñador de portadas** también lee y escribe imágenes AVIF y JPEG XL. Las importaciones existentes siguen disponibles si desactivas el complemento."
+status: translated
+
+<pluginExtendedSettings>
+source: "Choose a preset, container and encoder in Delivery. Import detects the file format automatically. Basic formats include MP4 (H.264/AAC), MP3, WAV (PCM) and AAC (.aac or .m4a)."
+target: "Elige un preajuste, contenedor y codificador en Entrega. La importación detecta el formato automáticamente. Los formatos básicos incluyen MP4 (H.264/AAC), MP3, WAV (PCM) y AAC (.aac o .m4a)."
+status: translated
+
+<pluginFormatsOff>
+source: "Enable Format Extensions or use MP4 (H.264/AAC), MP3, WAV (PCM) or AAC (.aac or .m4a)."
+target: "Activa Extensiones de formato o usa MP4 (H.264/AAC), MP3, WAV (PCM) o AAC (.aac o .m4a)."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Extended formats"
+target: "Formatos ampliados"
+status: translated
+
+<category>
+source: "Media"
+target: "Medios"
+status: translated
+
+<group>
+source: "Media processing"
+target: "Procesamiento multimedia"
+status: translated
+
+<description>
+source: "Add import formats and encoding options for videos and covers"
+target: "Añadir formatos de importación y opciones de codificación para vídeos y portadas"
+status: translated

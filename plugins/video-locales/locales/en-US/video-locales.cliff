@@ -1,0 +1,227 @@
+CLIFF 1.2
+namespace: scenotion
+clan: video-locales
+source-language: en-US
+target-language: en-US
+format: mf2
+
+[Workspace]
+type: label
+
+<ps_burn>
+source: "Captions"
+target: "Captions"
+status: final
+
+<videoLanguage>
+source: "Video language"
+target: "Video language"
+status: final
+
+<workflow>
+source: "Language workflow"
+target: "Language workflow"
+status: final
+
+<scriptPlan>
+source: "Plan scenes and motion from the script. Adapt to the actual recording when it arrives."
+target: "Plan scenes and motion from the script. Adapt to the actual recording when it arrives."
+status: final
+
+<picturePlan>
+source: "Keep motion timing fixed when replacing narration. Check overlaps before delivery."
+target: "Keep motion timing fixed when replacing narration. Check overlaps before delivery."
+status: final
+
+<voicePlan>
+source: "Use the linked audio for picture timing. Camera footage stays at its original speed."
+target: "Use the linked audio for picture timing. Camera footage stays at its original speed."
+status: final
+
+<ps_local>
+source: "Localization"
+target: "Localization"
+status: final
+
+<ps_sourceLanguage>
+source: "Source language"
+target: "Source language"
+status: final
+
+<ps_languageExample>
+source: "BCP 47 tag, e.g. en-US"
+target: "BCP 47 tag, e.g. en-US"
+status: final
+
+<ps_addLanguage>
+source: "Add language"
+target: "Add language"
+status: final
+
+<ps_removeLanguage>
+source: "Remove localization"
+target: "Remove localization"
+status: final
+
+<ps_languageExists>
+source: "This language has already been added."
+target: "This language has already been added."
+status: final
+
+<ps_invalidLanguageTag>
+source: "Enter a BCP 47 language tag."
+target: "Enter a BCP 47 language tag."
+status: final
+
+<ps_texts>
+source: "lines"
+target: "lines"
+status: final
+
+<ps_takes>
+source: "takes"
+target: "takes"
+status: final
+
+<pluginShot_video>
+source: "Side-by-side Chinese and English previews, captions and timelines"
+target: "Side-by-side Chinese and English previews, captions and timelines"
+status: final
+
+<pluginAbout_video>
+source: "In **Project settings → Localization**, add a language, import CLIFF translations and link regional media. Use the **viewer** language menu to compare two versions side by side and check caption wrapping, motion text and narration timing."
+target: "In **Project settings → Localization**, add a language, import CLIFF translations and link regional media. Use the **viewer** language menu to compare two versions side by side and check caption wrapping, motion text and narration timing."
+status: final
+
+<compareLink>
+source: "Linked"
+target: "Linked"
+status: final
+
+<compareSolo>
+source: "Independent"
+target: "Independent"
+status: final
+
+<compareLinkHint>
+source: "Link matching edits · Hold Ctrl+Shift for this language only"
+target: "Link matching edits · Hold Ctrl+Shift for this language only"
+status: final
+
+<compareCommon>
+source: "Shared"
+target: "Shared"
+status: final
+
+<compareAssign>
+source: "Media language"
+target: "Media language"
+status: final
+
+<compareImport>
+source: "Import into"
+target: "Import into"
+status: final
+
+<compareGroup>
+source: "Group selected clips"
+target: "Group selected clips"
+status: final
+
+<compareUngroup>
+source: "Ungroup clips"
+target: "Ungroup clips"
+status: final
+
+<compareGroupHint>
+source: "Ctrl-click video and audio clips on either side to group them"
+target: "Ctrl-click video and audio clips on either side to group them"
+status: final
+
+<compare>
+source: "Compare"
+target: "Compare"
+status: final
+
+<compareClose>
+source: "Exit"
+target: "Exit"
+status: final
+
+<compareLanguages>
+source: "Compare languages"
+target: "Compare languages"
+status: final
+
+<compareExit>
+source: "Exit language comparison"
+target: "Exit language comparison"
+status: final
+
+<comparePair>
+source: "Side by side"
+target: "Side by side"
+status: final
+
+<compareWipe>
+source: "Wipe comparison"
+target: "Wipe comparison"
+status: final
+
+<compareRight>
+source: "Right language"
+target: "Right language"
+status: final
+
+<compareLeft>
+source: "Left language"
+target: "Left language"
+status: final
+
+<compareEdit>
+source: "Edit"
+target: "Edit"
+status: final
+
+<compareEditing>
+source: "Editing"
+target: "Editing"
+status: final
+
+<compareListen>
+source: "Edit and monitor this language"
+target: "Edit and monitor this language"
+status: final
+
+<compareSwap>
+source: "Swap sides"
+target: "Swap sides"
+status: final
+
+<compareDivider>
+source: "Comparison divider · Double-click to center"
+target: "Comparison divider · Double-click to center"
+status: final
+
+[Manifest]
+type: label
+
+<name>
+source: "Video localization"
+target: "Video localization"
+status: final
+
+<category>
+source: "Video"
+target: "Video"
+status: final
+
+<group>
+source: "Localization"
+target: "Localization"
+status: final
+
+<description>
+source: "Compare language versions on a shared timeline"
+target: "Compare language versions on a shared timeline"
+status: final

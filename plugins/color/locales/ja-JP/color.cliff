@@ -1,0 +1,817 @@
+CLIFF 1.2
+namespace: scenotion
+clan: color
+source-language: en-US
+target-language: ja-JP
+format: mf2
+
+[Workspace]
+type: label
+
+<ps_color>
+source: "Color management"
+target: "カラーマネジメント"
+status: translated
+
+<ps_gamut>
+source: "Working primaries"
+target: "作業用原色"
+status: translated
+
+<ps_hdrMode>
+source: "Working dynamic range"
+target: "作業用ダイナミックレンジ"
+status: translated
+
+<ps_defaultSpace>
+source: "Untagged input space"
+target: "タグなし入力色空間"
+status: translated
+
+<ps_sourceTransfer>
+source: "Input transfer"
+target: "入力伝達関数"
+status: translated
+
+<ps_defaultRange>
+source: "Untagged input transfer"
+target: "タグなし入力伝達関数"
+status: translated
+
+<ps_outputRange>
+source: "Output transfer"
+target: "出力伝達関数"
+status: translated
+
+<ps_detectColor>
+source: "Auto"
+target: "自動"
+status: translated
+
+<ps_wideNote>
+source: "SDR displays use tone mapping. PQ and HLG exports require HEVC Main 10 or ProRes. Automatic output uses sRGB for SDR and working primaries for HDR."
+target: "SDR 表示ではトーンマッピングを使います。PQ と HLG の書き出しには HEVC Main 10 または ProRes が必要です。自動出力では SDR に sRGB、HDR に作業用原色を使います。"
+status: translated
+
+<ps_autoOutput>
+source: "Automatic"
+target: "自動"
+status: translated
+
+<ps_managedLut>
+source: "LUTs operate on working RGB values. HDR uses PQ with 203 nit graphics white."
+target: "LUT は作業用 RGB 値に適用されます。HDR はグラフィックスの白を 203 nit とする PQ を使います。"
+status: translated
+
+<ps_space>
+source: "Input color space"
+target: "入力色空間"
+status: translated
+
+<ps_lut>
+source: "Conversion LUT"
+target: "変換 LUT"
+status: translated
+
+<ps_lutMix>
+source: "LUT strength (%)"
+target: "LUT の強度 (%)"
+status: translated
+
+<ps_importLut>
+source: "Import 3D LUT"
+target: "3D LUT をインポート"
+status: translated
+
+<ps_chooseLut>
+source: "Choose a .cube file"
+target: "{{.cube ファイルを選択}}"
+status: translated
+
+<ps_warm>
+source: "Warm"
+target: "暖色"
+status: translated
+
+<ps_bw>
+source: "Monochrome"
+target: "モノクロ"
+status: translated
+
+<ps_contrast>
+source: "Contrast"
+target: "コントラスト"
+status: translated
+
+<ps_badLut>
+source: "Check the .cube size, domain and data."
+target: "{{.cube ファイルのサイズ、ドメイン、データを確認してください。}}"
+status: translated
+
+<pluginShot_grading>
+source: "Nodes, color wheels, curves and RGB parade"
+target: "ノード、カラーホイール、カーブ、RGB パレード"
+status: translated
+
+<pluginShot_color>
+source: "Project color spaces and 3D LUT settings"
+target: "プロジェクト色空間と 3D LUT 設定"
+status: translated
+
+<pluginAbout_color>
+source: "Open **Color** and choose a shot in the clip strip. Combine wheels, curves and LUTs in serial nodes, then check exposure and color balance on the scopes. Switch to **Timeline** to grade all shots. Set working and output spaces in **Color management**."
+target: "**カラー**を開き、クリップの一覧からショットを選びます。シリアルノードでカラーホイール、カーブ、LUT を組み合わせ、スコープで露出とカラーバランスを確認します。すべてのショットをまとめて調整するには、**タイムライン**に切り替えます。作業用と出力用の色空間は**カラーマネジメント**で設定します。"
+status: translated
+
+<ps_adobeOutput>
+source: "Adobe RGB (1998) · untagged primaries"
+target: "Adobe RGB (1998) · タグなし原色"
+status: translated
+
+<ps_outputSpace>
+source: "Export color space"
+target: "書き出し色空間"
+status: translated
+
+<ps_sourceColors>
+source: "Source primaries, transfer and matrix"
+target: "ソース原色、伝達関数、行列"
+status: translated
+
+<ps_unspecified>
+source: "Unspecified"
+target: "未指定"
+status: translated
+
+<cgPage>
+source: "Color"
+target: "カラー"
+status: translated
+
+<cgPrimary>
+source: "Primary correction"
+target: "プライマリ補正"
+status: translated
+
+<cgWheels>
+source: "Color wheels"
+target: "カラーホイール"
+status: translated
+
+<cgSliders>
+source: "Sliders"
+target: "スライダー"
+status: translated
+
+<cgResetPrimary>
+source: "Reset primary correction"
+target: "プライマリ補正をリセット"
+status: translated
+
+<cg_lift>
+source: "Lift"
+target: "リフト"
+status: translated
+
+<cg_gamma>
+source: "Gamma"
+target: "ガンマ"
+status: translated
+
+<cg_gain>
+source: "Gain"
+target: "ゲイン"
+status: translated
+
+<cg_offset>
+source: "Offset"
+target: "オフセット"
+status: translated
+
+<cg_temperature>
+source: "Temp"
+target: "色温度"
+status: translated
+
+<cg_tint>
+source: "Tint"
+target: "色かぶり"
+status: translated
+
+<cg_exposure>
+source: "Exposure"
+target: "露出"
+status: translated
+
+<cg_contrast>
+source: "Contrast"
+target: "コントラスト"
+status: translated
+
+<cg_pivot>
+source: "Pivot"
+target: "ピボット"
+status: translated
+
+<cg_vibrance>
+source: "Vibrance"
+target: "自然な彩度"
+status: translated
+
+<cg_shadows>
+source: "Shadows"
+target: "シャドウ"
+status: translated
+
+<cg_highlights>
+source: "Highlights"
+target: "ハイライト"
+status: translated
+
+<cg_saturation>
+source: "Saturation"
+target: "彩度"
+status: translated
+
+<cg_hue>
+source: "Hue"
+target: "色相"
+status: translated
+
+<cg_lightness>
+source: "Lightness"
+target: "明度"
+status: translated
+
+<cg_softness>
+source: "Softness"
+target: "ソフトネス"
+status: translated
+
+<cgDrag>
+source: "Drag to adjust, hold Shift for finer control"
+target: "ドラッグで調整、Shift を押して微調整"
+status: translated
+
+<cgWheelHint>
+source: "Drag to change color. Hold Shift for fine control or double-click to center."
+target: "ドラッグで色を変更します。Shift で微調整、ダブルクリックで中央に戻します。"
+status: translated
+
+<cgReset>
+source: "Reset"
+target: "リセット"
+status: translated
+
+<cgScopes>
+source: "Scopes"
+target: "スコープ"
+status: translated
+
+<cg_wave>
+source: "Waveform"
+target: "波形"
+status: translated
+
+<cg_parade>
+source: "RGB parade"
+target: "RGB パレード"
+status: translated
+
+<cg_vector>
+source: "Vectorscope"
+target: "ベクトルスコープ"
+status: translated
+
+<cg_histogram>
+source: "Histogram"
+target: "ヒストグラム"
+status: translated
+
+<cg_curves>
+source: "Curves"
+target: "カーブ"
+status: translated
+
+<cg_hsl>
+source: "HSL"
+target: "HSL"
+status: translated
+
+<cg_key>
+source: "Qualifier"
+target: "クオリファイア"
+status: translated
+
+<cg_window>
+source: "Window"
+target: "ウィンドウ"
+status: translated
+
+<cgRemovePoint>
+source: "Remove point"
+target: "ポイントを削除"
+status: translated
+
+<cgResetCurve>
+source: "Reset this curve"
+target: "このカーブをリセット"
+status: translated
+
+<cgCurveHint>
+source: "Click to add a point. Drag to move it or select it and press Delete."
+target: "クリックで点を追加します。ドラッグで移動するか、選択して Delete キーを押します。"
+status: translated
+
+<cg_red>
+source: "Red"
+target: "赤"
+status: translated
+
+<cg_orange>
+source: "Orange"
+target: "オレンジ"
+status: translated
+
+<cg_yellow>
+source: "Yellow"
+target: "黄"
+status: translated
+
+<cg_green>
+source: "Green"
+target: "緑"
+status: translated
+
+<cg_cyan>
+source: "Cyan"
+target: "シアン"
+status: translated
+
+<cg_blue>
+source: "Blue"
+target: "青"
+status: translated
+
+<cg_purple>
+source: "Purple"
+target: "紫"
+status: translated
+
+<cg_magenta>
+source: "Magenta"
+target: "マゼンタ"
+status: translated
+
+<cgResetBands>
+source: "Reset all HSL bands"
+target: "すべての HSL バンドをリセット"
+status: translated
+
+<cgEllipse>
+source: "Ellipse"
+target: "楕円"
+status: translated
+
+<cgRectangle>
+source: "Rectangle"
+target: "長方形"
+status: translated
+
+<cgPick>
+source: "Pick color"
+target: "色を選択"
+status: translated
+
+<cgPickHint>
+source: "Pick a color in the viewer"
+target: "ビューアーで色を選択"
+status: translated
+
+<cgInvert>
+source: "Invert selection"
+target: "選択を反転"
+status: translated
+
+<cgMatte>
+source: "Show matte"
+target: "マットを表示"
+status: translated
+
+<cgWindowHint>
+source: "Choose a shape, then drag it in the viewer to move it. Drag a corner to resize."
+target: "図形を選び、ビューアーでドラッグして移動します。角をドラッグしてサイズを変更します。"
+status: translated
+
+<cgKeyHint>
+source: "Pick a color in the viewer to limit this node to similar colors."
+target: "ビューアーで色を選び、このノードを類似色に限定します。"
+status: translated
+
+<cg_x>
+source: "Center X"
+target: "中心 X"
+status: translated
+
+<cg_y>
+source: "Center Y"
+target: "中心 Y"
+status: translated
+
+<cg_width>
+source: "Width"
+target: "幅"
+status: translated
+
+<cg_height>
+source: "Height"
+target: "高さ"
+status: translated
+
+<cg_feather>
+source: "Feather"
+target: "境界のぼかし"
+status: translated
+
+<cgNodes>
+source: "Nodes"
+target: "ノード"
+status: translated
+
+<cgNode>
+source: "Node"
+target: "ノード"
+status: translated
+
+<cgClip>
+source: "Clip"
+target: "クリップ"
+status: translated
+
+<cgTimeline>
+source: "Timeline"
+target: "タイムライン"
+status: translated
+
+<cgEnable>
+source: "Enable node"
+target: "ノードを有効化"
+status: translated
+
+<cgName>
+source: "Node name"
+target: "ノード名"
+status: translated
+
+<cgCopy>
+source: "Copy grade"
+target: "グレードをコピー"
+status: translated
+
+<cgPaste>
+source: "Paste grade"
+target: "グレードを貼り付け"
+status: translated
+
+<cgMix>
+source: "Strength"
+target: "強度"
+status: translated
+
+<cgAdd>
+source: "Add node"
+target: "ノードを追加"
+status: translated
+
+<cgEarlier>
+source: "Move earlier"
+target: "前に移動"
+status: translated
+
+<cgLater>
+source: "Move later"
+target: "後に移動"
+status: translated
+
+<cgResetNode>
+source: "Reset node"
+target: "ノードをリセット"
+status: translated
+
+<cgRemoveNode>
+source: "Remove node"
+target: "ノードを削除"
+status: translated
+
+<cgGallery>
+source: "Gallery"
+target: "ギャラリー"
+status: translated
+
+<cgLuts>
+source: "LUTs"
+target: "LUT"
+status: translated
+
+<cgGrab>
+source: "Grab still"
+target: "静止画を取得"
+status: translated
+
+<cgNoStills>
+source: "Grab a still to compare shots or reuse a grade."
+target: "静止画を取得してショットを比較したり、グレードを再利用したりします。"
+status: translated
+
+<cgCompareStill>
+source: "Wipe with still"
+target: "静止画とワイプ比較"
+status: translated
+
+<cgApplyStill>
+source: "Apply saved grade"
+target: "保存済みグレードを適用"
+status: translated
+
+<cgRemoveStill>
+source: "Remove from gallery"
+target: "ギャラリーから削除"
+status: translated
+
+<cgNoLut>
+source: "No LUT"
+target: "LUT なし"
+status: translated
+
+<cgLutMix>
+source: "LUT mix"
+target: "LUT ミックス"
+status: translated
+
+<cgMissing>
+source: "This clip is no longer on the timeline."
+target: "このクリップはタイムラインにありません。"
+status: translated
+
+<cgBypass>
+source: "Bypass clip and timeline grades"
+target: "クリップとタイムラインのグレードをバイパス"
+status: translated
+
+<cgWipe>
+source: "Drag to compare"
+target: "ドラッグして比較"
+status: translated
+
+<cgBefore>
+source: "Before grading"
+target: "グレーディング前"
+status: translated
+
+<cgEmpty>
+source: "Add a visible video clip to begin grading."
+target: "表示可能な動画クリップを追加してグレーディングを開始します。"
+status: translated
+
+<cgLibrary>
+source: "Gallery and LUTs"
+target: "ギャラリーと LUT"
+status: translated
+
+<cgLocked>
+source: "Track locked"
+target: "トラックをロック中"
+status: translated
+
+<cgDisabled>
+source: "Node bypassed"
+target: "ノードをバイパス中"
+status: translated
+
+<cgGap>
+source: "No clip at playhead"
+target: "再生ヘッドにクリップなし"
+status: translated
+
+<cgNoSample>
+source: "No usable frame at the playhead."
+target: "再生ヘッドに使用可能なフレームがありません。"
+status: translated
+
+<cgAuto>
+source: "Auto color from current frame"
+target: "現在のフレームから自動カラー"
+status: translated
+
+<cgWhite>
+source: "White balance picker"
+target: "ホワイトバランスピッカー"
+status: translated
+
+<cgWhiteHint>
+source: "Pick a neutral gray or white area"
+target: "中立なグレーまたは白の領域を選択"
+status: translated
+
+<cgNeutral>
+source: "Pick a lighter neutral area for white balance."
+target: "ホワイトバランスにはより明るい中立領域を選択します。"
+status: translated
+
+<cgBars>
+source: "Primary bars"
+target: "プライマリバー"
+status: translated
+
+<cgCurveType>
+source: "Curve type"
+target: "カーブの種類"
+status: translated
+
+<cg_custom>
+source: "Custom"
+target: "カスタム"
+status: translated
+
+<cg_hueHue>
+source: "Hue vs Hue"
+target: "色相対色相"
+status: translated
+
+<cg_hueSat>
+source: "Hue vs Sat"
+target: "色相対彩度"
+status: translated
+
+<cg_hueLum>
+source: "Hue vs Lum"
+target: "色相対輝度"
+status: translated
+
+<cg_lumSat>
+source: "Lum vs Sat"
+target: "輝度対彩度"
+status: translated
+
+<cg_satSat>
+source: "Sat vs Sat"
+target: "彩度対彩度"
+status: translated
+
+<cg_satLum>
+source: "Sat vs Lum"
+target: "彩度対輝度"
+status: translated
+
+<cgCurvePick>
+source: "Pick a range in the viewer"
+target: "ビューアーで範囲を選択"
+status: translated
+
+<cgPickRange>
+source: "Pick a color or add a point"
+target: "色を選択または点を追加"
+status: translated
+
+<cgInput>
+source: "Input"
+target: "入力"
+status: translated
+
+<cgOutput>
+source: "Output"
+target: "出力"
+status: translated
+
+<cgCenter>
+source: "Center"
+target: "中央"
+status: translated
+
+<cgRadius>
+source: "Radius"
+target: "半径"
+status: translated
+
+<cgLow>
+source: "Low"
+target: "下限"
+status: translated
+
+<cgHigh>
+source: "High"
+target: "上限"
+status: translated
+
+<cgBandHint>
+source: "Drag the range or either edge. Hold Shift for fine control."
+target: "範囲または端をドラッグします。Shift を押すと微調整できます。"
+status: translated
+
+<cgAddSample>
+source: "Add to selection"
+target: "選択に追加"
+status: translated
+
+<cgSubtractSample>
+source: "Subtract from selection"
+target: "選択から除外"
+status: translated
+
+<cgRemoveSample>
+source: "Remove selected sample"
+target: "選択サンプルを削除"
+status: translated
+
+<cgRefine>
+source: "Matte finesse"
+target: "マットの微調整"
+status: translated
+
+<cg_denoise>
+source: "Denoise"
+target: "ノイズ除去"
+status: translated
+
+<cg_black>
+source: "Clean black"
+target: "黒をクリーニング"
+status: translated
+
+<cg_white>
+source: "Clean white"
+target: "白をクリーニング"
+status: translated
+
+<cg_blur>
+source: "Blur radius"
+target: "ぼかし半径"
+status: translated
+
+<cgLock>
+source: "Lock node"
+target: "ノードをロック"
+status: translated
+
+<cgUnlock>
+source: "Unlock node"
+target: "ノードのロック解除"
+status: translated
+
+<cgNodeLocked>
+source: "Node locked"
+target: "ノードをロック済み"
+status: translated
+
+<cgRename>
+source: "Node label"
+target: "ノードラベル"
+status: translated
+
+<cgDisable>
+source: "Disable node"
+target: "ノードを無効化"
+status: translated
+
+<cgSerial>
+source: "Add serial node"
+target: "シリアルノードを追加"
+status: translated
+
+<cgBeforeNode>
+source: "Add serial node before"
+target: "前にシリアルノードを追加"
+status: translated
+
+<cgDuplicate>
+source: "Duplicate node"
+target: "ノードを複製"
+status: translated
+
+<cgSecondary>
+source: "Secondary correction"
+target: "セカンダリ補正"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Color management"
+target: "カラーマネジメント"
+status: translated
+
+<category>
+source: "Video"
+target: "ビデオ"
+status: translated
+
+<group>
+source: "Media processing"
+target: "メディア処理"
+status: translated
+
+<description>
+source: "Grade individual shots and match the timeline"
+target: "個別ショットをグレーディングしてタイムラインを統一"
+status: translated

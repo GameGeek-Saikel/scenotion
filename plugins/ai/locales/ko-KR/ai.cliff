@@ -1,0 +1,167 @@
+CLIFF 1.2
+namespace: scenotion
+clan: ai
+source-language: en-US
+target-language: ko-KR
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_ai>
+source: "AI client tier, approvals and review resolution"
+target: "AI 클라이언트 등급, 승인, 검토 해결"
+status: translated
+
+<pluginAbout_ai>
+source: "Open **Settings** for the MCP connection example and approval mode. A connected client can plan shots, edit the timeline and review exports. Select **MCP** in the library or editor toolbar to review requests. Your client manages models and credentials."
+target: "**설정**을 열어 MCP 연결 예시와 승인 모드를 확인합니다. 연결된 클라이언트는 샷을 계획하고 타임라인을 편집하며 내보내기를 검토할 수 있습니다. 라이브러리 또는 편집기 도구 모음에서 **MCP**를 선택해 요청을 검토합니다. 모델과 자격 증명은 클라이언트가 관리합니다."
+status: translated
+
+<aiTier_pro>
+source: "Pro"
+target: "Pro"
+status: translated
+
+<aiTier_flash>
+source: "Flash"
+target: "Flash"
+status: translated
+
+<aiHint_pro>
+source: "Pro starts with four tools and a guide index. The client looks up other tools and guides as needed."
+target: "Pro에는 도구 4개와 가이드 색인이 포함됩니다. 클라이언트는 필요에 따라 다른 도구와 가이드를 찾습니다."
+status: translated
+
+<aiHint_flash>
+source: "Flash registers all 24 tools with detailed instructions, 12 guides and 12 prompt templates."
+target: "Flash는 상세 지침이 포함된 도구 24개, 가이드 12개, 프롬프트 템플릿 12개를 모두 등록합니다."
+status: translated
+
+<aiGlobalTier>
+source: "Change the AI tier in global preferences."
+target: "전역 환경 설정에서 AI 등급을 변경합니다."
+status: translated
+
+<aiReconnect>
+source: "Reconnect your MCP client after saving. SCENOTION_CONTEXT in the client takes precedence."
+target: "저장한 뒤 MCP 클라이언트를 다시 연결하세요. 클라이언트의 SCENOTION_CONTEXT가 우선 적용됩니다."
+status: translated
+
+<aiMode_standard>
+source: "Standard"
+target: "표준"
+status: translated
+
+<aiMode_auto>
+source: "Autonomous"
+target: "자율"
+status: translated
+
+<aiMode_step>
+source: "Approve each step"
+target: "각 단계 승인"
+status: translated
+
+<aiModes>
+source: "Standard asks before replacing the script or exporting a final cut. Step mode asks before each write or render. Autonomous runs without prompts. Reading and previews are always available. Projects can only narrow global access."
+target: "표준 모드는 스크립트를 교체하거나 최종 편집본을 내보내기 전에 확인합니다. 단계 모드는 쓰기 또는 렌더링 전에 매번 확인합니다. 자율 모드는 확인 없이 실행합니다. 읽기와 미리 보기는 항상 사용할 수 있습니다. 프로젝트는 전역 액세스 범위를 좁힐 수만 있습니다."
+status: translated
+
+<aiReview>
+source: "Review"
+target: "검토"
+status: translated
+
+<aiRequests>
+source: "Pending requests on this computer"
+target: "이 컴퓨터의 대기 중인 요청"
+status: translated
+
+<aiEmpty>
+source: "No pending requests. This list refreshes automatically."
+target: "대기 중인 요청이 없습니다. 이 목록은 자동으로 새로 고쳐집니다."
+status: translated
+
+<aiExpiry>
+source: "Expires"
+target: "만료"
+status: translated
+
+<aiArguments>
+source: "Inspect the full request"
+target: "전체 요청 검사"
+status: translated
+
+<aiDecline>
+source: "Decline"
+target: "거부"
+status: translated
+
+<aiAllow>
+source: "Allow once"
+target: "한 번 허용"
+status: translated
+
+<aiCopyConfig>
+source: "Copy MCP configuration"
+target: "MCP 구성 복사"
+status: translated
+
+<aiCopiedConfig>
+source: "Configuration copied."
+target: "구성을 복사했습니다."
+status: translated
+
+<aiManualCopy>
+source: "Select and copy the configuration below."
+target: "아래 구성을 선택하여 복사하세요."
+status: translated
+
+<aiConnect>
+source: "Merge this entry into your MCP client and reconnect. Copy it again if the port changes. Connected clients can access local media and project text."
+target: "이 항목을 MCP 클라이언트에 병합한 뒤 다시 연결하세요. 포트가 바뀌면 다시 복사하세요. 연결된 클라이언트는 로컬 미디어와 프로젝트 텍스트에 액세스할 수 있습니다."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "AI video production"
+target: "AI 비디오 제작"
+status: translated
+
+<category>
+source: "Video"
+target: "비디오"
+status: translated
+
+<group>
+source: "Production"
+target: "제작"
+status: translated
+
+<description>
+source: "Connect an AI client over MCP for planning, editing and review"
+target: "계획, 편집, 검토를 위해 MCP로 AI 클라이언트 연결"
+status: translated
+
+<setting_tier>
+source: "Connected AI"
+target: "연결된 AI"
+status: translated
+
+<setting_mode>
+source: "Approval mode"
+target: "승인 모드"
+status: translated
+
+<setting_budget>
+source: "Context characters per page"
+target: "페이지당 컨텍스트 문자 수"
+status: translated
+
+<setting_height>
+source: "Maximum review height"
+target: "최대 검토 높이"
+status: translated

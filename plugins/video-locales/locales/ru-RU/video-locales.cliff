@@ -1,0 +1,227 @@
+CLIFF 1.2
+namespace: scenotion
+clan: video-locales
+source-language: en-US
+target-language: ru-RU
+format: mf2
+
+[Workspace]
+type: label
+
+<ps_burn>
+source: "Captions"
+target: "Субтитры"
+status: translated
+
+<videoLanguage>
+source: "Video language"
+target: "Язык видео"
+status: translated
+
+<workflow>
+source: "Language workflow"
+target: "Рабочий процесс языков"
+status: translated
+
+<scriptPlan>
+source: "Plan scenes and motion from the script. Adapt to the actual recording when it arrives."
+target: "Спланируйте сцены и движение по сценарию. После получения записи адаптируйте их к ней."
+status: translated
+
+<picturePlan>
+source: "Keep motion timing fixed when replacing narration. Check overlaps before delivery."
+target: "При замене озвучки сохраняйте время движения. Перед сдачей проверьте наложения."
+status: translated
+
+<voicePlan>
+source: "Use the linked audio for picture timing. Camera footage stays at its original speed."
+target: "Используйте связанное аудио для синхронизации изображения. Съёмка сохраняет исходную скорость."
+status: translated
+
+<ps_local>
+source: "Localization"
+target: "Локализация"
+status: translated
+
+<ps_sourceLanguage>
+source: "Source language"
+target: "Исходный язык"
+status: translated
+
+<ps_languageExample>
+source: "BCP 47 tag, e.g. en-US"
+target: "Тег BCP 47, например en-US"
+status: translated
+
+<ps_addLanguage>
+source: "Add language"
+target: "Добавить язык"
+status: translated
+
+<ps_removeLanguage>
+source: "Remove localization"
+target: "Удалить локализацию"
+status: translated
+
+<ps_languageExists>
+source: "This language has already been added."
+target: "Этот язык уже добавлен."
+status: translated
+
+<ps_invalidLanguageTag>
+source: "Enter a BCP 47 language tag."
+target: "Введите языковой тег BCP 47."
+status: translated
+
+<ps_texts>
+source: "lines"
+target: "строки"
+status: translated
+
+<ps_takes>
+source: "takes"
+target: "дубли"
+status: translated
+
+<pluginShot_video>
+source: "Side-by-side Chinese and English previews, captions and timelines"
+target: "Предпросмотр, субтитры и таймлайны на китайском и английском рядом"
+status: translated
+
+<pluginAbout_video>
+source: "In **Project settings → Localization**, add a language, import CLIFF translations and link regional media. Use the **viewer** language menu to compare two versions side by side and check caption wrapping, motion text and narration timing."
+target: "В разделе **Настройки проекта → Локализация** добавьте язык, импортируйте переводы CLIFF и привяжите региональные медиа. В меню языка **просмотрщика** сравните две версии рядом и проверьте переносы субтитров, анимированный текст и синхронизацию озвучки."
+status: translated
+
+<compareLink>
+source: "Linked"
+target: "Связано"
+status: translated
+
+<compareSolo>
+source: "Independent"
+target: "Независимо"
+status: translated
+
+<compareLinkHint>
+source: "Link matching edits · Hold Ctrl+Shift for this language only"
+target: "Связать соответствующие правки · Удерживайте Ctrl+Shift для этого языка"
+status: translated
+
+<compareCommon>
+source: "Shared"
+target: "Общее"
+status: translated
+
+<compareAssign>
+source: "Media language"
+target: "Язык медиа"
+status: translated
+
+<compareImport>
+source: "Import into"
+target: "Импортировать в"
+status: translated
+
+<compareGroup>
+source: "Group selected clips"
+target: "Сгруппировать выбранные клипы"
+status: translated
+
+<compareUngroup>
+source: "Ungroup clips"
+target: "Разгруппировать клипы"
+status: translated
+
+<compareGroupHint>
+source: "Ctrl-click video and audio clips on either side to group them"
+target: "Щёлкните с Ctrl по видео- и аудиоклипам с любой стороны, чтобы сгруппировать их"
+status: translated
+
+<compare>
+source: "Compare"
+target: "Сравнить"
+status: translated
+
+<compareClose>
+source: "Exit"
+target: "Выйти"
+status: translated
+
+<compareLanguages>
+source: "Compare languages"
+target: "Сравнить языки"
+status: translated
+
+<compareExit>
+source: "Exit language comparison"
+target: "Выйти из сравнения языков"
+status: translated
+
+<comparePair>
+source: "Side by side"
+target: "Рядом"
+status: translated
+
+<compareWipe>
+source: "Wipe comparison"
+target: "Сравнение шторкой"
+status: translated
+
+<compareRight>
+source: "Right language"
+target: "Язык справа"
+status: translated
+
+<compareLeft>
+source: "Left language"
+target: "Язык слева"
+status: translated
+
+<compareEdit>
+source: "Edit"
+target: "Редактировать"
+status: translated
+
+<compareEditing>
+source: "Editing"
+target: "Монтаж"
+status: translated
+
+<compareListen>
+source: "Edit and monitor this language"
+target: "Редактировать и отслеживать этот язык"
+status: translated
+
+<compareSwap>
+source: "Swap sides"
+target: "Поменять стороны"
+status: translated
+
+<compareDivider>
+source: "Comparison divider · Double-click to center"
+target: "Разделитель сравнения · Двойной щелчок для центрирования"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Video localization"
+target: "Локализация видео"
+status: translated
+
+<category>
+source: "Video"
+target: "Видео"
+status: translated
+
+<group>
+source: "Localization"
+target: "Локализация"
+status: translated
+
+<description>
+source: "Compare language versions on a shared timeline"
+target: "Сравнить языковые версии на общей шкале времени"
+status: translated

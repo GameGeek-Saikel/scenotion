@@ -1,0 +1,147 @@
+CLIFF 1.2
+namespace: scenotion
+clan: hardware
+source-language: en-US
+target-language: zh-CN
+format: mf2
+
+[Workspace]
+type: label
+
+<ps_resources>
+source: "System resources"
+target: "系统资源"
+status: final
+
+<ps_gpuSelection>
+source: "GPU selection"
+target: "GPU 选择"
+status: final
+
+<ps_automatic>
+source: "Automatic"
+target: "自动"
+status: final
+
+<ps_adapter>
+source: "Graphics card"
+target: "显卡名称"
+status: final
+
+<ps_vram>
+source: "VRAM"
+target: "显存"
+status: final
+
+<ps_displayActive>
+source: "Display active"
+target: "显示输出已启用"
+status: final
+
+<ps_decoding>
+source: "Decoding"
+target: "解码"
+status: final
+
+<ps_encoding>
+source: "Encoding"
+target: "编码"
+status: final
+
+<ps_gpuHint>
+source: "Turn off automatic selection to pick GPUs. Each task uses one compatible card. Clear all selections to use the CPU."
+target: "关闭自动选择后可手动勾选显卡。每个任务使用一张兼容的显卡，全部取消勾选可改用 CPU。"
+status: final
+
+<ps_hardware>
+source: "Hardware (GPU)"
+target: "硬件（GPU）"
+status: final
+
+<ps_systemMemory>
+source: "System memory"
+target: "系统内存"
+status: final
+
+<ps_memoryPreset>
+source: "Preview cache budget"
+target: "预览帧缓存"
+status: final
+
+<ps_cpuOnly>
+source: "No GPU selected. All stages use software codecs."
+target: "未选择 GPU，所有环节均使用 CPU 软件编解码。"
+status: final
+
+<ps_decodeMode>
+source: "Decoding mode"
+target: "解码方式"
+status: final
+
+<ps_decodeScope>
+source: "Applies to import, proxy generation, timeline preview and export."
+target: "用于素材导入、代理生成、时间轴预览和成片导出。"
+status: final
+
+<ps_oldDecoders>
+source: "Previous per-stage settings"
+target: "沿用原有分环节设置"
+status: final
+
+<ps_missingDevice>
+source: "Device unavailable"
+target: "设备不可用"
+status: final
+
+<ps_reselect>
+source: "Choose an available device that supports the selected format."
+target: "当前设备不可用或不支持所选格式，请重新选择。"
+status: final
+
+<ps_noGpu>
+source: "No supported hardware codecs detected."
+target: "没有检测到可用的硬件编解码器。"
+status: final
+
+<ps_ramHint>
+source: "Limits the memory used to cache preview frames. Editing clears the frame cache."
+target: "限制预览帧可使用的内存。修改项目后，帧缓存会重置。"
+status: final
+
+<pluginShot_hardware>
+source: "Detected GPUs and hardware codec options"
+target: "GPU 检测与硬件编解码选项"
+status: final
+
+<pluginAbout_hardware>
+source: "Open **Preferences → Hardware and codecs** to check your GPUs and supported codecs. Choose how to process proxies, previews and exports. For demanding clips, use the timeline to pre-render frames ahead of the playhead."
+target: "打开**偏好设置 → 硬件与编解码**查看本机设备及支持的编码格式。分别选择代理、预览和导出的处理方式。复杂片段播放不畅时，可以在时间轴预渲染播放头之后的画面。"
+status: final
+
+<pluginHardwareOff>
+source: "Hardware acceleration is disabled. Video processing uses the CPU."
+target: "硬件加速已停用，视频处理使用 CPU。"
+status: final
+
+[Manifest]
+type: label
+
+<name>
+source: "Hardware acceleration"
+target: "硬件加速"
+status: final
+
+<category>
+source: "Media"
+target: "媒体"
+status: final
+
+<group>
+source: "Media processing"
+target: "媒体处理"
+status: final
+
+<description>
+source: "Choose GPUs for decoding, transcoding and export"
+target: "选择 GPU 加速解码、转码和导出"
+status: final

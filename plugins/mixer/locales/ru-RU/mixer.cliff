@@ -1,0 +1,632 @@
+CLIFF 1.2
+namespace: scenotion
+clan: mixer
+source-language: en-US
+target-language: ru-RU
+format: mf2
+
+[Workspace]
+type: label
+
+<mx_mixer>
+source: "Mixer"
+target: "Микшер"
+status: translated
+
+<mx_bus>
+source: "Master"
+target: "Мастер"
+status: translated
+
+<mx_monitor>
+source: "Monitor processed mic · Use headphones to prevent feedback"
+target: "Прослушивание обработанного микрофона · Используйте наушники против обратной связи"
+status: translated
+
+<mx_momentary>
+source: "Momentary"
+target: "Мгновенная"
+status: translated
+
+<mx_short>
+source: "Short-term"
+target: "Кратковременная"
+status: translated
+
+<mx_integrated>
+source: "Integrated"
+target: "Интегральная"
+status: translated
+
+<mx_resetMeter>
+source: "Reset meters"
+target: "Сбросить индикаторы"
+status: translated
+
+<mx_ess>
+source: "Ess reduction"
+target: "Подавление свистящих"
+status: translated
+
+<mx_gr>
+source: "Gain reduction"
+target: "Снижение усиления"
+status: translated
+
+<mx_deEss>
+source: "De-esser"
+target: "Де-эссер"
+status: translated
+
+<mx_dynamics>
+source: "Dynamics"
+target: "Динамика"
+status: translated
+
+<mx_eq>
+source: "EQ"
+target: "Эквалайзер"
+status: translated
+
+<mx_pan>
+source: "Pan"
+target: "Панорама"
+status: translated
+
+<mx_normalize>
+source: "Normalize"
+target: "Нормализовать"
+status: translated
+
+<mx_listen>
+source: "Listen to sibilance"
+target: "Прослушать свистящие"
+status: translated
+
+<mx_gate>
+source: "Gate"
+target: "Шумовой гейт"
+status: translated
+
+<mx_compressor>
+source: "Compressor"
+target: "Компрессор"
+status: translated
+
+<mx_limiter>
+source: "Limiter"
+target: "Лимитер"
+status: translated
+
+<mx_trim>
+source: "Gain"
+target: "Усиление"
+status: translated
+
+<mx_frequency>
+source: "Frequency"
+target: "Частота"
+status: translated
+
+<mx_amount>
+source: "Amount"
+target: "Величина"
+status: translated
+
+<mx_range>
+source: "Band"
+target: "Полоса"
+status: translated
+
+<mx_narrow>
+source: "Narrow"
+target: "Узкий"
+status: translated
+
+<mx_wide>
+source: "Wide"
+target: "Широкий"
+status: translated
+
+<mx_high>
+source: "High pass"
+target: "Фильтр верхних частот"
+status: translated
+
+<mx_response>
+source: "Response"
+target: "Отклик"
+status: translated
+
+<mx_slow>
+source: "Slow"
+target: "Медленно"
+status: translated
+
+<mx_medium>
+source: "Medium"
+target: "Средний"
+status: translated
+
+<mx_fast>
+source: "Fast"
+target: "Быстро"
+status: translated
+
+<mx_threshold>
+source: "Threshold"
+target: "Порог"
+status: translated
+
+<mx_ratio>
+source: "Ratio"
+target: "Степень сжатия"
+status: translated
+
+<mx_attack>
+source: "Attack"
+target: "Атака"
+status: translated
+
+<mx_release>
+source: "Release"
+target: "Восстановление"
+status: translated
+
+<mx_hold>
+source: "Hold"
+target: "Время удержания"
+status: translated
+
+<mx_knee>
+source: "Knee"
+target: "Колено"
+status: translated
+
+<mx_dry>
+source: "Dry mix"
+target: "Доля исходного сигнала"
+status: translated
+
+<mx_makeup>
+source: "Makeup"
+target: "Компенсация усиления"
+status: translated
+
+<mx_floor>
+source: "Gate threshold"
+target: "Порог гейта"
+status: translated
+
+<mx_ceiling>
+source: "Ceiling"
+target: "Верхний предел"
+status: translated
+
+<mx_mono>
+source: "Panning requires stereo output. Switch to stereo in project settings."
+target: "Для панорамирования нужен стереовыход. Включите стерео в настройках проекта."
+status: translated
+
+<mx_depth>
+source: "Depth"
+target: "Глубина"
+status: translated
+
+<mx_width>
+source: "Width"
+target: "Ширина"
+status: translated
+
+<mx_rotation>
+source: "Rotation"
+target: "Поворот"
+status: translated
+
+<mx_stereo>
+source: "Drag the dot. Depth uses stereo distance attenuation."
+target: "Перетащите точку. Глубина использует стереозатухание по расстоянию."
+status: translated
+
+<mx_adaptive>
+source: "Smoothly correct recent loudness by up to ±12 dB."
+target: "Плавно скорректировать недавнюю громкость до ±12 дБ."
+status: translated
+
+<mx_name>
+source: "Global preset name"
+target: "Имя глобального пресета"
+status: translated
+
+<mx_replace>
+source: "Replace this global preset? Existing tracks will keep their settings."
+target: "Заменить глобальный пресет? Существующие дорожки сохранят настройки."
+status: translated
+
+<mx_saved>
+source: "Saved to the global library"
+target: "Сохранено в глобальной библиотеке"
+status: translated
+
+<mx_vo>
+source: "Speech preset"
+target: "Пресет речи"
+status: translated
+
+<mx_loudness>
+source: "Loudness statistics"
+target: "Статистика громкости"
+status: translated
+
+<mx_solo>
+source: "Solo · Monitor only"
+target: "Соло · Только мониторинг"
+status: translated
+
+<mx_chain>
+source: "Effect presets"
+target: "Пресеты эффектов"
+status: translated
+
+<mx_library>
+source: "Load global preset"
+target: "Загрузить глобальный пресет"
+status: translated
+
+<mx_saveAs>
+source: "Save preset"
+target: "Сохранить пресет"
+status: translated
+
+<mx_applied>
+source: "Applied"
+target: "Применено"
+status: translated
+
+<mx_enableEffects>
+source: "Enable effects"
+target: "Включить эффекты"
+status: translated
+
+<mx_disableEffects>
+source: "Disable effects"
+target: "Отключить эффекты"
+status: translated
+
+<mx_enableEffect>
+source: "Enable effect"
+target: "Включить эффект"
+status: translated
+
+<mx_disableEffect>
+source: "Disable effect"
+target: "Отключить эффект"
+status: translated
+
+<mx_effectDisabled>
+source: "Disabled"
+target: "Отключено"
+status: translated
+
+<mx_reset>
+source: "Reset parameters"
+target: "Сбросить параметры"
+status: translated
+
+<ps_loudness>
+source: "Audio & loudness"
+target: "Аудио и громкость"
+status: translated
+
+<ps_standard>
+source: "Loudness standard"
+target: "Стандарт громкости"
+status: translated
+
+<ps_target>
+source: "Target loudness (LUFS)"
+target: "Целевая громкость (LUFS)"
+status: translated
+
+<ps_targetRange>
+source: "Enter a target loudness between −40 and −5 LUFS."
+target: "Введите целевую громкость от −40 до −5 LUFS."
+status: translated
+
+<ps_audioNote>
+source: "Set the target loudness independently of the measurement standard. Enable normalization in the mixer."
+target: "Задайте целевую громкость независимо от стандарта измерения. Включите нормализацию в микшере."
+status: translated
+
+<mx_dynamic>
+source: "Dynamic EQ · Δ sets the maximum cut in dB. Set to 0 to disable. T sets the threshold in dB."
+target: "Динамический EQ · Δ задаёт максимальное ослабление в дБ. Значение 0 отключает его. T задаёт порог в дБ."
+status: translated
+
+<mx_volume>
+source: "Volume"
+target: "Громкость"
+status: translated
+
+<mx_retry>
+source: "Retry"
+target: "Повторить"
+status: translated
+
+<mx_restoreEdit>
+source: "Revert edits"
+target: "Отменить правки"
+status: translated
+
+<mx_detachEdit>
+source: "Open effect in a separate window"
+target: "Открыть эффект в отдельном окне"
+status: translated
+
+<mx_popupBlocked>
+source: "Allow pop-ups for this site to open a separate effect window."
+target: "Разрешите всплывающие окна для сайта, чтобы открыть эффект отдельно."
+status: translated
+
+<mx_add>
+source: "Add effect"
+target: "Добавить эффект"
+status: translated
+
+<mx_builtin>
+source: "Built-in effects"
+target: "Встроенные эффекты"
+status: translated
+
+<mx_savedPresets>
+source: "Saved presets"
+target: "Сохранённые пресеты"
+status: translated
+
+<mx_deEssDescription>
+source: "Soften harsh S and SH sounds in speech."
+target: "Смягчить резкие свистящие и шипящие в речи."
+status: translated
+
+<mx_dynamicsDescription>
+source: "Tame loud peaks and reduce background noise."
+target: "Сдержать громкие пики и снизить фоновый шум."
+status: translated
+
+<mx_eqDescription>
+source: "Boost or cut frequency ranges to shape the tone."
+target: "Усильте или ослабьте диапазоны частот для изменения тембра."
+status: translated
+
+<mx_panDescription>
+source: "Position sound and adjust stereo width."
+target: "Расположить звук и настроить ширину стерео."
+status: translated
+
+<mx_normalizeDescription>
+source: "Smoothly adjust loudness toward the project target."
+target: "Плавно привести громкость к цели проекта."
+status: translated
+
+<mx_remove>
+source: "Remove effect"
+target: "Удалить эффект"
+status: translated
+
+<mx_reorder>
+source: "Drag or use arrow keys to reorder"
+target: "Перетащите или используйте стрелки для изменения порядка"
+status: translated
+
+<mx_list>
+source: "Effects"
+target: "Эффекты"
+status: translated
+
+<mx_expander>
+source: "Expander"
+target: "Экспандер"
+status: translated
+
+<mx_gateRange>
+source: "Range"
+target: "Диапазон"
+status: translated
+
+<mx_gateRatio>
+source: "Ratio"
+target: "Коэффициент"
+status: translated
+
+<mx_gateAttack>
+source: "Attack"
+target: "Атака"
+status: translated
+
+<mx_gateHold>
+source: "Hold"
+target: "Время удержания"
+status: translated
+
+<mx_gateRelease>
+source: "Release"
+target: "Восстановление"
+status: translated
+
+<mx_limitAttack>
+source: "Attack"
+target: "Атака"
+status: translated
+
+<mx_limitHold>
+source: "Hold"
+target: "Время удержания"
+status: translated
+
+<mx_limitRelease>
+source: "Release"
+target: "Восстановление"
+status: translated
+
+<mx_input>
+source: "Input"
+target: "Вход"
+status: translated
+
+<mx_output>
+source: "Output"
+target: "Вывод"
+status: translated
+
+<mx_spread>
+source: "Spread"
+target: "Разброс"
+status: translated
+
+<mx_extend>
+source: "Extension"
+target: "Расширение"
+status: translated
+
+<mx_gain>
+source: "Gain"
+target: "Усиление"
+status: translated
+
+<mx_quality>
+source: "Quality factor"
+target: "Добротность"
+status: translated
+
+<mx_lr>
+source: "Left / right"
+target: "Слева / справа"
+status: translated
+
+<mx_region>
+source: "Frequency range"
+target: "Частотный диапазон"
+status: translated
+
+<mx_ab>
+source: "Copy A to B"
+target: "Копировать A в B"
+status: translated
+
+<mx_key>
+source: "Sidechain"
+target: "Сайдчейн"
+status: translated
+
+<mx_keyListen>
+source: "Listen"
+target: "Прослушать"
+status: translated
+
+<mx_internal>
+source: "Internal"
+target: "Внутренний"
+status: translated
+
+<mx_peak>
+source: "Bell"
+target: "Колокол"
+status: translated
+
+<mx_lowShelf>
+source: "Low shelf"
+target: "Полочный фильтр НЧ"
+status: translated
+
+<mx_highShelf>
+source: "High shelf"
+target: "Полочный фильтр ВЧ"
+status: translated
+
+<mx_highPass>
+source: "High pass"
+target: "Фильтр верхних частот"
+status: translated
+
+<mx_lowPass>
+source: "Low pass"
+target: "Фильтр нижних частот"
+status: translated
+
+<mx_eqType>
+source: "EQ type"
+target: "Тип эквалайзера"
+status: translated
+
+<mx_digital>
+source: "Digital"
+target: "Цифровой"
+status: translated
+
+<mx_ssl4k>
+source: "SSL 4K"
+target: "SSL 4K"
+status: translated
+
+<mx_nevev>
+source: "Neve V"
+target: "Neve V"
+status: translated
+
+<mx_focusrite>
+source: "Focusrite"
+target: "Focusrite"
+status: translated
+
+<mx_variable>
+source: "Proportional Q"
+target: "Пропорциональный Q"
+status: translated
+
+<mx_fixed>
+source: "Constant Q"
+target: "Постоянный Q"
+status: translated
+
+<mx_perspective>
+source: "Perspective view (stereo output)"
+target: "Перспектива (стереовыход)"
+status: translated
+
+<pluginShot_equalizer>
+source: "Six-band equalizer and frequency response"
+target: "Шестиполосный эквалайзер и АЧХ"
+status: translated
+
+<pluginShot_mixer>
+source: "Track levels and effects during playback"
+target: "Уровни и эффекты дорожек при воспроизведении"
+status: translated
+
+<pluginAbout_audio>
+source: "Click an **audio track header** to open the mixer. Solo a track, set gain and pan, then bypass the EQ or dynamics processor to compare the result. Set the project target under **Audio & loudness**."
+target: "Нажмите **заголовок аудиодорожки**, чтобы открыть микшер. Включите соло, настройте усиление и панораму, затем обойдите эквалайзер или динамический процессор для сравнения. Задайте цель в **Аудио и громкость**."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Audio track extensions"
+target: "Расширения аудиодорожек"
+status: translated
+
+<category>
+source: "Audio"
+target: "Аудио"
+status: translated
+
+<group>
+source: "Production"
+target: "Производство"
+status: translated
+
+<description>
+source: "Balance voice, source audio and music while watching levels"
+target: "Балансировать голос, исходный звук и музыку с контролем уровней"
+status: translated

@@ -1,0 +1,53 @@
+import { makeScene2D } from "@motion-canvas/2d";
+import { createSignal, waitFor } from "@motion-canvas/core";
+import { CodeStage } from "../core";
+import { t } from "../../../../src/i18n";
+import { presetTitle } from "../core/presetTitle";
+import { SceneFrame, theme } from "../../../../src/theme";
+
+const longCode = Array.from({ length: 24 }, (_, index) => {
+  if (index === 0) return "type Trace = { step: number; state: string };";
+  if (index === 1) return "";
+  if (index === 2) return "export function run(trace: Trace[]) {";
+  if (index === 23) return "}";
+  if (index % 3 === 0) {
+    return "  // checkpoint " + String(index).padStart(2, "0") + " / keep state visible";
+  }
+  if (index % 3 === 1) {
+    return "  const step" + String(index).padStart(2, "0") + " = trace[" + index + "]?.step ?? 0;";
+  }
+  return "  apply(step" + String(index).padStart(2, "0") + ");";
+}).join("\n");
+
+export default makeScene2D(function* (view) {
+  view.fill(theme.background);
+
+  const scroll = createSignal(0);
+
+  view.add(
+    <SceneFrame
+      index={() => t("codeScroll.index")}
+      label={() => t("codeScroll.label")}
+      title={presetTitle(() => t("codeScroll.title"))}
+      subtitle={() => t("codeScroll.subtitle")}
+      footer={() => t("codeScroll.footer")}
+    >
+      <CodeStage
+        code={longCode}
+        filename="trace.ts"
+        language="ts"
+        height={430}
+        fontSize={22}
+        lineHeight={1.45}
+        visibleLines={9}
+        startLine={scroll}
+      />
+    </SceneFrame>,
+  );
+
+  yield* waitFor(0.8);
+  yield* scroll(8, 1.2);
+  yield* waitFor(0.6);
+  yield* scroll(15, 1.2);
+  yield* waitFor(2.0);
+});

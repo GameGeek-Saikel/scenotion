@@ -1,0 +1,64 @@
+CLIFF 1.2
+namespace: scenotion
+clan: scenes
+source-language: en-US
+target-language: ko-KR
+format: mf2
+
+[Scenes]
+type: label
+
+<frame__meta>
+source: "MOTION CANVAS / 4K60 READY"
+target: "MOTION CANVAS / 4K60 READY"
+status: translated
+
+<architectureMap__source__title>
+source: "Source"
+target: "원본"
+status: translated
+
+<architectureMap__source__detail>
+source: "code / data"
+target: "코드 / 데이터"
+status: translated
+
+<architectureMap__transform__title>
+source: "Transform"
+target: "변환"
+status: translated
+
+<architectureMap__transform__detail>
+source: "rules + context"
+target: "규칙 + 컨텍스트"
+status: translated
+
+<architectureMap__render__title>
+source: "Render"
+target: "렌더링"
+status: translated
+
+<architectureMap__render__detail>
+source: "frames / video"
+target: "프레임 / 동영상"
+status: translated
+
+<architectureMap__caption>
+source: "abstract pipeline / one possible decomposition"
+target: "추상 파이프라인 / 가능한 분해 방식 하나"
+status: translated
+
+<algorithmBars__header>
+source: "array / active index"
+target: "배열 / 활성 인덱스"
+status: translated
+
+<algorithmBars__complexity>
+source: "O(n log n)"
+target: "O(n log n)"
+status: translated
+
+<algorithmBars__footer>
+source: "visualization layer / deterministic trace goes here"
+target: "시각화 계층 / 여기에 결정적 추적 결과 표시"
+status: translated

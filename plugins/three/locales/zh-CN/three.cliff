@@ -1,0 +1,147 @@
+CLIFF 1.2
+namespace: scenotion
+clan: three
+source-language: en-US
+target-language: zh-CN
+format: mf2
+
+[Workspace]
+type: label
+
+<motion_mesh>
+source: "3D mesh"
+target: "3D 网格"
+status: final
+
+<motion_light>
+source: "Light"
+target: "灯光"
+status: final
+
+<motion_box>
+source: "Box"
+target: "长方体"
+status: final
+
+<motion_sphere>
+source: "Sphere"
+target: "球体"
+status: final
+
+<motion_cone>
+source: "Cone"
+target: "圆锥"
+status: final
+
+<motion_cylinder>
+source: "Cylinder"
+target: "圆柱"
+status: final
+
+<motion_torus>
+source: "Torus"
+target: "圆环"
+status: final
+
+<motion_torusKnot>
+source: "Torus knot"
+target: "环面结"
+status: final
+
+<motion_plane>
+source: "Plane"
+target: "平面"
+status: final
+
+<motion_icosahedron>
+source: "Icosahedron"
+target: "二十面体"
+status: final
+
+<motionParam_dimensions>
+source: "Dimensions (XYZ)"
+target: "尺寸（XYZ）"
+status: final
+
+<motionParam_roughness>
+source: "Roughness"
+target: "粗糙度"
+status: final
+
+<motionParam_metalness>
+source: "Metalness"
+target: "金属度"
+status: final
+
+<motionParam_wireframe>
+source: "Wireframe"
+target: "线框"
+status: final
+
+<motionParam_intensity>
+source: "Intensity"
+target: "强度"
+status: final
+
+<motionParam_cameraPosition>
+source: "Camera position"
+target: "相机位置"
+status: final
+
+<motionParam_lookAt>
+source: "Look at"
+target: "注视点"
+status: final
+
+<motionParam_fov>
+source: "Field of view (°)"
+target: "视场角（°）"
+status: final
+
+<motionChoice_ambient>
+source: "Ambient"
+target: "环境光"
+status: final
+
+<motionChoice_directional>
+source: "Directional"
+target: "平行光"
+status: final
+
+<motionChoice_point>
+source: "Point"
+target: "点光源"
+status: final
+
+<pluginShot_three>
+source: "Geometry and material settings for a torus knot"
+target: "环面纽结的几何体与材质设置"
+status: final
+
+<pluginAbout_three>
+source: "Create a scene in **Project media → Motion** and add geometry and lights. In **JSON**, use object IDs to animate rotations or camera moves. Scrub the preview before saving. The renderer uses WebGPU when available and falls back to WebGL 2."
+target: "在**项目素材 → 动效**中新建场景，添加几何体和灯光。切换到 **JSON**，按对象 ID 设置旋转或相机运动。拖动预览进度条检查运动，再保存到素材库。渲染优先使用 WebGPU，也支持 WebGL 2。"
+status: final
+
+[Manifest]
+type: label
+
+<name>
+source: "3D Motion Extension"
+target: "三维动效扩展"
+status: final
+
+<category>
+source: "Motion"
+target: "动效"
+status: final
+
+<group>
+source: "Production"
+target: "创作工具"
+status: final
+
+<description>
+source: "Animate geometry, lighting and cameras with Three.js"
+target: "用 Three.js 编排模型、灯光和镜头运动"
+status: final

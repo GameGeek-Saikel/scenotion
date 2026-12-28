@@ -1,0 +1,21 @@
+{
+  "id": "scenotion.hardware",
+  "name": "硬件加速",
+  "author": "Saikel-Orado-Liu",
+  "category": "媒体",
+  "group": "媒体处理",
+  "description": "选择 GPU 加速解码、转码和导出",
+  "version": "1.0.0",
+  "api": "^1.0.0",
+  "entries": {
+    "editor": "src/editor.ts"
+  },
+  "icon": "icon.svg",
+  "previews": [
+    "previews/hardware.png"
+  ],
+  "builtin": {
+    "key": "hardware",
+    "order": 10
+  }
+}

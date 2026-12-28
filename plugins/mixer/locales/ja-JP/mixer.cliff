@@ -1,0 +1,632 @@
+CLIFF 1.2
+namespace: scenotion
+clan: mixer
+source-language: en-US
+target-language: ja-JP
+format: mf2
+
+[Workspace]
+type: label
+
+<mx_mixer>
+source: "Mixer"
+target: "ミキサー"
+status: translated
+
+<mx_bus>
+source: "Master"
+target: "マスター"
+status: translated
+
+<mx_monitor>
+source: "Monitor processed mic · Use headphones to prevent feedback"
+target: "処理済みマイクをモニター · ハウリング防止にヘッドホンを使用"
+status: translated
+
+<mx_momentary>
+source: "Momentary"
+target: "瞬間"
+status: translated
+
+<mx_short>
+source: "Short-term"
+target: "短時間"
+status: translated
+
+<mx_integrated>
+source: "Integrated"
+target: "統合"
+status: translated
+
+<mx_resetMeter>
+source: "Reset meters"
+target: "メーターをリセット"
+status: translated
+
+<mx_ess>
+source: "Ess reduction"
+target: "歯擦音低減"
+status: translated
+
+<mx_gr>
+source: "Gain reduction"
+target: "ゲインリダクション"
+status: translated
+
+<mx_deEss>
+source: "De-esser"
+target: "ディエッサー"
+status: translated
+
+<mx_dynamics>
+source: "Dynamics"
+target: "ダイナミクス"
+status: translated
+
+<mx_eq>
+source: "EQ"
+target: "EQ"
+status: translated
+
+<mx_pan>
+source: "Pan"
+target: "パン"
+status: translated
+
+<mx_normalize>
+source: "Normalize"
+target: "正規化"
+status: translated
+
+<mx_listen>
+source: "Listen to sibilance"
+target: "歯擦音を試聴"
+status: translated
+
+<mx_gate>
+source: "Gate"
+target: "ゲート"
+status: translated
+
+<mx_compressor>
+source: "Compressor"
+target: "コンプレッサー"
+status: translated
+
+<mx_limiter>
+source: "Limiter"
+target: "リミッター"
+status: translated
+
+<mx_trim>
+source: "Gain"
+target: "ゲイン"
+status: translated
+
+<mx_frequency>
+source: "Frequency"
+target: "周波数"
+status: translated
+
+<mx_amount>
+source: "Amount"
+target: "量"
+status: translated
+
+<mx_range>
+source: "Band"
+target: "バンド"
+status: translated
+
+<mx_narrow>
+source: "Narrow"
+target: "狭い"
+status: translated
+
+<mx_wide>
+source: "Wide"
+target: "広い"
+status: translated
+
+<mx_high>
+source: "High pass"
+target: "ハイパス"
+status: translated
+
+<mx_response>
+source: "Response"
+target: "応答"
+status: translated
+
+<mx_slow>
+source: "Slow"
+target: "遅い"
+status: translated
+
+<mx_medium>
+source: "Medium"
+target: "中"
+status: translated
+
+<mx_fast>
+source: "Fast"
+target: "速い"
+status: translated
+
+<mx_threshold>
+source: "Threshold"
+target: "しきい値"
+status: translated
+
+<mx_ratio>
+source: "Ratio"
+target: "レシオ"
+status: translated
+
+<mx_attack>
+source: "Attack"
+target: "アタック"
+status: translated
+
+<mx_release>
+source: "Release"
+target: "リリース"
+status: translated
+
+<mx_hold>
+source: "Hold"
+target: "ホールド"
+status: translated
+
+<mx_knee>
+source: "Knee"
+target: "ニー"
+status: translated
+
+<mx_dry>
+source: "Dry mix"
+target: "ドライミックス"
+status: translated
+
+<mx_makeup>
+source: "Makeup"
+target: "メイクアップゲイン"
+status: translated
+
+<mx_floor>
+source: "Gate threshold"
+target: "ゲートしきい値"
+status: translated
+
+<mx_ceiling>
+source: "Ceiling"
+target: "シーリング"
+status: translated
+
+<mx_mono>
+source: "Panning requires stereo output. Switch to stereo in project settings."
+target: "パンを調整するには、プロジェクト設定で音声出力をステレオに切り替えてください。"
+status: translated
+
+<mx_depth>
+source: "Depth"
+target: "奥行き"
+status: translated
+
+<mx_width>
+source: "Width"
+target: "幅"
+status: translated
+
+<mx_rotation>
+source: "Rotation"
+target: "回転"
+status: translated
+
+<mx_stereo>
+source: "Drag the dot. Depth uses stereo distance attenuation."
+target: "点をドラッグします。奥行きはステレオ距離減衰を使います。"
+status: translated
+
+<mx_adaptive>
+source: "Smoothly correct recent loudness by up to ±12 dB."
+target: "直近のラウドネスを最大 ±12 dB 滑らかに補正します。"
+status: translated
+
+<mx_name>
+source: "Global preset name"
+target: "グローバルプリセット名"
+status: translated
+
+<mx_replace>
+source: "Replace this global preset? Existing tracks will keep their settings."
+target: "このグローバルプリセットを置き換えますか？既存のトラックの設定は保持されます。"
+status: translated
+
+<mx_saved>
+source: "Saved to the global library"
+target: "グローバルライブラリに保存済み"
+status: translated
+
+<mx_vo>
+source: "Speech preset"
+target: "音声プリセット"
+status: translated
+
+<mx_loudness>
+source: "Loudness statistics"
+target: "ラウドネス統計"
+status: translated
+
+<mx_solo>
+source: "Solo · Monitor only"
+target: "ソロ · モニターのみ"
+status: translated
+
+<mx_chain>
+source: "Effect presets"
+target: "エフェクトプリセット"
+status: translated
+
+<mx_library>
+source: "Load global preset"
+target: "グローバルプリセットを読み込む"
+status: translated
+
+<mx_saveAs>
+source: "Save preset"
+target: "プリセットを保存"
+status: translated
+
+<mx_applied>
+source: "Applied"
+target: "適用済み"
+status: translated
+
+<mx_enableEffects>
+source: "Enable effects"
+target: "エフェクトを有効化"
+status: translated
+
+<mx_disableEffects>
+source: "Disable effects"
+target: "エフェクトを無効化"
+status: translated
+
+<mx_enableEffect>
+source: "Enable effect"
+target: "エフェクトを有効化"
+status: translated
+
+<mx_disableEffect>
+source: "Disable effect"
+target: "エフェクトを無効化"
+status: translated
+
+<mx_effectDisabled>
+source: "Disabled"
+target: "無効"
+status: translated
+
+<mx_reset>
+source: "Reset parameters"
+target: "パラメーターをリセット"
+status: translated
+
+<ps_loudness>
+source: "Audio & loudness"
+target: "音声とラウドネス"
+status: translated
+
+<ps_standard>
+source: "Loudness standard"
+target: "ラウドネス規格"
+status: translated
+
+<ps_target>
+source: "Target loudness (LUFS)"
+target: "目標ラウドネス (LUFS)"
+status: translated
+
+<ps_targetRange>
+source: "Enter a target loudness between −40 and −5 LUFS."
+target: "目標ラウドネスは −40～−5 LUFS の範囲で入力してください。"
+status: translated
+
+<ps_audioNote>
+source: "Set the target loudness independently of the measurement standard. Enable normalization in the mixer."
+target: "測定規格とは独立して目標ラウドネスを設定します。ミキサーで正規化を有効にします。"
+status: translated
+
+<mx_dynamic>
+source: "Dynamic EQ · Δ sets the maximum cut in dB. Set to 0 to disable. T sets the threshold in dB."
+target: "ダイナミック EQ · Δ は最大カット量を dB で設定します。0 で無効化します。T はしきい値を dB で設定します。"
+status: translated
+
+<mx_volume>
+source: "Volume"
+target: "音量"
+status: translated
+
+<mx_retry>
+source: "Retry"
+target: "再試行"
+status: translated
+
+<mx_restoreEdit>
+source: "Revert edits"
+target: "編集を元に戻す"
+status: translated
+
+<mx_detachEdit>
+source: "Open effect in a separate window"
+target: "別ウィンドウでエフェクトを開く"
+status: translated
+
+<mx_popupBlocked>
+source: "Allow pop-ups for this site to open a separate effect window."
+target: "別ウィンドウを開くには、このサイトのポップアップを許可してください。"
+status: translated
+
+<mx_add>
+source: "Add effect"
+target: "エフェクトを追加"
+status: translated
+
+<mx_builtin>
+source: "Built-in effects"
+target: "組み込みエフェクト"
+status: translated
+
+<mx_savedPresets>
+source: "Saved presets"
+target: "保存済みプリセット"
+status: translated
+
+<mx_deEssDescription>
+source: "Soften harsh S and SH sounds in speech."
+target: "音声の鋭い S や SH の音を和らげます。"
+status: translated
+
+<mx_dynamicsDescription>
+source: "Tame loud peaks and reduce background noise."
+target: "大きなピークを抑え、背景ノイズを低減します。"
+status: translated
+
+<mx_eqDescription>
+source: "Boost or cut frequency ranges to shape the tone."
+target: "周波数帯域を増減して音色を整えます。"
+status: translated
+
+<mx_panDescription>
+source: "Position sound and adjust stereo width."
+target: "音の位置とステレオ幅を調整します。"
+status: translated
+
+<mx_normalizeDescription>
+source: "Smoothly adjust loudness toward the project target."
+target: "プロジェクトの目標に向けてラウドネスを滑らかに調整します。"
+status: translated
+
+<mx_remove>
+source: "Remove effect"
+target: "エフェクトを削除"
+status: translated
+
+<mx_reorder>
+source: "Drag or use arrow keys to reorder"
+target: "ドラッグまたは矢印キーで並べ替え"
+status: translated
+
+<mx_list>
+source: "Effects"
+target: "エフェクト"
+status: translated
+
+<mx_expander>
+source: "Expander"
+target: "エキスパンダー"
+status: translated
+
+<mx_gateRange>
+source: "Range"
+target: "範囲"
+status: translated
+
+<mx_gateRatio>
+source: "Ratio"
+target: "レシオ"
+status: translated
+
+<mx_gateAttack>
+source: "Attack"
+target: "アタック"
+status: translated
+
+<mx_gateHold>
+source: "Hold"
+target: "ホールド"
+status: translated
+
+<mx_gateRelease>
+source: "Release"
+target: "リリース"
+status: translated
+
+<mx_limitAttack>
+source: "Attack"
+target: "アタック"
+status: translated
+
+<mx_limitHold>
+source: "Hold"
+target: "ホールド"
+status: translated
+
+<mx_limitRelease>
+source: "Release"
+target: "リリース"
+status: translated
+
+<mx_input>
+source: "Input"
+target: "入力"
+status: translated
+
+<mx_output>
+source: "Output"
+target: "出力"
+status: translated
+
+<mx_spread>
+source: "Spread"
+target: "広がり"
+status: translated
+
+<mx_extend>
+source: "Extension"
+target: "拡張"
+status: translated
+
+<mx_gain>
+source: "Gain"
+target: "ゲイン"
+status: translated
+
+<mx_quality>
+source: "Quality factor"
+target: "Q 値"
+status: translated
+
+<mx_lr>
+source: "Left / right"
+target: "左 / 右"
+status: translated
+
+<mx_region>
+source: "Frequency range"
+target: "周波数範囲"
+status: translated
+
+<mx_ab>
+source: "Copy A to B"
+target: "A を B にコピー"
+status: translated
+
+<mx_key>
+source: "Sidechain"
+target: "サイドチェイン"
+status: translated
+
+<mx_keyListen>
+source: "Listen"
+target: "試聴"
+status: translated
+
+<mx_internal>
+source: "Internal"
+target: "内部"
+status: translated
+
+<mx_peak>
+source: "Bell"
+target: "ベル"
+status: translated
+
+<mx_lowShelf>
+source: "Low shelf"
+target: "ローシェルフ"
+status: translated
+
+<mx_highShelf>
+source: "High shelf"
+target: "ハイシェルフ"
+status: translated
+
+<mx_highPass>
+source: "High pass"
+target: "ハイパス"
+status: translated
+
+<mx_lowPass>
+source: "Low pass"
+target: "ローパス"
+status: translated
+
+<mx_eqType>
+source: "EQ type"
+target: "EQ タイプ"
+status: translated
+
+<mx_digital>
+source: "Digital"
+target: "デジタル"
+status: translated
+
+<mx_ssl4k>
+source: "SSL 4K"
+target: "SSL 4K"
+status: translated
+
+<mx_nevev>
+source: "Neve V"
+target: "Neve V"
+status: translated
+
+<mx_focusrite>
+source: "Focusrite"
+target: "Focusrite"
+status: translated
+
+<mx_variable>
+source: "Proportional Q"
+target: "比例 Q"
+status: translated
+
+<mx_fixed>
+source: "Constant Q"
+target: "一定 Q"
+status: translated
+
+<mx_perspective>
+source: "Perspective view (stereo output)"
+target: "透視ビュー（ステレオ出力）"
+status: translated
+
+<pluginShot_equalizer>
+source: "Six-band equalizer and frequency response"
+target: "6 バンド EQ と周波数応答"
+status: translated
+
+<pluginShot_mixer>
+source: "Track levels and effects during playback"
+target: "再生中のトラックレベルとエフェクト"
+status: translated
+
+<pluginAbout_audio>
+source: "Click an **audio track header** to open the mixer. Solo a track, set gain and pan, then bypass the EQ or dynamics processor to compare the result. Set the project target under **Audio & loudness**."
+target: "**オーディオトラックのヘッダー**をクリックしてミキサーを開きます。トラックをソロにし、ゲインとパンを設定してから、EQ またはダイナミクスをバイパスして比較します。**音声とラウドネス**で目標を設定します。"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Audio track extensions"
+target: "オーディオトラック拡張機能"
+status: translated
+
+<category>
+source: "Audio"
+target: "オーディオ"
+status: translated
+
+<group>
+source: "Production"
+target: "制作"
+status: translated
+
+<description>
+source: "Balance voice, source audio and music while watching levels"
+target: "レベルを確認しながら声、ソース音声、音楽のバランスを調整"
+status: translated

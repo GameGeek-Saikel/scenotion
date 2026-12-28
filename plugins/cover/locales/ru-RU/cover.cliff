@@ -1,0 +1,977 @@
+CLIFF 1.2
+namespace: scenotion
+clan: cover
+source-language: en-US
+target-language: ru-RU
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_cover>
+source: "Cover canvas, layers and type controls"
+target: "Холст обложки, слои и типографика"
+status: translated
+
+<pluginShot_cover_export>
+source: "Crop preview and export sizes"
+target: "Предпросмотр кадрирования и размеры экспорта"
+status: translated
+
+<pluginShot_cover_guides>
+source: "Aspect ratio guides on a square canvas"
+target: "Направляющие пропорций на квадратном холсте"
+status: translated
+
+<pluginShot_cover_encoding>
+source: "AVIF encoding options for covers"
+target: "Параметры кодирования обложек AVIF"
+status: translated
+
+<pluginAbout_cover>
+source: "Open **Cover**, import an image or capture a frame, then arrange text and graphics on separate layers. Use **aspect ratio guides** to check crops. Choose sizes and formats in **Export → Cover**. The design is saved with your project."
+target: "Откройте **Обложку**, импортируйте изображение или снимите кадр, затем разместите текст и графику на отдельных слоях. Проверьте обрезку с помощью **направляющих пропорций**. Выберите размеры и форматы в **Экспорт → Обложка**. Макет сохраняется с проектом."
+status: translated
+
+<cvCover>
+source: "Cover"
+target: "Обложка"
+status: translated
+
+<cvCanvas>
+source: "Canvas"
+target: "Холст"
+status: translated
+
+<cvLayers>
+source: "Layers"
+target: "Слои"
+status: translated
+
+<cvTools>
+source: "Tools"
+target: "Инструменты"
+status: translated
+
+<cvProperties>
+source: "Properties"
+target: "Свойства"
+status: translated
+
+<cvExport>
+source: "Export cover"
+target: "Экспортировать обложку"
+status: translated
+
+<cvImport>
+source: "Import images"
+target: "Импортировать изображения"
+status: translated
+
+<cvCapture>
+source: "Use current frame as a cover layer"
+target: "Использовать текущий кадр как слой обложки"
+status: translated
+
+<cvCustom>
+source: "Custom size"
+target: "Свой размер"
+status: translated
+
+<cvAspectGuides>
+source: "Aspect ratio guides"
+target: "Направляющие пропорций"
+status: translated
+
+<cvSafe>
+source: "Safe area"
+target: "Безопасная область"
+status: translated
+
+<cvGrid>
+source: "Rule of thirds"
+target: "Правило третей"
+status: translated
+
+<cvFit>
+source: "Fit canvas"
+target: "Вписать холст"
+status: translated
+
+<cvZoom>
+source: "Canvas zoom"
+target: "Масштаб холста"
+status: translated
+
+<cvSize>
+source: "Canvas size"
+target: "Размер холста"
+status: translated
+
+<cvRatio>
+source: "Aspect ratio"
+target: "Соотношение сторон"
+status: translated
+
+<cvBili>
+source: "Bilibili"
+target: "Bilibili"
+status: translated
+
+<cvImage>
+source: "Image"
+target: "Изображение"
+status: translated
+
+<cvText>
+source: "Text"
+target: "Текст"
+status: translated
+
+<cvShape>
+source: "Shape"
+target: "Фигура"
+status: translated
+
+<cvRect>
+source: "Rectangle"
+target: "Прямоугольник"
+status: translated
+
+<cvEllipse>
+source: "Ellipse"
+target: "Эллипс"
+status: translated
+
+<cvMove>
+source: "Move"
+target: "Переместить"
+status: translated
+
+<cvHand>
+source: "Pan"
+target: "Переместить холст"
+status: translated
+
+<cvGradient>
+source: "Gradient"
+target: "Градиент"
+status: translated
+
+<cvSolid>
+source: "Solid color"
+target: "Сплошной цвет"
+status: translated
+
+<cvTransparent>
+source: "Transparent"
+target: "Прозрачный"
+status: translated
+
+<cvBackground>
+source: "Background"
+target: "Фон"
+status: translated
+
+<cvGroup>
+source: "Group"
+target: "Группировать"
+status: translated
+
+<cvNewGroup>
+source: "New group"
+target: "Новая группа"
+status: translated
+
+<cvUngroup>
+source: "Ungroup"
+target: "Разгруппировать"
+status: translated
+
+<cvFold>
+source: "Collapse or expand"
+target: "Свернуть или развернуть"
+status: translated
+
+<cvNoGroup>
+source: "Outside groups"
+target: "Вне групп"
+status: translated
+
+<cvPaint>
+source: "New paint layer"
+target: "Новый слой рисования"
+status: translated
+
+<cvShow>
+source: "Show layer"
+target: "Показать слой"
+status: translated
+
+<cvHide>
+source: "Hide layer"
+target: "Скрыть слой"
+status: translated
+
+<cvLock>
+source: "Lock layer"
+target: "Заблокировать слой"
+status: translated
+
+<cvUnlock>
+source: "Unlock layer"
+target: "Разблокировать слой"
+status: translated
+
+<cvUp>
+source: "Move layer up"
+target: "Переместить слой вверх"
+status: translated
+
+<cvDown>
+source: "Move layer down"
+target: "Переместить слой вниз"
+status: translated
+
+<cvDelete>
+source: "Delete layer"
+target: "Удалить слой"
+status: translated
+
+<cvDuplicate>
+source: "Duplicate layer"
+target: "Дублировать слой"
+status: translated
+
+<cvName>
+source: "Layer name"
+target: "Имя слоя"
+status: translated
+
+<cvMask>
+source: "Layer mask"
+target: "Маска слоя"
+status: translated
+
+<cvBlend>
+source: "Blend mode"
+target: "Режим наложения"
+status: translated
+
+<cvBlend0>
+source: "Normal"
+target: "Обычный"
+status: translated
+
+<cvBlend1>
+source: "Multiply"
+target: "Умножение"
+status: translated
+
+<cvBlend2>
+source: "Screen"
+target: "Экран"
+status: translated
+
+<cvBlend3>
+source: "Overlay"
+target: "Перекрытие"
+status: translated
+
+<cvBlend4>
+source: "Darken"
+target: "Затемнение"
+status: translated
+
+<cvBlend5>
+source: "Lighten"
+target: "Осветление"
+status: translated
+
+<cvBlend6>
+source: "Color dodge"
+target: "Осветление основы"
+status: translated
+
+<cvBlend7>
+source: "Color burn"
+target: "Затемнение основы"
+status: translated
+
+<cvBlend8>
+source: "Hard light"
+target: "Жёсткий свет"
+status: translated
+
+<cvBlend9>
+source: "Soft light"
+target: "Мягкий свет"
+status: translated
+
+<cvBlend10>
+source: "Difference"
+target: "Разница"
+status: translated
+
+<cvBlend11>
+source: "Exclusion"
+target: "Исключение"
+status: translated
+
+<cvBlend12>
+source: "Hue"
+target: "Цветовой тон"
+status: translated
+
+<cvBlend13>
+source: "Saturation"
+target: "Насыщенность"
+status: translated
+
+<cvBlend14>
+source: "Color"
+target: "Цвет"
+status: translated
+
+<cvBlend15>
+source: "Luminosity"
+target: "Яркость"
+status: translated
+
+<cvEmpty>
+source: "Or drop or paste an image"
+target: "Или перетащите либо вставьте изображение"
+status: translated
+
+<cvTransform>
+source: "Transform"
+target: "Преобразование"
+status: translated
+
+<cvFlipX>
+source: "Flip horizontally"
+target: "Отразить по горизонтали"
+status: translated
+
+<cvFlipY>
+source: "Flip vertically"
+target: "Отразить по вертикали"
+status: translated
+
+<cvCenterX>
+source: "Center horizontally"
+target: "Центрировать по горизонтали"
+status: translated
+
+<cvCenterY>
+source: "Center vertically"
+target: "Центрировать по вертикали"
+status: translated
+
+<cvFillCanvas>
+source: "Fill canvas"
+target: "Заполнить холст"
+status: translated
+
+<cvFont>
+source: "Font family"
+target: "Гарнитура"
+status: translated
+
+<cvBold>
+source: "Bold"
+target: "Полужирный"
+status: translated
+
+<cvItalic>
+source: "Italic"
+target: "Курсив"
+status: translated
+
+<cvAlign0>
+source: "Align left"
+target: "Выровнять слева"
+status: translated
+
+<cvAlign1>
+source: "Center text"
+target: "Текст по центру"
+status: translated
+
+<cvAlign2>
+source: "Align right"
+target: "Выровнять справа"
+status: translated
+
+<cvFill>
+source: "Fill"
+target: "Заливка"
+status: translated
+
+<cvEndColor>
+source: "End color"
+target: "Конечный цвет"
+status: translated
+
+<cvDirection>
+source: "Angle"
+target: "Угол"
+status: translated
+
+<cvRadius>
+source: "Corner radius"
+target: "Радиус углов"
+status: translated
+
+<cvStroke>
+source: "Stroke"
+target: "Обводка"
+status: translated
+
+<cvEffects>
+source: "Adjustments and filters"
+target: "Настройки и фильтры"
+status: translated
+
+<cvFx_brightness>
+source: "Brightness"
+target: "Яркость"
+status: translated
+
+<cvFx_contrast>
+source: "Contrast"
+target: "Контрастность"
+status: translated
+
+<cvFx_saturation>
+source: "Saturation"
+target: "Насыщенность"
+status: translated
+
+<cvFx_hue>
+source: "Hue"
+target: "Цветовой тон"
+status: translated
+
+<cvFx_blur>
+source: "Blur"
+target: "Размытие"
+status: translated
+
+<cvResetFx>
+source: "Reset adjustments"
+target: "Сбросить настройки"
+status: translated
+
+<cvShadow>
+source: "Drop shadow"
+target: "Падающая тень"
+status: translated
+
+<cvCode>
+source: "Edit source"
+target: "Редактировать исходник"
+status: translated
+
+<cvSandbox>
+source: "Use inline styles and local graphics. Scripts and external resources are blocked."
+target: "Используйте встроенные стили и локальную графику. Скрипты и внешние ресурсы заблокированы."
+status: translated
+
+<cvTime>
+source: "Frame time (s)"
+target: "Время кадра (с)"
+status: translated
+
+<cvMaskRect>
+source: "Rectangle mask"
+target: "Прямоугольная маска"
+status: translated
+
+<cvMaskEllipse>
+source: "Ellipse mask"
+target: "Эллиптическая маска"
+status: translated
+
+<cvDeselect>
+source: "Deselect"
+target: "Снять выделение"
+status: translated
+
+<cvInvert>
+source: "Invert mask"
+target: "Инвертировать маску"
+status: translated
+
+<cvClearMask>
+source: "Remove mask"
+target: "Удалить маску"
+status: translated
+
+<cvClearCrop>
+source: "Reset crop"
+target: "Сбросить кадрирование"
+status: translated
+
+<cvReplace>
+source: "Replace image"
+target: "Заменить изображение"
+status: translated
+
+<cvLocalImage>
+source: "Replace for this language"
+target: "Заменить для этого языка"
+status: translated
+
+<cvRevertLocale>
+source: "Use source content"
+target: "Использовать исходное содержимое"
+status: translated
+
+<cvImageFit>
+source: "Image fit"
+target: "Подгонка изображения"
+status: translated
+
+<cvCropFit>
+source: "Fill and crop"
+target: "Заполнить и обрезать"
+status: translated
+
+<cvContain>
+source: "Fit entire image"
+target: "Вписать всё изображение"
+status: translated
+
+<cvInk>
+source: "Foreground"
+target: "Передний план"
+status: translated
+
+<cvBrushSize>
+source: "Brush size"
+target: "Размер кисти"
+status: translated
+
+<cvTool_move>
+source: "Move"
+target: "Переместить"
+status: translated
+
+<cvTool_pan>
+source: "Pan"
+target: "Рука"
+status: translated
+
+<cvTool_select>
+source: "Select region"
+target: "Выбрать область"
+status: translated
+
+<cvTool_brush>
+source: "Brush"
+target: "Кисть"
+status: translated
+
+<cvTool_erase>
+source: "Eraser"
+target: "Ластик"
+status: translated
+
+<cvTool_mask>
+source: "Paint mask"
+target: "Рисовать маску"
+status: translated
+
+<cvTool_reveal>
+source: "Restore mask"
+target: "Восстановить маску"
+status: translated
+
+<cvTool_pick>
+source: "Eyedropper"
+target: "Пипетка"
+status: translated
+
+<cvHint_brush>
+source: "Paint on the selected layer. Drag inside a selection to limit strokes."
+target: "Рисуйте на выбранном слое. Перетаскивайте внутри выделения, чтобы ограничить штрихи."
+status: translated
+
+<cvHint_erase>
+source: "Erase pixels on this layer only."
+target: "Стирайте пиксели только на этом слое."
+status: translated
+
+<cvHint_mask>
+source: "Brush over areas to hide them."
+target: "Закрасьте области, чтобы скрыть их."
+status: translated
+
+<cvHint_reveal>
+source: "Brush over the mask to reveal hidden areas."
+target: "Рисуйте по маске, чтобы открыть скрытые области."
+status: translated
+
+<cvHint_pick>
+source: "Sample the canvas to set the foreground and the selected shape or text fill."
+target: "Возьмите цвет с холста для переднего плана и заливки выбранной фигуры или текста."
+status: translated
+
+<cvSelectHint>
+source: "Select a layer, then drag on the canvas to make a selection."
+target: "Выберите слой, затем протяните по холсту для выделения."
+status: translated
+
+<cvCanvasHint>
+source: "Drop or paste images here. Select a layer to change its properties. Drag a layer onto a group to add it."
+target: "Перетащите или вставьте сюда изображения. Выберите слой для изменения свойств. Перетащите слой в группу, чтобы добавить его."
+status: translated
+
+<cvChooseLayer>
+source: "Select an unlocked layer first."
+target: "Сначала выберите разблокированный слой."
+status: translated
+
+<cvMinus>
+source: "Zoom out"
+target: "Уменьшить"
+status: translated
+
+<cvPlus>
+source: "Zoom in"
+target: "Увеличить"
+status: translated
+
+<cvCodeError>
+source: "Enter an SVG element."
+target: "Введите элемент SVG."
+status: translated
+
+<cvEncodeError>
+source: "Could not encode the cover."
+target: "Не удалось закодировать обложку."
+status: translated
+
+<cvRenderError>
+source: "Unable to draw this cover. Check images and source layers."
+target: "Не удалось отрисовать обложку. Проверьте изображения и исходные слои."
+status: translated
+
+<cvConflict>
+source: "The cover or its translations changed elsewhere. Load the saved version before continuing."
+target: "Обложка или её переводы изменены в другом месте. Загрузите сохранённую версию перед продолжением."
+status: translated
+
+<cvLimit>
+source: "Use at most 16 layouts and 256 layers per canvas."
+target: "Не более 16 макетов и 256 слоёв на холст."
+status: translated
+
+<cvDiscard>
+source: "Discard unsaved cover changes and load the saved version?"
+target: "Отбросить несохранённые изменения обложки и загрузить сохранённую версию?"
+status: translated
+
+<cvNeedFormats>
+source: "Enable Extended formats for AVIF and JPEG XL. PNG is available without it."
+target: "Включите расширенные форматы для AVIF и JPEG XL. PNG доступен и без них."
+status: translated
+
+<cvPreviewSize>
+source: "Preview size"
+target: "Размер предпросмотра"
+status: translated
+
+<cvResolution>
+source: "Resolution"
+target: "Разрешение"
+status: translated
+
+<cvShortEdge>
+source: "Short edge"
+target: "Короткая сторона"
+status: translated
+
+<cvCustomLayout>
+source: "Custom"
+target: "Пользовательский"
+status: translated
+
+<cvPixelLimit>
+source: "Cover exceeds 8192 px per side or 32 MP. Lower the resolution or deselect the layout."
+target: "Обложка превышает 8192 пикселя по стороне или 32 Мп. Уменьшите разрешение или снимите выбор макета."
+status: translated
+
+<cvFormat>
+source: "Image format"
+target: "Формат изображения"
+status: translated
+
+<cvWhite>
+source: "JPEG uses a white background for transparent pixels."
+target: "JPEG использует белый фон для прозрачных пикселей."
+status: translated
+
+<cvQuality>
+source: "Quality"
+target: "Качество"
+status: translated
+
+<cvInterlaced>
+source: "Adam7 interlacing"
+target: "Чересстрочность Adam7"
+status: translated
+
+<cvCompressionHint>
+source: "PNG is lossless. Level 0 skips compression. Higher levels usually produce smaller files and take longer."
+target: "PNG использует сжатие без потерь. Уровень 0 пропускает сжатие. Более высокие уровни обычно дают меньшие файлы и требуют больше времени."
+status: translated
+
+<cvSubsampling>
+source: "Chroma sampling"
+target: "Субдискретизация цветности"
+status: translated
+
+<cvProgressive>
+source: "Progressive encoding"
+target: "Прогрессивное кодирование"
+status: translated
+
+<cvAlphaQuality>
+source: "Alpha quality"
+target: "Качество альфа-канала"
+status: translated
+
+<cvEncodeSpeed>
+source: "Encoding speed"
+target: "Скорость кодирования"
+status: translated
+
+<cvDecodeSpeed>
+source: "Decoding speed"
+target: "Скорость декодирования"
+status: translated
+
+<cvEffort>
+source: "Encoding effort"
+target: "Сложность кодирования"
+status: translated
+
+<cvSpeedHint>
+source: "Higher speeds shorten export time but can increase file size."
+target: "Высокая скорость сокращает время экспорта, но может увеличить файл."
+status: translated
+
+<cvChromaHint>
+source: "4:4:4 preserves colored text edges. 4:2:0 usually produces smaller files."
+target: "4:4:4 сохраняет края цветного текста. 4:2:0 обычно даёт меньшие файлы."
+status: translated
+
+<cvEffortHint>
+source: "Higher effort spends more time encoding to reduce file size."
+target: "Повышенная сложность увеличивает время кодирования ради уменьшения файла."
+status: translated
+
+<cvWidth>
+source: "Width (px)"
+target: "Ширина (px)"
+status: translated
+
+<cvHeight>
+source: "Height (px)"
+target: "Высота (px)"
+status: translated
+
+<cvDimensions>
+source: "Preview size only. Use 16–8192 pixels per side, up to 32 megapixels. Set the resolution in Export → Cover."
+target: "Только размер предпросмотра. От 16 до 8192 пикселей на сторону, до 32 мегапикселей. Разрешение задаётся в Экспорт → Обложка."
+status: translated
+
+<cvApply>
+source: "Apply size"
+target: "Применить размер"
+status: translated
+
+<cvMode>
+source: "Composition mode"
+target: "Режим композиции"
+status: translated
+
+<cvUnified>
+source: "Shared layout"
+target: "Общий макет"
+status: translated
+
+<cvSplit>
+source: "Separate layouts"
+target: "Отдельные макеты"
+status: translated
+
+<cvUnifiedHint>
+source: "The same layers adapt to every selected aspect ratio. Select the eye to preview the composition."
+target: "Одни слои адаптируются к каждому выбранному формату. Нажмите значок глаза для просмотра композиции."
+status: translated
+
+<cvSplitHint>
+source: "Each layout uses its own layers. The star marks the main layout."
+target: "Каждый макет использует свои слои. Звезда отмечает основной."
+status: translated
+
+<cvMain>
+source: "Main layout"
+target: "Основной макет"
+status: translated
+
+<cvSetMain>
+source: "Use this layout as the project cover"
+target: "Использовать макет как обложку проекта"
+status: translated
+
+<cvSource>
+source: "Source"
+target: "Исходный язык"
+status: translated
+
+<cvDetachHint>
+source: "Edit shared layers or detach to edit this language independently."
+target: "Редактируйте общие слои или отвяжите их для независимого редактирования языка."
+status: translated
+
+<cvLinkHint>
+source: "Follow the source cover. Your independent design will be retained."
+target: "Следовать исходной обложке. Независимый дизайн сохранится."
+status: translated
+
+<cvFollow>
+source: "Linked"
+target: "Как в исходном языке"
+status: translated
+
+<cvIndependent>
+source: "Independent"
+target: "Отдельная обложка"
+status: translated
+
+<cvReset>
+source: "Remove this cover"
+target: "Удалить эту обложку"
+status: translated
+
+<cvResetHint>
+source: "Remove this design? A linked language will fall back to its source. The library uses frame 0 if the source has no cover."
+target: "Удалить дизайн? Связанный язык вернётся к источнику. Если у источника нет обложки, библиотека использует кадр 0."
+status: translated
+
+<cvVideo>
+source: "Open Video to capture a frame"
+target: "Открыть Видео для захвата кадра"
+status: translated
+
+<cvNoMotion>
+source: "Enable a motion plugin or add a project scene first."
+target: "Сначала включите плагин движения или добавьте сцену проекта."
+status: translated
+
+<cvEmptyCrop>
+source: "Select some of the image to crop it."
+target: "Выберите часть изображения для кадрирования."
+status: translated
+
+<cvVariables>
+source: "Custom scene variables"
+target: "Пользовательские переменные сцены"
+status: translated
+
+<cvVariableHint>
+source: "Enter a variable name used in the scene TSX. Start with a letter. Use letters, numbers and underscores."
+target: "Введите имя переменной из TSX сцены. Начните с буквы. Используйте буквы, цифры и подчёркивания."
+status: translated
+
+<cvVariableName>
+source: "Variable name"
+target: "Имя переменной"
+status: translated
+
+<cvVariableType>
+source: "Value type"
+target: "Тип значения"
+status: translated
+
+<cvNumber>
+source: "Number"
+target: "Число"
+status: translated
+
+<cvAddVar>
+source: "Add variable"
+target: "Добавить переменную"
+status: translated
+
+<cvDeleteVar>
+source: "Remove variable"
+target: "Удалить переменную"
+status: translated
+
+<cvOutputSizes>
+source: "Aspect ratios"
+target: "Соотношения сторон"
+status: translated
+
+<cvCoverOnly>
+source: "Cover only"
+target: "Только обложка"
+status: translated
+
+<cvImageCount>
+source: "images"
+target: "изображения"
+status: translated
+
+<cvPreview>
+source: "Cover preview"
+target: "Предпросмотр обложки"
+status: translated
+
+<cvPreviewLocale>
+source: "Preview language"
+target: "Язык предпросмотра"
+status: translated
+
+<cvZip>
+source: "Download covers as ZIP"
+target: "Скачать обложки в ZIP"
+status: translated
+
+<cvNoDesign>
+source: "Design a cover in the Cover workspace first."
+target: "Сначала создайте обложку в рабочей области «Обложка»."
+status: translated
+
+<cvSharedOutputs>
+source: "Linked languages share output settings. Independent covers can use their own resolution, format and aspect ratios."
+target: "Связанные языки используют общие настройки вывода. Независимые обложки могут иметь свои разрешение, формат и пропорции."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Cover designer"
+target: "Редактор обложек"
+status: translated
+
+<category>
+source: "Video"
+target: "Видео"
+status: translated
+
+<group>
+source: "Production"
+target: "Производство"
+status: translated
+
+<description>
+source: "Design layered covers for multiple aspect ratios"
+target: "Создавать многослойные обложки для разных пропорций"
+status: translated

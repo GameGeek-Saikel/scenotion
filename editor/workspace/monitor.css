@@ -1,0 +1,29 @@
+.sn .mx-loudness-icon {
+  display: inline-flex;
+  flex: none;
+  align-items: stretch;
+  height: 26px;
+  gap: 3px;
+  margin-inline: 4px 1px;
+  cursor: default;
+}
+.sn .mx-loudness-icon i {
+  position: relative;
+  width: 6px;
+  border-radius: 2px;
+  overflow: hidden;
+  background: color-mix(in srgb, var(--muted) 24%, var(--lane));
+}
+.sn .mx-loudness-icon b {
+  display: block;
+  height: 100%;
+  background: linear-gradient(to top, #41b974, #79d882 79%, #f3c75f 80% 94%, #ff625f 95%);
+}
+.sn .mx-loudness-icon em {
+  position: absolute;
+  inset-inline: 0;
+  height: 1px;
+  background: var(--text);
+}
+.sn .mx-loudness-icon em[data-over=true] { background: var(--red); height: 2px; }
+:root[data-appearance=motion] .sn .mx-loudness-icon b { transition: clip-path 65ms linear; }

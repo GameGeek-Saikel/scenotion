@@ -1,0 +1,152 @@
+CLIFF 1.2
+namespace: scenotion
+clan: formats
+source-language: en-US
+target-language: ar-SA
+format: mf2
+
+[Workspace]
+type: label
+
+<ps_codecs>
+source: "Hardware & codecs"
+target: "الأجهزة وبرامج الترميز"
+status: translated
+
+<ps_videoFormat>
+source: "MP4 video codec"
+target: "برنامج ترميز فيديو MP4"
+status: translated
+
+<ps_exportEncoder>
+source: "Export encoder"
+target: "مرمّز التصدير"
+status: translated
+
+<ps_exportDecoder>
+source: "Export decoder"
+target: "مفكك ترميز التصدير"
+status: translated
+
+<ps_previewDecoder>
+source: "Timeline decoder"
+target: "مفكك ترميز المخطط الزمني"
+status: translated
+
+<ps_importDecoder>
+source: "Import decoder"
+target: "مفكك ترميز الاستيراد"
+status: translated
+
+<ps_importEncoder>
+source: "Import encoder"
+target: "مرمّز الاستيراد"
+status: translated
+
+<ps_proxyDecoder>
+source: "Proxy decoder"
+target: "مفكك ترميز الملف البديل"
+status: translated
+
+<ps_proxyEncoder>
+source: "Proxy encoder"
+target: "مرمّز الملف البديل"
+status: translated
+
+<ps_browser>
+source: "Automatic (browser)"
+target: "تلقائي (المتصفح)"
+status: translated
+
+<ps_software>
+source: "Software (CPU)"
+target: "برمجي (CPU)"
+status: translated
+
+<ps_probing>
+source: "Checking devices"
+target: "جارٍ فحص الأجهزة"
+status: translated
+
+<ps_refresh>
+source: "Rescan"
+target: "إعادة الفحص"
+status: translated
+
+<ps_intermediate>
+source: "Import and proxy creation · H.264 output"
+target: "الاستيراد وإنشاء الملفات البديلة · إخراج H.264"
+status: translated
+
+<ps_codecNote>
+source: "Available hardware encoders depend on the GPU, driver and FFmpeg build."
+target: "تعتمد مرمّزات الأجهزة المتاحة على وحدة الرسومات وبرنامج التشغيل وبنية FFmpeg."
+status: translated
+
+<ps_probeFailed>
+source: "Hardware scan failed. Check FFmpeg and rescan."
+target: "فشل فحص الأجهزة. تحقق من FFmpeg وأعد الفحص."
+status: translated
+
+<ps_decodeFailed>
+source: "Video decoding failed. Check the GPU or select software decoding in Project Settings → Video codecs."
+target: "فشل فك ترميز الفيديو. تحقق من وحدة الرسومات أو اختر فك الترميز البرمجي في إعدادات المشروع → برامج ترميز الفيديو."
+status: translated
+
+<ps_transcodeFailed>
+source: "The selected device could not transcode this clip. Check the format and GPU or choose software codecs."
+target: "تعذر على الجهاز المحدد تحويل ترميز هذا المقطع. تحقق من التنسيق ووحدة الرسومات أو اختر برامج الترميز البرمجية."
+status: translated
+
+<ps_processing>
+source: "Video codecs"
+target: "برامج ترميز الفيديو"
+status: translated
+
+<pluginShot_formats>
+source: "ProRes 422 editing master in the export workspace"
+target: "نسخة تحرير رئيسية ProRes 422 في مساحة التصدير"
+status: translated
+
+<pluginFormatSettings>
+source: "Select GPUs and configure decoding, transcoding and the default encoder. Choose the output format in Delivery."
+target: "حدد وحدات الرسومات واضبط فك الترميز وتحويله والمرمّز الافتراضي. اختر تنسيق الإخراج في التسليم."
+status: translated
+
+<pluginAbout_formats>
+source: "In **Export**, choose a container and codec such as HEVC, AV1 or ProRes for the intended delivery. **Cover designer** can also read and write AVIF and JPEG XL images. Existing imports remain available if you disable this plugin."
+target: "في **التصدير** اختر حاوية وبرنامج ترميز مثل HEVC أو AV1 أو ProRes للتسليم المقصود. يستطيع **مصمم الأغلفة** أيضًا قراءة صور AVIF وJPEG XL وكتابتها. تظل الملفات المستوردة متاحة عند تعطيل الملحق."
+status: translated
+
+<pluginExtendedSettings>
+source: "Choose a preset, container and encoder in Delivery. Import detects the file format automatically. Basic formats include MP4 (H.264/AAC), MP3, WAV (PCM) and AAC (.aac or .m4a)."
+target: "اختر إعدادًا مسبقًا وحاوية ومرمّزًا في التسليم. يكتشف الاستيراد تنسيق الملف تلقائيًا. تشمل التنسيقات الأساسية MP4 (H.264/AAC) وMP3 وWAV (PCM) وAAC (.aac أو .m4a)."
+status: translated
+
+<pluginFormatsOff>
+source: "Enable Format Extensions or use MP4 (H.264/AAC), MP3, WAV (PCM) or AAC (.aac or .m4a)."
+target: "فعّل امتدادات التنسيق أو استخدم MP4 (H.264/AAC) أو MP3 أو WAV (PCM) أو AAC (.aac أو .m4a)."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Extended formats"
+target: "التنسيقات الموسعة"
+status: translated
+
+<category>
+source: "Media"
+target: "الوسائط"
+status: translated
+
+<group>
+source: "Media processing"
+target: "معالجة الوسائط"
+status: translated
+
+<description>
+source: "Add import formats and encoding options for videos and covers"
+target: "إضافة تنسيقات استيراد وخيارات ترميز للفيديو والأغلفة"
+status: translated

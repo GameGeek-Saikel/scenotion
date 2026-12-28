@@ -1,0 +1,227 @@
+CLIFF 1.2
+namespace: scenotion
+clan: effects
+source-language: en-US
+target-language: de-DE
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_effects>
+source: "Wipe transition at the cut and its settings"
+target: "Wischblende am Schnitt und ihre Einstellungen"
+status: translated
+
+<pluginAbout_effects>
+source: "Hover over a video preset in the **Effects library** to preview it. Drag it to a cut or select a clip and click the preset. Trim the transition edges to change its duration. In the **Inspector**, adjust parameters or override them for one language."
+target: "Fahre in der **Effektbibliothek** über eine Videovoreinstellung, um sie vorzusehen. Ziehe sie auf einen Schnitt oder wähle einen Clip und klicke auf die Voreinstellung. Kürze die Übergangsränder, um die Dauer zu ändern. Passe im **Inspektor** Parameter an oder überschreibe sie für eine Sprache."
+status: translated
+
+<fxLibrary>
+source: "Effects library"
+target: "Effektbibliothek"
+status: translated
+
+<fxVideo>
+source: "Video transitions"
+target: "Videoübergänge"
+status: translated
+
+<fxAudio>
+source: "Audio transitions"
+target: "Audioübergänge"
+status: translated
+
+<fxTransition>
+source: "Transition"
+target: "Übergang"
+status: translated
+
+<fxDissolve>
+source: "Cross dissolve"
+target: "Kreuzblende"
+status: translated
+
+<fxBlack>
+source: "Dip to black"
+target: "Blende nach Schwarz"
+status: translated
+
+<fxWhite>
+source: "Dip to white"
+target: "Blende nach Weiß"
+status: translated
+
+<fxWipe>
+source: "Wipe"
+target: "Wischblende"
+status: translated
+
+<fxPush>
+source: "Push"
+target: "Schieben"
+status: translated
+
+<fxPowerFade>
+source: "Equal power crossfade"
+target: "Überblendung mit konstanter Leistung"
+status: translated
+
+<fxLinearFade>
+source: "Linear crossfade"
+target: "Lineare Überblendung"
+status: translated
+
+<fxDirection>
+source: "Direction"
+target: "Richtung"
+status: translated
+
+<fxLeft>
+source: "Left"
+target: "Nach links"
+status: translated
+
+<fxRight>
+source: "Right"
+target: "Nach rechts"
+status: translated
+
+<fxUp>
+source: "Up"
+target: "Nach oben"
+status: translated
+
+<fxDown>
+source: "Down"
+target: "Nach unten"
+status: translated
+
+<fxSoftness>
+source: "Soft edge (%)"
+target: "Weiche Kante (%)"
+status: translated
+
+<fxHint>
+source: "Drag to a cut between adjacent clips on one track, or select a clip and click a preset."
+target: "Ziehe den Übergang auf einen Schnitt zwischen benachbarten Clips einer Spur oder wähle einen Clip und klicke auf eine Voreinstellung."
+status: translated
+
+<fxSearch>
+source: "Search transitions"
+target: "Übergänge suchen"
+status: translated
+
+<fxEmpty>
+source: "No matching transitions"
+target: "Keine passenden Übergänge"
+status: translated
+
+<fxShared>
+source: "All languages"
+target: "Alle Sprachen"
+status: translated
+
+<fxOverride>
+source: "This language"
+target: "Diese Sprache"
+status: translated
+
+<fxScope>
+source: "Switch the scope for new transitions"
+target: "Geltungsbereich für neue Übergänge wechseln"
+status: translated
+
+<fxFollow>
+source: "Use shared"
+target: "Gemeinsame Einstellungen wiederherstellen"
+status: translated
+
+<fxRestore>
+source: "Clear this language’s override and follow shared settings"
+target: "Sprachspezifische Überschreibung löschen und gemeinsame Einstellungen nutzen"
+status: translated
+
+<fxHardCut>
+source: "Hard cut"
+target: "Harter Schnitt"
+status: translated
+
+<fxHardCutHint>
+source: "This language cuts directly between clips. Restore sharing to use the shared transition."
+target: "Für diese Sprache ist ein harter Schnitt eingestellt. Wechsle zu den gemeinsamen Einstellungen, um den gemeinsamen Übergang zu verwenden."
+status: translated
+
+<fxRemove>
+source: "Remove transition"
+target: "Übergang entfernen"
+status: translated
+
+<fxPreset>
+source: "Preset"
+target: "Voreinstellung"
+status: translated
+
+<fxDuration>
+source: "Duration (s)"
+target: "Dauer (s)"
+status: translated
+
+<fxLimited>
+source: "Limited by adjacent clips or transitions"
+target: "Durch benachbarte Clips oder Übergänge begrenzt"
+status: translated
+
+<fxEase>
+source: "Easing"
+target: "Übergangskurve"
+status: translated
+
+<fxIn>
+source: "Ease in"
+target: "Sanft beschleunigen"
+status: translated
+
+<fxOut>
+source: "Ease out"
+target: "Sanft abbremsen"
+status: translated
+
+<fxOverlap>
+source: "Using extra source audio for a crossfade across the cut."
+target: "Zusätzliches Quell-Audio für eine Überblendung über den Schnitt hinweg verwenden."
+status: translated
+
+<fxSeparate>
+source: "Insufficient source audio for overlap. Fading out and in within each clip."
+target: "Nicht genügend Quell-Audio für eine Überlappung. Aus- und Einblenden innerhalb der jeweiligen Clips."
+status: translated
+
+<fxReset>
+source: "Reset transition"
+target: "Übergang zurücksetzen"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Effects library"
+target: "Effektbibliothek"
+status: translated
+
+<category>
+source: "Video"
+target: "Video"
+status: translated
+
+<group>
+source: "Production"
+target: "Produktion"
+status: translated
+
+<description>
+source: "Add video transitions and audio fades at cuts"
+target: "Videoübergänge und Audioüberblendungen an Schnitten hinzufügen"
+status: translated

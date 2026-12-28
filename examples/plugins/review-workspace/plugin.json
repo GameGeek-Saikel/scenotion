@@ -1,0 +1,12 @@
+{
+  "id": "studio.review",
+  "name": "审片工作区",
+  "description": "用全屏预览替换剪辑工作区。按空格键播放或暂停，按左右方向键逐帧查看。",
+  "version": "1.0.0",
+  "api": "^1.0.0",
+  "category": "界面",
+  "group": "工作环境",
+  "entries": { "editor": "editor.ts" },
+  "replaces": ["workspace"],
+  "shortcuts": ["Space", "ArrowLeft", "ArrowRight"]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "example.studio-tools",
+  "name": "Studio Tools",
+  "api": "^1.0.0",
+  "version": "1.0.0",
+  "description": "A workspace command, a frame overlay and an export check.",
+  "details": "### Studio Tools\n\nUse **Amber accent** to recolor the editor until reload. Adjust the stripe height in Settings.\n\n- The same stripe appears in previews and exports.\n- Export requires a video language.",
+  "settings": {
+    "height": { "label": "Stripe height (px)", "type": "number", "default": 6, "min": 0, "max": 128 }
+  },
+  "category": "Tools",
+  "group": "Examples",
+  "requires": { "scenotion.appearance": "^1" },
+  "optional": { "scenotion.code": "^1" },
+  "entries": {
+    "editor": "editor.ts",
+    "render": "render.js",
+    "server": "server.ts"
+  }
+}

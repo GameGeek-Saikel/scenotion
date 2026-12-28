@@ -1,0 +1,21 @@
+{
+  "id": "scenotion.formats",
+  "name": "格式拓展",
+  "author": "Saikel-Orado-Liu",
+  "category": "媒体",
+  "group": "媒体处理",
+  "description": "扩展素材导入格式和成片、封面编码选项",
+  "version": "1.0.0",
+  "api": "^1.0.0",
+  "entries": {
+    "shared": "src/shared.ts"
+  },
+  "icon": "icon.svg",
+  "previews": [
+    "previews/formats.png"
+  ],
+  "builtin": {
+    "key": "formats",
+    "order": 11
+  }
+}

@@ -1,0 +1,227 @@
+CLIFF 1.2
+namespace: scenotion
+clan: effects
+source-language: en-US
+target-language: en-US
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_effects>
+source: "Wipe transition at the cut and its settings"
+target: "Wipe transition at the cut and its settings"
+status: final
+
+<pluginAbout_effects>
+source: "Hover over a video preset in the **Effects library** to preview it. Drag it to a cut or select a clip and click the preset. Trim the transition edges to change its duration. In the **Inspector**, adjust parameters or override them for one language."
+target: "Hover over a video preset in the **Effects library** to preview it. Drag it to a cut or select a clip and click the preset. Trim the transition edges to change its duration. In the **Inspector**, adjust parameters or override them for one language."
+status: final
+
+<fxLibrary>
+source: "Effects library"
+target: "Effects library"
+status: final
+
+<fxVideo>
+source: "Video transitions"
+target: "Video transitions"
+status: final
+
+<fxAudio>
+source: "Audio transitions"
+target: "Audio transitions"
+status: final
+
+<fxTransition>
+source: "Transition"
+target: "Transition"
+status: final
+
+<fxDissolve>
+source: "Cross dissolve"
+target: "Cross dissolve"
+status: final
+
+<fxBlack>
+source: "Dip to black"
+target: "Dip to black"
+status: final
+
+<fxWhite>
+source: "Dip to white"
+target: "Dip to white"
+status: final
+
+<fxWipe>
+source: "Wipe"
+target: "Wipe"
+status: final
+
+<fxPush>
+source: "Push"
+target: "Push"
+status: final
+
+<fxPowerFade>
+source: "Equal power crossfade"
+target: "Equal power crossfade"
+status: final
+
+<fxLinearFade>
+source: "Linear crossfade"
+target: "Linear crossfade"
+status: final
+
+<fxDirection>
+source: "Direction"
+target: "Direction"
+status: final
+
+<fxLeft>
+source: "Left"
+target: "Left"
+status: final
+
+<fxRight>
+source: "Right"
+target: "Right"
+status: final
+
+<fxUp>
+source: "Up"
+target: "Up"
+status: final
+
+<fxDown>
+source: "Down"
+target: "Down"
+status: final
+
+<fxSoftness>
+source: "Soft edge (%)"
+target: "Soft edge (%)"
+status: final
+
+<fxHint>
+source: "Drag to a cut between adjacent clips on one track, or select a clip and click a preset."
+target: "Drag to a cut between adjacent clips on one track, or select a clip and click a preset."
+status: final
+
+<fxSearch>
+source: "Search transitions"
+target: "Search transitions"
+status: final
+
+<fxEmpty>
+source: "No matching transitions"
+target: "No matching transitions"
+status: final
+
+<fxShared>
+source: "All languages"
+target: "All languages"
+status: final
+
+<fxOverride>
+source: "This language"
+target: "This language"
+status: final
+
+<fxScope>
+source: "Switch the scope for new transitions"
+target: "Switch the scope for new transitions"
+status: final
+
+<fxFollow>
+source: "Use shared"
+target: "Use shared"
+status: final
+
+<fxRestore>
+source: "Clear this language’s override and follow shared settings"
+target: "Clear this language’s override and follow shared settings"
+status: final
+
+<fxHardCut>
+source: "Hard cut"
+target: "Hard cut"
+status: final
+
+<fxHardCutHint>
+source: "This language cuts directly between clips. Restore sharing to use the shared transition."
+target: "This language cuts directly between clips. Restore sharing to use the shared transition."
+status: final
+
+<fxRemove>
+source: "Remove transition"
+target: "Remove transition"
+status: final
+
+<fxPreset>
+source: "Preset"
+target: "Preset"
+status: final
+
+<fxDuration>
+source: "Duration (s)"
+target: "Duration (s)"
+status: final
+
+<fxLimited>
+source: "Limited by adjacent clips or transitions"
+target: "Limited by adjacent clips or transitions"
+status: final
+
+<fxEase>
+source: "Easing"
+target: "Easing"
+status: final
+
+<fxIn>
+source: "Ease in"
+target: "Ease in"
+status: final
+
+<fxOut>
+source: "Ease out"
+target: "Ease out"
+status: final
+
+<fxOverlap>
+source: "Using extra source audio for a crossfade across the cut."
+target: "Using extra source audio for a crossfade across the cut."
+status: final
+
+<fxSeparate>
+source: "Insufficient source audio for overlap. Fading out and in within each clip."
+target: "Insufficient source audio for overlap. Fading out and in within each clip."
+status: final
+
+<fxReset>
+source: "Reset transition"
+target: "Reset transition"
+status: final
+
+[Manifest]
+type: label
+
+<name>
+source: "Effects library"
+target: "Effects library"
+status: final
+
+<category>
+source: "Video"
+target: "Video"
+status: final
+
+<group>
+source: "Production"
+target: "Production"
+status: final
+
+<description>
+source: "Add video transitions and audio fades at cuts"
+target: "Add video transitions and audio fades at cuts"
+status: final

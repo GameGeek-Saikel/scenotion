@@ -1,0 +1,192 @@
+CLIFF 1.2
+namespace: scenotion
+clan: math
+source-language: en-US
+target-language: ko-KR
+format: mf2
+
+[Workspace]
+type: label
+
+<motionMath>
+source: "Math"
+target: "수학"
+status: translated
+
+<motion_formula>
+source: "Equation"
+target: "방정식"
+status: translated
+
+<motion_axes>
+source: "Axes"
+target: "축"
+status: translated
+
+<motion_function>
+source: "Function"
+target: "함수"
+status: translated
+
+<motion_plot>
+source: "Path"
+target: "경로"
+status: translated
+
+<motion_vector>
+source: "Vector"
+target: "벡터"
+status: translated
+
+<motion_circle>
+source: "Circle"
+target: "원"
+status: translated
+
+<motion_matrix>
+source: "Matrix"
+target: "행렬"
+status: translated
+
+<motion_array>
+source: "Array"
+target: "배열"
+status: translated
+
+<motion_fft>
+source: "FFT butterflies"
+target: "FFT 나비 연산"
+status: translated
+
+<motion_ray>
+source: "Ray tracing"
+target: "레이 트레이싱"
+status: translated
+
+<motion_voxels>
+source: "Voxel traversal"
+target: "복셀 순회"
+status: translated
+
+<motionParam_unit>
+source: "Pixels per unit"
+target: "단위당 픽셀 수"
+status: translated
+
+<motionParam_grid>
+source: "Show grid"
+target: "격자 표시"
+status: translated
+
+<motionParam_fn>
+source: "Function"
+target: "함수"
+status: translated
+
+<motionParam_domain>
+source: "Domain"
+target: "정의역"
+status: translated
+
+<motionParam_coefficients>
+source: "Coefficients (ascending)"
+target: "계수(오름차순)"
+status: translated
+
+<motionParam_frequency>
+source: "Frequency factor"
+target: "주파수 계수"
+status: translated
+
+<motionParam_amplitude>
+source: "Amplitude"
+target: "진폭"
+status: translated
+
+<motionParam_phase>
+source: "Phase (rad)"
+target: "위상(rad)"
+status: translated
+
+<motionParam_values>
+source: "Values (JSON)"
+target: "값(JSON)"
+status: translated
+
+<motionParam_samples>
+source: "Samples (JSON)"
+target: "샘플(JSON)"
+status: translated
+
+<motionParam_origin>
+source: "Ray origin"
+target: "광선 원점"
+status: translated
+
+<motionParam_direction>
+source: "Direction"
+target: "방향"
+status: translated
+
+<motionParam_spheres>
+source: "Spheres (JSON)"
+target: "구(JSON)"
+status: translated
+
+<motionParam_bounces>
+source: "Max reflections"
+target: "최대 반사 횟수"
+status: translated
+
+<motionChoice_sin>
+source: "Sine"
+target: "사인"
+status: translated
+
+<motionChoice_cos>
+source: "Cosine"
+target: "코사인"
+status: translated
+
+<motionChoice_exp>
+source: "Exponential"
+target: "지수 함수"
+status: translated
+
+<motionChoice_polynomial>
+source: "Polynomial"
+target: "다항식"
+status: translated
+
+<pluginShot_math>
+source: "Sine and cosine curves on shared axes"
+target: "공통 축의 사인 및 코사인 곡선"
+status: translated
+
+<pluginAbout_math>
+source: "Add axes and curves to a **motion scene**, or build a proof with equations, vectors and matrices. Animate progress in source time. Enable **3D Motion Extension** for ray reflections and voxel traversal."
+target: "**모션 장면**에 축과 곡선을 추가하거나 방정식, 벡터, 행렬로 증명을 구성합니다. 소스 시간에 따라 진행을 애니메이션화합니다. 광선 반사와 복셀 순회에는 **3D 모션 확장 기능**을 활성화합니다."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Math and algorithms"
+target: "수학 및 알고리즘"
+status: translated
+
+<category>
+source: "Motion"
+target: "모션"
+status: translated
+
+<group>
+source: "Production"
+target: "제작"
+status: translated
+
+<description>
+source: "Animate equations, graphs and algorithm steps"
+target: "방정식, 그래프, 알고리즘 단계에 애니메이션 적용"
+status: translated

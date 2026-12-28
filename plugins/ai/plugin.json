@@ -1,0 +1,74 @@
+{
+  "id": "scenotion.ai",
+  "name": "AI 视频制作",
+  "author": "Saikel-Orado-Liu",
+  "category": "视频",
+  "group": "创作工具",
+  "description": "通过 MCP 让外部 AI 协助分镜、剪辑和审片",
+  "version": "1.0.0",
+  "api": "^1.0.0",
+  "entries": {
+    "editor": "src/editor.tsx",
+    "server": "src/server/index.ts"
+  },
+  "optional": {
+    "scenotion.cliff": "^1",
+    "scenotion.ui-locales": "^1",
+    "scenotion.video-locales": "^1",
+    "scenotion.mixer": "^1",
+    "scenotion.video-tracks": "^1",
+    "scenotion.code": "^1",
+    "scenotion.three": "^1",
+    "scenotion.math": "^1",
+    "scenotion.color": "^1",
+    "scenotion.formats": "^1",
+    "scenotion.hardware": "^1",
+    "scenotion.storyboard": "^1",
+    "scenotion.cover": "^1",
+    "scenotion.effects": "^1"
+  },
+  "settings": {
+    "tier": {
+      "type": "select",
+      "label": "接入的 AI",
+      "default": "pro",
+      "options": [
+        "pro",
+        "flash"
+      ],
+      "globalOnly": true
+    },
+    "mode": {
+      "type": "select",
+      "label": "授权方式",
+      "default": "standard",
+      "options": [
+        "standard",
+        "step",
+        "auto"
+      ]
+    },
+    "budget": {
+      "type": "number",
+      "label": "每页上下文字数",
+      "min": 512,
+      "max": 64000,
+      "default": 6000
+    },
+    "height": {
+      "type": "number",
+      "label": "审片代理高度上限",
+      "min": 144,
+      "max": 1080,
+      "default": 540
+    }
+  },
+  "icon": "icon.svg",
+  "previews": [
+    "previews/ai.png"
+  ],
+  "builtin": {
+    "key": "ai",
+    "order": 15
+  }
+}

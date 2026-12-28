@@ -1,0 +1,977 @@
+CLIFF 1.2
+namespace: scenotion
+clan: cover
+source-language: en-US
+target-language: ja-JP
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_cover>
+source: "Cover canvas, layers and type controls"
+target: "カバーカンバス、レイヤー、文字設定"
+status: translated
+
+<pluginShot_cover_export>
+source: "Crop preview and export sizes"
+target: "切り抜きプレビューと書き出しサイズ"
+status: translated
+
+<pluginShot_cover_guides>
+source: "Aspect ratio guides on a square canvas"
+target: "正方形カンバスのアスペクト比ガイド"
+status: translated
+
+<pluginShot_cover_encoding>
+source: "AVIF encoding options for covers"
+target: "カバーの AVIF エンコードオプション"
+status: translated
+
+<pluginAbout_cover>
+source: "Open **Cover**, import an image or capture a frame, then arrange text and graphics on separate layers. Use **aspect ratio guides** to check crops. Choose sizes and formats in **Export → Cover**. The design is saved with your project."
+target: "**カバー**を開き、画像をインポートするかフレームを取得して、テキストとグラフィックを別レイヤーに配置します。**アスペクト比ガイド**で切り抜きを確認します。**書き出し → カバー**でサイズと形式を選びます。デザインはプロジェクトとともに保存されます。"
+status: translated
+
+<cvCover>
+source: "Cover"
+target: "カバー"
+status: translated
+
+<cvCanvas>
+source: "Canvas"
+target: "カンバス"
+status: translated
+
+<cvLayers>
+source: "Layers"
+target: "レイヤー"
+status: translated
+
+<cvTools>
+source: "Tools"
+target: "ツール"
+status: translated
+
+<cvProperties>
+source: "Properties"
+target: "プロパティ"
+status: translated
+
+<cvExport>
+source: "Export cover"
+target: "カバーを書き出す"
+status: translated
+
+<cvImport>
+source: "Import images"
+target: "画像をインポート"
+status: translated
+
+<cvCapture>
+source: "Use current frame as a cover layer"
+target: "現在のフレームをカバーレイヤーに使用"
+status: translated
+
+<cvCustom>
+source: "Custom size"
+target: "カスタムサイズ"
+status: translated
+
+<cvAspectGuides>
+source: "Aspect ratio guides"
+target: "アスペクト比ガイド"
+status: translated
+
+<cvSafe>
+source: "Safe area"
+target: "セーフエリア"
+status: translated
+
+<cvGrid>
+source: "Rule of thirds"
+target: "三分割法"
+status: translated
+
+<cvFit>
+source: "Fit canvas"
+target: "カンバスに合わせる"
+status: translated
+
+<cvZoom>
+source: "Canvas zoom"
+target: "カンバスのズーム"
+status: translated
+
+<cvSize>
+source: "Canvas size"
+target: "カンバスサイズ"
+status: translated
+
+<cvRatio>
+source: "Aspect ratio"
+target: "アスペクト比"
+status: translated
+
+<cvBili>
+source: "Bilibili"
+target: "Bilibili"
+status: translated
+
+<cvImage>
+source: "Image"
+target: "画像"
+status: translated
+
+<cvText>
+source: "Text"
+target: "テキスト"
+status: translated
+
+<cvShape>
+source: "Shape"
+target: "図形"
+status: translated
+
+<cvRect>
+source: "Rectangle"
+target: "長方形"
+status: translated
+
+<cvEllipse>
+source: "Ellipse"
+target: "楕円"
+status: translated
+
+<cvMove>
+source: "Move"
+target: "移動"
+status: translated
+
+<cvHand>
+source: "Pan"
+target: "カンバスを移動"
+status: translated
+
+<cvGradient>
+source: "Gradient"
+target: "グラデーション"
+status: translated
+
+<cvSolid>
+source: "Solid color"
+target: "単色"
+status: translated
+
+<cvTransparent>
+source: "Transparent"
+target: "透明"
+status: translated
+
+<cvBackground>
+source: "Background"
+target: "背景"
+status: translated
+
+<cvGroup>
+source: "Group"
+target: "グループ化"
+status: translated
+
+<cvNewGroup>
+source: "New group"
+target: "新規グループ"
+status: translated
+
+<cvUngroup>
+source: "Ungroup"
+target: "グループ解除"
+status: translated
+
+<cvFold>
+source: "Collapse or expand"
+target: "折りたたみ切り替え"
+status: translated
+
+<cvNoGroup>
+source: "Outside groups"
+target: "グループ外"
+status: translated
+
+<cvPaint>
+source: "New paint layer"
+target: "新規ペイントレイヤー"
+status: translated
+
+<cvShow>
+source: "Show layer"
+target: "レイヤーを表示"
+status: translated
+
+<cvHide>
+source: "Hide layer"
+target: "レイヤーを非表示"
+status: translated
+
+<cvLock>
+source: "Lock layer"
+target: "レイヤーをロック"
+status: translated
+
+<cvUnlock>
+source: "Unlock layer"
+target: "レイヤーのロック解除"
+status: translated
+
+<cvUp>
+source: "Move layer up"
+target: "レイヤーを上へ"
+status: translated
+
+<cvDown>
+source: "Move layer down"
+target: "レイヤーを下へ"
+status: translated
+
+<cvDelete>
+source: "Delete layer"
+target: "レイヤーを削除"
+status: translated
+
+<cvDuplicate>
+source: "Duplicate layer"
+target: "レイヤーを複製"
+status: translated
+
+<cvName>
+source: "Layer name"
+target: "レイヤー名"
+status: translated
+
+<cvMask>
+source: "Layer mask"
+target: "レイヤーマスク"
+status: translated
+
+<cvBlend>
+source: "Blend mode"
+target: "描画モード"
+status: translated
+
+<cvBlend0>
+source: "Normal"
+target: "通常"
+status: translated
+
+<cvBlend1>
+source: "Multiply"
+target: "乗算"
+status: translated
+
+<cvBlend2>
+source: "Screen"
+target: "スクリーン"
+status: translated
+
+<cvBlend3>
+source: "Overlay"
+target: "オーバーレイ"
+status: translated
+
+<cvBlend4>
+source: "Darken"
+target: "比較（暗）"
+status: translated
+
+<cvBlend5>
+source: "Lighten"
+target: "比較（明）"
+status: translated
+
+<cvBlend6>
+source: "Color dodge"
+target: "覆い焼きカラー"
+status: translated
+
+<cvBlend7>
+source: "Color burn"
+target: "焼き込みカラー"
+status: translated
+
+<cvBlend8>
+source: "Hard light"
+target: "ハードライト"
+status: translated
+
+<cvBlend9>
+source: "Soft light"
+target: "ソフトライト"
+status: translated
+
+<cvBlend10>
+source: "Difference"
+target: "差の絶対値"
+status: translated
+
+<cvBlend11>
+source: "Exclusion"
+target: "除外"
+status: translated
+
+<cvBlend12>
+source: "Hue"
+target: "色相"
+status: translated
+
+<cvBlend13>
+source: "Saturation"
+target: "彩度"
+status: translated
+
+<cvBlend14>
+source: "Color"
+target: "カラー"
+status: translated
+
+<cvBlend15>
+source: "Luminosity"
+target: "輝度"
+status: translated
+
+<cvEmpty>
+source: "Or drop or paste an image"
+target: "または画像をドロップか貼り付け"
+status: translated
+
+<cvTransform>
+source: "Transform"
+target: "変換"
+status: translated
+
+<cvFlipX>
+source: "Flip horizontally"
+target: "左右反転"
+status: translated
+
+<cvFlipY>
+source: "Flip vertically"
+target: "上下反転"
+status: translated
+
+<cvCenterX>
+source: "Center horizontally"
+target: "水平方向に中央揃え"
+status: translated
+
+<cvCenterY>
+source: "Center vertically"
+target: "垂直方向に中央揃え"
+status: translated
+
+<cvFillCanvas>
+source: "Fill canvas"
+target: "カンバスを塗りつぶす"
+status: translated
+
+<cvFont>
+source: "Font family"
+target: "フォントファミリー"
+status: translated
+
+<cvBold>
+source: "Bold"
+target: "太字"
+status: translated
+
+<cvItalic>
+source: "Italic"
+target: "斜体"
+status: translated
+
+<cvAlign0>
+source: "Align left"
+target: "左揃え"
+status: translated
+
+<cvAlign1>
+source: "Center text"
+target: "テキストを中央揃え"
+status: translated
+
+<cvAlign2>
+source: "Align right"
+target: "右揃え"
+status: translated
+
+<cvFill>
+source: "Fill"
+target: "塗りつぶし"
+status: translated
+
+<cvEndColor>
+source: "End color"
+target: "終了色"
+status: translated
+
+<cvDirection>
+source: "Angle"
+target: "角度"
+status: translated
+
+<cvRadius>
+source: "Corner radius"
+target: "角の半径"
+status: translated
+
+<cvStroke>
+source: "Stroke"
+target: "ストローク"
+status: translated
+
+<cvEffects>
+source: "Adjustments and filters"
+target: "調整とフィルター"
+status: translated
+
+<cvFx_brightness>
+source: "Brightness"
+target: "明るさ"
+status: translated
+
+<cvFx_contrast>
+source: "Contrast"
+target: "コントラスト"
+status: translated
+
+<cvFx_saturation>
+source: "Saturation"
+target: "彩度"
+status: translated
+
+<cvFx_hue>
+source: "Hue"
+target: "色相"
+status: translated
+
+<cvFx_blur>
+source: "Blur"
+target: "ぼかし"
+status: translated
+
+<cvResetFx>
+source: "Reset adjustments"
+target: "調整をリセット"
+status: translated
+
+<cvShadow>
+source: "Drop shadow"
+target: "ドロップシャドウ"
+status: translated
+
+<cvCode>
+source: "Edit source"
+target: "ソースを編集"
+status: translated
+
+<cvSandbox>
+source: "Use inline styles and local graphics. Scripts and external resources are blocked."
+target: "インラインスタイルとローカル画像を使用します。スクリプトと外部リソースはブロックされます。"
+status: translated
+
+<cvTime>
+source: "Frame time (s)"
+target: "フレーム時刻 (秒)"
+status: translated
+
+<cvMaskRect>
+source: "Rectangle mask"
+target: "長方形マスク"
+status: translated
+
+<cvMaskEllipse>
+source: "Ellipse mask"
+target: "楕円マスク"
+status: translated
+
+<cvDeselect>
+source: "Deselect"
+target: "選択解除"
+status: translated
+
+<cvInvert>
+source: "Invert mask"
+target: "マスクを反転"
+status: translated
+
+<cvClearMask>
+source: "Remove mask"
+target: "マスクを削除"
+status: translated
+
+<cvClearCrop>
+source: "Reset crop"
+target: "切り抜きをリセット"
+status: translated
+
+<cvReplace>
+source: "Replace image"
+target: "画像を置換"
+status: translated
+
+<cvLocalImage>
+source: "Replace for this language"
+target: "この言語で置換"
+status: translated
+
+<cvRevertLocale>
+source: "Use source content"
+target: "ソースコンテンツを使用"
+status: translated
+
+<cvImageFit>
+source: "Image fit"
+target: "画像のフィット"
+status: translated
+
+<cvCropFit>
+source: "Fill and crop"
+target: "塗りつぶして切り抜く"
+status: translated
+
+<cvContain>
+source: "Fit entire image"
+target: "画像全体を表示"
+status: translated
+
+<cvInk>
+source: "Foreground"
+target: "前景"
+status: translated
+
+<cvBrushSize>
+source: "Brush size"
+target: "ブラシサイズ"
+status: translated
+
+<cvTool_move>
+source: "Move"
+target: "移動"
+status: translated
+
+<cvTool_pan>
+source: "Pan"
+target: "手のひらツール"
+status: translated
+
+<cvTool_select>
+source: "Select region"
+target: "領域を選択"
+status: translated
+
+<cvTool_brush>
+source: "Brush"
+target: "ブラシ"
+status: translated
+
+<cvTool_erase>
+source: "Eraser"
+target: "消しゴム"
+status: translated
+
+<cvTool_mask>
+source: "Paint mask"
+target: "マスクを描画"
+status: translated
+
+<cvTool_reveal>
+source: "Restore mask"
+target: "マスクを復元"
+status: translated
+
+<cvTool_pick>
+source: "Eyedropper"
+target: "スポイト"
+status: translated
+
+<cvHint_brush>
+source: "Paint on the selected layer. Drag inside a selection to limit strokes."
+target: "選択レイヤーに描画します。選択範囲内でドラッグして線を制限します。"
+status: translated
+
+<cvHint_erase>
+source: "Erase pixels on this layer only."
+target: "このレイヤーのピクセルだけを消去します。"
+status: translated
+
+<cvHint_mask>
+source: "Brush over areas to hide them."
+target: "ブラシで領域をなぞって隠します。"
+status: translated
+
+<cvHint_reveal>
+source: "Brush over the mask to reveal hidden areas."
+target: "マスクをなぞって隠れた領域を表示します。"
+status: translated
+
+<cvHint_pick>
+source: "Sample the canvas to set the foreground and the selected shape or text fill."
+target: "カンバスから色を取得して前景と選択図形またはテキストの塗りを設定します。"
+status: translated
+
+<cvSelectHint>
+source: "Select a layer, then drag on the canvas to make a selection."
+target: "レイヤーを選び、カンバス上をドラッグして範囲を指定します。"
+status: translated
+
+<cvCanvasHint>
+source: "Drop or paste images here. Select a layer to change its properties. Drag a layer onto a group to add it."
+target: "ここに画像をドロップまたは貼り付けます。レイヤーを選びプロパティを変更します。グループにドラッグして追加します。"
+status: translated
+
+<cvChooseLayer>
+source: "Select an unlocked layer first."
+target: "先にロックされていないレイヤーを選択してください。"
+status: translated
+
+<cvMinus>
+source: "Zoom out"
+target: "縮小"
+status: translated
+
+<cvPlus>
+source: "Zoom in"
+target: "拡大"
+status: translated
+
+<cvCodeError>
+source: "Enter an SVG element."
+target: "SVG 要素を入力してください。"
+status: translated
+
+<cvEncodeError>
+source: "Could not encode the cover."
+target: "カバーをエンコードできませんでした。"
+status: translated
+
+<cvRenderError>
+source: "Unable to draw this cover. Check images and source layers."
+target: "カバーを描画できません。画像とソースレイヤーを確認してください。"
+status: translated
+
+<cvConflict>
+source: "The cover or its translations changed elsewhere. Load the saved version before continuing."
+target: "カバーまたは翻訳が別の場所で変更されました。保存済み版を読み込んでから続行してください。"
+status: translated
+
+<cvLimit>
+source: "Use at most 16 layouts and 256 layers per canvas."
+target: "カンバスあたり最大 16 レイアウト、256 レイヤーです。"
+status: translated
+
+<cvDiscard>
+source: "Discard unsaved cover changes and load the saved version?"
+target: "未保存のカバー変更を破棄して保存済み版を読み込みますか？"
+status: translated
+
+<cvNeedFormats>
+source: "Enable Extended formats for AVIF and JPEG XL. PNG is available without it."
+target: "AVIF と JPEG XL を使用するには「拡張形式」を有効にしてください。PNG は無効のままでも使用できます。"
+status: translated
+
+<cvPreviewSize>
+source: "Preview size"
+target: "プレビューサイズ"
+status: translated
+
+<cvResolution>
+source: "Resolution"
+target: "解像度"
+status: translated
+
+<cvShortEdge>
+source: "Short edge"
+target: "短辺"
+status: translated
+
+<cvCustomLayout>
+source: "Custom"
+target: "カスタム"
+status: translated
+
+<cvPixelLimit>
+source: "Cover exceeds 8192 px per side or 32 MP. Lower the resolution or deselect the layout."
+target: "カバーが片辺 8192 px または 32 MP を超えています。解像度を下げるかレイアウトを選択解除します。"
+status: translated
+
+<cvFormat>
+source: "Image format"
+target: "画像形式"
+status: translated
+
+<cvWhite>
+source: "JPEG uses a white background for transparent pixels."
+target: "JPEG は透明ピクセルに白い背景を使います。"
+status: translated
+
+<cvQuality>
+source: "Quality"
+target: "品質"
+status: translated
+
+<cvInterlaced>
+source: "Adam7 interlacing"
+target: "Adam7 インターレース"
+status: translated
+
+<cvCompressionHint>
+source: "PNG is lossless. Level 0 skips compression. Higher levels usually produce smaller files and take longer."
+target: "PNG は可逆です。レベル 0 は圧縮しません。高いレベルほど通常はファイルが小さくなり、時間がかかります。"
+status: translated
+
+<cvSubsampling>
+source: "Chroma sampling"
+target: "クロマサンプリング"
+status: translated
+
+<cvProgressive>
+source: "Progressive encoding"
+target: "プログレッシブエンコード"
+status: translated
+
+<cvAlphaQuality>
+source: "Alpha quality"
+target: "アルファ品質"
+status: translated
+
+<cvEncodeSpeed>
+source: "Encoding speed"
+target: "エンコード速度"
+status: translated
+
+<cvDecodeSpeed>
+source: "Decoding speed"
+target: "デコード速度"
+status: translated
+
+<cvEffort>
+source: "Encoding effort"
+target: "エンコードの処理量"
+status: translated
+
+<cvSpeedHint>
+source: "Higher speeds shorten export time but can increase file size."
+target: "速度を上げると書き出しは速くなりますが、ファイルが大きくなることがあります。"
+status: translated
+
+<cvChromaHint>
+source: "4:4:4 preserves colored text edges. 4:2:0 usually produces smaller files."
+target: "4:4:4 は色付き文字の輪郭を保持します。4:2:0 は通常ファイルが小さくなります。"
+status: translated
+
+<cvEffortHint>
+source: "Higher effort spends more time encoding to reduce file size."
+target: "処理量を増やすとエンコードに時間をかけてファイルを小さくします。"
+status: translated
+
+<cvWidth>
+source: "Width (px)"
+target: "幅 (px)"
+status: translated
+
+<cvHeight>
+source: "Height (px)"
+target: "高さ (px)"
+status: translated
+
+<cvDimensions>
+source: "Preview size only. Use 16–8192 pixels per side, up to 32 megapixels. Set the resolution in Export → Cover."
+target: "プレビューサイズのみです。各辺 16～8192 ピクセル、最大 32 メガピクセルです。解像度は書き出し → カバーで設定します。"
+status: translated
+
+<cvApply>
+source: "Apply size"
+target: "サイズを適用"
+status: translated
+
+<cvMode>
+source: "Composition mode"
+target: "合成モード"
+status: translated
+
+<cvUnified>
+source: "Shared layout"
+target: "共有レイアウト"
+status: translated
+
+<cvSplit>
+source: "Separate layouts"
+target: "個別レイアウト"
+status: translated
+
+<cvUnifiedHint>
+source: "The same layers adapt to every selected aspect ratio. Select the eye to preview the composition."
+target: "同じレイヤーが選択した各アスペクト比に適応します。目のアイコンで合成をプレビューします。"
+status: translated
+
+<cvSplitHint>
+source: "Each layout uses its own layers. The star marks the main layout."
+target: "各レイアウトは独自のレイヤーを使います。星はメインを示します。"
+status: translated
+
+<cvMain>
+source: "Main layout"
+target: "メインレイアウト"
+status: translated
+
+<cvSetMain>
+source: "Use this layout as the project cover"
+target: "このレイアウトをプロジェクトカバーに使用"
+status: translated
+
+<cvSource>
+source: "Source"
+target: "元の言語"
+status: translated
+
+<cvDetachHint>
+source: "Edit shared layers or detach to edit this language independently."
+target: "共有レイヤーを編集するか、切り離してこの言語を個別に編集します。"
+status: translated
+
+<cvLinkHint>
+source: "Follow the source cover. Your independent design will be retained."
+target: "ソースカバーに追従します。個別デザインは保持されます。"
+status: translated
+
+<cvFollow>
+source: "Linked"
+target: "元の言語と連動"
+status: translated
+
+<cvIndependent>
+source: "Independent"
+target: "個別のカバー"
+status: translated
+
+<cvReset>
+source: "Remove this cover"
+target: "このカバーを削除"
+status: translated
+
+<cvResetHint>
+source: "Remove this design? A linked language will fall back to its source. The library uses frame 0 if the source has no cover."
+target: "このデザインを削除しますか？リンクされた言語はソースに戻ります。ソースにカバーがなければライブラリはフレーム 0 を使います。"
+status: translated
+
+<cvVideo>
+source: "Open Video to capture a frame"
+target: "動画を開いてフレームを取得"
+status: translated
+
+<cvNoMotion>
+source: "Enable a motion plugin or add a project scene first."
+target: "先にモーションプラグインを有効にするか、プロジェクトにシーンを追加してください。"
+status: translated
+
+<cvEmptyCrop>
+source: "Select some of the image to crop it."
+target: "画像の一部を選んで切り抜きます。"
+status: translated
+
+<cvVariables>
+source: "Custom scene variables"
+target: "カスタムシーン変数"
+status: translated
+
+<cvVariableHint>
+source: "Enter a variable name used in the scene TSX. Start with a letter. Use letters, numbers and underscores."
+target: "シーンの TSX で使用する変数名を入力してください。先頭は英字にし、英数字とアンダースコアのみを使用してください。"
+status: translated
+
+<cvVariableName>
+source: "Variable name"
+target: "変数名"
+status: translated
+
+<cvVariableType>
+source: "Value type"
+target: "値の型"
+status: translated
+
+<cvNumber>
+source: "Number"
+target: "数値"
+status: translated
+
+<cvAddVar>
+source: "Add variable"
+target: "変数を追加"
+status: translated
+
+<cvDeleteVar>
+source: "Remove variable"
+target: "変数を削除"
+status: translated
+
+<cvOutputSizes>
+source: "Aspect ratios"
+target: "アスペクト比"
+status: translated
+
+<cvCoverOnly>
+source: "Cover only"
+target: "カバーのみ"
+status: translated
+
+<cvImageCount>
+source: "images"
+target: "画像"
+status: translated
+
+<cvPreview>
+source: "Cover preview"
+target: "カバープレビュー"
+status: translated
+
+<cvPreviewLocale>
+source: "Preview language"
+target: "プレビュー言語"
+status: translated
+
+<cvZip>
+source: "Download covers as ZIP"
+target: "カバーを ZIP でダウンロード"
+status: translated
+
+<cvNoDesign>
+source: "Design a cover in the Cover workspace first."
+target: "先にカバーワークスペースでカバーを作成します。"
+status: translated
+
+<cvSharedOutputs>
+source: "Linked languages share output settings. Independent covers can use their own resolution, format and aspect ratios."
+target: "リンクした言語は出力設定を共有します。独立したカバーでは独自の解像度、形式、アスペクト比を使えます。"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Cover designer"
+target: "カバーデザイナー"
+status: translated
+
+<category>
+source: "Video"
+target: "ビデオ"
+status: translated
+
+<group>
+source: "Production"
+target: "制作"
+status: translated
+
+<description>
+source: "Design layered covers for multiple aspect ratios"
+target: "複数のアスペクト比向けにレイヤー付きカバーを作成"
+status: translated

@@ -1,0 +1,67 @@
+CLIFF 1.2
+namespace: scenotion
+clan: video-tracks
+source-language: en-US
+target-language: es-ES
+format: mf2
+
+[Workspace]
+type: label
+
+<vtBus>
+source: "Video bus"
+target: "Bus de vídeo"
+status: translated
+
+<vtAll>
+source: "All video tracks"
+target: "Todas las pistas de vídeo"
+status: translated
+
+<vtShared>
+source: "These settings apply to all languages. Clip settings stay intact."
+target: "Estos ajustes se aplican a todos los idiomas. Los ajustes de los clips se mantienen intactos."
+status: translated
+
+<vtReset>
+source: "Reset all transforms"
+target: "Restablecer todas las transformaciones"
+status: translated
+
+<vtResetField>
+source: "Reset"
+target: "Restablecer"
+status: translated
+
+<pluginShot_video_tracks>
+source: "Video track transforms in the Inspector"
+target: "Transformaciones de pistas de vídeo en el Inspector"
+status: translated
+
+<pluginAbout_videoTracks>
+source: "Click **V1** or another video track header to set position, scale, rotation and opacity. Click empty track space to adjust the **video bus** after compositing. Changes apply across languages and leave captions in place. Enable the plugin again before exporting with saved transforms."
+target: "Haz clic en **V1** o en la cabecera de otra pista de vídeo para definir la posición, la escala, la rotación y la opacidad. Haz clic en un espacio vacío de la pista para ajustar el **bus de vídeo** después de la composición. Los cambios se aplican a todos los idiomas y mantienen los subtítulos en su sitio. Vuelve a activar el complemento antes de exportar con las transformaciones guardadas."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Video track extensions"
+target: "Extensiones de pistas de vídeo"
+status: translated
+
+<category>
+source: "Video"
+target: "Vídeo"
+status: translated
+
+<group>
+source: "Production"
+target: "Producción"
+status: translated
+
+<description>
+source: "Reframe a whole track or the final composite"
+target: "Reencuadrar una pista completa o la composición final"
+status: translated

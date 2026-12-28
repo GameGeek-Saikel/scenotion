@@ -1,0 +1,52 @@
+CLIFF 1.2
+namespace: scenotion
+clan: ui-locales
+source-language: en-US
+target-language: ko-KR
+format: mf2
+
+[Workspace]
+type: label
+
+<lib_lang>
+source: "Interface language"
+target: "인터페이스 언어"
+status: translated
+
+<pluginShot_language>
+source: "Importing a project UI dictionary"
+target: "프로젝트 UI 사전 가져오기"
+status: translated
+
+<pluginAbout_ui>
+source: "Choose the editor language in **Preferences → General**. Import a CLIFF dictionary under **Project UI translations** for this project. Missing labels fall back to Simplified Chinese. Captions and narration stay in their original languages."
+target: "**환경 설정 → 일반**에서 편집기 언어를 선택합니다. 이 프로젝트의 CLIFF 사전을 **프로젝트 UI 번역**에서 가져옵니다. 누락된 레이블에는 중국어 간체가 사용됩니다. 자막과 내레이션은 원래 언어로 유지됩니다."
+status: translated
+
+<ps_uiLanguages>
+source: "Project UI translations"
+target: "프로젝트 UI 번역"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Interface languages"
+target: "인터페이스 언어 목록"
+status: translated
+
+<category>
+source: "Interface"
+target: "인터페이스"
+status: translated
+
+<group>
+source: "Localization"
+target: "현지화"
+status: translated
+
+<description>
+source: "Choose an editor language and import project UI translations"
+target: "편집기 언어를 선택하고 프로젝트 UI 번역을 가져옵니다"
+status: translated

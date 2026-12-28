@@ -1,0 +1,30 @@
+{
+  "id": "scenotion.color",
+  "name": "色彩管理",
+  "author": "Saikel-Orado-Liu",
+  "category": "视频",
+  "group": "媒体处理",
+  "description": "逐镜头校色，再为整条时间线统一风格",
+  "version": "1.0.0",
+  "api": "^1.0.0",
+  "entries": {
+    "render": "src/render.ts",
+    "editor": "src/editor.tsx"
+  },
+  "provides": [
+    "color"
+  ],
+  "optional": {
+    "scenotion.appearance": "^1",
+    "scenotion.ui-locales": "^1"
+  },
+  "icon": "icon.svg",
+  "previews": [
+    "previews/grading.png",
+    "previews/color.png"
+  ],
+  "builtin": {
+    "key": "color",
+    "order": 9
+  }
+}

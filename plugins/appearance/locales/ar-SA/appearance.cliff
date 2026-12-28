@@ -1,0 +1,142 @@
+CLIFF 1.2
+namespace: scenotion
+clan: appearance
+source-language: en-US
+target-language: ar-SA
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_dark>
+source: "Dark theme with raised panels"
+target: "سمة داكنة بلوحات بارزة"
+status: translated
+
+<pluginShot_light>
+source: "Light theme with flat panels"
+target: "سمة فاتحة بلوحات مسطحة"
+status: translated
+
+<pluginShot_style>
+source: "Style preview in Preferences"
+target: "معاينة النمط في التفضيلات"
+status: translated
+
+<pluginAbout_appearance>
+source: "Drag a **panel header** to a highlighted area to swap or dock panels. Choose a theme, shadows and motion in **Preferences → Style**. Remap keys in **Help → Keyboard shortcuts**. Disabling this plugin opens projects in the Motion Canvas editor."
+target: "اسحب **رأس اللوحة** إلى منطقة مميزة لتبديل اللوحات أو تثبيتها. اختر السمة والظلال والحركة في **التفضيلات → النمط**. أعد تعيين المفاتيح في **المساعدة → اختصارات لوحة المفاتيح**. يؤدي تعطيل هذا الملحق إلى فتح المشاريع في محرر Motion Canvas."
+status: translated
+
+<style_density>
+source: "Control density"
+target: "كثافة عناصر التحكم"
+status: translated
+
+<style_compact>
+source: "Compact"
+target: "مدمج"
+status: translated
+
+<style_comfortable>
+source: "Comfortable"
+target: "مريح"
+status: translated
+
+<style_cards>
+source: "Panel style"
+target: "نمط اللوحة"
+status: translated
+
+<style_raised>
+source: "Raised"
+target: "بارز"
+status: translated
+
+<style_flat>
+source: "Flat"
+target: "مسطح"
+status: translated
+
+<style_inspectorSide>
+source: "Inspector position"
+target: "موضع الفاحص"
+status: translated
+
+<style_right>
+source: "Right"
+target: "يمين"
+status: translated
+
+<style_left>
+source: "Left"
+target: "يسار"
+status: translated
+
+<style_controls>
+source: "Header controls"
+target: "عناصر تحكم الرأس"
+status: translated
+
+<style_start>
+source: "Default order"
+target: "الترتيب الافتراضي"
+status: translated
+
+<style_end>
+source: "Reverse order"
+target: "الترتيب العكسي"
+status: translated
+
+<style_keys>
+source: "Keyboard layout"
+target: "تخطيط لوحة المفاتيح"
+status: translated
+
+<style_resolve>
+source: "Scenotion default"
+target: "افتراضي Scenotion"
+status: translated
+
+<style_classic>
+source: "Classic"
+target: "كلاسيكي"
+status: translated
+
+<style_maximize>
+source: "Maximize panel"
+target: "تكبير اللوحة"
+status: translated
+
+<style_doubleClick>
+source: "Double-click header"
+target: "انقر مرتين على الرأس"
+status: translated
+
+<style_disabled>
+source: "Disabled"
+target: "معطل"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Appearance"
+target: "المظهر"
+status: translated
+
+<category>
+source: "Interface"
+target: "الواجهة"
+status: translated
+
+<group>
+source: "Workspace"
+target: "مساحة العمل"
+status: translated
+
+<description>
+source: "Arrange panels, controls and shortcuts around your workflow"
+target: "رتّب اللوحات وعناصر التحكم والاختصارات وفق سير عملك"
+status: translated

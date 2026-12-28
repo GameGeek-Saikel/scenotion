@@ -1,0 +1,147 @@
+CLIFF 1.2
+namespace: scenotion
+clan: three
+source-language: en-US
+target-language: en-US
+format: mf2
+
+[Workspace]
+type: label
+
+<motion_mesh>
+source: "3D mesh"
+target: "3D mesh"
+status: final
+
+<motion_light>
+source: "Light"
+target: "Light"
+status: final
+
+<motion_box>
+source: "Box"
+target: "Box"
+status: final
+
+<motion_sphere>
+source: "Sphere"
+target: "Sphere"
+status: final
+
+<motion_cone>
+source: "Cone"
+target: "Cone"
+status: final
+
+<motion_cylinder>
+source: "Cylinder"
+target: "Cylinder"
+status: final
+
+<motion_torus>
+source: "Torus"
+target: "Torus"
+status: final
+
+<motion_torusKnot>
+source: "Torus knot"
+target: "Torus knot"
+status: final
+
+<motion_plane>
+source: "Plane"
+target: "Plane"
+status: final
+
+<motion_icosahedron>
+source: "Icosahedron"
+target: "Icosahedron"
+status: final
+
+<motionParam_dimensions>
+source: "Dimensions (XYZ)"
+target: "Dimensions (XYZ)"
+status: final
+
+<motionParam_roughness>
+source: "Roughness"
+target: "Roughness"
+status: final
+
+<motionParam_metalness>
+source: "Metalness"
+target: "Metalness"
+status: final
+
+<motionParam_wireframe>
+source: "Wireframe"
+target: "Wireframe"
+status: final
+
+<motionParam_intensity>
+source: "Intensity"
+target: "Intensity"
+status: final
+
+<motionParam_cameraPosition>
+source: "Camera position"
+target: "Camera position"
+status: final
+
+<motionParam_lookAt>
+source: "Look at"
+target: "Look at"
+status: final
+
+<motionParam_fov>
+source: "Field of view (°)"
+target: "Field of view (°)"
+status: final
+
+<motionChoice_ambient>
+source: "Ambient"
+target: "Ambient"
+status: final
+
+<motionChoice_directional>
+source: "Directional"
+target: "Directional"
+status: final
+
+<motionChoice_point>
+source: "Point"
+target: "Point"
+status: final
+
+<pluginShot_three>
+source: "Geometry and material settings for a torus knot"
+target: "Geometry and material settings for a torus knot"
+status: final
+
+<pluginAbout_three>
+source: "Create a scene in **Project media → Motion** and add geometry and lights. In **JSON**, use object IDs to animate rotations or camera moves. Scrub the preview before saving. The renderer uses WebGPU when available and falls back to WebGL 2."
+target: "Create a scene in **Project media → Motion** and add geometry and lights. In **JSON**, use object IDs to animate rotations or camera moves. Scrub the preview before saving. The renderer uses WebGPU when available and falls back to WebGL 2."
+status: final
+
+[Manifest]
+type: label
+
+<name>
+source: "3D Motion Extension"
+target: "3D Motion Extension"
+status: final
+
+<category>
+source: "Motion"
+target: "Motion"
+status: final
+
+<group>
+source: "Production"
+target: "Production"
+status: final
+
+<description>
+source: "Animate geometry, lighting and cameras with Three.js"
+target: "Animate geometry, lighting and cameras with Three.js"
+status: final

@@ -1,0 +1,13 @@
+CLIFF 1.2
+namespace: scenotion
+clan: editor
+source-language: en-US
+target-language: en-US
+
+[Workspace]
+type: label
+
+<materials>
+source: "Project media"
+target: "Media library"
+status: final

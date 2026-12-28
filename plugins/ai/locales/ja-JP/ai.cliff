@@ -1,0 +1,167 @@
+CLIFF 1.2
+namespace: scenotion
+clan: ai
+source-language: en-US
+target-language: ja-JP
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_ai>
+source: "AI client tier, approvals and review resolution"
+target: "AI クライアントのティア、承認、レビューの解決"
+status: translated
+
+<pluginAbout_ai>
+source: "Open **Settings** for the MCP connection example and approval mode. A connected client can plan shots, edit the timeline and review exports. Select **MCP** in the library or editor toolbar to review requests. Your client manages models and credentials."
+target: "**設定**を開いて MCP 接続例と承認モードを確認します。接続したクライアントはショットの計画、タイムラインの編集、書き出しのレビューを行えます。ライブラリまたはエディターツールバーで **MCP** を選び、リクエストを確認します。モデルと認証情報はクライアント側で管理します。"
+status: translated
+
+<aiTier_pro>
+source: "Pro"
+target: "Pro"
+status: translated
+
+<aiTier_flash>
+source: "Flash"
+target: "Flash"
+status: translated
+
+<aiHint_pro>
+source: "Pro starts with four tools and a guide index. The client looks up other tools and guides as needed."
+target: "Pro は 4 つのツールとガイド索引から始まります。必要に応じてクライアントが他のツールやガイドを検索します。"
+status: translated
+
+<aiHint_flash>
+source: "Flash registers all 24 tools with detailed instructions, 12 guides and 12 prompt templates."
+target: "Flash は詳細な説明付きの全 24 ツール、12 のガイド、12 のプロンプトテンプレートを登録します。"
+status: translated
+
+<aiGlobalTier>
+source: "Change the AI tier in global preferences."
+target: "グローバル環境設定で AI ティアを変更します。"
+status: translated
+
+<aiReconnect>
+source: "Reconnect your MCP client after saving. SCENOTION_CONTEXT in the client takes precedence."
+target: "保存後に MCP クライアントを再接続します。クライアント内の SCENOTION_CONTEXT が優先されます。"
+status: translated
+
+<aiMode_standard>
+source: "Standard"
+target: "標準"
+status: translated
+
+<aiMode_auto>
+source: "Autonomous"
+target: "自律"
+status: translated
+
+<aiMode_step>
+source: "Approve each step"
+target: "各ステップを承認"
+status: translated
+
+<aiModes>
+source: "Standard asks before replacing the script or exporting a final cut. Step mode asks before each write or render. Autonomous runs without prompts. Reading and previews are always available. Projects can only narrow global access."
+target: "標準モードはスクリプトの置換や完成版の書き出し前に確認します。ステップモードは書き込みやレンダリングのたびに確認します。自律モードでは確認なしで実行します。読み取りとプレビューは常に利用できます。プロジェクトでグローバルアクセスを狭めることはできますが、広げることはできません。"
+status: translated
+
+<aiReview>
+source: "Review"
+target: "レビュー"
+status: translated
+
+<aiRequests>
+source: "Pending requests on this computer"
+target: "このコンピューターの保留中のリクエスト"
+status: translated
+
+<aiEmpty>
+source: "No pending requests. This list refreshes automatically."
+target: "保留中のリクエストはありません。この一覧は自動更新されます。"
+status: translated
+
+<aiExpiry>
+source: "Expires"
+target: "有効期限"
+status: translated
+
+<aiArguments>
+source: "Inspect the full request"
+target: "リクエスト全体を確認"
+status: translated
+
+<aiDecline>
+source: "Decline"
+target: "拒否"
+status: translated
+
+<aiAllow>
+source: "Allow once"
+target: "一度だけ許可"
+status: translated
+
+<aiCopyConfig>
+source: "Copy MCP configuration"
+target: "MCP 設定をコピー"
+status: translated
+
+<aiCopiedConfig>
+source: "Configuration copied."
+target: "設定をコピーしました。"
+status: translated
+
+<aiManualCopy>
+source: "Select and copy the configuration below."
+target: "以下の設定を選択してコピーしてください。"
+status: translated
+
+<aiConnect>
+source: "Merge this entry into your MCP client and reconnect. Copy it again if the port changes. Connected clients can access local media and project text."
+target: "この項目を MCP クライアントに追加して再接続します。ポートが変わった場合は、もう一度コピーしてください。接続中のクライアントはローカルメディアとプロジェクトテキストにアクセスできます。"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "AI video production"
+target: "AI 動画制作"
+status: translated
+
+<category>
+source: "Video"
+target: "ビデオ"
+status: translated
+
+<group>
+source: "Production"
+target: "制作"
+status: translated
+
+<description>
+source: "Connect an AI client over MCP for planning, editing and review"
+target: "計画、編集、レビュー用に MCP で AI クライアントを接続"
+status: translated
+
+<setting_tier>
+source: "Connected AI"
+target: "接続済み AI"
+status: translated
+
+<setting_mode>
+source: "Approval mode"
+target: "承認モード"
+status: translated
+
+<setting_budget>
+source: "Context characters per page"
+target: "ページあたりのコンテキスト文字数"
+status: translated
+
+<setting_height>
+source: "Maximum review height"
+target: "レビューの最大高さ"
+status: translated

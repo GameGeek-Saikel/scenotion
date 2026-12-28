@@ -1,0 +1,67 @@
+CLIFF 1.2
+namespace: scenotion
+clan: video-tracks
+source-language: en-US
+target-language: en-US
+format: mf2
+
+[Workspace]
+type: label
+
+<vtBus>
+source: "Video bus"
+target: "Video bus"
+status: final
+
+<vtAll>
+source: "All video tracks"
+target: "All video tracks"
+status: final
+
+<vtShared>
+source: "These settings apply to all languages. Clip settings stay intact."
+target: "These settings apply to all languages. Clip settings stay intact."
+status: final
+
+<vtReset>
+source: "Reset all transforms"
+target: "Reset all transforms"
+status: final
+
+<vtResetField>
+source: "Reset"
+target: "Reset"
+status: final
+
+<pluginShot_video_tracks>
+source: "Video track transforms in the Inspector"
+target: "Video track transforms in the Inspector"
+status: final
+
+<pluginAbout_videoTracks>
+source: "Click **V1** or another video track header to set position, scale, rotation and opacity. Click empty track space to adjust the **video bus** after compositing. Changes apply across languages and leave captions in place. Enable the plugin again before exporting with saved transforms."
+target: "Click **V1** or another video track header to set position, scale, rotation and opacity. Click empty track space to adjust the **video bus** after compositing. Changes apply across languages and leave captions in place. Enable the plugin again before exporting with saved transforms."
+status: final
+
+[Manifest]
+type: label
+
+<name>
+source: "Video track extensions"
+target: "Video track extensions"
+status: final
+
+<category>
+source: "Video"
+target: "Video"
+status: final
+
+<group>
+source: "Production"
+target: "Production"
+status: final
+
+<description>
+source: "Reframe a whole track or the final composite"
+target: "Reframe a whole track or the final composite"
+status: final

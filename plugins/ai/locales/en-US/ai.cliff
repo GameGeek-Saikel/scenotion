@@ -1,0 +1,167 @@
+CLIFF 1.2
+namespace: scenotion
+clan: ai
+source-language: en-US
+target-language: en-US
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_ai>
+source: "AI client tier, approvals and review resolution"
+target: "AI client tier, approvals and review resolution"
+status: final
+
+<pluginAbout_ai>
+source: "Open **Settings** for the MCP connection example and approval mode. A connected client can plan shots, edit the timeline and review exports. Select **MCP** in the library or editor toolbar to review requests. Your client manages models and credentials."
+target: "Open **Settings** for the MCP connection example and approval mode. A connected client can plan shots, edit the timeline and review exports. Select **MCP** in the library or editor toolbar to review requests. Your client manages models and credentials."
+status: final
+
+<aiTier_pro>
+source: "Pro"
+target: "Pro"
+status: final
+
+<aiTier_flash>
+source: "Flash"
+target: "Flash"
+status: final
+
+<aiHint_pro>
+source: "Pro starts with four tools and a guide index. The client looks up other tools and guides as needed."
+target: "Pro starts with four tools and a guide index. The client looks up other tools and guides as needed."
+status: final
+
+<aiHint_flash>
+source: "Flash registers all 24 tools with detailed instructions, 12 guides and 12 prompt templates."
+target: "Flash registers all 24 tools with detailed instructions, 12 guides and 12 prompt templates."
+status: final
+
+<aiGlobalTier>
+source: "Change the AI tier in global preferences."
+target: "Change the AI tier in global preferences."
+status: final
+
+<aiReconnect>
+source: "Reconnect your MCP client after saving. SCENOTION_CONTEXT in the client takes precedence."
+target: "Reconnect your MCP client after saving. SCENOTION_CONTEXT in the client takes precedence."
+status: final
+
+<aiMode_standard>
+source: "Standard"
+target: "Standard"
+status: final
+
+<aiMode_auto>
+source: "Autonomous"
+target: "Autonomous"
+status: final
+
+<aiMode_step>
+source: "Approve each step"
+target: "Approve each step"
+status: final
+
+<aiModes>
+source: "Standard asks before replacing the script or exporting a final cut. Step mode asks before each write or render. Autonomous runs without prompts. Reading and previews are always available. Projects can only narrow global access."
+target: "Standard asks before replacing the script or exporting a final cut. Step mode asks before each write or render. Autonomous runs without prompts. Reading and previews are always available. Projects can only narrow global access."
+status: final
+
+<aiReview>
+source: "Review"
+target: "Review"
+status: final
+
+<aiRequests>
+source: "Pending requests on this computer"
+target: "Pending requests on this computer"
+status: final
+
+<aiEmpty>
+source: "No pending requests. This list refreshes automatically."
+target: "No pending requests. This list refreshes automatically."
+status: final
+
+<aiExpiry>
+source: "Expires"
+target: "Expires"
+status: final
+
+<aiArguments>
+source: "Inspect the full request"
+target: "Inspect the full request"
+status: final
+
+<aiDecline>
+source: "Decline"
+target: "Decline"
+status: final
+
+<aiAllow>
+source: "Allow once"
+target: "Allow once"
+status: final
+
+<aiCopyConfig>
+source: "Copy MCP configuration"
+target: "Copy MCP configuration"
+status: final
+
+<aiCopiedConfig>
+source: "Configuration copied."
+target: "Configuration copied."
+status: final
+
+<aiManualCopy>
+source: "Select and copy the configuration below."
+target: "Select and copy the configuration below."
+status: final
+
+<aiConnect>
+source: "Merge this entry into your MCP client and reconnect. Copy it again if the port changes. Connected clients can access local media and project text."
+target: "Merge this entry into your MCP client and reconnect. Copy it again if the port changes. Connected clients can access local media and project text."
+status: final
+
+[Manifest]
+type: label
+
+<name>
+source: "AI video production"
+target: "AI video production"
+status: final
+
+<category>
+source: "Video"
+target: "Video"
+status: final
+
+<group>
+source: "Production"
+target: "Production"
+status: final
+
+<description>
+source: "Connect an AI client over MCP for planning, editing and review"
+target: "Connect an AI client over MCP for planning, editing and review"
+status: final
+
+<setting_tier>
+source: "Connected AI"
+target: "Connected AI"
+status: final
+
+<setting_mode>
+source: "Approval mode"
+target: "Approval mode"
+status: final
+
+<setting_budget>
+source: "Context characters per page"
+target: "Context characters per page"
+status: final
+
+<setting_height>
+source: "Maximum review height"
+target: "Maximum review height"
+status: final

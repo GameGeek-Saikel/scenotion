@@ -1,0 +1,192 @@
+CLIFF 1.2
+namespace: scenotion
+clan: math
+source-language: en-US
+target-language: ja-JP
+format: mf2
+
+[Workspace]
+type: label
+
+<motionMath>
+source: "Math"
+target: "数学"
+status: translated
+
+<motion_formula>
+source: "Equation"
+target: "方程式"
+status: translated
+
+<motion_axes>
+source: "Axes"
+target: "軸"
+status: translated
+
+<motion_function>
+source: "Function"
+target: "関数"
+status: translated
+
+<motion_plot>
+source: "Path"
+target: "パス"
+status: translated
+
+<motion_vector>
+source: "Vector"
+target: "ベクトル"
+status: translated
+
+<motion_circle>
+source: "Circle"
+target: "円"
+status: translated
+
+<motion_matrix>
+source: "Matrix"
+target: "行列"
+status: translated
+
+<motion_array>
+source: "Array"
+target: "配列"
+status: translated
+
+<motion_fft>
+source: "FFT butterflies"
+target: "FFT バタフライ演算"
+status: translated
+
+<motion_ray>
+source: "Ray tracing"
+target: "レイトレーシング"
+status: translated
+
+<motion_voxels>
+source: "Voxel traversal"
+target: "ボクセル走査"
+status: translated
+
+<motionParam_unit>
+source: "Pixels per unit"
+target: "単位あたりのピクセル数"
+status: translated
+
+<motionParam_grid>
+source: "Show grid"
+target: "グリッドを表示"
+status: translated
+
+<motionParam_fn>
+source: "Function"
+target: "関数"
+status: translated
+
+<motionParam_domain>
+source: "Domain"
+target: "定義域"
+status: translated
+
+<motionParam_coefficients>
+source: "Coefficients (ascending)"
+target: "係数（昇順）"
+status: translated
+
+<motionParam_frequency>
+source: "Frequency factor"
+target: "周波数係数"
+status: translated
+
+<motionParam_amplitude>
+source: "Amplitude"
+target: "振幅"
+status: translated
+
+<motionParam_phase>
+source: "Phase (rad)"
+target: "位相 (rad)"
+status: translated
+
+<motionParam_values>
+source: "Values (JSON)"
+target: "値 (JSON)"
+status: translated
+
+<motionParam_samples>
+source: "Samples (JSON)"
+target: "サンプル (JSON)"
+status: translated
+
+<motionParam_origin>
+source: "Ray origin"
+target: "光線の原点"
+status: translated
+
+<motionParam_direction>
+source: "Direction"
+target: "方向"
+status: translated
+
+<motionParam_spheres>
+source: "Spheres (JSON)"
+target: "球 (JSON)"
+status: translated
+
+<motionParam_bounces>
+source: "Max reflections"
+target: "最大反射回数"
+status: translated
+
+<motionChoice_sin>
+source: "Sine"
+target: "正弦"
+status: translated
+
+<motionChoice_cos>
+source: "Cosine"
+target: "余弦"
+status: translated
+
+<motionChoice_exp>
+source: "Exponential"
+target: "指数関数"
+status: translated
+
+<motionChoice_polynomial>
+source: "Polynomial"
+target: "多項式"
+status: translated
+
+<pluginShot_math>
+source: "Sine and cosine curves on shared axes"
+target: "共通の軸上の正弦曲線と余弦曲線"
+status: translated
+
+<pluginAbout_math>
+source: "Add axes and curves to a **motion scene**, or build a proof with equations, vectors and matrices. Animate progress in source time. Enable **3D Motion Extension** for ray reflections and voxel traversal."
+target: "**モーションシーン**に軸と曲線を追加するか、方程式、ベクトル、行列で証明を作成します。ソース時間で進行をアニメーション化します。光線の反射とボクセル走査には **3D モーション拡張機能**を有効にします。"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Math and algorithms"
+target: "数学とアルゴリズム"
+status: translated
+
+<category>
+source: "Motion"
+target: "モーション"
+status: translated
+
+<group>
+source: "Production"
+target: "制作"
+status: translated
+
+<description>
+source: "Animate equations, graphs and algorithm steps"
+target: "方程式、グラフ、アルゴリズムの手順をアニメーション化"
+status: translated

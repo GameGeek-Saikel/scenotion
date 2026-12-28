@@ -1,0 +1,227 @@
+CLIFF 1.2
+namespace: scenotion
+clan: video-locales
+source-language: en-US
+target-language: zh-CN
+format: mf2
+
+[Workspace]
+type: label
+
+<ps_burn>
+source: "Captions"
+target: "显示字幕"
+status: final
+
+<videoLanguage>
+source: "Video language"
+target: "视频语言"
+status: final
+
+<workflow>
+source: "Language workflow"
+target: "语言制作模式"
+status: final
+
+<scriptPlan>
+source: "Plan scenes and motion from the script. Adapt to the actual recording when it arrives."
+target: "按脚本安排场景与动效，接入语音后按实际时长调整。"
+status: final
+
+<picturePlan>
+source: "Keep motion timing fixed when replacing narration. Check overlaps before delivery."
+target: "更换旁白时保持动效时长不变。交付前请检查录音重叠。"
+status: final
+
+<voicePlan>
+source: "Use the linked audio for picture timing. Camera footage stays at its original speed."
+target: "按绑定语音的时间安排画面，实拍素材保留原速。"
+status: final
+
+<ps_local>
+source: "Localization"
+target: "视频本地化"
+status: final
+
+<ps_sourceLanguage>
+source: "Source language"
+target: "源语言"
+status: final
+
+<ps_languageExample>
+source: "BCP 47 tag, e.g. en-US"
+target: "BCP 47 语言标签，例如 zh-CN"
+status: final
+
+<ps_addLanguage>
+source: "Add language"
+target: "添加语言"
+status: final
+
+<ps_removeLanguage>
+source: "Remove localization"
+target: "移除本地化"
+status: final
+
+<ps_languageExists>
+source: "This language has already been added."
+target: "此语言已添加。"
+status: final
+
+<ps_invalidLanguageTag>
+source: "Enter a BCP 47 language tag."
+target: "请输入有效的 BCP 47 语言标签。"
+status: final
+
+<ps_texts>
+source: "lines"
+target: "条字幕"
+status: final
+
+<ps_takes>
+source: "takes"
+target: "段录音"
+status: final
+
+<pluginShot_video>
+source: "Side-by-side Chinese and English previews, captions and timelines"
+target: "中英文画面、字幕与时间轴同步对照"
+status: final
+
+<pluginAbout_video>
+source: "In **Project settings → Localization**, add a language, import CLIFF translations and link regional media. Use the **viewer** language menu to compare two versions side by side and check caption wrapping, motion text and narration timing."
+target: "打开**项目设置 → 视频本地化**，添加语言、导入 CLIFF 译文并关联地区素材。在**预览**的语言菜单中并排对照两个版本，检查字幕断行、画面文字和旁白节奏。"
+status: final
+
+<compareLink>
+source: "Linked"
+target: "联动"
+status: final
+
+<compareSolo>
+source: "Independent"
+target: "独立"
+status: final
+
+<compareLinkHint>
+source: "Link matching edits · Hold Ctrl+Shift for this language only"
+target: "联动对应片段和图层 · 按住 Ctrl+Shift 仅修改当前语言"
+status: final
+
+<compareCommon>
+source: "Shared"
+target: "通用"
+status: final
+
+<compareAssign>
+source: "Media language"
+target: "素材归属"
+status: final
+
+<compareImport>
+source: "Import into"
+target: "导入到"
+status: final
+
+<compareGroup>
+source: "Group selected clips"
+target: "关联所选片段"
+status: final
+
+<compareUngroup>
+source: "Ungroup clips"
+target: "解除片段关联"
+status: final
+
+<compareGroupHint>
+source: "Ctrl-click video and audio clips on either side to group them"
+target: "按住 Ctrl 点击任一侧的视频或音频片段，再点击关联"
+status: final
+
+<compare>
+source: "Compare"
+target: "对比"
+status: final
+
+<compareClose>
+source: "Exit"
+target: "退出"
+status: final
+
+<compareLanguages>
+source: "Compare languages"
+target: "对比语言"
+status: final
+
+<compareExit>
+source: "Exit language comparison"
+target: "退出语言对比"
+status: final
+
+<comparePair>
+source: "Side by side"
+target: "左右并排"
+status: final
+
+<compareWipe>
+source: "Wipe comparison"
+target: "滑动分割线对比"
+status: final
+
+<compareRight>
+source: "Right language"
+target: "右侧语言"
+status: final
+
+<compareLeft>
+source: "Left language"
+target: "左侧语言"
+status: final
+
+<compareEdit>
+source: "Edit"
+target: "编辑"
+status: final
+
+<compareEditing>
+source: "Editing"
+target: "编辑中"
+status: final
+
+<compareListen>
+source: "Edit and monitor this language"
+target: "编辑并监听此语言"
+status: final
+
+<compareSwap>
+source: "Swap sides"
+target: "交换左右语言"
+status: final
+
+<compareDivider>
+source: "Comparison divider · Double-click to center"
+target: "对比分割线 · 双击居中"
+status: final
+
+[Manifest]
+type: label
+
+<name>
+source: "Video localization"
+target: "视频本地化"
+status: final
+
+<category>
+source: "Video"
+target: "视频"
+status: final
+
+<group>
+source: "Localization"
+target: "本地化"
+status: final
+
+<description>
+source: "Compare language versions on a shared timeline"
+target: "在同一条时间轴上对照不同语言的成片"
+status: final

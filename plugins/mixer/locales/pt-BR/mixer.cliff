@@ -1,0 +1,632 @@
+CLIFF 1.2
+namespace: scenotion
+clan: mixer
+source-language: en-US
+target-language: pt-BR
+format: mf2
+
+[Workspace]
+type: label
+
+<mx_mixer>
+source: "Mixer"
+target: "Mixer"
+status: translated
+
+<mx_bus>
+source: "Master"
+target: "Master"
+status: translated
+
+<mx_monitor>
+source: "Monitor processed mic · Use headphones to prevent feedback"
+target: "Monitorar microfone processado · Use fones para evitar microfonia"
+status: translated
+
+<mx_momentary>
+source: "Momentary"
+target: "Momentâneo"
+status: translated
+
+<mx_short>
+source: "Short-term"
+target: "Curto prazo"
+status: translated
+
+<mx_integrated>
+source: "Integrated"
+target: "Integrado"
+status: translated
+
+<mx_resetMeter>
+source: "Reset meters"
+target: "Redefinir medidores"
+status: translated
+
+<mx_ess>
+source: "Ess reduction"
+target: "Redução de sibilância"
+status: translated
+
+<mx_gr>
+source: "Gain reduction"
+target: "Redução de ganho"
+status: translated
+
+<mx_deEss>
+source: "De-esser"
+target: "De-esser"
+status: translated
+
+<mx_dynamics>
+source: "Dynamics"
+target: "Dinâmica"
+status: translated
+
+<mx_eq>
+source: "EQ"
+target: "EQ"
+status: translated
+
+<mx_pan>
+source: "Pan"
+target: "Panorama"
+status: translated
+
+<mx_normalize>
+source: "Normalize"
+target: "Normalizar"
+status: translated
+
+<mx_listen>
+source: "Listen to sibilance"
+target: "Ouvir sibilância"
+status: translated
+
+<mx_gate>
+source: "Gate"
+target: "Noise gate"
+status: translated
+
+<mx_compressor>
+source: "Compressor"
+target: "Compressor"
+status: translated
+
+<mx_limiter>
+source: "Limiter"
+target: "Limiter"
+status: translated
+
+<mx_trim>
+source: "Gain"
+target: "Ganho"
+status: translated
+
+<mx_frequency>
+source: "Frequency"
+target: "Frequência"
+status: translated
+
+<mx_amount>
+source: "Amount"
+target: "Quantidade"
+status: translated
+
+<mx_range>
+source: "Band"
+target: "Banda"
+status: translated
+
+<mx_narrow>
+source: "Narrow"
+target: "Estreito"
+status: translated
+
+<mx_wide>
+source: "Wide"
+target: "Amplo"
+status: translated
+
+<mx_high>
+source: "High pass"
+target: "Passa-altas"
+status: translated
+
+<mx_response>
+source: "Response"
+target: "Resposta"
+status: translated
+
+<mx_slow>
+source: "Slow"
+target: "Lento"
+status: translated
+
+<mx_medium>
+source: "Medium"
+target: "Médio"
+status: translated
+
+<mx_fast>
+source: "Fast"
+target: "Rápido"
+status: translated
+
+<mx_threshold>
+source: "Threshold"
+target: "Limiar"
+status: translated
+
+<mx_ratio>
+source: "Ratio"
+target: "Taxa de compressão"
+status: translated
+
+<mx_attack>
+source: "Attack"
+target: "Tempo de ataque"
+status: translated
+
+<mx_release>
+source: "Release"
+target: "Tempo de liberação"
+status: translated
+
+<mx_hold>
+source: "Hold"
+target: "Tempo de retenção"
+status: translated
+
+<mx_knee>
+source: "Knee"
+target: "Joelho"
+status: translated
+
+<mx_dry>
+source: "Dry mix"
+target: "Sinal seco"
+status: translated
+
+<mx_makeup>
+source: "Makeup"
+target: "Ganho de compensação"
+status: translated
+
+<mx_floor>
+source: "Gate threshold"
+target: "Limiar do gate"
+status: translated
+
+<mx_ceiling>
+source: "Ceiling"
+target: "Teto"
+status: translated
+
+<mx_mono>
+source: "Panning requires stereo output. Switch to stereo in project settings."
+target: "O pan exige saída estéreo. Mude para estéreo nas configurações do projeto."
+status: translated
+
+<mx_depth>
+source: "Depth"
+target: "Profundidade"
+status: translated
+
+<mx_width>
+source: "Width"
+target: "Largura"
+status: translated
+
+<mx_rotation>
+source: "Rotation"
+target: "Rotação"
+status: translated
+
+<mx_stereo>
+source: "Drag the dot. Depth uses stereo distance attenuation."
+target: "Arraste o ponto. A profundidade usa atenuação por distância estéreo."
+status: translated
+
+<mx_adaptive>
+source: "Smoothly correct recent loudness by up to ±12 dB."
+target: "Corrija suavemente a sonoridade recente em até ±12 dB."
+status: translated
+
+<mx_name>
+source: "Global preset name"
+target: "Nome da predefinição global"
+status: translated
+
+<mx_replace>
+source: "Replace this global preset? Existing tracks will keep their settings."
+target: "Substituir esta predefinição global? As faixas existentes manterão suas configurações."
+status: translated
+
+<mx_saved>
+source: "Saved to the global library"
+target: "Salvo na biblioteca global"
+status: translated
+
+<mx_vo>
+source: "Speech preset"
+target: "Predefinição de fala"
+status: translated
+
+<mx_loudness>
+source: "Loudness statistics"
+target: "Estatísticas de sonoridade"
+status: translated
+
+<mx_solo>
+source: "Solo · Monitor only"
+target: "Solo · Apenas monitoramento"
+status: translated
+
+<mx_chain>
+source: "Effect presets"
+target: "Predefinições de efeitos"
+status: translated
+
+<mx_library>
+source: "Load global preset"
+target: "Carregar predefinição global"
+status: translated
+
+<mx_saveAs>
+source: "Save preset"
+target: "Salvar predefinição"
+status: translated
+
+<mx_applied>
+source: "Applied"
+target: "Aplicado"
+status: translated
+
+<mx_enableEffects>
+source: "Enable effects"
+target: "Ativar efeitos"
+status: translated
+
+<mx_disableEffects>
+source: "Disable effects"
+target: "Desativar efeitos"
+status: translated
+
+<mx_enableEffect>
+source: "Enable effect"
+target: "Ativar efeito"
+status: translated
+
+<mx_disableEffect>
+source: "Disable effect"
+target: "Desativar efeito"
+status: translated
+
+<mx_effectDisabled>
+source: "Disabled"
+target: "Desativado"
+status: translated
+
+<mx_reset>
+source: "Reset parameters"
+target: "Redefinir parâmetros"
+status: translated
+
+<ps_loudness>
+source: "Audio & loudness"
+target: "Áudio e sonoridade"
+status: translated
+
+<ps_standard>
+source: "Loudness standard"
+target: "Padrão de sonoridade"
+status: translated
+
+<ps_target>
+source: "Target loudness (LUFS)"
+target: "Sonoridade alvo (LUFS)"
+status: translated
+
+<ps_targetRange>
+source: "Enter a target loudness between −40 and −5 LUFS."
+target: "Insira uma sonoridade alvo entre −40 e −5 LUFS."
+status: translated
+
+<ps_audioNote>
+source: "Set the target loudness independently of the measurement standard. Enable normalization in the mixer."
+target: "Defina a sonoridade alvo independentemente do padrão de medição. Ative a normalização no mixer."
+status: translated
+
+<mx_dynamic>
+source: "Dynamic EQ · Δ sets the maximum cut in dB. Set to 0 to disable. T sets the threshold in dB."
+target: "EQ dinâmico · Δ define o corte máximo em dB. Use 0 para desativar. T define o limiar em dB."
+status: translated
+
+<mx_volume>
+source: "Volume"
+target: "Volume"
+status: translated
+
+<mx_retry>
+source: "Retry"
+target: "Tentar novamente"
+status: translated
+
+<mx_restoreEdit>
+source: "Revert edits"
+target: "Reverter edições"
+status: translated
+
+<mx_detachEdit>
+source: "Open effect in a separate window"
+target: "Abrir efeito em janela separada"
+status: translated
+
+<mx_popupBlocked>
+source: "Allow pop-ups for this site to open a separate effect window."
+target: "Permita pop-ups neste site para abrir uma janela separada do efeito."
+status: translated
+
+<mx_add>
+source: "Add effect"
+target: "Adicionar efeito"
+status: translated
+
+<mx_builtin>
+source: "Built-in effects"
+target: "Efeitos integrados"
+status: translated
+
+<mx_savedPresets>
+source: "Saved presets"
+target: "Predefinições salvas"
+status: translated
+
+<mx_deEssDescription>
+source: "Soften harsh S and SH sounds in speech."
+target: "Suavize sons S e SH agressivos na fala."
+status: translated
+
+<mx_dynamicsDescription>
+source: "Tame loud peaks and reduce background noise."
+target: "Controle picos altos e reduza o ruído de fundo."
+status: translated
+
+<mx_eqDescription>
+source: "Boost or cut frequency ranges to shape the tone."
+target: "Realce ou atenue faixas de frequência para moldar o tom."
+status: translated
+
+<mx_panDescription>
+source: "Position sound and adjust stereo width."
+target: "Posicione o som e ajuste a largura estéreo."
+status: translated
+
+<mx_normalizeDescription>
+source: "Smoothly adjust loudness toward the project target."
+target: "Ajuste suavemente a sonoridade à meta do projeto."
+status: translated
+
+<mx_remove>
+source: "Remove effect"
+target: "Remover efeito"
+status: translated
+
+<mx_reorder>
+source: "Drag or use arrow keys to reorder"
+target: "Arraste ou use as setas para reordenar"
+status: translated
+
+<mx_list>
+source: "Effects"
+target: "Efeitos"
+status: translated
+
+<mx_expander>
+source: "Expander"
+target: "Expansor"
+status: translated
+
+<mx_gateRange>
+source: "Range"
+target: "Intervalo"
+status: translated
+
+<mx_gateRatio>
+source: "Ratio"
+target: "Proporção"
+status: translated
+
+<mx_gateAttack>
+source: "Attack"
+target: "Tempo de ataque"
+status: translated
+
+<mx_gateHold>
+source: "Hold"
+target: "Tempo de retenção"
+status: translated
+
+<mx_gateRelease>
+source: "Release"
+target: "Tempo de liberação"
+status: translated
+
+<mx_limitAttack>
+source: "Attack"
+target: "Tempo de ataque"
+status: translated
+
+<mx_limitHold>
+source: "Hold"
+target: "Tempo de retenção"
+status: translated
+
+<mx_limitRelease>
+source: "Release"
+target: "Tempo de liberação"
+status: translated
+
+<mx_input>
+source: "Input"
+target: "Entrada"
+status: translated
+
+<mx_output>
+source: "Output"
+target: "Saída"
+status: translated
+
+<mx_spread>
+source: "Spread"
+target: "Dispersão"
+status: translated
+
+<mx_extend>
+source: "Extension"
+target: "Extensão"
+status: translated
+
+<mx_gain>
+source: "Gain"
+target: "Ganho"
+status: translated
+
+<mx_quality>
+source: "Quality factor"
+target: "Fator de qualidade"
+status: translated
+
+<mx_lr>
+source: "Left / right"
+target: "Esquerda / direita"
+status: translated
+
+<mx_region>
+source: "Frequency range"
+target: "Faixa de frequência"
+status: translated
+
+<mx_ab>
+source: "Copy A to B"
+target: "Copiar A para B"
+status: translated
+
+<mx_key>
+source: "Sidechain"
+target: "Sidechain"
+status: translated
+
+<mx_keyListen>
+source: "Listen"
+target: "Ouvir"
+status: translated
+
+<mx_internal>
+source: "Internal"
+target: "Interno"
+status: translated
+
+<mx_peak>
+source: "Bell"
+target: "Sino"
+status: translated
+
+<mx_lowShelf>
+source: "Low shelf"
+target: "Filtro de prateleira de graves"
+status: translated
+
+<mx_highShelf>
+source: "High shelf"
+target: "Filtro de prateleira de agudos"
+status: translated
+
+<mx_highPass>
+source: "High pass"
+target: "Passa-altas"
+status: translated
+
+<mx_lowPass>
+source: "Low pass"
+target: "Passa-baixas"
+status: translated
+
+<mx_eqType>
+source: "EQ type"
+target: "Tipo de EQ"
+status: translated
+
+<mx_digital>
+source: "Digital"
+target: "Digital"
+status: translated
+
+<mx_ssl4k>
+source: "SSL 4K"
+target: "SSL 4K"
+status: translated
+
+<mx_nevev>
+source: "Neve V"
+target: "Neve V"
+status: translated
+
+<mx_focusrite>
+source: "Focusrite"
+target: "Focusrite"
+status: translated
+
+<mx_variable>
+source: "Proportional Q"
+target: "Q proporcional"
+status: translated
+
+<mx_fixed>
+source: "Constant Q"
+target: "Q constante"
+status: translated
+
+<mx_perspective>
+source: "Perspective view (stereo output)"
+target: "Vista em perspectiva (saída estéreo)"
+status: translated
+
+<pluginShot_equalizer>
+source: "Six-band equalizer and frequency response"
+target: "Equalizador de seis bandas e resposta de frequência"
+status: translated
+
+<pluginShot_mixer>
+source: "Track levels and effects during playback"
+target: "Níveis e efeitos de faixa durante a reprodução"
+status: translated
+
+<pluginAbout_audio>
+source: "Click an **audio track header** to open the mixer. Solo a track, set gain and pan, then bypass the EQ or dynamics processor to compare the result. Set the project target under **Audio & loudness**."
+target: "Clique no **cabeçalho de uma faixa de áudio** para abrir o mixer. Solo uma faixa, ajuste ganho e pan e ignore o EQ ou processador de dinâmica para comparar. Defina a meta em **Áudio e sonoridade**."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Audio track extensions"
+target: "Extensões de faixas de áudio"
+status: translated
+
+<category>
+source: "Audio"
+target: "Áudio"
+status: translated
+
+<group>
+source: "Production"
+target: "Produção"
+status: translated
+
+<description>
+source: "Balance voice, source audio and music while watching levels"
+target: "Equilibrar voz, áudio de origem e música monitorando níveis"
+status: translated

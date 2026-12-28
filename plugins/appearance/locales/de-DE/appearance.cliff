@@ -1,0 +1,142 @@
+CLIFF 1.2
+namespace: scenotion
+clan: appearance
+source-language: en-US
+target-language: de-DE
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_dark>
+source: "Dark theme with raised panels"
+target: "Dunkles Design mit erhöhten Panels"
+status: translated
+
+<pluginShot_light>
+source: "Light theme with flat panels"
+target: "Helles Design mit flachen Panels"
+status: translated
+
+<pluginShot_style>
+source: "Style preview in Preferences"
+target: "Stilvorschau in den Einstellungen"
+status: translated
+
+<pluginAbout_appearance>
+source: "Drag a **panel header** to a highlighted area to swap or dock panels. Choose a theme, shadows and motion in **Preferences → Style**. Remap keys in **Help → Keyboard shortcuts**. Disabling this plugin opens projects in the Motion Canvas editor."
+target: "Ziehe einen **Panel-Kopf** in einen hervorgehobenen Bereich, um Panels zu tauschen oder anzudocken. Wähle Design, Schatten und Bewegung unter **Einstellungen → Stil**. Belege Tasten unter **Hilfe → Tastenkürzel** neu. Wenn du dieses Plugin deaktivierst, öffnen sich Projekte im Motion-Canvas-Editor."
+status: translated
+
+<style_density>
+source: "Control density"
+target: "Bedienelementdichte"
+status: translated
+
+<style_compact>
+source: "Compact"
+target: "Kompakt"
+status: translated
+
+<style_comfortable>
+source: "Comfortable"
+target: "Komfortabel"
+status: translated
+
+<style_cards>
+source: "Panel style"
+target: "Panel-Stil"
+status: translated
+
+<style_raised>
+source: "Raised"
+target: "Erhöht"
+status: translated
+
+<style_flat>
+source: "Flat"
+target: "Flach"
+status: translated
+
+<style_inspectorSide>
+source: "Inspector position"
+target: "Inspektorposition"
+status: translated
+
+<style_right>
+source: "Right"
+target: "Rechts"
+status: translated
+
+<style_left>
+source: "Left"
+target: "Links"
+status: translated
+
+<style_controls>
+source: "Header controls"
+target: "Kopfzeilen-Steuerung"
+status: translated
+
+<style_start>
+source: "Default order"
+target: "Standardreihenfolge"
+status: translated
+
+<style_end>
+source: "Reverse order"
+target: "Umgekehrte Reihenfolge"
+status: translated
+
+<style_keys>
+source: "Keyboard layout"
+target: "Tastaturbelegung"
+status: translated
+
+<style_resolve>
+source: "Scenotion default"
+target: "Scenotion-Standard"
+status: translated
+
+<style_classic>
+source: "Classic"
+target: "Klassisch"
+status: translated
+
+<style_maximize>
+source: "Maximize panel"
+target: "Panel maximieren"
+status: translated
+
+<style_doubleClick>
+source: "Double-click header"
+target: "Kopfzeile doppelklicken"
+status: translated
+
+<style_disabled>
+source: "Disabled"
+target: "Deaktiviert"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Appearance"
+target: "Darstellung"
+status: translated
+
+<category>
+source: "Interface"
+target: "Oberfläche"
+status: translated
+
+<group>
+source: "Workspace"
+target: "Arbeitsbereich"
+status: translated
+
+<description>
+source: "Arrange panels, controls and shortcuts around your workflow"
+target: "Ordne Panels, Bedienelemente und Kürzel passend zu deinem Arbeitsablauf an"
+status: translated

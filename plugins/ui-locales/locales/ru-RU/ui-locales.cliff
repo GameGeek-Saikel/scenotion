@@ -1,0 +1,52 @@
+CLIFF 1.2
+namespace: scenotion
+clan: ui-locales
+source-language: en-US
+target-language: ru-RU
+format: mf2
+
+[Workspace]
+type: label
+
+<lib_lang>
+source: "Interface language"
+target: "Язык интерфейса"
+status: translated
+
+<pluginShot_language>
+source: "Importing a project UI dictionary"
+target: "Импорт словаря интерфейса проекта"
+status: translated
+
+<pluginAbout_ui>
+source: "Choose the editor language in **Preferences → General**. Import a CLIFF dictionary under **Project UI translations** for this project. Missing labels fall back to Simplified Chinese. Captions and narration stay in their original languages."
+target: "Выберите язык редактора в разделе **Настройки → Общие**. Импортируйте словарь CLIFF в разделе **Переводы интерфейса проекта** для этого проекта. Отсутствующие подписи отображаются на китайском языке (упрощённом). Субтитры и озвучка сохраняют исходные языки."
+status: translated
+
+<ps_uiLanguages>
+source: "Project UI translations"
+target: "Переводы интерфейса проекта"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Interface languages"
+target: "Языки интерфейса"
+status: translated
+
+<category>
+source: "Interface"
+target: "Интерфейс"
+status: translated
+
+<group>
+source: "Localization"
+target: "Локализация"
+status: translated
+
+<description>
+source: "Choose an editor language and import project UI translations"
+target: "Выбрать язык редактора и импортировать переводы интерфейса проекта"
+status: translated

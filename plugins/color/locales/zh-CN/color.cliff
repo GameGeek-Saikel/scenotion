@@ -1,0 +1,817 @@
+CLIFF 1.2
+namespace: scenotion
+clan: color
+source-language: en-US
+target-language: zh-CN
+format: mf2
+
+[Workspace]
+type: label
+
+<ps_color>
+source: "Color management"
+target: "色彩管理"
+status: final
+
+<ps_gamut>
+source: "Working primaries"
+target: "工作色域"
+status: final
+
+<ps_hdrMode>
+source: "Working dynamic range"
+target: "工作动态范围"
+status: final
+
+<ps_defaultSpace>
+source: "Untagged input space"
+target: "无标签素材默认色彩空间"
+status: final
+
+<ps_sourceTransfer>
+source: "Input transfer"
+target: "输入传递函数"
+status: final
+
+<ps_defaultRange>
+source: "Untagged input transfer"
+target: "无标签素材默认传递函数"
+status: final
+
+<ps_outputRange>
+source: "Output transfer"
+target: "导出传递函数"
+status: final
+
+<ps_detectColor>
+source: "Auto"
+target: "自动识别"
+status: final
+
+<ps_wideNote>
+source: "SDR displays use tone mapping. PQ and HLG exports require HEVC Main 10 or ProRes. Automatic output uses sRGB for SDR and working primaries for HDR."
+target: "SDR 屏幕预览使用色调映射。PQ 和 HLG 导出需使用 HEVC Main 10 或 ProRes。自动导出时，SDR 使用 sRGB，HDR 沿用工作色域。"
+status: final
+
+<ps_autoOutput>
+source: "Automatic"
+target: "自动"
+status: final
+
+<ps_managedLut>
+source: "LUTs operate on working RGB values. HDR uses PQ with 203 nit graphics white."
+target: "LUT 作用于工作空间 RGB 数值。HDR 工作曲线为 PQ，图文白为 203 尼特。"
+status: final
+
+<ps_space>
+source: "Input color space"
+target: "输入色彩空间"
+status: final
+
+<ps_lut>
+source: "Conversion LUT"
+target: "转换 LUT"
+status: final
+
+<ps_lutMix>
+source: "LUT strength (%)"
+target: "LUT 强度 (%)"
+status: final
+
+<ps_importLut>
+source: "Import 3D LUT"
+target: "导入 3D LUT"
+status: final
+
+<ps_chooseLut>
+source: "Choose a .cube file"
+target: "选择 .cube 文件"
+status: final
+
+<ps_warm>
+source: "Warm"
+target: "暖调"
+status: final
+
+<ps_bw>
+source: "Monochrome"
+target: "黑白"
+status: final
+
+<ps_contrast>
+source: "Contrast"
+target: "增强对比度"
+status: final
+
+<ps_badLut>
+source: "Check the .cube size, domain and data."
+target: "请检查 .cube 文件中的 LUT 阶数、输入范围和数据。"
+status: final
+
+<pluginShot_grading>
+source: "Nodes, color wheels, curves and RGB parade"
+target: "节点、色轮、曲线与 RGB 分量图"
+status: final
+
+<pluginShot_color>
+source: "Project color spaces and 3D LUT settings"
+target: "项目色彩空间与 3D LUT 设置"
+status: final
+
+<pluginAbout_color>
+source: "Open **Color** and choose a shot in the clip strip. Combine wheels, curves and LUTs in serial nodes, then check exposure and color balance on the scopes. Switch to **Timeline** to grade all shots. Set working and output spaces in **Color management**."
+target: "打开**调色**，在缩略图栏中选择镜头。在串行节点中组合使用色轮、曲线和 LUT，再通过示波器检查曝光和色彩平衡。切换到**时间轴**，即可统一调整所有镜头的色彩。在**色彩管理**中设置工作色彩空间和输出色彩空间。"
+status: final
+
+<ps_adobeOutput>
+source: "Adobe RGB (1998) · untagged primaries"
+target: "Adobe RGB (1998) · 无原色标签"
+status: final
+
+<ps_outputSpace>
+source: "Export color space"
+target: "导出色彩空间"
+status: final
+
+<ps_sourceColors>
+source: "Source primaries, transfer and matrix"
+target: "素材原色、传递函数与矩阵"
+status: final
+
+<ps_unspecified>
+source: "Unspecified"
+target: "未标注"
+status: final
+
+<cgPage>
+source: "Color"
+target: "调色"
+status: final
+
+<cgPrimary>
+source: "Primary correction"
+target: "一级校色"
+status: final
+
+<cgWheels>
+source: "Color wheels"
+target: "色轮"
+status: final
+
+<cgSliders>
+source: "Sliders"
+target: "滑杆"
+status: final
+
+<cgResetPrimary>
+source: "Reset primary correction"
+target: "重置一级校色"
+status: final
+
+<cg_lift>
+source: "Lift"
+target: "暗部"
+status: final
+
+<cg_gamma>
+source: "Gamma"
+target: "中灰"
+status: final
+
+<cg_gain>
+source: "Gain"
+target: "亮部"
+status: final
+
+<cg_offset>
+source: "Offset"
+target: "偏移"
+status: final
+
+<cg_temperature>
+source: "Temp"
+target: "色温"
+status: final
+
+<cg_tint>
+source: "Tint"
+target: "色调"
+status: final
+
+<cg_exposure>
+source: "Exposure"
+target: "曝光"
+status: final
+
+<cg_contrast>
+source: "Contrast"
+target: "对比度"
+status: final
+
+<cg_pivot>
+source: "Pivot"
+target: "轴心"
+status: final
+
+<cg_vibrance>
+source: "Vibrance"
+target: "色彩增强"
+status: final
+
+<cg_shadows>
+source: "Shadows"
+target: "阴影"
+status: final
+
+<cg_highlights>
+source: "Highlights"
+target: "高光"
+status: final
+
+<cg_saturation>
+source: "Saturation"
+target: "饱和度"
+status: final
+
+<cg_hue>
+source: "Hue"
+target: "色相"
+status: final
+
+<cg_lightness>
+source: "Lightness"
+target: "明度"
+status: final
+
+<cg_softness>
+source: "Softness"
+target: "柔化"
+status: final
+
+<cgDrag>
+source: "Drag to adjust, hold Shift for finer control"
+target: "左右拖动调整，按住 Shift 微调"
+status: final
+
+<cgWheelHint>
+source: "Drag to change color. Hold Shift for fine control or double-click to center."
+target: "拖动偏色，按住 Shift 微调，双击回到中心。"
+status: final
+
+<cgReset>
+source: "Reset"
+target: "重置"
+status: final
+
+<cgScopes>
+source: "Scopes"
+target: "示波器"
+status: final
+
+<cg_wave>
+source: "Waveform"
+target: "波形图"
+status: final
+
+<cg_parade>
+source: "RGB parade"
+target: "RGB 分量图"
+status: final
+
+<cg_vector>
+source: "Vectorscope"
+target: "矢量图"
+status: final
+
+<cg_histogram>
+source: "Histogram"
+target: "直方图"
+status: final
+
+<cg_curves>
+source: "Curves"
+target: "曲线"
+status: final
+
+<cg_hsl>
+source: "HSL"
+target: "HSL"
+status: final
+
+<cg_key>
+source: "Qualifier"
+target: "限定器"
+status: final
+
+<cg_window>
+source: "Window"
+target: "窗口"
+status: final
+
+<cgRemovePoint>
+source: "Remove point"
+target: "移除控制点"
+status: final
+
+<cgResetCurve>
+source: "Reset this curve"
+target: "重置当前曲线"
+status: final
+
+<cgCurveHint>
+source: "Click to add a point. Drag to move it or select it and press Delete."
+target: "单击添加控制点，拖动调整，选中后按 Delete 移除。"
+status: final
+
+<cg_red>
+source: "Red"
+target: "红色"
+status: final
+
+<cg_orange>
+source: "Orange"
+target: "橙色"
+status: final
+
+<cg_yellow>
+source: "Yellow"
+target: "黄色"
+status: final
+
+<cg_green>
+source: "Green"
+target: "绿色"
+status: final
+
+<cg_cyan>
+source: "Cyan"
+target: "青色"
+status: final
+
+<cg_blue>
+source: "Blue"
+target: "蓝色"
+status: final
+
+<cg_purple>
+source: "Purple"
+target: "紫色"
+status: final
+
+<cg_magenta>
+source: "Magenta"
+target: "品红"
+status: final
+
+<cgResetBands>
+source: "Reset all HSL bands"
+target: "重置所有 HSL 色带"
+status: final
+
+<cgEllipse>
+source: "Ellipse"
+target: "椭圆"
+status: final
+
+<cgRectangle>
+source: "Rectangle"
+target: "矩形"
+status: final
+
+<cgPick>
+source: "Pick color"
+target: "吸管选色"
+status: final
+
+<cgPickHint>
+source: "Pick a color in the viewer"
+target: "在画面中取色"
+status: final
+
+<cgInvert>
+source: "Invert selection"
+target: "反选"
+status: final
+
+<cgMatte>
+source: "Show matte"
+target: "显示选区"
+status: final
+
+<cgWindowHint>
+source: "Choose a shape, then drag it in the viewer to move it. Drag a corner to resize."
+target: "选择形状后，可在监看器内拖动窗口，拖动角点调整大小。"
+status: final
+
+<cgKeyHint>
+source: "Pick a color in the viewer to limit this node to similar colors."
+target: "用吸管在监看器中取色，让当前节点只调整相近的颜色。"
+status: final
+
+<cg_x>
+source: "Center X"
+target: "水平中心"
+status: final
+
+<cg_y>
+source: "Center Y"
+target: "垂直中心"
+status: final
+
+<cg_width>
+source: "Width"
+target: "宽度"
+status: final
+
+<cg_height>
+source: "Height"
+target: "高度"
+status: final
+
+<cg_feather>
+source: "Feather"
+target: "羽化"
+status: final
+
+<cgNodes>
+source: "Nodes"
+target: "节点"
+status: final
+
+<cgNode>
+source: "Node"
+target: "节点"
+status: final
+
+<cgClip>
+source: "Clip"
+target: "片段"
+status: final
+
+<cgTimeline>
+source: "Timeline"
+target: "时间轴"
+status: final
+
+<cgEnable>
+source: "Enable node"
+target: "启用节点"
+status: final
+
+<cgName>
+source: "Node name"
+target: "节点名称"
+status: final
+
+<cgCopy>
+source: "Copy grade"
+target: "复制整组调色"
+status: final
+
+<cgPaste>
+source: "Paste grade"
+target: "粘贴整组调色"
+status: final
+
+<cgMix>
+source: "Strength"
+target: "节点强度"
+status: final
+
+<cgAdd>
+source: "Add node"
+target: "添加节点"
+status: final
+
+<cgEarlier>
+source: "Move earlier"
+target: "前移节点"
+status: final
+
+<cgLater>
+source: "Move later"
+target: "后移节点"
+status: final
+
+<cgResetNode>
+source: "Reset node"
+target: "重置节点"
+status: final
+
+<cgRemoveNode>
+source: "Remove node"
+target: "移除节点"
+status: final
+
+<cgGallery>
+source: "Gallery"
+target: "画廊"
+status: final
+
+<cgLuts>
+source: "LUTs"
+target: "LUT 库"
+status: final
+
+<cgGrab>
+source: "Grab still"
+target: "抓取静帧"
+status: final
+
+<cgNoStills>
+source: "Grab a still to compare shots or reuse a grade."
+target: "抓取静帧，用于对照画面或套用调色。"
+status: final
+
+<cgCompareStill>
+source: "Wipe with still"
+target: "静帧划像对比"
+status: final
+
+<cgApplyStill>
+source: "Apply saved grade"
+target: "套用静帧调色"
+status: final
+
+<cgRemoveStill>
+source: "Remove from gallery"
+target: "从画廊移除"
+status: final
+
+<cgNoLut>
+source: "No LUT"
+target: "无 LUT"
+status: final
+
+<cgLutMix>
+source: "LUT mix"
+target: "LUT 强度"
+status: final
+
+<cgMissing>
+source: "This clip is no longer on the timeline."
+target: "时间轴上已找不到该片段。"
+status: final
+
+<cgBypass>
+source: "Bypass clip and timeline grades"
+target: "旁路片段与时间轴调色"
+status: final
+
+<cgWipe>
+source: "Drag to compare"
+target: "拖动对比"
+status: final
+
+<cgBefore>
+source: "Before grading"
+target: "调色前"
+status: final
+
+<cgEmpty>
+source: "Add a visible video clip to begin grading."
+target: "请先在视频页添加片段，或显示已有视频轨道。"
+status: final
+
+<cgLibrary>
+source: "Gallery and LUTs"
+target: "画廊与 LUT 库"
+status: final
+
+<cgLocked>
+source: "Track locked"
+target: "轨道已锁定"
+status: final
+
+<cgDisabled>
+source: "Node bypassed"
+target: "节点已旁路"
+status: final
+
+<cgGap>
+source: "No clip at playhead"
+target: "播放头处没有片段"
+status: final
+
+<cgNoSample>
+source: "No usable frame at the playhead."
+target: "播放头处没有可用于取样的画面。"
+status: final
+
+<cgAuto>
+source: "Auto color from current frame"
+target: "根据当前帧自动校色"
+status: final
+
+<cgWhite>
+source: "White balance picker"
+target: "白平衡吸管"
+status: final
+
+<cgWhiteHint>
+source: "Pick a neutral gray or white area"
+target: "在画面中点选灰色或白色的中性区域"
+status: final
+
+<cgNeutral>
+source: "Pick a lighter neutral area for white balance."
+target: "请选取亮度更高的中性区域校正白平衡。"
+status: final
+
+<cgBars>
+source: "Primary bars"
+target: "一级校色条"
+status: final
+
+<cgCurveType>
+source: "Curve type"
+target: "曲线类型"
+status: final
+
+<cg_custom>
+source: "Custom"
+target: "自定义"
+status: final
+
+<cg_hueHue>
+source: "Hue vs Hue"
+target: "色相对色相"
+status: final
+
+<cg_hueSat>
+source: "Hue vs Sat"
+target: "色相对饱和度"
+status: final
+
+<cg_hueLum>
+source: "Hue vs Lum"
+target: "色相对亮度"
+status: final
+
+<cg_lumSat>
+source: "Lum vs Sat"
+target: "亮度对饱和度"
+status: final
+
+<cg_satSat>
+source: "Sat vs Sat"
+target: "饱和度对饱和度"
+status: final
+
+<cg_satLum>
+source: "Sat vs Lum"
+target: "饱和度对亮度"
+status: final
+
+<cgCurvePick>
+source: "Pick a range in the viewer"
+target: "在画面中选取范围"
+status: final
+
+<cgPickRange>
+source: "Pick a color or add a point"
+target: "吸管选色或添加控制点"
+status: final
+
+<cgInput>
+source: "Input"
+target: "输入"
+status: final
+
+<cgOutput>
+source: "Output"
+target: "输出"
+status: final
+
+<cgCenter>
+source: "Center"
+target: "中心"
+status: final
+
+<cgRadius>
+source: "Radius"
+target: "半宽"
+status: final
+
+<cgLow>
+source: "Low"
+target: "低区"
+status: final
+
+<cgHigh>
+source: "High"
+target: "高区"
+status: final
+
+<cgBandHint>
+source: "Drag the range or either edge. Hold Shift for fine control."
+target: "拖动色带或两端调节范围，按住 Shift 微调。"
+status: final
+
+<cgAddSample>
+source: "Add to selection"
+target: "增加取样"
+status: final
+
+<cgSubtractSample>
+source: "Subtract from selection"
+target: "减去取样"
+status: final
+
+<cgRemoveSample>
+source: "Remove selected sample"
+target: "移除当前取样"
+status: final
+
+<cgRefine>
+source: "Matte finesse"
+target: "蒙版优化"
+status: final
+
+<cg_denoise>
+source: "Denoise"
+target: "降噪"
+status: final
+
+<cg_black>
+source: "Clean black"
+target: "净化黑场"
+status: final
+
+<cg_white>
+source: "Clean white"
+target: "净化白场"
+status: final
+
+<cg_blur>
+source: "Blur radius"
+target: "模糊半径"
+status: final
+
+<cgLock>
+source: "Lock node"
+target: "锁定节点"
+status: final
+
+<cgUnlock>
+source: "Unlock node"
+target: "解锁节点"
+status: final
+
+<cgNodeLocked>
+source: "Node locked"
+target: "节点已锁定"
+status: final
+
+<cgRename>
+source: "Node label"
+target: "节点标签"
+status: final
+
+<cgDisable>
+source: "Disable node"
+target: "停用节点"
+status: final
+
+<cgSerial>
+source: "Add serial node"
+target: "添加串行节点"
+status: final
+
+<cgBeforeNode>
+source: "Add serial node before"
+target: "在前面添加串行节点"
+status: final
+
+<cgDuplicate>
+source: "Duplicate node"
+target: "复制当前节点"
+status: final
+
+<cgSecondary>
+source: "Secondary correction"
+target: "二级校色"
+status: final
+
+[Manifest]
+type: label
+
+<name>
+source: "Color management"
+target: "色彩管理"
+status: final
+
+<category>
+source: "Video"
+target: "视频"
+status: final
+
+<group>
+source: "Media processing"
+target: "媒体处理"
+status: final
+
+<description>
+source: "Grade individual shots and match the timeline"
+target: "逐镜头校色，再为整条时间轴统一风格"
+status: final

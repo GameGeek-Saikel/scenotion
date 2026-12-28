@@ -1,0 +1,152 @@
+CLIFF 1.2
+namespace: scenotion
+clan: formats
+source-language: en-US
+target-language: ko-KR
+format: mf2
+
+[Workspace]
+type: label
+
+<ps_codecs>
+source: "Hardware & codecs"
+target: "하드웨어 및 코덱"
+status: translated
+
+<ps_videoFormat>
+source: "MP4 video codec"
+target: "MP4 비디오 코덱"
+status: translated
+
+<ps_exportEncoder>
+source: "Export encoder"
+target: "내보내기 인코더"
+status: translated
+
+<ps_exportDecoder>
+source: "Export decoder"
+target: "내보내기 디코더"
+status: translated
+
+<ps_previewDecoder>
+source: "Timeline decoder"
+target: "타임라인 디코더"
+status: translated
+
+<ps_importDecoder>
+source: "Import decoder"
+target: "가져오기 디코더"
+status: translated
+
+<ps_importEncoder>
+source: "Import encoder"
+target: "가져오기 인코더"
+status: translated
+
+<ps_proxyDecoder>
+source: "Proxy decoder"
+target: "프록시 디코더"
+status: translated
+
+<ps_proxyEncoder>
+source: "Proxy encoder"
+target: "프록시 인코더"
+status: translated
+
+<ps_browser>
+source: "Automatic (browser)"
+target: "자동(브라우저)"
+status: translated
+
+<ps_software>
+source: "Software (CPU)"
+target: "소프트웨어(CPU)"
+status: translated
+
+<ps_probing>
+source: "Checking devices"
+target: "장치 확인 중"
+status: translated
+
+<ps_refresh>
+source: "Rescan"
+target: "다시 검색"
+status: translated
+
+<ps_intermediate>
+source: "Import and proxy creation · H.264 output"
+target: "가져오기 및 프록시 생성 · H.264 출력"
+status: translated
+
+<ps_codecNote>
+source: "Available hardware encoders depend on the GPU, driver and FFmpeg build."
+target: "사용 가능한 하드웨어 인코더는 GPU, 드라이버, FFmpeg 빌드에 따라 달라집니다."
+status: translated
+
+<ps_probeFailed>
+source: "Hardware scan failed. Check FFmpeg and rescan."
+target: "하드웨어 검색에 실패했습니다. FFmpeg를 확인하고 다시 검색하세요."
+status: translated
+
+<ps_decodeFailed>
+source: "Video decoding failed. Check the GPU or select software decoding in Project Settings → Video codecs."
+target: "비디오 디코딩에 실패했습니다. GPU를 확인하거나 프로젝트 설정 → 비디오 코덱에서 소프트웨어 디코딩을 선택하세요."
+status: translated
+
+<ps_transcodeFailed>
+source: "The selected device could not transcode this clip. Check the format and GPU or choose software codecs."
+target: "선택한 장치가 이 클립을 트랜스코딩하지 못했습니다. 형식과 GPU를 확인하거나 소프트웨어 코덱을 선택하세요."
+status: translated
+
+<ps_processing>
+source: "Video codecs"
+target: "비디오 코덱"
+status: translated
+
+<pluginShot_formats>
+source: "ProRes 422 editing master in the export workspace"
+target: "내보내기 작업 영역의 ProRes 422 편집 마스터"
+status: translated
+
+<pluginFormatSettings>
+source: "Select GPUs and configure decoding, transcoding and the default encoder. Choose the output format in Delivery."
+target: "GPU를 선택하고 디코딩, 트랜스코딩, 기본 인코더를 설정합니다. 납품에서 출력 형식을 선택합니다."
+status: translated
+
+<pluginAbout_formats>
+source: "In **Export**, choose a container and codec such as HEVC, AV1 or ProRes for the intended delivery. **Cover designer** can also read and write AVIF and JPEG XL images. Existing imports remain available if you disable this plugin."
+target: "**내보내기**에서 납품 목적에 맞는 컨테이너와 HEVC, AV1, ProRes 등의 코덱을 선택합니다. **커버 디자이너**는 AVIF 및 JPEG XL 이미지도 읽고 쓸 수 있습니다. 플러그인을 비활성화해도 기존 가져오기 항목은 유지됩니다."
+status: translated
+
+<pluginExtendedSettings>
+source: "Choose a preset, container and encoder in Delivery. Import detects the file format automatically. Basic formats include MP4 (H.264/AAC), MP3, WAV (PCM) and AAC (.aac or .m4a)."
+target: "납품에서 사전 설정, 컨테이너, 인코더를 선택합니다. 가져오기는 파일 형식을 자동 감지합니다. 기본 형식은 MP4(H.264/AAC), MP3, WAV(PCM), AAC(.aac 또는 .m4a)입니다."
+status: translated
+
+<pluginFormatsOff>
+source: "Enable Format Extensions or use MP4 (H.264/AAC), MP3, WAV (PCM) or AAC (.aac or .m4a)."
+target: "형식 확장 기능을 활성화하거나 MP4(H.264/AAC), MP3, WAV(PCM), AAC(.aac 또는 .m4a)를 사용하세요."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Extended formats"
+target: "확장 형식"
+status: translated
+
+<category>
+source: "Media"
+target: "미디어"
+status: translated
+
+<group>
+source: "Media processing"
+target: "미디어 처리"
+status: translated
+
+<description>
+source: "Add import formats and encoding options for videos and covers"
+target: "비디오 및 커버의 가져오기 형식과 인코딩 옵션 추가"
+status: translated

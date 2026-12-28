@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="392" viewBox="0 0 1200 392" role="img" aria-labelledby="title desc">
+  <title id="title">Scenotion 本地架构</title>
+  <desc id="desc">浏览器编辑器通过本地服务读写项目文件，插件可以向编辑器和服务端注册功能。</desc>
+  <rect width="1200" height="392" fill="#0b1a24" rx="16"/>
+  <g font-family="Segoe UI, Arial, Microsoft YaHei, sans-serif" fill="#eef4f7" font-size="23">
+    <g transform="translate(32 30)">
+      <rect width="336" height="210" rx="12" fill="#122834" stroke="#94d5ff" stroke-opacity=".58"/>
+      <path transform="translate(22 24)" d="M1 3h32v25H1zM1 10h32M15 15l7 4-7 4z" fill="none" stroke="#94d5ff" stroke-width="2.6" stroke-linejoin="round"/>
+      <text x="73" y="50" font-size="29" font-weight="bold">浏览器编辑器</text>
+      <text x="24" y="92" font-family="Consolas, monospace" font-size="22" fill="#94d5ff">editor/</text>
+      <path d="M24 113H312" stroke="#38505d"/>
+      <text x="24" y="151">剪辑时间轴与预览</text>
+      <text x="24" y="185">Motion Canvas 场景</text>
+    </g>
+    <g transform="translate(432 30)">
+      <rect width="336" height="210" rx="12" fill="#122834" stroke="#9de3be" stroke-opacity=".58"/>
+      <path transform="translate(22 24)" d="M1 2h32v11H1zM1 19h32v11H1zM7 7h3M7 24h3" fill="none" stroke="#9de3be" stroke-width="2.6" stroke-linejoin="round"/>
+      <text x="73" y="50" font-size="29" font-weight="bold">本地服务</text>
+      <text x="24" y="92" font-family="Consolas, monospace" font-size="22" fill="#9de3be">server/</text>
+      <path d="M24 113H312" stroke="#38505d"/>
+      <text x="24" y="151">项目读写与渲染队列</text>
+      <text x="24" y="185">FFmpeg 编解码</text>
+    </g>
+    <g transform="translate(832 30)">
+      <rect width="336" height="210" rx="12" fill="#122834" stroke="#ffd58a" stroke-opacity=".58"/>
+      <path transform="translate(22 24)" d="M1 5h12l4 5h16v19H1zM1 15h32" fill="none" stroke="#ffd58a" stroke-width="2.6" stroke-linejoin="round"/>
+      <text x="73" y="50" font-size="29" font-weight="bold">项目目录</text>
+      <text x="24" y="92" font-family="Consolas, monospace" font-size="22" fill="#ffd58a">project.scenotion</text>
+      <path d="M24 113H312" stroke="#38505d"/>
+      <text x="24" y="151">素材与历史版本</text>
+      <text x="24" y="185">代理文件与导出成片</text>
+    </g>
+    <g fill="none" stroke="#aac2cd" stroke-width="3" stroke-linejoin="round">
+      <path d="M379 135h42m-32-10-10 10 10 10m22-20 10 10-10 10"/>
+      <path d="M779 135h42m-32-10-10 10 10 10m22-20 10 10-10 10"/>
+      <path d="M200 282v-30m-10 10 10-10 10 10M600 282v-30m-10 10 10-10 10 10"/>
+    </g>
+    <rect x="32" y="282" width="736" height="80" rx="12" fill="#193630" stroke="#588f79"/>
+    <text x="56" y="331" font-size="25" font-weight="bold" fill="#a9e9c8">插件</text>
+    <text x="185" y="331">分镜、调色、本地化、MCP 接入</text>
+    <g fill="#ffda9b" font-family="Consolas, monospace" font-size="21">
+      <path d="M868 240v104h26m-26-45h26" fill="none" stroke="#af996d" stroke-width="2"/>
+      <text x="910" y="306">Media/ · History/</text>
+      <text x="910" y="351">Cache/ · Exports/</text>
+    </g>
+  </g>
+</svg>

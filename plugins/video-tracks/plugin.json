@@ -1,0 +1,29 @@
+{
+  "id": "scenotion.video-tracks",
+  "name": "视频轨道拓展",
+  "author": "Saikel-Orado-Liu",
+  "category": "视频",
+  "group": "创作工具",
+  "description": "一次调整整轨画面，或统一变换合成结果",
+  "version": "1.0.0",
+  "api": "^1.0.0",
+  "entries": {
+    "render": "src/render.ts"
+  },
+  "optional": {
+    "scenotion.appearance": "^1",
+    "scenotion.ui-locales": "^1",
+    "scenotion.video-locales": "^1",
+    "scenotion.effects": "^1",
+    "scenotion.color": "^1",
+    "scenotion.hardware": "^1"
+  },
+  "icon": "icon.svg",
+  "previews": [
+    "previews/video-tracks.png"
+  ],
+  "builtin": {
+    "key": "videoTracks",
+    "order": 1
+  }
+}

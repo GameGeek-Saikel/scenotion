@@ -1,0 +1,632 @@
+CLIFF 1.2
+namespace: scenotion
+clan: mixer
+source-language: en-US
+target-language: ar-SA
+format: mf2
+
+[Workspace]
+type: label
+
+<mx_mixer>
+source: "Mixer"
+target: "مازج الصوت"
+status: translated
+
+<mx_bus>
+source: "Master"
+target: "الرئيسي"
+status: translated
+
+<mx_monitor>
+source: "Monitor processed mic · Use headphones to prevent feedback"
+target: "مراقبة الميكروفون المعالج · استخدم سماعات لمنع التغذية الراجعة"
+status: translated
+
+<mx_momentary>
+source: "Momentary"
+target: "لحظي"
+status: translated
+
+<mx_short>
+source: "Short-term"
+target: "قصير المدى"
+status: translated
+
+<mx_integrated>
+source: "Integrated"
+target: "متكامل"
+status: translated
+
+<mx_resetMeter>
+source: "Reset meters"
+target: "إعادة تعيين العدادات"
+status: translated
+
+<mx_ess>
+source: "Ess reduction"
+target: "خفض الصفير"
+status: translated
+
+<mx_gr>
+source: "Gain reduction"
+target: "خفض الكسب"
+status: translated
+
+<mx_deEss>
+source: "De-esser"
+target: "مخفّف الصفير"
+status: translated
+
+<mx_dynamics>
+source: "Dynamics"
+target: "الديناميكيات"
+status: translated
+
+<mx_eq>
+source: "EQ"
+target: "معادل الصوت"
+status: translated
+
+<mx_pan>
+source: "Pan"
+target: "توزيع الصوت"
+status: translated
+
+<mx_normalize>
+source: "Normalize"
+target: "تطبيع"
+status: translated
+
+<mx_listen>
+source: "Listen to sibilance"
+target: "الاستماع إلى الصفير"
+status: translated
+
+<mx_gate>
+source: "Gate"
+target: "بوابة الضوضاء"
+status: translated
+
+<mx_compressor>
+source: "Compressor"
+target: "ضاغط"
+status: translated
+
+<mx_limiter>
+source: "Limiter"
+target: "محدّد المستوى"
+status: translated
+
+<mx_trim>
+source: "Gain"
+target: "الكسب"
+status: translated
+
+<mx_frequency>
+source: "Frequency"
+target: "التردد"
+status: translated
+
+<mx_amount>
+source: "Amount"
+target: "المقدار"
+status: translated
+
+<mx_range>
+source: "Band"
+target: "نطاق"
+status: translated
+
+<mx_narrow>
+source: "Narrow"
+target: "ضيق"
+status: translated
+
+<mx_wide>
+source: "Wide"
+target: "واسع"
+status: translated
+
+<mx_high>
+source: "High pass"
+target: "تمرير الترددات العالية"
+status: translated
+
+<mx_response>
+source: "Response"
+target: "الاستجابة"
+status: translated
+
+<mx_slow>
+source: "Slow"
+target: "بطيء"
+status: translated
+
+<mx_medium>
+source: "Medium"
+target: "متوسط"
+status: translated
+
+<mx_fast>
+source: "Fast"
+target: "سريع"
+status: translated
+
+<mx_threshold>
+source: "Threshold"
+target: "العتبة"
+status: translated
+
+<mx_ratio>
+source: "Ratio"
+target: "نسبة الضغط"
+status: translated
+
+<mx_attack>
+source: "Attack"
+target: "زمن الهجوم"
+status: translated
+
+<mx_release>
+source: "Release"
+target: "زمن التحرر"
+status: translated
+
+<mx_hold>
+source: "Hold"
+target: "زمن الثبات"
+status: translated
+
+<mx_knee>
+source: "Knee"
+target: "منحنى الركبة"
+status: translated
+
+<mx_dry>
+source: "Dry mix"
+target: "نسبة الإشارة الأصلية"
+status: translated
+
+<mx_makeup>
+source: "Makeup"
+target: "كسب التعويض"
+status: translated
+
+<mx_floor>
+source: "Gate threshold"
+target: "عتبة البوابة"
+status: translated
+
+<mx_ceiling>
+source: "Ceiling"
+target: "السقف"
+status: translated
+
+<mx_mono>
+source: "Panning requires stereo output. Switch to stereo in project settings."
+target: "يتطلب توزيع الصوت خرجًا مجسمًا. انتقل إلى الاستريو في إعدادات المشروع."
+status: translated
+
+<mx_depth>
+source: "Depth"
+target: "العمق"
+status: translated
+
+<mx_width>
+source: "Width"
+target: "العرض"
+status: translated
+
+<mx_rotation>
+source: "Rotation"
+target: "الدوران"
+status: translated
+
+<mx_stereo>
+source: "Drag the dot. Depth uses stereo distance attenuation."
+target: "اسحب النقطة. يستخدم العمق توهين المسافة المجسم."
+status: translated
+
+<mx_adaptive>
+source: "Smoothly correct recent loudness by up to ±12 dB."
+target: "صحح جهارة الصوت الأخيرة بسلاسة بما يصل إلى ±12 dB."
+status: translated
+
+<mx_name>
+source: "Global preset name"
+target: "اسم الإعداد العام المسبق"
+status: translated
+
+<mx_replace>
+source: "Replace this global preset? Existing tracks will keep their settings."
+target: "هل تريد استبدال هذا الإعداد العام؟ ستحتفظ المسارات الحالية بإعداداتها."
+status: translated
+
+<mx_saved>
+source: "Saved to the global library"
+target: "حُفظ في المكتبة العامة"
+status: translated
+
+<mx_vo>
+source: "Speech preset"
+target: "إعداد الكلام المسبق"
+status: translated
+
+<mx_loudness>
+source: "Loudness statistics"
+target: "إحصاءات الجهارة"
+status: translated
+
+<mx_solo>
+source: "Solo · Monitor only"
+target: "منفرد · للمراقبة فقط"
+status: translated
+
+<mx_chain>
+source: "Effect presets"
+target: "إعدادات التأثيرات المسبقة"
+status: translated
+
+<mx_library>
+source: "Load global preset"
+target: "تحميل إعداد عام"
+status: translated
+
+<mx_saveAs>
+source: "Save preset"
+target: "حفظ الإعداد المسبق"
+status: translated
+
+<mx_applied>
+source: "Applied"
+target: "تم التطبيق"
+status: translated
+
+<mx_enableEffects>
+source: "Enable effects"
+target: "تفعيل التأثيرات"
+status: translated
+
+<mx_disableEffects>
+source: "Disable effects"
+target: "تعطيل التأثيرات"
+status: translated
+
+<mx_enableEffect>
+source: "Enable effect"
+target: "تفعيل التأثير"
+status: translated
+
+<mx_disableEffect>
+source: "Disable effect"
+target: "تعطيل التأثير"
+status: translated
+
+<mx_effectDisabled>
+source: "Disabled"
+target: "معطل"
+status: translated
+
+<mx_reset>
+source: "Reset parameters"
+target: "إعادة تعيين المعلمات"
+status: translated
+
+<ps_loudness>
+source: "Audio & loudness"
+target: "الصوت والجهارة"
+status: translated
+
+<ps_standard>
+source: "Loudness standard"
+target: "معيار الجهارة"
+status: translated
+
+<ps_target>
+source: "Target loudness (LUFS)"
+target: "الجهارة المستهدفة (LUFS)"
+status: translated
+
+<ps_targetRange>
+source: "Enter a target loudness between −40 and −5 LUFS."
+target: "أدخل جهارة مستهدفة بين −40 و−5 LUFS."
+status: translated
+
+<ps_audioNote>
+source: "Set the target loudness independently of the measurement standard. Enable normalization in the mixer."
+target: "حدد الجهارة المستهدفة بصورة مستقلة عن معيار القياس. فعّل التطبيع في المازج."
+status: translated
+
+<mx_dynamic>
+source: "Dynamic EQ · Δ sets the maximum cut in dB. Set to 0 to disable. T sets the threshold in dB."
+target: "معادل ديناميكي · تحدد Δ أقصى خفض بالديسيبل. اضبطها على 0 للتعطيل. تحدد T العتبة بالديسيبل."
+status: translated
+
+<mx_volume>
+source: "Volume"
+target: "مستوى الصوت"
+status: translated
+
+<mx_retry>
+source: "Retry"
+target: "إعادة المحاولة"
+status: translated
+
+<mx_restoreEdit>
+source: "Revert edits"
+target: "التراجع عن التعديلات"
+status: translated
+
+<mx_detachEdit>
+source: "Open effect in a separate window"
+target: "فتح التأثير في نافذة منفصلة"
+status: translated
+
+<mx_popupBlocked>
+source: "Allow pop-ups for this site to open a separate effect window."
+target: "اسمح بالنوافذ المنبثقة لهذا الموقع لفتح نافذة تأثير منفصلة."
+status: translated
+
+<mx_add>
+source: "Add effect"
+target: "إضافة تأثير"
+status: translated
+
+<mx_builtin>
+source: "Built-in effects"
+target: "التأثيرات المضمنة"
+status: translated
+
+<mx_savedPresets>
+source: "Saved presets"
+target: "الإعدادات المسبقة المحفوظة"
+status: translated
+
+<mx_deEssDescription>
+source: "Soften harsh S and SH sounds in speech."
+target: "خفف أصوات S وSH الحادة في الكلام."
+status: translated
+
+<mx_dynamicsDescription>
+source: "Tame loud peaks and reduce background noise."
+target: "اضبط القمم العالية وخفف ضوضاء الخلفية."
+status: translated
+
+<mx_eqDescription>
+source: "Boost or cut frequency ranges to shape the tone."
+target: "عزز نطاقات التردد أو خفضها لتشكيل النغمة."
+status: translated
+
+<mx_panDescription>
+source: "Position sound and adjust stereo width."
+target: "حدد موضع الصوت واضبط عرض الاستريو."
+status: translated
+
+<mx_normalizeDescription>
+source: "Smoothly adjust loudness toward the project target."
+target: "اضبط الجهارة بسلاسة نحو هدف المشروع."
+status: translated
+
+<mx_remove>
+source: "Remove effect"
+target: "إزالة التأثير"
+status: translated
+
+<mx_reorder>
+source: "Drag or use arrow keys to reorder"
+target: "اسحب أو استخدم مفاتيح الأسهم لإعادة الترتيب"
+status: translated
+
+<mx_list>
+source: "Effects"
+target: "التأثيرات"
+status: translated
+
+<mx_expander>
+source: "Expander"
+target: "موسع"
+status: translated
+
+<mx_gateRange>
+source: "Range"
+target: "النطاق"
+status: translated
+
+<mx_gateRatio>
+source: "Ratio"
+target: "النسبة"
+status: translated
+
+<mx_gateAttack>
+source: "Attack"
+target: "زمن الهجوم"
+status: translated
+
+<mx_gateHold>
+source: "Hold"
+target: "زمن الثبات"
+status: translated
+
+<mx_gateRelease>
+source: "Release"
+target: "زمن التحرر"
+status: translated
+
+<mx_limitAttack>
+source: "Attack"
+target: "زمن الهجوم"
+status: translated
+
+<mx_limitHold>
+source: "Hold"
+target: "زمن الثبات"
+status: translated
+
+<mx_limitRelease>
+source: "Release"
+target: "زمن التحرر"
+status: translated
+
+<mx_input>
+source: "Input"
+target: "الإدخال"
+status: translated
+
+<mx_output>
+source: "Output"
+target: "الإخراج"
+status: translated
+
+<mx_spread>
+source: "Spread"
+target: "الانتشار"
+status: translated
+
+<mx_extend>
+source: "Extension"
+target: "الامتداد"
+status: translated
+
+<mx_gain>
+source: "Gain"
+target: "الكسب"
+status: translated
+
+<mx_quality>
+source: "Quality factor"
+target: "معامل الجودة"
+status: translated
+
+<mx_lr>
+source: "Left / right"
+target: "يسار / يمين"
+status: translated
+
+<mx_region>
+source: "Frequency range"
+target: "نطاق التردد"
+status: translated
+
+<mx_ab>
+source: "Copy A to B"
+target: "نسخ A إلى B"
+status: translated
+
+<mx_key>
+source: "Sidechain"
+target: "سلسلة جانبية"
+status: translated
+
+<mx_keyListen>
+source: "Listen"
+target: "استماع"
+status: translated
+
+<mx_internal>
+source: "Internal"
+target: "داخلي"
+status: translated
+
+<mx_peak>
+source: "Bell"
+target: "جرسي"
+status: translated
+
+<mx_lowShelf>
+source: "Low shelf"
+target: "مرشح رفّ الترددات المنخفضة"
+status: translated
+
+<mx_highShelf>
+source: "High shelf"
+target: "مرشح رفّ الترددات العالية"
+status: translated
+
+<mx_highPass>
+source: "High pass"
+target: "تمرير الترددات العالية"
+status: translated
+
+<mx_lowPass>
+source: "Low pass"
+target: "تمرير الترددات المنخفضة"
+status: translated
+
+<mx_eqType>
+source: "EQ type"
+target: "نوع المعادل"
+status: translated
+
+<mx_digital>
+source: "Digital"
+target: "رقمي"
+status: translated
+
+<mx_ssl4k>
+source: "SSL 4K"
+target: "SSL 4K"
+status: translated
+
+<mx_nevev>
+source: "Neve V"
+target: "Neve V"
+status: translated
+
+<mx_focusrite>
+source: "Focusrite"
+target: "Focusrite"
+status: translated
+
+<mx_variable>
+source: "Proportional Q"
+target: "Q نسبي"
+status: translated
+
+<mx_fixed>
+source: "Constant Q"
+target: "Q ثابت"
+status: translated
+
+<mx_perspective>
+source: "Perspective view (stereo output)"
+target: "عرض المنظور (خرج مجسم)"
+status: translated
+
+<pluginShot_equalizer>
+source: "Six-band equalizer and frequency response"
+target: "معادل بستة نطاقات واستجابة التردد"
+status: translated
+
+<pluginShot_mixer>
+source: "Track levels and effects during playback"
+target: "مستويات المسارات وتأثيراتها أثناء التشغيل"
+status: translated
+
+<pluginAbout_audio>
+source: "Click an **audio track header** to open the mixer. Solo a track, set gain and pan, then bypass the EQ or dynamics processor to compare the result. Set the project target under **Audio & loudness**."
+target: "انقر على **رأس مسار صوتي** لفتح المازج. شغّل المسار منفردًا واضبط الكسب والتوزيع، ثم تجاوز المعادل أو معالج الديناميكيات للمقارنة. حدد هدف المشروع في **الصوت والجهارة**."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Audio track extensions"
+target: "امتدادات المسارات الصوتية"
+status: translated
+
+<category>
+source: "Audio"
+target: "الصوت"
+status: translated
+
+<group>
+source: "Production"
+target: "الإنتاج"
+status: translated
+
+<description>
+source: "Balance voice, source audio and music while watching levels"
+target: "وازن الصوت وصوت المصدر والموسيقى مع مراقبة المستويات"
+status: translated

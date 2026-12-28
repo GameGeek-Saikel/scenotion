@@ -1,0 +1,147 @@
+CLIFF 1.2
+namespace: scenotion
+clan: hardware
+source-language: en-US
+target-language: de-DE
+format: mf2
+
+[Workspace]
+type: label
+
+<ps_resources>
+source: "System resources"
+target: "Systemressourcen"
+status: translated
+
+<ps_gpuSelection>
+source: "GPU selection"
+target: "GPU-Auswahl"
+status: translated
+
+<ps_automatic>
+source: "Automatic"
+target: "Automatisch"
+status: translated
+
+<ps_adapter>
+source: "Graphics card"
+target: "Grafikkarte"
+status: translated
+
+<ps_vram>
+source: "VRAM"
+target: "VRAM"
+status: translated
+
+<ps_displayActive>
+source: "Display active"
+target: "Anzeige aktiv"
+status: translated
+
+<ps_decoding>
+source: "Decoding"
+target: "Dekodierung"
+status: translated
+
+<ps_encoding>
+source: "Encoding"
+target: "Kodierung"
+status: translated
+
+<ps_gpuHint>
+source: "Turn off automatic selection to pick GPUs. Each task uses one compatible card. Clear all selections to use the CPU."
+target: "Deaktiviere die automatische Auswahl, um GPUs zu wählen. Jede Aufgabe nutzt eine kompatible Karte. Hebe alle Auswahlen auf, um die CPU zu nutzen."
+status: translated
+
+<ps_hardware>
+source: "Hardware (GPU)"
+target: "Hardware (GPU)"
+status: translated
+
+<ps_systemMemory>
+source: "System memory"
+target: "Arbeitsspeicher"
+status: translated
+
+<ps_memoryPreset>
+source: "Preview cache budget"
+target: "Vorschau-Cache-Limit"
+status: translated
+
+<ps_cpuOnly>
+source: "No GPU selected. All stages use software codecs."
+target: "Keine GPU ausgewählt. Alle Phasen nutzen Software-Codecs."
+status: translated
+
+<ps_decodeMode>
+source: "Decoding mode"
+target: "Dekodierungsmodus"
+status: translated
+
+<ps_decodeScope>
+source: "Applies to import, proxy generation, timeline preview and export."
+target: "Gilt für Import, Proxy-Erstellung, Zeitleistenvorschau und Export."
+status: translated
+
+<ps_oldDecoders>
+source: "Previous per-stage settings"
+target: "Vorherige Einstellungen je Phase"
+status: translated
+
+<ps_missingDevice>
+source: "Device unavailable"
+target: "Gerät nicht verfügbar"
+status: translated
+
+<ps_reselect>
+source: "Choose an available device that supports the selected format."
+target: "Wähle ein verfügbares Gerät, das das gewählte Format unterstützt."
+status: translated
+
+<ps_noGpu>
+source: "No supported hardware codecs detected."
+target: "Keine unterstützten Hardware-Codecs erkannt."
+status: translated
+
+<ps_ramHint>
+source: "Limits the memory used to cache preview frames. Editing clears the frame cache."
+target: "Begrenzt den Speicher für zwischengespeicherte Vorschaubilder. Bearbeitungen leeren den Bildcache."
+status: translated
+
+<pluginShot_hardware>
+source: "Detected GPUs and hardware codec options"
+target: "Erkannte GPUs und Hardware-Codec-Optionen"
+status: translated
+
+<pluginAbout_hardware>
+source: "Open **Preferences → Hardware and codecs** to check your GPUs and supported codecs. Choose how to process proxies, previews and exports. For demanding clips, use the timeline to pre-render frames ahead of the playhead."
+target: "Öffne **Einstellungen → Hardware und Codecs**, um GPUs und unterstützte Codecs zu prüfen. Wähle die Verarbeitung von Proxys, Vorschauen und Exporten. Rendere bei anspruchsvollen Clips Bilder vor der Abspielmarke auf der Zeitleiste vor."
+status: translated
+
+<pluginHardwareOff>
+source: "Hardware acceleration is disabled. Video processing uses the CPU."
+target: "Hardwarebeschleunigung ist deaktiviert. Die Videoverarbeitung nutzt die CPU."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Hardware acceleration"
+target: "Hardwarebeschleunigung"
+status: translated
+
+<category>
+source: "Media"
+target: "Medien"
+status: translated
+
+<group>
+source: "Media processing"
+target: "Medienverarbeitung"
+status: translated
+
+<description>
+source: "Choose GPUs for decoding, transcoding and export"
+target: "GPUs für Dekodierung, Transkodierung und Export wählen"
+status: translated

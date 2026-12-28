@@ -1,0 +1,5014 @@
+CLIFF 1.2
+namespace: scenotion
+clan: editor
+source-language: en-US
+target-language: ko-KR
+format: mf2
+
+[Workspace]
+type: label
+
+<editorPages>
+source: "Editors"
+target: "편집기"
+status: translated
+
+<openProjects>
+source: "Back to projects"
+target: "프로젝트로 돌아가기"
+status: translated
+
+<light>
+source: "Light theme"
+target: "밝은 테마"
+status: translated
+
+<dark>
+source: "Dark theme"
+target: "어두운 테마"
+status: translated
+
+<language>
+source: "Switch interface language"
+target: "인터페이스 언어 전환"
+status: translated
+
+<export>
+source: "Export"
+target: "내보내기"
+status: translated
+
+<exportTitle>
+source: "Export project"
+target: "프로젝트 내보내기"
+status: translated
+
+<subtitleFiles>
+source: "Subtitle files"
+target: "자막 파일"
+status: translated
+
+<close>
+source: "Close"
+target: "닫기"
+status: translated
+
+<materials>
+source: "Project media"
+target: "프로젝트 미디어"
+status: translated
+
+<all>
+source: "All"
+target: "모두"
+status: translated
+
+<video>
+source: "Video"
+target: "비디오"
+status: translated
+
+<caption>
+source: "Captions"
+target: "자막"
+status: translated
+
+<voice>
+source: "Voice"
+target: "음성"
+status: translated
+
+<narrationTrack>
+source: "Narration"
+target: "내레이션"
+status: translated
+
+<preview>
+source: "Preview"
+target: "미리 보기"
+status: translated
+
+<timeline>
+source: "Timeline"
+target: "타임라인"
+status: translated
+
+<clipGainDrag>
+source: "Drag up or down to adjust clip gain"
+target: "위아래로 끌어 클립 게인 조정"
+status: translated
+
+<lockTrack>
+source: "Lock track"
+target: "트랙 잠금"
+status: translated
+
+<unlockTrack>
+source: "Unlock track"
+target: "트랙 잠금 해제"
+status: translated
+
+<timelineTimecode>
+source: "Enter timecode (HH:MM:SS:FF) and press Enter"
+target: "타임코드(HH:MM:SS:FF)를 입력하고 Enter를 누르세요"
+status: translated
+
+<invalidTimelineTimecode>
+source: "Enter a valid timecode in HH:MM:SS:FF format."
+target: "HH:MM:SS:FF 형식의 유효한 타임코드를 입력하세요."
+status: translated
+
+<addCaption>
+source: "Add caption"
+target: "자막 추가"
+status: translated
+
+<captionTrack>
+source: "Caption track"
+target: "자막 트랙"
+status: translated
+
+<showCaptionTrack>
+source: "Enable caption track"
+target: "자막 트랙 활성화"
+status: translated
+
+<hideCaptionTrack>
+source: "Disable caption track"
+target: "자막 트랙 비활성화"
+status: translated
+
+<showNarrationTrack>
+source: "Add narration track"
+target: "내레이션 트랙 추가"
+status: translated
+
+<hideNarrationTrack>
+source: "Disable narration track"
+target: "내레이션 트랙 비활성화"
+status: translated
+
+<align>
+source: "Position"
+target: "위치"
+status: translated
+
+<left>
+source: "Top left"
+target: "왼쪽 위"
+status: translated
+
+<center>
+source: "Top center"
+target: "위 가운데"
+status: translated
+
+<right>
+source: "Top right"
+target: "오른쪽 위"
+status: translated
+
+<start>
+source: "Start (s)"
+target: "시작(초)"
+status: translated
+
+<end>
+source: "End (s)"
+target: "끝(초)"
+status: translated
+
+<save>
+source: "Save"
+target: "저장"
+status: translated
+
+<record>
+source: "Record"
+target: "녹음"
+status: translated
+
+<stop>
+source: "Stop recording"
+target: "녹음 중지"
+status: translated
+
+<noVoice>
+source: "No recordings in this language yet"
+target: "이 언어의 녹음이 아직 없습니다"
+status: translated
+
+<noCaption>
+source: "No captions yet"
+target: "아직 자막이 없습니다"
+status: translated
+
+<importVideo>
+source: "Import video"
+target: "비디오 가져오기"
+status: translated
+
+<take>
+source: "Take"
+target: "테이크"
+status: translated
+
+<back>
+source: "Back to media"
+target: "미디어로 돌아가기"
+status: translated
+
+<previous>
+source: "Previous frame"
+target: "이전 프레임"
+status: translated
+
+<next>
+source: "Next frame"
+target: "다음 프레임"
+status: translated
+
+<play>
+source: "Play"
+target: "재생"
+status: translated
+
+<pause>
+source: "Pause"
+target: "일시 정지"
+status: translated
+
+<loop>
+source: "Loop playback"
+target: "반복 재생"
+status: translated
+
+<previewFps>
+source: "Actual preview frame rate"
+target: "실제 미리 보기 프레임 속도"
+status: translated
+
+<previewPlaybackMode>
+source: "Playback mode"
+target: "재생 모드"
+status: translated
+
+<previewPlayOnce>
+source: "Play once"
+target: "한 번 재생"
+status: translated
+
+<previewPlayReverse>
+source: "Reverse playback"
+target: "역방향 재생"
+status: translated
+
+<previewPlayPingPong>
+source: "Ping-pong playback"
+target: "왕복 재생"
+status: translated
+
+<fullscreen>
+source: "Full screen"
+target: "전체 화면"
+status: translated
+
+<fullscreenFailed>
+source: "The browser could not switch full screen mode. Bring this window to the front and try again."
+target: "브라우저가 전체 화면으로 전환하지 못했습니다. 이 창을 앞으로 가져온 뒤 다시 시도하세요."
+status: translated
+
+<fullscreenUnavailable>
+source: "Full screen is unavailable on this page. Check the browser’s full screen permissions."
+target: "이 페이지에서는 전체 화면을 사용할 수 없습니다. 브라우저의 전체 화면 권한을 확인하세요."
+status: translated
+
+<zoom>
+source: "Timeline zoom"
+target: "타임라인 확대/축소"
+status: translated
+
+<zoomIn>
+source: "Zoom in"
+target: "확대"
+status: translated
+
+<zoomOut>
+source: "Zoom out"
+target: "축소"
+status: translated
+
+<fit>
+source: "Fit timeline"
+target: "타임라인 맞추기"
+status: translated
+
+<showCaptions>
+source: "Show captions in preview and export"
+target: "미리 보기 및 내보내기에 자막 표시"
+status: translated
+
+<hideCaptions>
+source: "Hide captions in preview and export"
+target: "미리 보기 및 내보내기에서 자막 숨기기"
+status: translated
+
+<search>
+source: "Search projects"
+target: "프로젝트 검색"
+status: translated
+
+<empty>
+source: "No matching projects"
+target: "일치하는 프로젝트 없음"
+status: translated
+
+<exportVideo>
+source: "Video"
+target: "비디오"
+status: translated
+
+<cancel>
+source: "Cancel"
+target: "취소"
+status: translated
+
+<audioOn>
+source: "Unmute"
+target: "음소거 해제"
+status: translated
+
+<audioOff>
+source: "Mute"
+target: "음소거"
+status: translated
+
+<noTake>
+source: "No take"
+target: "테이크 없음"
+status: translated
+
+<editScript>
+source: "Script and voice"
+target: "대본 및 음성"
+status: translated
+
+<sourceVideo>
+source: "Original video"
+target: "원본 비디오"
+status: translated
+
+<saveFirst>
+source: "Save or discard the script changes first"
+target: "먼저 대본 변경 사항을 저장하거나 버리세요"
+status: translated
+
+<nothingToUndo>
+source: "No script edit to undo"
+target: "되돌릴 대본 편집이 없습니다"
+status: translated
+
+<recognizing>
+source: "Recognizing locally…"
+target: "로컬에서 인식 중…"
+status: translated
+
+<importing>
+source: "Importing…"
+target: "가져오는 중…"
+status: translated
+
+<videoFirst>
+source: "Import footage first"
+target: "먼저 영상을 가져오세요"
+status: translated
+
+<retryChunk>
+source: "Chunk save interrupted. Retrying the full take on stop."
+target: "청크 저장이 중단되었습니다. 정지 시 전체 테이크를 다시 저장합니다."
+status: translated
+
+<interrupted>
+source: "Mic interrupted. Saved chunks remain on disk."
+target: "마이크가 중단되었습니다. 저장된 청크는 디스크에 남습니다."
+status: translated
+
+<savedTake>
+source: "Take saved"
+target: "테이크 저장됨"
+status: translated
+
+<offset>
+source: "Offset (s)"
+target: "오프셋(초)"
+status: translated
+
+<trimStart>
+source: "Trim in"
+target: "시작 자르기"
+status: translated
+
+<trimEnd>
+source: "Trim out"
+target: "끝 자르기"
+status: translated
+
+<gain>
+source: "Gain (dB)"
+target: "게인(dB)"
+status: translated
+
+<fadeIn>
+source: "Fade in"
+target: "페이드 인"
+status: translated
+
+<fadeOut>
+source: "Fade out"
+target: "페이드 아웃"
+status: translated
+
+<applyMix>
+source: "Apply mix"
+target: "믹스 적용"
+status: translated
+
+<deleteTakePrompt>
+source: "Delete this take?"
+target: "이 테이크를 삭제할까요?"
+status: translated
+
+<deleteTake>
+source: "Delete take"
+target: "테이크 삭제"
+status: translated
+
+<conflict>
+source: "The same field changed elsewhere. Copy your draft, discard it and merge the latest changes."
+target: "같은 필드가 다른 곳에서 변경되었습니다. 초안을 복사해 버린 다음 최신 변경 사항을 병합하세요."
+status: translated
+
+<savedScript>
+source: "Script saved"
+target: "대본 저장됨"
+status: translated
+
+<scriptHint>
+source: "Write a script or record to transcribe"
+target: "대본을 쓰거나 녹음하여 전사하세요"
+status: translated
+
+<scene>
+source: "Scene"
+target: "장면"
+status: translated
+
+<cueStart>
+source: "Cue start (s)"
+target: "큐 시작(초)"
+status: translated
+
+<linkedDuration>
+source: "Linked duration (s)"
+target: "연결된 지속 시간(초)"
+status: translated
+
+<unsaved>
+source: "Unsaved changes"
+target: "저장되지 않은 변경 사항"
+status: translated
+
+<saveBoth>
+source: "Save script"
+target: "대본 저장"
+status: translated
+
+<discard>
+source: "Discard"
+target: "버리기"
+status: translated
+
+<undo>
+source: "Undo"
+target: "실행 취소"
+status: translated
+
+<removePrompt>
+source: "Remove this line in all languages? Recordings stay on disk."
+target: "모든 언어에서 이 줄을 제거할까요? 녹음은 디스크에 남습니다."
+status: translated
+
+<remove>
+source: "Remove"
+target: "제거"
+status: translated
+
+<quality>
+source: "Project quality"
+target: "프로젝트 품질"
+status: translated
+
+<exportBoth>
+source: "Export both"
+target: "둘 다 내보내기"
+status: translated
+
+<rendering>
+source: "Rendering"
+target: "렌더링"
+status: translated
+
+<exportWarnings>
+source: "Export warnings"
+target: "내보내기 경고"
+status: translated
+
+<missingText>
+source: "No text"
+target: "텍스트 없음"
+status: translated
+
+<missingVoice>
+source: "No voice"
+target: "음성 없음"
+status: translated
+
+<outOfBounds>
+source: "Overlap or negative start"
+target: "겹침 또는 음수 시작점"
+status: translated
+
+<staleVoice>
+source: "Script changed since recording"
+target: "녹음 후 대본이 변경됨"
+status: translated
+
+<overrun>
+source: "Voice exceeds fixed interval"
+target: "음성이 고정 구간을 초과함"
+status: translated
+
+<mic>
+source: "Microphone"
+target: "마이크"
+status: translated
+
+<defaultMic>
+source: "Default mic"
+target: "기본 마이크"
+status: translated
+
+<countdown>
+source: "3-second count-in"
+target: "3초 카운트인"
+status: translated
+
+<recordHint>
+source: "Start or stop recording. Chunks save locally. Only blank lines are transcribed."
+target: "녹음을 시작하거나 중지합니다. 청크는 로컬에 저장됩니다. 빈 줄만 전사합니다."
+status: translated
+
+<recover>
+source: "Recover unfinished take"
+target: "미완료 테이크 복구"
+status: translated
+
+<importRecording>
+source: "Import recording"
+target: "녹음 가져오기"
+status: translated
+
+<speechReview>
+source: "Review transcript · current caption"
+target: "전사 검토 · 현재 자막"
+status: translated
+
+<speechChanges>
+source: "Differences in the original recognition"
+target: "원래 인식 결과의 차이"
+status: translated
+
+<speechNumbers>
+source: "Numbers differ. Check the recording before applying."
+target: "숫자가 다릅니다. 적용 전에 녹음을 확인하세요."
+status: translated
+
+<speechTruncated>
+source: "Only part of the changes are shown. Read the full text."
+target: "변경 사항 일부만 표시됩니다. 전체 텍스트를 읽으세요."
+status: translated
+
+<speechCandidate>
+source: "Edit recognition result"
+target: "인식 결과 편집"
+status: translated
+
+<speechKeep>
+source: "Keep original"
+target: "원본 유지"
+status: translated
+
+<speechApply>
+source: "Apply caption"
+target: "자막 적용"
+status: translated
+
+<transcribe>
+source: "Transcribe"
+target: "전사"
+status: translated
+
+<recordKey>
+source: "Start or stop recording"
+target: "녹음 시작 또는 중지"
+status: translated
+
+<level>
+source: "Mic level"
+target: "마이크 레벨"
+status: translated
+
+<sourceAudio>
+source: "Original audio"
+target: "원본 오디오"
+status: translated
+
+<noSpeech>
+source: "No speech detected. The audio is saved. Check the Windows speech pack or edit the captions manually."
+target: "음성이 감지되지 않았습니다. 오디오는 저장되었습니다. Windows 음성 팩을 확인하거나 자막을 직접 편집하세요."
+status: translated
+
+<badAudio>
+source: "Cannot decode audio. Check for a playable audio stream or try WAV."
+target: "오디오를 디코딩할 수 없습니다. 재생 가능한 스트림을 확인하거나 WAV를 사용하세요."
+status: translated
+
+<changed>
+source: "Project changed. Refresh and retry."
+target: "프로젝트가 변경되었습니다. 새로 고친 뒤 다시 시도하세요."
+status: translated
+
+<largeFile>
+source: "Import a video smaller than 2 GB."
+target: "2GB 미만의 비디오를 가져오세요."
+status: translated
+
+<requestError>
+source: "Narration request failed."
+target: "내레이션 요청 실패."
+status: translated
+
+<permission>
+source: "Allow microphone access in your browser to record."
+target: "녹음하려면 브라우저에서 마이크 접근을 허용하세요."
+status: translated
+
+<recordingActive>
+source: "A recording is already in progress."
+target: "이미 녹음 중입니다."
+status: translated
+
+<unavailable>
+source: "This browser cannot access the microphone."
+target: "이 브라우저는 마이크에 접근할 수 없습니다."
+status: translated
+
+<inactive>
+source: "No recording in progress."
+target: "녹음 중이 아닙니다."
+status: translated
+
+<micFailed>
+source: "The microphone recorder failed."
+target: "마이크 녹음기가 실패했습니다."
+status: translated
+
+<videoError>
+source: "Cannot decode video. Check for a playable video stream or try H.264."
+target: "비디오를 디코딩할 수 없습니다. 재생 가능한 스트림을 확인하거나 H.264를 사용하세요."
+status: translated
+
+<missingMotion>
+source: "Motion scene unavailable"
+target: "모션 장면을 사용할 수 없음"
+status: translated
+
+<audioTail>
+source: "Audio extends past video · Holding last frame"
+target: "오디오가 비디오보다 김 · 마지막 프레임 유지"
+status: translated
+
+<splitHint>
+source: "Move the playhead inside a clip to split it"
+target: "클립 안으로 재생 헤드를 옮겨 분할하세요"
+status: translated
+
+<split>
+source: "Split at playhead"
+target: "재생 헤드에서 분할"
+status: translated
+
+<stretchHint>
+source: "Drag to trim, Shift-drag to change speed"
+target: "끌어서 자르고 Shift를 누른 채 끌어 속도 변경"
+status: translated
+
+<dropVideo>
+source: "Drag video or motion here"
+target: "비디오 또는 모션을 여기에 끌어오세요"
+status: translated
+
+<freeze>
+source: "Hold frame"
+target: "프레임 고정"
+status: translated
+
+<original>
+source: "Original"
+target: "원본"
+status: translated
+
+<motion>
+source: "Motion"
+target: "모션"
+status: translated
+
+<motionFiles>
+source: "Project scene folder"
+target: "프로젝트 장면 폴더"
+status: translated
+
+<assetHint>
+source: "Click to append or drag to the video track"
+target: "클릭해 끝에 추가하거나 비디오 트랙으로 끄세요"
+status: translated
+
+<noVideo>
+source: "Import recordings to start editing"
+target: "녹음을 가져와 편집 시작"
+status: translated
+
+<clipEditor>
+source: "Video clip"
+target: "비디오 클립"
+status: translated
+
+<sourceIn>
+source: "In (s)"
+target: "인(초)"
+status: translated
+
+<sourceOut>
+source: "Out (s)"
+target: "아웃(초)"
+status: translated
+
+<speed>
+source: "Speed (×)"
+target: "속도(×)"
+status: translated
+
+<length>
+source: "Duration (s)"
+target: "지속 시간(초)"
+status: translated
+
+<removeClip>
+source: "Remove clip"
+target: "클립 제거"
+status: translated
+
+<independentAudio>
+source: "Video edits leave audio and captions in place."
+target: "비디오 편집 시 오디오와 자막 위치는 유지됩니다."
+status: translated
+
+<earlier>
+source: "Move left"
+target: "왼쪽으로 이동"
+status: translated
+
+<later>
+source: "Move right"
+target: "오른쪽으로 이동"
+status: translated
+
+<previousKey>
+source: "Previous keyframe"
+target: "이전 키프레임"
+status: translated
+
+<nextKey>
+source: "Next keyframe"
+target: "다음 키프레임"
+status: translated
+
+<interpolation>
+source: "Interpolation"
+target: "보간"
+status: translated
+
+<linear>
+source: "Linear"
+target: "선형"
+status: translated
+
+<smooth>
+source: "Smooth"
+target: "부드럽게"
+status: translated
+
+<hold>
+source: "Hold"
+target: "유지"
+status: translated
+
+<resetTransform>
+source: "Reset picture"
+target: "영상 초기화"
+status: translated
+
+<resetKeys>
+source: "Reset the settings in this tab and clear their keyframes?"
+target: "이 탭의 설정을 초기화하고 키프레임을 지울까요?"
+status: translated
+
+<returnClip>
+source: "Go to clip start"
+target: "클립 시작으로 이동"
+status: translated
+
+<deleteKey>
+source: "Remove keyframe"
+target: "키프레임 제거"
+status: translated
+
+<addKey>
+source: "Add keyframe"
+target: "키프레임 추가"
+status: translated
+
+<keyHint>
+source: "Click a diamond to set a keyframe. Move the playhead and edit that value to add another. Time is in source seconds."
+target: "다이아몬드를 클릭해 키프레임을 설정합니다. 재생 헤드를 옮기고 값을 편집해 추가합니다. 시간은 소스 초 단위입니다."
+status: translated
+
+<transform>
+source: "Transform"
+target: "변형"
+status: translated
+
+<crop>
+source: "Crop"
+target: "자르기"
+status: translated
+
+<perspective>
+source: "Corner offsets (%)"
+target: "모서리 오프셋(%)"
+status: translated
+
+<x>
+source: "Position X (%)"
+target: "위치 X(%)"
+status: translated
+
+<y>
+source: "Position Y (%)"
+target: "위치 Y(%)"
+status: translated
+
+<scaleAll>
+source: "Scale (%)"
+target: "크기(%)"
+status: translated
+
+<width>
+source: "Width (%)"
+target: "너비(%)"
+status: translated
+
+<height>
+source: "Height (%)"
+target: "높이(%)"
+status: translated
+
+<rotate>
+source: "Rotation (°)"
+target: "회전(°)"
+status: translated
+
+<skewX>
+source: "Skew X (°)"
+target: "기울이기 X(°)"
+status: translated
+
+<skewY>
+source: "Skew Y (°)"
+target: "기울이기 Y(°)"
+status: translated
+
+<opacity>
+source: "Opacity (%)"
+target: "불투명도(%)"
+status: translated
+
+<cropLeft>
+source: "Left (%)"
+target: "왼쪽(%)"
+status: translated
+
+<cropTop>
+source: "Top (%)"
+target: "위쪽(%)"
+status: translated
+
+<cropRight>
+source: "Right (%)"
+target: "오른쪽(%)"
+status: translated
+
+<cropBottom>
+source: "Bottom (%)"
+target: "아래쪽(%)"
+status: translated
+
+<tlX>
+source: "Top left X"
+target: "왼쪽 위 X"
+status: translated
+
+<tlY>
+source: "Top left Y"
+target: "왼쪽 위 Y"
+status: translated
+
+<trX>
+source: "Top right X"
+target: "오른쪽 위 X"
+status: translated
+
+<trY>
+source: "Top right Y"
+target: "오른쪽 위 Y"
+status: translated
+
+<blX>
+source: "Bottom left X"
+target: "왼쪽 아래 X"
+status: translated
+
+<blY>
+source: "Bottom left Y"
+target: "왼쪽 아래 Y"
+status: translated
+
+<brX>
+source: "Bottom right X"
+target: "오른쪽 아래 X"
+status: translated
+
+<brY>
+source: "Bottom right Y"
+target: "오른쪽 아래 Y"
+status: translated
+
+<audioOnly>
+source: "Audio only · Black background"
+target: "오디오만 · 검은 배경"
+status: translated
+
+<recognizeOriginal>
+source: "Transcribe original audio to subtitles"
+target: "원본 오디오를 자막으로 전사"
+status: translated
+
+<captionConflict>
+source: "Transcription overlaps existing lines. Adjust times first."
+target: "전사가 기존 줄과 겹칩니다. 먼저 시간을 조정하세요."
+status: translated
+
+<inspector>
+source: "Inspector"
+target: "인스펙터"
+status: translated
+
+<resetLayout>
+source: "Reset layout"
+target: "레이아웃 초기화"
+status: translated
+
+<audio>
+source: "Audio"
+target: "오디오"
+status: translated
+
+<music>
+source: "Music"
+target: "음악"
+status: translated
+
+<sfx>
+source: "Sound effects"
+target: "음향 효과"
+status: translated
+
+<stream>
+source: "Audio track"
+target: "오디오 트랙"
+status: translated
+
+<linkCaption>
+source: "Link at caption start"
+target: "자막 시작에 연결"
+status: translated
+
+<linkVoice>
+source: "Link at audio start"
+target: "오디오 시작에 연결"
+status: translated
+
+<unlink>
+source: "Unlink"
+target: "연결 해제"
+status: translated
+
+<linkHint>
+source: "Ctrl-select a caption and audio, then link them in the timeline toolbar."
+target: "Ctrl로 자막과 오디오를 선택한 뒤 타임라인 도구 모음에서 연결하세요."
+status: translated
+
+<linked>
+source: "Linked to audio"
+target: "오디오에 연결됨"
+status: translated
+
+<micAccess>
+source: "Allow microphone access and refresh inputs"
+target: "마이크 접근 허용 및 입력 새로 고침"
+status: translated
+
+<silent>
+source: "No microphone signal detected. Check the selected input and its volume."
+target: "마이크 신호가 감지되지 않았습니다. 선택한 입력과 볼륨을 확인하세요."
+status: translated
+
+<monitorTake>
+source: "Play recording"
+target: "녹음 재생"
+status: translated
+
+<moveClip>
+source: "Drag to overwrite. Shift-drag to insert at a clip boundary. Hold Alt to bypass snapping."
+target: "끌어서 덮어씁니다. Shift를 누르고 끌어 클립 경계에 삽입합니다. Alt로 스냅을 해제합니다."
+status: translated
+
+<insertEdit>
+source: "Insert"
+target: "삽입"
+status: translated
+
+<overwriteEdit>
+source: "Overwrite"
+target: "덮어쓰기"
+status: translated
+
+<dragClip>
+source: "Drag clip"
+target: "클립 끌기"
+status: translated
+
+<insertDrag>
+source: "Insert at a clip boundary"
+target: "클립 경계에 삽입"
+status: translated
+
+<fitView>
+source: "Fit"
+target: "맞추기"
+status: translated
+
+<actualViewSize>
+source: "Actual size"
+target: "실제 크기"
+status: translated
+
+<viewZoom>
+source: "Preview zoom"
+target: "미리 보기 확대/축소"
+status: translated
+
+<editFrame>
+source: "Move or scale"
+target: "이동 또는 크기 조정"
+status: translated
+
+<frameTools>
+source: "Viewer tools"
+target: "뷰어 도구"
+status: translated
+
+<hideHandles>
+source: "Hide controls"
+target: "컨트롤 숨기기"
+status: translated
+
+<resetFrameFields>
+source: "Reset visible parameters at this frame"
+target: "이 프레임의 표시 매개변수 초기화"
+status: translated
+
+<micLost>
+source: "Microphone disconnected. Select an available input."
+target: "마이크 연결이 끊겼습니다. 사용 가능한 입력을 선택하세요."
+status: translated
+
+<audioRole>
+source: "Track"
+target: "트랙"
+status: translated
+
+<addMusic>
+source: "Add music"
+target: "음악 추가"
+status: translated
+
+<addSfx>
+source: "Add sound effects"
+target: "음향 효과 추가"
+status: translated
+
+<captionDuration>
+source: "Caption duration (s)"
+target: "자막 지속 시간(초)"
+status: translated
+
+<independent>
+source: "Independent caption"
+target: "독립 자막"
+status: translated
+
+<clipStart>
+source: "Timeline start (s)"
+target: "타임라인 시작(초)"
+status: translated
+
+<zoomHint>
+source: "Wheel to scroll tracks · Ctrl + wheel to scroll horizontally · Shift + wheel to resize tracks in this group · Alt + wheel to zoom at the pointer"
+target: "휠로 트랙 스크롤 · Ctrl + 휠로 가로 스크롤 · Shift + 휠로 그룹 트랙 높이 조정 · Alt + 휠로 포인터 위치 확대/축소"
+status: translated
+
+<wheel>
+source: "Wheel"
+target: "휠"
+status: translated
+
+<scrollTracks>
+source: "Scroll tracks vertically"
+target: "트랙 세로 스크롤"
+status: translated
+
+<trackHeight>
+source: "Adjust track height in this group"
+target: "이 그룹의 트랙 높이 조정"
+status: translated
+
+<panTimeline>
+source: "Scroll timeline horizontally"
+target: "타임라인 가로 스크롤"
+status: translated
+
+<autoSpeech>
+source: "Transcribe after recording"
+target: "녹음 후 전사"
+status: translated
+
+<lineWorkflow>
+source: "Line workflow"
+target: "줄 작업 흐름"
+status: translated
+
+<inherit>
+source: "Language default"
+target: "언어 기본값"
+status: translated
+
+<scriptFirst>
+source: "Script first"
+target: "대본 먼저"
+status: translated
+
+<voiceFirst>
+source: "Voice first"
+target: "음성 먼저"
+status: translated
+
+<pictureFirst>
+source: "Picture first"
+target: "영상 먼저"
+status: translated
+
+<redo>
+source: "Redo"
+target: "다시 실행"
+status: translated
+
+<nothingToRedo>
+source: "No edits to redo"
+target: "다시 실행할 편집이 없습니다"
+status: translated
+
+<projectSaved>
+source: "Project saved"
+target: "프로젝트 저장됨"
+status: translated
+
+<blade>
+source: "Blade tool"
+target: "블레이드 도구"
+status: translated
+
+<bladeHint>
+source: "Click the dashed line to split. Press A or Esc to exit."
+target: "점선을 클릭해 분할합니다. A 또는 Esc로 나갑니다."
+status: translated
+
+<bladeEdge>
+source: "Move the blade farther from the clip edge."
+target: "블레이드를 클립 가장자리에서 더 멀리 옮기세요."
+status: translated
+
+<snapping>
+source: "Snapping"
+target: "스냅"
+status: translated
+
+<snapHint>
+source: "Snap across tracks to clip edges and the playhead. Snap to the original time when changing tracks. Hold Alt to bypass."
+target: "트랙 전반의 클립 가장자리와 재생 헤드에 스냅합니다. 트랙 변경 시 원래 시간에 맞춥니다. Alt로 해제합니다."
+status: translated
+
+<previousEdit>
+source: "Previous edit"
+target: "이전 편집점"
+status: translated
+
+<nextEdit>
+source: "Next edit"
+target: "다음 편집점"
+status: translated
+
+<stopPlayback>
+source: "Stop playback"
+target: "재생 중지"
+status: translated
+
+<seekPreview>
+source: "Preview position"
+target: "미리 보기 위치"
+status: translated
+
+<pointerTool>
+source: "Selection tool"
+target: "선택 도구"
+status: translated
+
+<toggleClipPick>
+source: "Toggle clip selection"
+target: "클립 선택 전환"
+status: translated
+
+<addClipPick>
+source: "Add a clip to the selection"
+target: "선택에 클립 추가"
+status: translated
+
+<addMarquee>
+source: "Add a selection box"
+target: "선택 상자 추가"
+status: translated
+
+<clipClick>
+source: "Click"
+target: "클릭"
+status: translated
+
+<marqueeDrag>
+source: "Drag"
+target: "끌기"
+status: translated
+
+<saveProject>
+source: "Save project"
+target: "프로젝트 저장"
+status: translated
+
+<shortcuts>
+source: "Keyboard shortcuts"
+target: "키보드 단축키"
+status: translated
+
+<removeSelected>
+source: "Remove selected clip"
+target: "선택 클립 제거"
+status: translated
+
+<rippleDelete>
+source: "Ripple delete selected clip"
+target: "선택한 클립 리플 삭제"
+status: translated
+
+<addAudioTrack>
+source: "Add audio track"
+target: "오디오 트랙 추가"
+status: translated
+
+<audioTrackFormat>
+source: "Audio track format"
+target: "오디오 트랙 형식"
+status: translated
+
+<addVideoTrack>
+source: "Add video track"
+target: "비디오 트랙 추가"
+status: translated
+
+<resizeCaptionTracks>
+source: "Resize the caption and narration group and the video tracks"
+target: "자막 및 내레이션 그룹과 비디오 트랙 크기 조정"
+status: translated
+
+<resizeTrackLabels>
+source: "Resize track titles"
+target: "트랙 제목 크기 조정"
+status: translated
+
+<resizeVideoTracks>
+source: "Resize video and audio tracks"
+target: "비디오 및 오디오 트랙 크기 조정"
+status: translated
+
+<importSound>
+source: "Import audio here"
+target: "여기에 오디오 가져오기"
+status: translated
+
+<importAudio>
+source: "Import audio"
+target: "오디오 가져오기"
+status: translated
+
+<collapse>
+source: "Collapse"
+target: "접기"
+status: translated
+
+<expand>
+source: "Expand"
+target: "펼치기"
+status: translated
+
+<maximizePane>
+source: "Maximize panel"
+target: "패널 최대화"
+status: translated
+
+<restorePane>
+source: "Restore panel"
+target: "패널 복원"
+status: translated
+
+<trackName>
+source: "Track name"
+target: "트랙 이름"
+status: translated
+
+<audioTrack>
+source: "Audio track"
+target: "오디오 트랙"
+status: translated
+
+<videoTrack>
+source: "Video track"
+target: "비디오 트랙"
+status: translated
+
+<muteTrack>
+source: "Mute track"
+target: "트랙 음소거"
+status: translated
+
+<unmuteTrack>
+source: "Unmute track"
+target: "트랙 음소거 해제"
+status: translated
+
+<showTrack>
+source: "Show track"
+target: "트랙 표시"
+status: translated
+
+<hideTrack>
+source: "Hide track"
+target: "트랙 숨기기"
+status: translated
+
+<trackLimit>
+source: "Track limit reached"
+target: "트랙 한도 도달"
+status: translated
+
+<addTrack>
+source: "Add track"
+target: "트랙 추가"
+status: translated
+
+<seekFrame>
+source: "Previous / next frame"
+target: "이전 / 다음 프레임"
+status: translated
+
+<playPause>
+source: "Play / pause"
+target: "재생 / 일시 정지"
+status: translated
+
+<renameTrackHint>
+source: "Double-click to rename"
+target: "두 번 클릭해 이름 변경"
+status: translated
+
+<trackSortHint>
+source: "Drag up or down to reorder"
+target: "위아래로 끌어 순서 변경"
+status: translated
+
+<dragMediaTrack>
+source: "Drag up or down to reorder, or right to delete"
+target: "위아래로 끌어 순서 변경, 오른쪽으로 끌어 삭제"
+status: translated
+
+<dragCloseTrack>
+source: "Drag right to close this track"
+target: "오른쪽으로 끌어 이 트랙 닫기"
+status: translated
+
+<dropDeleteTrack>
+source: "Drag here to delete the track and its clips"
+target: "여기로 끌어 트랙과 클립 삭제"
+status: translated
+
+<releaseDeleteTrack>
+source: "Release to delete the track and its clips"
+target: "놓아서 트랙과 클립 삭제"
+status: translated
+
+<dropCloseTrack>
+source: "Drag here to close the track and keep its contents"
+target: "여기로 끌어 내용을 유지하고 트랙 닫기"
+status: translated
+
+<releaseCloseTrack>
+source: "Release to close the track and keep its contents"
+target: "놓아서 내용을 유지하고 트랙 닫기"
+status: translated
+
+<dragCancel>
+source: "Esc to cancel"
+target: "Esc 키로 취소"
+status: translated
+
+<lastVideoTrack>
+source: "Keep at least one video track"
+target: "비디오 트랙을 하나 이상 유지"
+status: translated
+
+<lastAudioTrack>
+source: "Keep at least one audio track"
+target: "오디오 트랙을 하나 이상 유지"
+status: translated
+
+<trackChanged>
+source: "The timeline changed. Drag the track again."
+target: "타임라인이 변경되었습니다. 트랙을 다시 끄세요."
+status: translated
+
+<trackMoveLocked>
+source: "Unlock the affected tracks first"
+target: "먼저 해당 트랙 잠금 해제"
+status: translated
+
+<clipCollision>
+source: "Move the selection to an open space on these tracks."
+target: "선택을 해당 트랙의 빈 공간으로 이동하세요."
+status: translated
+
+<deleteClips>
+source: "Delete %count% selected clips"
+target: "선택한 클립 %count%개 삭제"
+status: translated
+
+<clipLinks>
+source: "%count% linked clips are outside your selection. Original files will be kept."
+target: "선택 밖에 연결된 클립이 %count%개 있습니다. 원본 파일은 유지됩니다."
+status: translated
+
+<deleteTrack>
+source: "Delete track"
+target: "트랙 삭제"
+status: translated
+
+<oneTrackClip>
+source: "1 clip"
+target: "클립 1개"
+status: translated
+
+<trackClipCount>
+source: "%count% clips"
+target: "클립 %count%개"
+status: translated
+
+<linkedTrackCount>
+source: "Linked clips on other tracks (%count%) will be affected. Original media files will be kept."
+target: "다른 트랙의 연결된 클립(%count%)에 영향을 줍니다. 원본 미디어는 유지됩니다."
+status: translated
+
+<unlinkTrack>
+source: "Unlink and keep the other clips"
+target: "연결 해제 후 다른 클립 유지"
+status: translated
+
+<deleteLinkedTrack>
+source: "Also delete linked clips on other tracks"
+target: "다른 트랙의 연결된 클립도 삭제"
+status: translated
+
+<effects>
+source: "Effects"
+target: "효과"
+status: translated
+
+<filters>
+source: "Filters"
+target: "필터"
+status: translated
+
+<brightness>
+source: "Brightness (%)"
+target: "밝기(%)"
+status: translated
+
+<contrast>
+source: "Contrast (%)"
+target: "대비(%)"
+status: translated
+
+<saturation>
+source: "Saturation (%)"
+target: "채도(%)"
+status: translated
+
+<hue>
+source: "Hue (°)"
+target: "색조(°)"
+status: translated
+
+<blur>
+source: "Blur (px)"
+target: "흐림(px)"
+status: translated
+
+<grayscale>
+source: "Grayscale (%)"
+target: "회색조(%)"
+status: translated
+
+<sepia>
+source: "Sepia (%)"
+target: "세피아(%)"
+status: translated
+
+<invert>
+source: "Invert (%)"
+target: "반전(%)"
+status: translated
+
+<resetFilters>
+source: "Reset filters"
+target: "필터 초기화"
+status: translated
+
+<resetMotion>
+source: "Reset motion parameters"
+target: "모션 매개변수 초기화"
+status: translated
+
+<motionStart>
+source: "Initial scene type"
+target: "초기 장면 유형"
+status: translated
+
+<motionNew>
+source: "New motion scene"
+target: "새 모션 장면"
+status: translated
+
+<motionEdit>
+source: "Edit shared scene"
+target: "공유 장면 편집"
+status: translated
+
+<motionName>
+source: "Scene name"
+target: "장면 이름"
+status: translated
+
+<motionTime>
+source: "Source time"
+target: "원본 시간"
+status: translated
+
+<motionDuration>
+source: "Duration (s)"
+target: "지속 시간(초)"
+status: translated
+
+<motionKind>
+source: "Object type"
+target: "객체 유형"
+status: translated
+
+<motionObject>
+source: "Object"
+target: "객체"
+status: translated
+
+<motionShape>
+source: "Geometry"
+target: "지오메트리"
+status: translated
+
+<motionLines>
+source: "LaTeX, one step per line"
+target: "LaTeX, 한 줄에 한 단계"
+status: translated
+
+<motionStep>
+source: "Animation step"
+target: "애니메이션 단계"
+status: translated
+
+<motionDropObject>
+source: "Remove object"
+target: "객체 제거"
+status: translated
+
+<motionShared>
+source: "Clips sharing this scene"
+target: "이 장면을 공유하는 클립"
+status: translated
+
+<motionHint>
+source: "Use JSON to edit object IDs, camera parameters, data and timing. Click a saved scene in the media bin to add a clip."
+target: "JSON으로 객체 ID, 카메라 매개변수, 데이터, 타이밍을 편집합니다. 미디어 보관함의 저장된 장면을 클릭해 클립을 추가합니다."
+status: translated
+
+<motionJSON>
+source: "Scene JSON"
+target: "장면 JSON"
+status: translated
+
+<motionRemove>
+source: "Remove scene"
+target: "장면 제거"
+status: translated
+
+<motionRemoveConfirm>
+source: "Remove this unused scene from the project?"
+target: "사용하지 않는 이 장면을 프로젝트에서 제거할까요?"
+status: translated
+
+<motionCopy>
+source: "Save a copy"
+target: "사본 저장"
+status: translated
+
+<cameraFov>
+source: "Camera field of view (°)"
+target: "카메라 시야각(°)"
+status: translated
+
+<motion_color>
+source: "Color"
+target: "색상"
+status: translated
+
+<motion_scale>
+source: "Scale"
+target: "크기"
+status: translated
+
+<motion_text>
+source: "Text"
+target: "텍스트"
+status: translated
+
+<motionDetails>
+source: "Object and camera settings"
+target: "객체 및 카메라 설정"
+status: translated
+
+<motionInvalidData>
+source: "Enter a valid JSON array."
+target: "유효한 JSON 배열을 입력하세요."
+status: translated
+
+<motionParam_type>
+source: "Light type"
+target: "조명 유형"
+status: translated
+
+<motionParam_fontSize>
+source: "Font size"
+target: "글꼴 크기"
+status: translated
+
+<motionParam_progress>
+source: "Progress (0–1)"
+target: "진행(0–1)"
+status: translated
+
+<motionParam_x>
+source: "X range"
+target: "X 범위"
+status: translated
+
+<motionParam_y>
+source: "Y range"
+target: "Y 범위"
+status: translated
+
+<motionParam_stroke>
+source: "Line width"
+target: "선 너비"
+status: translated
+
+<motionParam_points>
+source: "Points (JSON)"
+target: "점(JSON)"
+status: translated
+
+<motionParam_closed>
+source: "Close path"
+target: "경로 닫기"
+status: translated
+
+<motionParam_from>
+source: "Start point"
+target: "시작점"
+status: translated
+
+<motionParam_to>
+source: "End point"
+target: "끝점"
+status: translated
+
+<motionParam_radius>
+source: "Radius"
+target: "반경"
+status: translated
+
+<motionParam_length>
+source: "Miss length"
+target: "빗나간 길이"
+status: translated
+
+<motionParam_size>
+source: "Grid size"
+target: "격자 크기"
+status: translated
+
+<motionParam_position>
+source: "Position"
+target: "위치"
+status: translated
+
+<motionParam_rotation>
+source: "Rotation (°)"
+target: "회전(°)"
+status: translated
+
+<motionParam_scale>
+source: "Scale"
+target: "크기"
+status: translated
+
+<motionParam_angle>
+source: "Angle (°)"
+target: "각도(°)"
+status: translated
+
+<motionParam_color>
+source: "Color"
+target: "색상"
+status: translated
+
+<motionParam_opacity>
+source: "Opacity (0–1)"
+target: "불투명도(0–1)"
+status: translated
+
+<motionParam_at>
+source: "Start (s)"
+target: "시작(초)"
+status: translated
+
+<motionParam_duration>
+source: "Duration (s)"
+target: "지속 시간(초)"
+status: translated
+
+<motionParam_ease>
+source: "Easing"
+target: "이징"
+status: translated
+
+<motionChoice_linear>
+source: "Linear"
+target: "선형"
+status: translated
+
+<motionChoice_smooth>
+source: "Smooth"
+target: "부드럽게"
+status: translated
+
+<motionChoice_in>
+source: "Ease in"
+target: "이즈 인"
+status: translated
+
+<motionChoice_out>
+source: "Ease out"
+target: "이즈 아웃"
+status: translated
+
+<motionChoice_hold>
+source: "Hold"
+target: "유지"
+status: translated
+
+<motionParameters>
+source: "Motion parameters"
+target: "모션 매개변수"
+status: translated
+
+<chapterText>
+source: "Chapter title"
+target: "장 제목"
+status: translated
+
+<seedRadius>
+source: "Moon radius"
+target: "달 반경"
+status: translated
+
+<canvasColor>
+source: "Canvas color"
+target: "캔버스 색상"
+status: translated
+
+<captionStyle>
+source: "Caption style"
+target: "자막 스타일"
+status: translated
+
+<resetStyle>
+source: "Reset style"
+target: "스타일 초기화"
+status: translated
+
+<captionFont>
+source: "Font"
+target: "글꼴"
+status: translated
+
+<caption_color>
+source: "Text color"
+target: "텍스트 색상"
+status: translated
+
+<caption_size>
+source: "Font size (px)"
+target: "글꼴 크기(px)"
+status: translated
+
+<caption_outline>
+source: "Outline (px)"
+target: "외곽선(px)"
+status: translated
+
+<caption_outlineColor>
+source: "Outline color"
+target: "외곽선 색상"
+status: translated
+
+<caption_bottom>
+source: "Bottom margin (%)"
+target: "아래 여백(%)"
+status: translated
+
+<caption_background>
+source: "Background"
+target: "배경"
+status: translated
+
+<caption_backgroundOpacity>
+source: "Background opacity (%)"
+target: "배경 불투명도(%)"
+status: translated
+
+<addMarker>
+source: "Add marker"
+target: "마커 추가"
+status: translated
+
+<removeMarker>
+source: "Remove marker"
+target: "마커 제거"
+status: translated
+
+<nextMarker>
+source: "Next marker"
+target: "다음 마커"
+status: translated
+
+<previousMarker>
+source: "Previous marker"
+target: "이전 마커"
+status: translated
+
+<zoomSelection>
+source: "Zoom to selected clip"
+target: "선택 클립에 확대"
+status: translated
+
+<monitorVolume>
+source: "Monitor volume"
+target: "모니터 볼륨"
+status: translated
+
+<dim>
+source: "Dim monitoring by 20 dB"
+target: "모니터링 20dB 낮추기"
+status: translated
+
+<marker>
+source: "Timeline marker"
+target: "타임라인 마커"
+status: translated
+
+<markerTime>
+source: "Time"
+target: "시간"
+status: translated
+
+<markerDuration>
+source: "Duration"
+target: "지속 시간"
+status: translated
+
+<markerDuplicateTime>
+source: "A marker already exists at this frame."
+target: "이 프레임에 마커가 이미 있습니다."
+status: translated
+
+<markerInvalidTime>
+source: "Enter a valid timecode within the timeline."
+target: "타임라인 내의 유효한 타임코드를 입력하세요."
+status: translated
+
+<markerInvalidDuration>
+source: "Enter a duration of at least one frame within the timeline."
+target: "타임라인 내에서 최소 한 프레임의 길이를 입력하세요."
+status: translated
+
+<markerName>
+source: "Name"
+target: "이름"
+status: translated
+
+<markerNotes>
+source: "Notes"
+target: "메모"
+status: translated
+
+<markerKeywords>
+source: "Keywords"
+target: "키워드"
+status: translated
+
+<markerDone>
+source: "Done"
+target: "완료"
+status: translated
+
+<markerColor>
+source: "Marker color"
+target: "마커 색상"
+status: translated
+
+<markerColorBlue>
+source: "Blue"
+target: "파랑"
+status: translated
+
+<markerColorCyan>
+source: "Cyan"
+target: "시안"
+status: translated
+
+<markerColorGreen>
+source: "Green"
+target: "초록"
+status: translated
+
+<markerColorYellow>
+source: "Yellow"
+target: "노랑"
+status: translated
+
+<markerColorRed>
+source: "Red"
+target: "빨강"
+status: translated
+
+<markerColorPink>
+source: "Pink"
+target: "분홍"
+status: translated
+
+<markerColorPurple>
+source: "Purple"
+target: "보라"
+status: translated
+
+<markerColorMagenta>
+source: "Magenta"
+target: "마젠타"
+status: translated
+
+<markerColorRose>
+source: "Rose"
+target: "장미색"
+status: translated
+
+<markerColorLavender>
+source: "Lavender"
+target: "라벤더"
+status: translated
+
+<markerColorSky>
+source: "Sky blue"
+target: "하늘색"
+status: translated
+
+<markerColorMint>
+source: "Mint green"
+target: "민트색"
+status: translated
+
+<markerColorLemon>
+source: "Lemon yellow"
+target: "레몬색"
+status: translated
+
+<markerColorSand>
+source: "Sand"
+target: "모래색"
+status: translated
+
+<markerColorCocoa>
+source: "Cocoa"
+target: "코코아색"
+status: translated
+
+<markerColorCream>
+source: "Cream"
+target: "크림색"
+status: translated
+
+<dynamicZoom>
+source: "Dynamic zoom"
+target: "동적 확대/축소"
+status: translated
+
+<zoomFrom>
+source: "Start (%)"
+target: "시작(%)"
+status: translated
+
+<zoomTo>
+source: "End (%)"
+target: "끝(%)"
+status: translated
+
+<swapZoom>
+source: "Reverse zoom"
+target: "확대/축소 반전"
+status: translated
+
+<enableZoom>
+source: "Apply zoom"
+target: "확대/축소 적용"
+status: translated
+
+<clearZoom>
+source: "Remove dynamic zoom"
+target: "동적 확대/축소 제거"
+status: translated
+
+<quickEffects>
+source: "Quick effects"
+target: "빠른 효과"
+status: translated
+
+<frameTransform>
+source: "Transform"
+target: "변형"
+status: translated
+
+<voiceSettings>
+source: "Recording settings"
+target: "녹음 설정"
+status: translated
+
+<linkAV>
+source: "Link video and audio"
+target: "비디오 및 오디오 연결"
+status: translated
+
+<unlinkAV>
+source: "Unlink video and audio"
+target: "비디오 및 오디오 연결 해제"
+status: translated
+
+<linkAVHint>
+source: "Ctrl/⌘-select a video and audio clips, then link them. Unlink to edit independently."
+target: "Ctrl/⌘로 비디오와 오디오 클립을 선택해 연결합니다. 독립 편집하려면 연결을 해제하세요."
+status: translated
+
+<linkedAV>
+source: "Linked audio and video move, trim, split and delete together. Use the chain button to unlink."
+target: "연결된 오디오와 비디오는 이동, 자르기, 분할, 삭제가 함께 적용됩니다. 체인 버튼으로 연결을 해제하세요."
+status: translated
+
+<linkBounds>
+source: "Linked media would exceed its bounds. Adjust the edit or unlink first."
+target: "연결된 미디어가 범위를 벗어납니다. 편집을 조정하거나 먼저 연결을 해제하세요."
+status: translated
+
+<switchProject>
+source: "Switch project"
+target: "프로젝트 전환"
+status: translated
+
+<shortcutEdit>
+source: "Editing"
+target: "편집"
+status: translated
+
+<shortcutPlayback>
+source: "Playback"
+target: "재생"
+status: translated
+
+<shortcutProject>
+source: "Project"
+target: "프로젝트"
+status: translated
+
+<jumpEnds>
+source: "Start / end"
+target: "시작 / 끝"
+status: translated
+
+<skipSnap>
+source: "Temporarily disable snapping"
+target: "스냅 일시 비활성화"
+status: translated
+
+<shortcutNavigation>
+source: "Navigation"
+target: "탐색"
+status: translated
+
+<projectSettings>
+source: "Project settings"
+target: "프로젝트 설정"
+status: translated
+
+<ps_format>
+source: "Timeline format"
+target: "타임라인 형식"
+status: translated
+
+<ps_preset>
+source: "Resolution"
+target: "해상도"
+status: translated
+
+<ps_custom>
+source: "Custom"
+target: "사용자 지정"
+status: translated
+
+<ps_width>
+source: "Width (px)"
+target: "너비(px)"
+status: translated
+
+<ps_height>
+source: "Height (px)"
+target: "높이(px)"
+status: translated
+
+<ps_fps>
+source: "Timeline frame rate"
+target: "타임라인 프레임 속도"
+status: translated
+
+<ps_exportFps>
+source: "Output frame rate"
+target: "출력 프레임 속도"
+status: translated
+
+<ps_image>
+source: "Scaling & retiming"
+target: "크기 조정 및 시간 재조정"
+status: translated
+
+<ps_fit>
+source: "Image scaling"
+target: "이미지 크기 조정"
+status: translated
+
+<ps_filter>
+source: "Resize filter"
+target: "크기 조정 필터"
+status: translated
+
+<ps_retime>
+source: "Frame interpolation"
+target: "프레임 보간"
+status: translated
+
+<ps_contain>
+source: "Fit"
+target: "맞추기"
+status: translated
+
+<ps_cover>
+source: "Fill"
+target: "채우기"
+status: translated
+
+<ps_stretch>
+source: "Stretch"
+target: "늘이기"
+status: translated
+
+<ps_nearest>
+source: "Nearest neighbor"
+target: "최근접 이웃"
+status: translated
+
+<ps_bilinear>
+source: "Bilinear"
+target: "쌍선형"
+status: translated
+
+<ps_bicubic>
+source: "Bicubic"
+target: "쌍입방"
+status: translated
+
+<ps_sample>
+source: "Frame sampling"
+target: "프레임 샘플링"
+status: translated
+
+<ps_blend>
+source: "Frame blending"
+target: "프레임 혼합"
+status: translated
+
+<ps_flow>
+source: "Optical flow"
+target: "광학 흐름"
+status: translated
+
+<ps_flowNote>
+source: "Optical flow takes longer to preview and export. Fast motion may cause ghosting."
+target: "광학 흐름은 미리 보기와 내보내기에 시간이 더 걸립니다. 빠른 움직임은 잔상을 만들 수 있습니다."
+status: translated
+
+<ps_imageNote>
+source: "Scaling and interpolation apply to footage during preview and export."
+target: "미리 보기 및 내보내기 중 영상에 크기 조정과 보간이 적용됩니다."
+status: translated
+
+<ps_quality>
+source: "Preview resolution"
+target: "미리 보기 해상도"
+status: translated
+
+<ps_background>
+source: "Background"
+target: "배경"
+status: translated
+
+<ps_grid>
+source: "Grid"
+target: "격자"
+status: translated
+
+<ps_guides>
+source: "Safe areas"
+target: "안전 영역"
+status: translated
+
+<ps_sampleRate>
+source: "Sample rate"
+target: "샘플 속도"
+status: translated
+
+<ps_channels>
+source: "Output channels"
+target: "출력 채널"
+status: translated
+
+<ps_mono>
+source: "Mono"
+target: "모노"
+status: translated
+
+<ps_stereo>
+source: "Stereo"
+target: "스테레오"
+status: translated
+
+<ps_defaults>
+source: "Restore defaults"
+target: "기본값 복원"
+status: translated
+
+<ps_monitor>
+source: "Video monitoring"
+target: "비디오 모니터링"
+status: translated
+
+<ps_cache>
+source: "Media & render cache"
+target: "미디어 및 렌더 캐시"
+status: translated
+
+<ps_captureTab>
+source: "Capture & playback"
+target: "캡처 및 재생"
+status: translated
+
+<ps_subtitles>
+source: "Subtitles"
+target: "자막"
+status: translated
+
+<ps_zoom>
+source: "Scale (%)"
+target: "크기(%)"
+status: translated
+
+<ps_original>
+source: "Original"
+target: "원본"
+status: translated
+
+<ps_off>
+source: "Off"
+target: "끔"
+status: translated
+
+<ps_proxy>
+source: "Proxy height limit"
+target: "프록시 높이 제한"
+status: translated
+
+<ps_cacheMB>
+source: "Preview frame cache"
+target: "미리 보기 프레임 캐시"
+status: translated
+
+<ps_proxyFormat>
+source: "Proxy and cache format"
+target: "프록시 및 캐시 형식"
+status: translated
+
+<ps_cacheMode>
+source: "Timeline pre-render"
+target: "타임라인 미리 렌더링"
+status: translated
+
+<cacheIdle>
+source: "Entire timeline when idle"
+target: "유휴 시 전체 타임라인"
+status: translated
+
+<cacheManual>
+source: "Manual"
+target: "수동"
+status: translated
+
+<cacheRemaining>
+source: "Estimated time remaining"
+target: "예상 남은 시간"
+status: translated
+
+<cacheDisk>
+source: "Pre-render timeline from playhead"
+target: "재생 헤드부터 타임라인 미리 렌더링"
+status: translated
+
+<ps_cacheNote>
+source: "ProRes and DNxHR require Format Extensions. A silent H.264 copy supports browser playback. Exports use original media."
+target: "ProRes와 DNxHR에는 형식 확장 기능이 필요합니다. 무음 H.264 복사본은 브라우저 재생을 지원합니다. 내보내기는 원본 미디어를 사용합니다."
+status: translated
+
+<ps_capture>
+source: "Microphone codec"
+target: "마이크 코덱"
+status: translated
+
+<ps_bitrate>
+source: "Capture bitrate (kb/s)"
+target: "캡처 비트레이트(kb/s)"
+status: translated
+
+<ps_pcm>
+source: "Recording format"
+target: "녹음 형식"
+status: translated
+
+<ps_aac>
+source: "Export AAC (kb/s)"
+target: "AAC 내보내기(kb/s)"
+status: translated
+
+<ps_auto>
+source: "Browser default"
+target: "브라우저 기본값"
+status: translated
+
+<ps_unsupported>
+source: "Unsupported microphone codec. Select the browser default."
+target: "지원되지 않는 마이크 코덱입니다. 브라우저 기본값을 선택하세요."
+status: translated
+
+<ps_captureNote>
+source: "Record dry mono WAV at the project rate. Audio decoders follow the source. Enable headphone monitoring in the recording panel."
+target: "프로젝트 속도로 드라이 모노 WAV를 녹음합니다. 디코더는 원본을 따릅니다. 녹음 패널에서 헤드폰 모니터링을 활성화하세요."
+status: translated
+
+<ps_minChars>
+source: "Preferred minimum characters per line"
+target: "줄당 권장 최소 문자 수"
+status: translated
+
+<ps_maxChars>
+source: "Maximum characters per line"
+target: "줄당 최대 문자 수"
+status: translated
+
+<ps_linesPerCue>
+source: "Maximum rows per cue"
+target: "큐당 최대 줄 수"
+status: translated
+
+<ps_subtitleNote>
+source: "Balance short last lines and preserve explicit breaks. Extra pages share time by character count in the viewer, video and SRT/VTT files."
+target: "짧은 마지막 줄의 균형을 맞추고 명시적 줄바꿈을 유지합니다. 추가 페이지는 뷰어, 비디오, SRT/VTT 파일에서 문자 수에 따라 시간을 나눕니다."
+status: translated
+
+<ps_dimensionError>
+source: "Use even dimensions from 64 to 8192."
+target: "64~8192 사이의 짝수 치수를 사용하세요."
+status: translated
+
+<ps_limitError>
+source: "The minimum cannot exceed the maximum."
+target: "최솟값은 최댓값을 초과할 수 없습니다."
+status: translated
+
+<armTrack>
+source: "Arm track · Keep microphone on"
+target: "트랙 준비 · 마이크 켜기 유지"
+status: translated
+
+<disarmTrack>
+source: "Disarm track and release microphone"
+target: "트랙 준비 해제 및 마이크 해제"
+status: translated
+
+<micOpening>
+source: "Opening microphone · Click to cancel"
+target: "마이크 여는 중 · 클릭하여 취소"
+status: translated
+
+<micStarting>
+source: "Opening microphone…"
+target: "마이크 여는 중…"
+status: translated
+
+<dl_deliver>
+source: "Deliver"
+target: "납품"
+status: translated
+
+<dl_back>
+source: "Back to editing"
+target: "편집으로 돌아가기"
+status: translated
+
+<dl_settings>
+source: "Render settings"
+target: "렌더 설정"
+status: translated
+
+<dl_preset>
+source: "Preset"
+target: "사전 설정"
+status: translated
+
+<dl_master>
+source: "Project settings"
+target: "프로젝트 설정"
+status: translated
+
+<dl_share>
+source: "Web video"
+target: "웹 비디오"
+status: translated
+
+<dl_archive>
+source: "Editing master"
+target: "편집 마스터"
+status: translated
+
+<dl_animation>
+source: "Animated image"
+target: "애니메이션 이미지"
+status: translated
+
+<dl_music>
+source: "Audio only"
+target: "오디오만"
+status: translated
+
+<dl_name>
+source: "File name"
+target: "파일 이름"
+status: translated
+
+<dl_folder>
+source: "Location"
+target: "위치"
+status: translated
+
+<dl_choose>
+source: "Choose folder"
+target: "폴더 선택"
+status: translated
+
+<dl_folder_openError>
+source: "Could not open the system folder picker."
+target: "시스템 폴더 선택기를 열 수 없습니다."
+status: translated
+
+<dl_default>
+source: "Use default folder"
+target: "기본 폴더 사용"
+status: translated
+
+<dl_single>
+source: "Single clip"
+target: "단일 클립"
+status: translated
+
+<dl_multiple>
+source: "Individual clips"
+target: "개별 클립"
+status: translated
+
+<dl_source>
+source: "Export each visible clip with its transforms, color and linked or source audio."
+target: "표시된 각 클립을 변형, 색상, 연결 또는 원본 오디오와 함께 내보냅니다."
+status: translated
+
+<dl_codec>
+source: "Codec"
+target: "코덱"
+status: translated
+
+<dl_container>
+source: "Format"
+target: "형식"
+status: translated
+
+<dl_encoder>
+source: "Encoder"
+target: "인코더"
+status: translated
+
+<dl_bitrate>
+source: "Bit rate (kb/s)"
+target: "비트레이트(kb/s)"
+status: translated
+
+<dl_auto>
+source: "Automatic"
+target: "자동"
+status: translated
+
+<dl_video>
+source: "Export video"
+target: "비디오 내보내기"
+status: translated
+
+<dl_audio>
+source: "Export audio"
+target: "오디오 내보내기"
+status: translated
+
+<dl_burn>
+source: "Burn into video"
+target: "비디오에 입히기"
+status: translated
+
+<dl_sidecar>
+source: "Subtitle file"
+target: "자막 파일"
+status: translated
+
+<dl_off>
+source: "Off"
+target: "끔"
+status: translated
+
+<dl_images>
+source: "This image format has no audio track."
+target: "이 이미지 형식에는 오디오 트랙이 없습니다."
+status: translated
+
+<dl_allLanguages>
+source: "All project languages"
+target: "모든 프로젝트 언어"
+status: translated
+
+<dl_add>
+source: "Add to export queue"
+target: "내보내기 대기열에 추가"
+status: translated
+
+<dl_queue>
+source: "Export queue"
+target: "내보내기 대기열"
+status: translated
+
+<dl_empty>
+source: "No export jobs"
+target: "내보내기 작업 없음"
+status: translated
+
+<dl_hint>
+source: "Choose settings on the left, then add a job."
+target: "왼쪽에서 설정을 선택한 뒤 작업을 추가하세요."
+status: translated
+
+<dl_run>
+source: "Export selected"
+target: "선택 항목 내보내기"
+status: translated
+
+<dl_all>
+source: "Export all"
+target: "모두 내보내기"
+status: translated
+
+<dl_queued>
+source: "Ready"
+target: "준비됨"
+status: translated
+
+<dl_waiting>
+source: "Waiting"
+target: "대기 중"
+status: translated
+
+<dl_running>
+source: "Rendering"
+target: "렌더링"
+status: translated
+
+<dl_cancelRender>
+source: "Cancel export"
+target: "내보내기 취소"
+status: translated
+
+<dl_confirmCancel>
+source: "Cancel this export at the next safe point? Completed files will be kept."
+target: "다음 안전한 지점에서 내보내기를 취소할까요? 완료된 파일은 유지됩니다."
+status: translated
+
+<dl_cancelFailed>
+source: "Could not cancel this run. Check the queue for its latest status."
+target: "이 실행을 취소하지 못했습니다. 대기열에서 최신 상태를 확인하세요."
+status: translated
+
+<dl_stopping>
+source: "Stopping…"
+target: "중지 중…"
+status: translated
+
+<dl_cancelled>
+source: "Cancelled"
+target: "취소됨"
+status: translated
+
+<dl_publish>
+source: "Saving files"
+target: "파일 저장 중"
+status: translated
+
+<dl_done>
+source: "Export complete"
+target: "내보내기 완료"
+status: translated
+
+<dl_error>
+source: "Export failed"
+target: "내보내기 실패"
+status: translated
+
+<dl_prepare>
+source: "Preparing"
+target: "준비 중"
+status: translated
+
+<dl_mix>
+source: "Mixing audio"
+target: "오디오 믹싱 중"
+status: translated
+
+<dl_frameETA>
+source: "Time left in this pass"
+target: "이 패스의 남은 시간"
+status: translated
+
+<dl_throughput>
+source: "Rendering speed"
+target: "렌더링 속도"
+status: translated
+
+<dl_recoveries>
+source: "Resumes"
+target: "재개 횟수"
+status: translated
+
+<dl_frames>
+source: "Rendering frames"
+target: "프레임 렌더링 중"
+status: translated
+
+<dl_finish>
+source: "Writing files"
+target: "파일 쓰는 중"
+status: translated
+
+<dl_remove>
+source: "Remove job from queue"
+target: "대기열에서 작업 제거"
+status: translated
+
+<dl_strip>
+source: "Timeline clips"
+target: "타임라인 클립"
+status: translated
+
+<dl_tracks>
+source: "Delivery timeline"
+target: "납품 타임라인"
+status: translated
+
+<dl_local>
+source: "Track switches apply to preview and new jobs only."
+target: "트랙 스위치는 미리 보기와 새 작업에만 적용됩니다."
+status: translated
+
+<dl_hardware>
+source: "Hardware"
+target: "하드웨어"
+status: translated
+
+<dl_noHardware>
+source: "No compatible hardware encoder detected."
+target: "호환 하드웨어 인코더가 감지되지 않았습니다."
+status: translated
+
+<dl_offline>
+source: "Lost connection to the renderer. Reconnecting…"
+target: "렌더러 연결이 끊겼습니다. 다시 연결 중…"
+status: translated
+
+<dl_interrupted>
+source: "The renderer restarted. Check the output folder and add the interrupted job again."
+target: "렌더러가 재시작되었습니다. 출력 폴더를 확인하고 중단된 작업을 다시 추가하세요."
+status: translated
+
+<dl_invalid>
+source: "Select an output and enter a valid file name."
+target: "출력을 선택하고 유효한 파일 이름을 입력하세요."
+status: translated
+
+<dl_noCaption>
+source: "No enabled subtitles in this language."
+target: "이 언어에는 활성 자막이 없습니다."
+status: translated
+
+<dl_noSource>
+source: "No visible source clips."
+target: "표시된 원본 클립이 없습니다."
+status: translated
+
+<dl_captions>
+source: "Export subtitles"
+target: "자막 내보내기"
+status: translated
+
+<dl_muted>
+source: "Silent"
+target: "무음"
+status: translated
+
+<dl_live>
+source: "Live render"
+target: "실시간 렌더"
+status: translated
+
+<dl_noOutput>
+source: "No matching audio or subtitles to export"
+target: "내보낼 일치 오디오나 자막이 없습니다."
+status: translated
+
+<dl_stale>
+source: "The project changed. Add this task again."
+target: "프로젝트가 변경되었습니다. 작업을 다시 추가하세요."
+status: translated
+
+<dl_stall>
+source: "No new frames for 120 seconds. Check the decoder and encoder."
+target: "120초간 새 프레임이 없습니다. 디코더와 인코더를 확인하세요."
+status: translated
+
+<dl_crash>
+source: "The render browser crashed."
+target: "렌더 브라우저가 충돌했습니다."
+status: translated
+
+<dl_noAudio>
+source: "No audible clips. Check the audio track switches."
+target: "들리는 클립이 없습니다. 오디오 트랙 스위치를 확인하세요."
+status: translated
+
+<dl_timeout>
+source: "The encoder timed out. Check disk space and encoder availability."
+target: "인코더 시간이 초과되었습니다. 디스크 공간과 인코더 가용성을 확인하세요."
+status: translated
+
+<dl_clips>
+source: "Clips"
+target: "클립"
+status: translated
+
+<dl_timeline>
+source: "Timeline"
+target: "타임라인"
+status: translated
+
+<dl_edit>
+source: "Edit job"
+target: "작업 편집"
+status: translated
+
+<dl_editing>
+source: "Editing"
+target: "편집"
+status: translated
+
+<dl_job>
+source: "Job"
+target: "작업"
+status: translated
+
+<dl_update>
+source: "Update job"
+target: "작업 업데이트"
+status: translated
+
+<dl_new>
+source: "Add new job"
+target: "새 작업 추가"
+status: translated
+
+<dl_size>
+source: "Estimated size"
+target: "예상 크기"
+status: translated
+
+<dl_chapters>
+source: "Chapters"
+target: "챕터"
+status: translated
+
+<dl_boardChapters>
+source: "Marked shot titles"
+target: "표시된 샷 제목"
+status: translated
+
+<dl_markerChapters>
+source: "Named timeline markers"
+target: "이름 있는 타임라인 마커"
+status: translated
+
+<dl_customChapters>
+source: "Supplied titles"
+target: "제공된 제목"
+status: translated
+
+<dl_reviewChapters>
+source: "Review chapter titles before export"
+target: "내보내기 전 챕터 제목 검토"
+status: translated
+
+<dl_fast>
+source: "Optimize for web"
+target: "웹에 최적화"
+status: translated
+
+<dl_advanced>
+source: "Advanced settings"
+target: "고급 설정"
+status: translated
+
+<dl_keyframe>
+source: "Keyframe interval"
+target: "키프레임 간격"
+status: translated
+
+<dl_resolution>
+source: "Timeline resolution"
+target: "타임라인 해상도"
+status: translated
+
+<dl_normalize>
+source: "Audio normalization"
+target: "오디오 정규화"
+status: translated
+
+<dl_lufs>
+source: "Target loudness"
+target: "목표 라우드니스"
+status: translated
+
+<dl_av1>
+source: "AV1 · MKV"
+target: "AV1 · MKV"
+status: translated
+
+<dl_hevc>
+source: "H.265 · MP4"
+target: "H.265 · MP4"
+status: translated
+
+<dl_gif>
+source: "Animated GIF"
+target: "애니메이션 GIF"
+status: translated
+
+<dl_render>
+source: "Render"
+target: "렌더링"
+status: translated
+
+<dl_solo>
+source: "Solo"
+target: "솔로"
+status: translated
+
+<dl_compact>
+source: "Compact tracks"
+target: "트랙 간소화"
+status: translated
+
+<dl_fit>
+source: "Fit"
+target: "맞추기"
+status: translated
+
+<dl_range>
+source: "In and out"
+target: "인 및 아웃"
+status: translated
+
+<dl_whole>
+source: "Entire timeline"
+target: "전체 타임라인"
+status: translated
+
+<dl_zoom>
+source: "Timeline zoom"
+target: "타임라인 확대/축소"
+status: translated
+
+<dl_inZoom>
+source: "Zoom in"
+target: "확대"
+status: translated
+
+<dl_outZoom>
+source: "Zoom out"
+target: "축소"
+status: translated
+
+<dl_view>
+source: "Viewer magnification"
+target: "뷰어 확대율"
+status: translated
+
+<dl_in>
+source: "In"
+target: "시작점"
+status: translated
+
+<dl_out>
+source: "Out"
+target: "종료점"
+status: translated
+
+<dl_duration>
+source: "Duration"
+target: "지속 시간"
+status: translated
+
+<dl_previousCut>
+source: "Previous edit"
+target: "이전 편집점"
+status: translated
+
+<dl_nextCut>
+source: "Next edit"
+target: "다음 편집점"
+status: translated
+
+<dl_reverse>
+source: "Play reverse"
+target: "역방향 재생"
+status: translated
+
+<dl_loop>
+source: "Loop"
+target: "반복 재생"
+status: translated
+
+<dl_stop>
+source: "Stop"
+target: "중지"
+status: translated
+
+<dl_noClips>
+source: "No video clips"
+target: "비디오 클립 없음"
+status: translated
+
+<dl_simple>
+source: "Simple"
+target: "간단"
+status: translated
+
+<dl_advancedMode>
+source: "Advanced"
+target: "고급"
+status: translated
+
+<dl_control>
+source: "Rate control and keyframes"
+target: "레이트 제어 및 키프레임"
+status: translated
+
+<dl_rateControl>
+source: "Rate control"
+target: "레이트 제어"
+status: translated
+
+<dl_cqp>
+source: "Constant QP"
+target: "고정 QP"
+status: translated
+
+<dl_crf>
+source: "Constant quality (CRF)"
+target: "고정 품질(CRF)"
+status: translated
+
+<dl_cbr>
+source: "Constant bit rate (CBR)"
+target: "고정 비트레이트(CBR)"
+status: translated
+
+<dl_vbr>
+source: "Variable bit rate (VBR)"
+target: "가변 비트레이트(VBR)"
+status: translated
+
+<dl_cqvbr>
+source: "Quality-targeted VBR (CQVBR)"
+target: "품질 목표 VBR(CQVBR)"
+status: translated
+
+<dl_lossless>
+source: "Lossless encoding"
+target: "무손실 인코딩"
+status: translated
+
+<dl_qp>
+source: "Constant QP"
+target: "고정 QP"
+status: translated
+
+<dl_quality>
+source: "Quality"
+target: "품질"
+status: translated
+
+<dl_lower>
+source: "Lower values retain more detail and usually increase file size."
+target: "낮은 값은 세부 정보를 더 유지하며 보통 파일이 커집니다."
+status: translated
+
+<dl_maxBitrate>
+source: "Max rate (kb/s)"
+target: "최대 속도(kb/s)"
+status: translated
+
+<dl_keySeconds>
+source: "Interval (s)"
+target: "간격(초)"
+status: translated
+
+<dl_keyHint>
+source: "Use 0 for automatic keyframes. The interval is rounded to whole frames."
+target: "0은 자동 키프레임입니다. 간격은 정수 프레임으로 반올림됩니다."
+status: translated
+
+<dl_encoderOptions>
+source: "Encoder options"
+target: "인코더 옵션"
+status: translated
+
+<dl_profile>
+source: "Profile"
+target: "프로필"
+status: translated
+
+<dl_speed>
+source: "Preset"
+target: "사전 설정"
+status: translated
+
+<dl_tune>
+source: "Tuning"
+target: "튜닝"
+status: translated
+
+<dl_hq>
+source: "High quality"
+target: "고품질"
+status: translated
+
+<dl_ll>
+source: "Low latency"
+target: "낮은 지연"
+status: translated
+
+<dl_ull>
+source: "Ultra-low latency"
+target: "초저지연"
+status: translated
+
+<dl_film>
+source: "Film"
+target: "필름"
+status: translated
+
+<dl_animationTune>
+source: "Animation"
+target: "애니메이션"
+status: translated
+
+<dl_grain>
+source: "Film grain"
+target: "필름 그레인"
+status: translated
+
+<dl_stillimage>
+source: "Still image"
+target: "정지 이미지"
+status: translated
+
+<dl_fastdecode>
+source: "Fast decode"
+target: "빠른 디코딩"
+status: translated
+
+<dl_zerolatency>
+source: "Zero latency"
+target: "제로 지연"
+status: translated
+
+<dl_multipass>
+source: "Multipass"
+target: "다중 패스"
+status: translated
+
+<dl_disabled>
+source: "Single pass"
+target: "단일 패스"
+status: translated
+
+<dl_qres>
+source: "Two passes (quarter resolution)"
+target: "두 패스(1/4 해상도)"
+status: translated
+
+<dl_fullres>
+source: "Two passes (full resolution)"
+target: "두 패스(전체 해상도)"
+status: translated
+
+<dl_legacy>
+source: "Two passes"
+target: "두 패스"
+status: translated
+
+<dl_twopass>
+source: "Two passes (full video)"
+target: "두 패스(전체 비디오)"
+status: translated
+
+<dl_passHint>
+source: "Renders twice to distribute the target bit rate across the video."
+target: "두 번 렌더링해 목표 비트레이트를 비디오 전체에 배분합니다."
+status: translated
+
+<dl_bFrames>
+source: "B-frames"
+target: "B 프레임"
+status: translated
+
+<dl_lookahead>
+source: "Look-ahead"
+target: "미리 분석"
+status: translated
+
+<dl_customLookahead>
+source: "Override look-ahead depth"
+target: "미리 분석 깊이 재정의"
+status: translated
+
+<dl_lookaheadFrames>
+source: "Look-ahead frames"
+target: "미리 분석 프레임"
+status: translated
+
+<dl_aq>
+source: "Adaptive quantization"
+target: "적응 양자화"
+status: translated
+
+<dl_spatialAQ>
+source: "Spatial adaptive quantization"
+target: "공간 적응 양자화"
+status: translated
+
+<dl_temporalAQ>
+source: "Temporal adaptive quantization"
+target: "시간 적응 양자화"
+status: translated
+
+<dl_aqStrength>
+source: "AQ strength"
+target: "AQ 강도"
+status: translated
+
+<dl_p1>
+source: "Fastest"
+target: "가장 빠름"
+status: translated
+
+<dl_p2>
+source: "Faster"
+target: "더 빠름"
+status: translated
+
+<dl_p3>
+source: "Fast"
+target: "빠름"
+status: translated
+
+<dl_p4>
+source: "Balanced"
+target: "균형"
+status: translated
+
+<dl_p5>
+source: "Slow (high quality)"
+target: "느림(고품질)"
+status: translated
+
+<dl_p6>
+source: "Slower"
+target: "더 느림"
+status: translated
+
+<dl_p7>
+source: "Slowest (best quality)"
+target: "가장 느림(최고 품질)"
+status: translated
+
+<dl_audioRate>
+source: "Target bit rate"
+target: "목표 비트레이트"
+status: translated
+
+<dl_audioVbr>
+source: "Variable quality mode (VBR)"
+target: "가변 품질 모드(VBR)"
+status: translated
+
+<dl_aacCoder>
+source: "AAC coder"
+target: "AAC 코더"
+status: translated
+
+<dl_constrained>
+source: "Constrained VBR"
+target: "제한 VBR"
+status: translated
+
+<dl_application>
+source: "Application"
+target: "애플리케이션"
+status: translated
+
+<dl_musicMode>
+source: "Music"
+target: "음악"
+status: translated
+
+<dl_voip>
+source: "Speech"
+target: "음성"
+status: translated
+
+<dl_lowdelay>
+source: "Low delay"
+target: "낮은 지연"
+status: translated
+
+<dl_best>
+source: "Highest quality"
+target: "최고 품질"
+status: translated
+
+<dl_compression>
+source: "Compression level"
+target: "압축 수준"
+status: translated
+
+<dl_processing>
+source: "Scaling and interpolation"
+target: "크기 조정 및 보간"
+status: translated
+
+<dl_sourceFilter>
+source: "Resize footage"
+target: "영상 크기 조정"
+status: translated
+
+<dl_audioMode>
+source: "Output"
+target: "출력"
+status: translated
+
+<dl_mode_mix>
+source: "Mix only"
+target: "믹스만"
+status: translated
+
+<dl_mode_tracks>
+source: "Separate streams"
+target: "개별 스트림"
+status: translated
+
+<dl_mode_mixTracks>
+source: "Mix + separate streams"
+target: "믹스 + 개별 스트림"
+status: translated
+
+<dl_mode_files>
+source: "Separate audio files"
+target: "개별 오디오 파일"
+status: translated
+
+<dl_mode_mixFiles>
+source: "Mix + separate files"
+target: "믹스 + 개별 파일"
+status: translated
+
+<dl_laneHint>
+source: "Muted tracks and tracks excluded by Solo are skipped."
+target: "음소거된 트랙과 솔로 설정으로 제외된 트랙은 내보내지 않습니다."
+status: translated
+
+<dl_audioEncoder>
+source: "Audio encoder"
+target: "오디오 인코더"
+status: translated
+
+<dl_embed>
+source: "Embed a selectable track"
+target: "선택 가능한 트랙 삽입"
+status: translated
+
+<dl_textEncoding>
+source: "Text encoding"
+target: "텍스트 인코딩"
+status: translated
+
+<dl_subtitleOffset>
+source: "Offset (ms)"
+target: "오프셋(ms)"
+status: translated
+
+<dl_offsetHint>
+source: "Positive values delay subtitles. The offset applies to all subtitle outputs."
+target: "양수 값은 자막을 지연합니다. 오프셋은 모든 자막 출력에 적용됩니다."
+status: translated
+
+<dl_noLanes>
+source: "Select an audible track."
+target: "들리는 트랙을 선택하세요."
+status: translated
+
+<dl_invalidTuning>
+source: "Check encoder settings"
+target: "인코더 설정 확인"
+status: translated
+
+<lib_welcome>
+source: "Welcome to Scenotion"
+target: "Scenotion에 오신 것을 환영합니다"
+status: translated
+
+<lib_new>
+source: "New project"
+target: "새 프로젝트"
+status: translated
+
+<lib_group>
+source: "New group"
+target: "새 그룹"
+status: translated
+
+<lib_import>
+source: "Import folder"
+target: "폴더 가져오기"
+status: translated
+
+<lib_importHint>
+source: "Select a folder containing project.scenotion or group.scenotion."
+target: "project.scenotion 또는 group.scenotion이 있는 폴더를 선택하세요."
+status: translated
+
+<lib_recent>
+source: "Recent"
+target: "최근 항목"
+status: translated
+
+<lib_all>
+source: "All projects"
+target: "모든 프로젝트"
+status: translated
+
+<lib_groups>
+source: "Project groups"
+target: "프로젝트 그룹"
+status: translated
+
+<lib_library>
+source: "Library"
+target: "라이브러리"
+status: translated
+
+<lib_local>
+source: "Local library"
+target: "로컬 라이브러리"
+status: translated
+
+<lib_sample>
+source: "Sample"
+target: "샘플"
+status: translated
+
+<lib_preferences>
+source: "Preferences"
+target: "환경 설정"
+status: translated
+
+<lib_path>
+source: "Location"
+target: "위치"
+status: translated
+
+<lib_root>
+source: "Default project folder"
+target: "기본 프로젝트 폴더"
+status: translated
+
+<lib_name>
+source: "Name"
+target: "이름"
+status: translated
+
+<lib_rename>
+source: "Rename"
+target: "이름 변경"
+status: translated
+
+<lib_modified>
+source: "Last modified"
+target: "마지막 수정"
+status: translated
+
+<lib_grid>
+source: "Grid"
+target: "격자"
+status: translated
+
+<lib_list>
+source: "List"
+target: "목록"
+status: translated
+
+<lib_size>
+source: "Thumbnail size"
+target: "썸네일 크기"
+status: translated
+
+<lib_manage>
+source: "Manage projects"
+target: "프로젝트 관리"
+status: translated
+
+<lib_join>
+source: "Add to group"
+target: "그룹에 추가"
+status: translated
+
+<lib_members>
+source: "projects"
+target: "프로젝트"
+status: translated
+
+<lib_none>
+source: "No projects here yet"
+target: "아직 프로젝트가 없습니다"
+status: translated
+
+<lib_matches>
+source: "No matching results"
+target: "일치하는 결과 없음"
+status: translated
+
+<lib_emptyRecent>
+source: "Projects you open will appear here."
+target: "열어 본 프로젝트가 여기에 표시됩니다."
+status: translated
+
+<lib_emptyGroup>
+source: "Add an existing project or create one here."
+target: "기존 프로젝트를 추가하거나 여기서 만드세요."
+status: translated
+
+<lib_emptyGroups>
+source: "Groups reference projects without moving them."
+target: "그룹은 프로젝트를 이동하지 않고 참조합니다."
+status: translated
+
+<lib_references>
+source: "Projects stay in their original folders and can belong to multiple groups."
+target: "프로젝트는 원래 폴더에 남고 여러 그룹에 속할 수 있습니다."
+status: translated
+
+<lib_resolve>
+source: "Register these referenced project folders too?"
+target: "참조된 프로젝트 폴더도 등록할까요?"
+status: translated
+
+<lib_missing>
+source: "Unavailable. Import the project folder again."
+target: "사용할 수 없습니다. 프로젝트 폴더를 다시 가져오세요."
+status: translated
+
+<lib_forget>
+source: "Remove from library"
+target: "라이브러리에서 제거"
+status: translated
+
+<lib_confirmForget>
+source: "Remove this entry from the library? Files on disk will stay in place."
+target: "라이브러리에서 이 항목을 제거할까요? 디스크 파일은 그대로 남습니다."
+status: translated
+
+<lib_backup>
+source: "Back up project"
+target: "프로젝트 백업"
+status: translated
+
+<lib_backed>
+source: "Backup saved"
+target: "백업 저장됨"
+status: translated
+
+<lib_backupHint>
+source: "Includes history and local media. Collect linked originals first to move the project to another computer."
+target: "기록과 로컬 미디어가 포함됩니다. 다른 컴퓨터로 옮기기 전에 연결된 원본을 수집하세요."
+status: translated
+
+<lib_history>
+source: "Save points and recovery"
+target: "저장 지점 및 복구"
+status: translated
+
+<lib_snapshot>
+source: "Save a checkpoint"
+target: "체크포인트 저장"
+status: translated
+
+<lib_restore>
+source: "Restore"
+target: "복원"
+status: translated
+
+<lib_restoreHint>
+source: "Restore this version? A checkpoint of the current edit will be kept."
+target: "이 버전을 복원할까요? 현재 편집의 체크포인트는 유지됩니다."
+status: translated
+
+<lib_auto>
+source: "Automatic save"
+target: "자동 저장"
+status: translated
+
+<lib_before>
+source: "Before restore"
+target: "복원 전"
+status: translated
+
+<lib_upgrade>
+source: "Before upgrade"
+target: "업그레이드 전"
+status: translated
+
+<lib_manual>
+source: "Named checkpoint"
+target: "이름 있는 체크포인트"
+status: translated
+
+<lib_noHistory>
+source: "No save points yet"
+target: "아직 저장 지점이 없습니다"
+status: translated
+
+<lib_minutes>
+source: "Interval (minutes)"
+target: "간격(분)"
+status: translated
+
+<lib_keep>
+source: "Versions to keep"
+target: "유지할 버전"
+status: translated
+
+<lib_saveHint>
+source: "Edits are saved immediately. Set the interval to 0 to disable automatic history. Named checkpoints are always kept."
+target: "편집은 즉시 저장됩니다. 간격을 0으로 설정하면 자동 기록이 꺼집니다. 이름 있는 지점은 항상 유지됩니다."
+status: translated
+
+<lib_general>
+source: "General"
+target: "일반"
+status: translated
+
+<lib_resources>
+source: "Hardware and codecs"
+target: "하드웨어 및 코덱"
+status: translated
+
+<lib_style>
+source: "Style"
+target: "스타일"
+status: translated
+
+<lib_appearance>
+source: "Appearance"
+target: "모양"
+status: translated
+
+<lib_dark>
+source: "Dark"
+target: "어두움"
+status: translated
+
+<lib_light>
+source: "Light"
+target: "밝음"
+status: translated
+
+<lib_links>
+source: "Manage sources"
+target: "원본 관리"
+status: translated
+
+<lib_link>
+source: "Link original"
+target: "원본 연결"
+status: translated
+
+<lib_collect>
+source: "Collect"
+target: "수집"
+status: translated
+
+<lib_relink>
+source: "Relink"
+target: "다시 연결"
+status: translated
+
+<lib_collected>
+source: "In project"
+target: "프로젝트 내"
+status: translated
+
+<lib_offline>
+source: "Offline"
+target: "오프라인"
+status: translated
+
+<lib_copy>
+source: "Import working copies"
+target: "작업 사본 가져오기"
+status: translated
+
+<lib_sourceHint>
+source: "Link originals using the system picker. Collect them before moving the project. Browser uploads keep a transcoded copy only."
+target: "시스템 선택기로 원본을 연결하세요. 프로젝트 이동 전에 수집하세요. 브라우저 업로드는 변환된 사본만 유지합니다."
+status: translated
+
+<lib_empty>
+source: "Empty project"
+target: "빈 프로젝트"
+status: translated
+
+<lib_open>
+source: "Open"
+target: "열기"
+status: translated
+
+<lib_more>
+source: "More actions"
+target: "추가 작업"
+status: translated
+
+<lib_copyPath>
+source: "Copy folder path"
+target: "폴더 경로 복사"
+status: translated
+
+<lib_copied>
+source: "Path copied"
+target: "경로 복사됨"
+status: translated
+
+<lib_migrate>
+source: "Open an editable copy"
+target: "편집 가능한 사본 열기"
+status: translated
+
+<lib_working>
+source: "Working…"
+target: "작업 중…"
+status: translated
+
+<lib_source>
+source: "Original"
+target: "원본"
+status: translated
+
+<lib_noMedia>
+source: "No linked media"
+target: "연결된 미디어 없음"
+status: translated
+
+<lib_save>
+source: "Save"
+target: "저장"
+status: translated
+
+<lib_sampleHint>
+source: "A local copy is created the first time you open this sample."
+target: "이 샘플을 처음 열면 로컬 사본이 생성됩니다."
+status: translated
+
+<lib_freshSample>
+source: "New copy from built-in sample"
+target: "기본 샘플에서 새 사본"
+status: translated
+
+<lib_interface>
+source: "Interface"
+target: "인터페이스"
+status: translated
+
+<lib_storage>
+source: "Project storage"
+target: "프로젝트 저장 공간"
+status: translated
+
+<lib_keepHint>
+source: "When this limit is reached, the oldest automatic save is replaced. Named checkpoints are kept."
+target: "한도에 도달하면 가장 오래된 자동 저장이 교체됩니다. 이름 있는 지점은 유지됩니다."
+status: translated
+
+<barLogo>
+source: "Scenotion menu"
+target: "Scenotion 메뉴"
+status: translated
+
+<barProjects>
+source: "Projects"
+target: "프로젝트"
+status: translated
+
+<barHome>
+source: "Project library"
+target: "프로젝트 라이브러리"
+status: translated
+
+<barImport>
+source: "Import project or group"
+target: "프로젝트 또는 그룹 가져오기"
+status: translated
+
+<barRename>
+source: "Rename project"
+target: "프로젝트 이름 변경"
+status: translated
+
+<barView>
+source: "View"
+target: "보기"
+status: translated
+
+<barPanels>
+source: "Workspace panels"
+target: "작업 영역 패널"
+status: translated
+
+<barLast>
+source: "Keep at least one panel visible"
+target: "패널을 하나 이상 표시"
+status: translated
+
+<barRestore>
+source: "Restore layout"
+target: "레이아웃 복원"
+status: translated
+
+<barShow>
+source: "Show all panels"
+target: "모든 패널 표시"
+status: translated
+
+<barMax>
+source: "Maximize"
+target: "최대화"
+status: translated
+
+<barFull>
+source: "Full screen"
+target: "전체 화면"
+status: translated
+
+<barExit>
+source: "Exit full screen"
+target: "전체 화면 종료"
+status: translated
+
+<barHelp>
+source: "Help"
+target: "도움말"
+status: translated
+
+<barGuide>
+source: "Quick start"
+target: "빠른 시작"
+status: translated
+
+<barAbout>
+source: "About Scenotion"
+target: "Scenotion 정보"
+status: translated
+
+<barFeedback>
+source: "Feedback"
+target: "피드백"
+status: translated
+
+<barCopy>
+source: "Copy feedback"
+target: "피드백 복사"
+status: translated
+
+<barCopied>
+source: "Feedback copied"
+target: "피드백 복사됨"
+status: translated
+
+<barHint>
+source: "Describe the issue, steps and expected result. Copy your feedback to share it with the team."
+target: "문제, 단계, 예상 결과를 설명하세요. 팀과 공유하려면 피드백을 복사하세요."
+status: translated
+
+<barIntro>
+source: "Import media and drag it to the timeline. Use Space to play or pause."
+target: "미디어를 가져와 타임라인에 끄세요. 스페이스로 재생 또는 일시 정지합니다."
+status: translated
+
+<barLayout>
+source: "Drag headers to an outer edge for a full row or column, a panel edge to split, or the center to swap. Double-click to maximize or restore."
+target: "헤더를 바깥쪽 가장자리로 끌어 전체 행이나 열을 만들고 패널 가장자리로 분할하거나 중앙으로 교환합니다. 두 번 클릭해 최대화 또는 복원합니다."
+status: translated
+
+<barFinish>
+source: "Open the project name menu to save. Choose Export in the top right to render your video."
+target: "프로젝트 이름 메뉴를 열어 저장하세요. 오른쪽 위의 내보내기로 비디오를 렌더링합니다."
+status: translated
+
+<barSource>
+source: "Use More to relink or collect media"
+target: "더 보기로 미디어 다시 연결 또는 수집"
+status: translated
+
+<barProjectMenu>
+source: "Project menu"
+target: "프로젝트 메뉴"
+status: translated
+
+<pluginManager>
+source: "Plugins"
+target: "플러그인"
+status: translated
+
+<pluginProject>
+source: "This project"
+target: "이 프로젝트"
+status: translated
+
+<pluginGlobal>
+source: "Global"
+target: "전역"
+status: translated
+
+<pluginInherit>
+source: "Use global settings"
+target: "전역 설정 사용"
+status: translated
+
+<pluginOverride>
+source: "Project override"
+target: "프로젝트 재정의"
+status: translated
+
+<pluginFolder>
+source: "Add folder"
+target: "폴더 추가"
+status: translated
+
+<pluginZip>
+source: "Import ZIP"
+target: "ZIP 가져오기"
+status: translated
+
+<pluginCategories>
+source: "All categories"
+target: "모든 카테고리"
+status: translated
+
+<pluginFind>
+source: "Name, feature, ID or author"
+target: "이름, 기능, ID 또는 작성자"
+status: translated
+
+<pluginSave>
+source: "Save and reload"
+target: "저장 및 다시 로드"
+status: translated
+
+<pluginDefault>
+source: "System default"
+target: "시스템 기본값"
+status: translated
+
+<pluginProfile>
+source: "Combinations"
+target: "조합"
+status: translated
+
+<pluginNew>
+source: "Save combination"
+target: "조합 저장"
+status: translated
+
+<pluginName>
+source: "Combination name"
+target: "조합 이름"
+status: translated
+
+<pluginRemove>
+source: "Uninstall"
+target: "제거"
+status: translated
+
+<pluginRemoveHint>
+source: "Uninstall this plugin globally? Projects keep their settings."
+target: "이 플러그인을 전역으로 제거할까요? 프로젝트 설정은 유지됩니다."
+status: translated
+
+<pluginApply>
+source: "Apply"
+target: "적용"
+status: translated
+
+<pluginEnabled>
+source: "Enabled"
+target: "활성화됨"
+status: translated
+
+<pluginBuiltIn>
+source: "Built-in"
+target: "기본 제공"
+status: translated
+
+<pluginLocal>
+source: "Local"
+target: "로컬"
+status: translated
+
+<pluginMissing>
+source: "Restore these plugins before export. Your data is preserved."
+target: "내보내기 전에 이 플러그인을 복원하세요. 데이터는 유지됩니다."
+status: translated
+
+<pluginRestore>
+source: "Restore"
+target: "복원"
+status: translated
+
+<pluginForget>
+source: "Disable missing plugin"
+target: "누락된 플러그인 비활성화"
+status: translated
+
+<pluginRequires>
+source: "Requires"
+target: "필요"
+status: translated
+
+<pluginOptional>
+source: "Optional"
+target: "선택 사항"
+status: translated
+
+<pluginConflicts>
+source: "Conflicts"
+target: "충돌"
+status: translated
+
+<pluginReview>
+source: "Review local plugin"
+target: "로컬 플러그인 검토"
+status: translated
+
+<pluginInstall>
+source: "Install"
+target: "설치"
+status: translated
+
+<pluginReplace>
+source: "Replace installed version"
+target: "설치된 버전 교체"
+status: translated
+
+<pluginTrust>
+source: "I trust this exact code. Browser entries can access editor data. Server entries have my local Node.js permissions."
+target: "이 코드를 신뢰합니다. 브라우저 항목은 편집기 데이터에 접근할 수 있습니다. 서버 항목은 내 로컬 Node.js 권한을 갖습니다."
+status: translated
+
+<pluginInactive>
+source: "New installations start disabled. Enable them after review."
+target: "새 설치는 비활성 상태로 시작합니다. 검토 후 활성화하세요."
+status: translated
+
+<pluginResources>
+source: "Resource pack"
+target: "리소스 팩"
+status: translated
+
+<pluginCommands>
+source: "Commands"
+target: "명령"
+status: translated
+
+<pluginReload>
+source: "Plugin configuration changed. Reload the page."
+target: "플러그인 구성이 변경되었습니다. 페이지를 새로 고치세요."
+status: translated
+
+<inspectorHint>
+source: "Click a track to view properties."
+target: "트랙을 클릭해 속성을 확인하세요."
+status: translated
+
+<pluginFont>
+source: "Interface font"
+target: "인터페이스 글꼴"
+status: translated
+
+<pluginMotion>
+source: "Interface animations"
+target: "인터페이스 애니메이션"
+status: translated
+
+<pluginLarge>
+source: "Select up to 256 files totaling at most 8 MiB."
+target: "총 8MiB 이하, 최대 256개 파일을 선택하세요."
+status: translated
+
+<pluginNone>
+source: "No matches"
+target: "일치 항목 없음"
+status: translated
+
+<pluginDirty>
+source: "Save changes before installing or uninstalling."
+target: "설치 또는 제거 전에 변경 사항을 저장하세요."
+status: translated
+
+<pluginToggle>
+source: "Toggle group"
+target: "그룹 전환"
+status: translated
+
+<pluginDefaults>
+source: "Built-in defaults"
+target: "기본 제공 값"
+status: translated
+
+<pluginDiscard>
+source: "Discard unsaved changes?"
+target: "저장되지 않은 변경을 버릴까요?"
+status: translated
+
+<pluginAll>
+source: "All"
+target: "모두"
+status: translated
+
+<pluginZoom>
+source: "Enlarge preview"
+target: "미리 보기 확대"
+status: translated
+
+<pluginOverwrite>
+source: "Replace this saved combination?"
+target: "저장된 조합을 교체할까요?"
+status: translated
+
+<pluginOverview>
+source: "Overview"
+target: "개요"
+status: translated
+
+<pluginSettings>
+source: "Settings"
+target: "설정"
+status: translated
+
+<pluginDependencies>
+source: "Dependencies"
+target: "의존성"
+status: translated
+
+<pluginProvides>
+source: "Provides"
+target: "제공 항목"
+status: translated
+
+<pluginIndependent>
+source: "None"
+target: "없음"
+status: translated
+
+<pluginPrevious>
+source: "Previous image"
+target: "이전 이미지"
+status: translated
+
+<pluginNext>
+source: "Next image"
+target: "다음 이미지"
+status: translated
+
+<pluginImageError>
+source: "Preview unavailable"
+target: "미리 보기 없음"
+status: translated
+
+<pluginNoDescription>
+source: "No description provided."
+target: "설명이 없습니다."
+status: translated
+
+<pluginBrowser>
+source: "Browser preferences · All projects"
+target: "브라우저 환경 설정 · 모든 프로젝트"
+status: translated
+
+<pluginEnableFirst>
+source: "Enable this plugin and reload to edit its settings."
+target: "이 플러그인을 활성화하고 다시 로드해 설정을 편집하세요."
+status: translated
+
+<pluginOpenProject>
+source: "Open a project to edit these settings."
+target: "설정을 편집하려면 프로젝트를 여세요."
+status: translated
+
+<pluginNoSettings>
+source: "This plugin has no separate settings."
+target: "이 플러그인에는 별도 설정이 없습니다."
+status: translated
+
+<pluginReset>
+source: "Reset to default"
+target: "기본값으로 초기화"
+status: translated
+
+<pluginFieldHint>
+source: "Values follow global settings until you change them. Reset a field to follow global settings again."
+target: "값을 바꾸기 전에는 전역 설정을 따릅니다. 필드를 초기화하면 다시 전역 설정을 따릅니다."
+status: translated
+
+<pluginDisabled>
+source: "Disabled"
+target: "비활성화됨"
+status: translated
+
+<pluginCustom>
+source: "Custom"
+target: "사용자 지정"
+status: translated
+
+<pluginDeleteProfile>
+source: "Remove combination"
+target: "조합 제거"
+status: translated
+
+<pluginLimit>
+source: "Save up to 100 combinations."
+target: "조합을 최대 100개 저장합니다."
+status: translated
+
+<pluginPending>
+source: "Unsaved changes"
+target: "저장되지 않은 변경 사항"
+status: translated
+
+<pluginSame>
+source: "No switch changes"
+target: "스위치 변경 없음"
+status: translated
+
+<pluginSaved>
+source: "No pending changes"
+target: "대기 중인 변경 없음"
+status: translated
+
+<pluginSaveFirst>
+source: "Save pending changes before opening preferences."
+target: "환경 설정을 열기 전에 변경 사항을 저장하세요."
+status: translated
+
+<checkProject>
+source: "Project checks"
+target: "프로젝트 검사"
+status: translated
+
+<checkReview>
+source: "Review"
+target: "검토"
+status: translated
+
+<checkClear>
+source: "No issues found"
+target: "문제 없음"
+status: translated
+
+<checkScope>
+source: "Checks the full cut in all languages at the chosen frame rate. Click a time to review the current language."
+target: "선택한 프레임 속도로 모든 언어의 전체 편집본을 검사합니다. 시간을 클릭해 현재 언어를 검토하세요."
+status: translated
+
+<checkSource>
+source: "Compared with source"
+target: "원본과 비교됨"
+status: translated
+
+<checkBoard>
+source: "Compared with storyboard"
+target: "스토리보드와 비교됨"
+status: translated
+
+<checkTail>
+source: "Audio beyond picture"
+target: "영상보다 긴 오디오"
+status: translated
+
+<checkCaptions>
+source: "cues"
+target: "큐"
+status: translated
+
+<checkFrames>
+source: "frames"
+target: "프레임"
+status: translated
+
+<checkShort>
+source: "Caption under 0.8 s"
+target: "0.8초 미만 자막"
+status: translated
+
+<checkTransition>
+source: "Shortened transition"
+target: "단축된 전환"
+status: translated
+
+<checkShot>
+source: "Nearest cut from planned shot"
+target: "예정 샷과 가장 가까운 컷"
+status: translated
+
+<checkNumbers>
+source: "Check translated numbers"
+target: "번역된 숫자 확인"
+status: translated
+
+<checkOverlap>
+source: "Overlapping captions"
+target: "겹치는 자막"
+status: translated
+
+<checkSwitch>
+source: "Select this video language to jump to a time."
+target: "이 비디오 언어를 선택해 시간으로 이동하세요."
+status: translated
+
+<checkLimit>
+source: "Showing the first eight items per category."
+target: "범주별 처음 8개 항목을 표시합니다."
+status: translated
+
+<checkMeasure>
+source: "Compare mix levels"
+target: "믹스 레벨 비교"
+status: translated
+
+<checkMeasuring>
+source: "Measuring mixes…"
+target: "믹스 측정 중…"
+status: translated
+
+<checkMixScope>
+source: "Measures full timelines before export normalization or encoding."
+target: "내보내기 정규화 또는 인코딩 전에 전체 타임라인을 측정합니다."
+status: translated
+
+<checkMixFailed>
+source: "Measurement failed. Check audio sources and refresh the project."
+target: "측정 실패. 오디오 원본을 확인하고 프로젝트를 새로 고치세요."
+status: translated
+
+<checkMixTarget>
+source: "Target"
+target: "목표"
+status: translated
+
+<checkMixGap>
+source: "Loudness spread"
+target: "라우드니스 편차"
+status: translated
+
+<checkMixEmpty>
+source: "No measurable sound"
+target: "측정 가능한 소리 없음"
+status: translated
+
+<checkPace>
+source: "Mean caption density"
+target: "평균 자막 밀도"
+status: translated
+
+<checkCps>
+source: "char/s"
+target: "자/초"
+status: translated
+
+<checkFastest>
+source: "Densest pages in this language, excluding spaces"
+target: "공백 제외 이 언어에서 가장 밀도 높은 페이지"
+status: translated
+
+<checkOverrun>
+source: "Voice exceeds picture-first line"
+target: "음성이 영상 우선 줄을 초과함"
+status: translated
+
+<checkMixCurve>
+source: "Momentary loudness · seek in mix"
+target: "순간 라우드니스 · 믹스에서 이동"
+status: translated
+
+<checkMixPeak>
+source: "True peak"
+target: "트루 피크"
+status: translated
+
+<checkMixLoudest>
+source: "Loudest 400 ms"
+target: "가장 큰 400ms"
+status: translated
+
+<checkCopy>
+source: "Copy report for AI"
+target: "AI용 보고서 복사"
+status: translated
+
+<checkManual>
+source: "Select and copy the report below."
+target: "아래 보고서를 선택하여 복사하세요."
+status: translated
+
+<checkCopied>
+source: "Report copied."
+target: "보고서 복사됨."
+status: translated
+
+<cachePrepare>
+source: "Pre-render from the playhead up to the preview cache limit"
+target: "재생 헤드부터 미리 보기 캐시 한도까지 미리 렌더링"
+status: translated
+
+<cacheCancel>
+source: "Cancel pre-render"
+target: "미리 렌더링 취소"
+status: translated
+
+<pluginReplaceView>
+source: "Replace view"
+target: "보기 교체"
+status: translated
+
+<cacheLocation>
+source: "Adjust this computer's cache in Hardware acceleration settings."
+target: "하드웨어 가속 설정에서 이 컴퓨터의 캐시를 조정하세요."
+status: translated
+
+<editRange>
+source: "Mark a range"
+target: "범위 표시"
+status: translated
+
+<rangeLength>
+source: "Duration"
+target: "지속 시간"
+status: translated
+
+<markClip>
+source: "Mark clip under playhead"
+target: "재생 헤드 아래 클립 표시"
+status: translated
+
+<markSelection>
+source: "Mark selection"
+target: "선택 영역 표시"
+status: translated
+
+<clearIn>
+source: "Clear in point"
+target: "인 지점 지우기"
+status: translated
+
+<clearOut>
+source: "Clear out point"
+target: "아웃 지점 지우기"
+status: translated
+
+<clearRange>
+source: "Clear in and out"
+target: "인 및 아웃 지우기"
+status: translated
+
+<gotoIn>
+source: "Go to in point"
+target: "인 지점으로 이동"
+status: translated
+
+<gotoOut>
+source: "Go to out point"
+target: "아웃 지점으로 이동"
+status: translated
+
+<deliverRange>
+source: "Open range in Delivery"
+target: "납품에서 범위 열기"
+status: translated
+
+<editMarker>
+source: "Edit marker"
+target: "마커 편집"
+status: translated
+
+<addEditMarker>
+source: "Add and edit marker"
+target: "마커 추가 및 편집"
+status: translated
+
+<selectAllClips>
+source: "Select all timeline clips"
+target: "타임라인의 모든 클립 선택"
+status: translated
+
+<deselectClips>
+source: "Deselect clips"
+target: "클립 선택 해제"
+status: translated
+
+<gotoTimecode>
+source: "Go to timecode"
+target: "타임코드로 이동"
+status: translated
+
+<toggleTimelineFit>
+source: "Toggle full timeline"
+target: "전체 타임라인 전환"
+status: translated
+
+<shortcutMarkers>
+source: "Markers"
+target: "마커"
+status: translated
+
+<shortcutZoom>
+source: "Timeline zoom"
+target: "타임라인 확대/축소"
+status: translated
+
+<copyClips>
+source: "Copy clips and captions"
+target: "클립 및 자막 복사"
+status: translated
+
+<cutClips>
+source: "Cut media clips"
+target: "미디어 클립 잘라내기"
+status: translated
+
+<pasteClips>
+source: "Paste and overwrite at playhead"
+target: "재생 헤드에 붙여넣고 덮어쓰기"
+status: translated
+
+<clipboardMediaOnly>
+source: "Select a picture, sound or caption. To reuse narration, copy its caption and choose Paste to."
+target: "영상, 소리 또는 자막을 선택하세요. 내레이션을 재사용하려면 자막을 복사하고 붙여넣을 위치를 선택하세요."
+status: translated
+
+<copyCaptionOnly>
+source: "Copy captions to keep the original translations and recordings. Drag to move them."
+target: "원래 번역과 녹음을 유지하려면 자막을 복사하세요. 끌어서 이동합니다."
+status: translated
+
+<pasteCaptionHint>
+source: "Each caption gets a new script line. Translations keep their duration. Copied sounds keep their caption links."
+target: "각 자막에 새 대본 줄이 생깁니다. 번역 길이와 복사된 소리의 자막 연결은 유지됩니다."
+status: translated
+
+<pasteLinkVoice>
+source: "Follow the original active recordings and their timing"
+target: "원래 활성 녹음과 타이밍 따르기"
+status: translated
+
+<pasteCaptionLimit>
+source: "The paste would exceed the script limit of 2,000 lines or 24 hours."
+target: "붙여넣으면 대본 한도인 2,000줄 또는 24시간을 초과합니다."
+status: translated
+
+<clipboardEmpty>
+source: "Copy media in this project first."
+target: "먼저 이 프로젝트의 미디어를 복사하세요."
+status: translated
+
+<clipboardBoundCaption>
+source: "Unlink captions before cutting this audio, or move the linked clips by dragging."
+target: "이 오디오를 잘라내기 전에 자막 연결을 해제하거나 연결된 클립을 끌어 이동하세요."
+status: translated
+
+<clipsCopied>
+source: "Copied %count% clips"
+target: "클립 %count%개 복사됨"
+status: translated
+
+<clipsCut>
+source: "Cut %count% clips"
+target: "클립 %count%개 잘라냄"
+status: translated
+
+<clipClipboard>
+source: "Media clipboard"
+target: "미디어 클립보드"
+status: translated
+
+<insertClips>
+source: "Paste insert"
+target: "삽입하여 붙여넣기"
+status: translated
+
+<pasteAttributes>
+source: "Paste attributes"
+target: "속성 붙여넣기"
+status: translated
+
+<pasteTo>
+source: "Paste to tracks"
+target: "트랙에 붙여넣기"
+status: translated
+
+<pasteConfirm>
+source: "Paste"
+target: "붙여넣기"
+status: translated
+
+<pasteNoTrack>
+source: "No unlocked track available"
+target: "잠금 해제된 트랙 없음"
+status: translated
+
+<pasteLocked>
+source: "Locked"
+target: "잠김"
+status: translated
+
+<pasteMethod>
+source: "Placement"
+target: "배치"
+status: translated
+
+<pasteTrackHint>
+source: "Choose the first destination track for each type. The other clips keep their relative positions."
+target: "유형별 첫 대상 트랙을 선택하세요. 다른 클립은 상대 위치를 유지합니다."
+status: translated
+
+<attributeHint>
+source: "Replace only the checked groups on selected clips. Source files and timing stay intact."
+target: "선택 클립에서 체크된 그룹만 교체합니다. 원본 파일과 타이밍은 유지됩니다."
+status: translated
+
+<attributeKeys>
+source: "Fit keyframes to target duration"
+target: "키프레임을 대상 길이에 맞추기"
+status: translated
+
+<attributeSelection>
+source: "Copy one picture or an audio clip, then select matching destination clips."
+target: "영상 하나 또는 오디오 클립을 복사한 뒤 일치하는 대상 클립을 선택하세요."
+status: translated
+
+<attributeSource>
+source: "Source channel"
+target: "원본 채널"
+status: translated
+
+<pasteStale>
+source: "The timeline has changed. Open the paste options again."
+target: "타임라인이 변경되었습니다. 붙여넣기 옵션을 다시 여세요."
+status: translated
+
+<insertShortEdge>
+source: "The insert would leave a fragment shorter than the minimum. Move the playhead to the cut."
+target: "삽입하면 최소 길이보다 짧은 조각이 남습니다. 재생 헤드를 컷으로 옮기세요."
+status: translated
+
+<trimTool>
+source: "Trim edit mode"
+target: "트림 편집 모드"
+status: translated
+
+<trimToolHint>
+source: "Drag a shared edge to roll. Drag a clip to slip, or Shift-drag it to slide."
+target: "공유 가장자리를 끌어 롤 편집합니다. 클립을 끌어 슬립하거나 Shift로 끌어 슬라이드합니다."
+status: translated
+
+<trim_roll>
+source: "Roll edit"
+target: "롤 편집"
+status: translated
+
+<trim_slip>
+source: "Slip source"
+target: "원본 슬립"
+status: translated
+
+<trim_slide>
+source: "Slide clip"
+target: "클립 슬라이드"
+status: translated
+
+<trimNeighbors>
+source: "Use a shared edge for a roll or a clip with adjacent clips on both sides for a slide."
+target: "롤에는 공유 가장자리, 슬라이드에는 양쪽에 인접 클립이 있는 클립을 사용합니다."
+status: translated
+
+<trimLimit>
+source: "Trim limit reached"
+target: "트림 한도 도달"
+status: translated
+
+<trimFrames>
+source: "frames"
+target: "프레임"
+status: translated
+
+<trimCancel>
+source: "Esc to cancel"
+target: "Esc 키로 취소"
+status: translated
+
+<trackDisplay>
+source: "Timeline display"
+target: "타임라인 표시"
+status: translated
+
+<showFilmstrip>
+source: "Show video thumbnails"
+target: "비디오 썸네일 표시"
+status: translated
+
+<showCurves>
+source: "Keyframe curve"
+target: "키프레임 곡선"
+status: translated
+
+<waveScale>
+source: "Waveform height"
+target: "파형 높이"
+status: translated
+
+<waveScaleHint>
+source: "Display only. Monitoring and exports are unchanged."
+target: "표시 전용입니다. 모니터링과 내보내기는 바뀌지 않습니다."
+status: translated
+
+<resetWaveScale>
+source: "Reset waveform to 100%"
+target: "파형을 100%로 초기화"
+status: translated
+
+<curveField>
+source: "Curve parameter"
+target: "곡선 매개변수"
+status: translated
+
+<curveHint>
+source: "Double-click to add a keyframe. Drag to edit. Shift locks the value. Drag a box or Ctrl-click to select several keys, then drag to shift them together. Delete removes the focused keyframe."
+target: "두 번 클릭해 키프레임을 추가합니다. 끌어서 편집하고 Shift로 값을 잠급니다. 상자를 끌거나 Ctrl+클릭해 여러 키를 선택한 뒤 함께 끕니다. Delete로 포커스된 키프레임을 제거합니다."
+status: translated
+
+<sourceMonitor>
+source: "Source monitor"
+target: "원본 모니터"
+status: translated
+
+<sourceBounds>
+source: "Choose at least one complete frame of available media."
+target: "사용 가능한 미디어에서 완전한 프레임을 하나 이상 선택하세요."
+status: translated
+
+<sourceStream>
+source: "Source stream"
+target: "원본 스트림"
+status: translated
+
+<sourceNoAudio>
+source: "No audio in this range. Choose picture only."
+target: "이 범위에 오디오가 없습니다. 영상만 선택하세요."
+status: translated
+
+<sourceSelect>
+source: "Select a video clip on the timeline first."
+target: "먼저 타임라인에서 비디오 클립을 선택하세요."
+status: translated
+
+<sourceTooShort>
+source: "Choose enough frames to replace the entire selected clip."
+target: "선택 클립 전체를 교체할 만큼 프레임을 선택하세요."
+status: translated
+
+<sourceRegional>
+source: "This picture has regional overrides. Update the assets in video localization."
+target: "이 영상에는 지역별 재정의가 있습니다. 비디오 현지화에서 자산을 업데이트하세요."
+status: translated
+
+<sourceKeyBounds>
+source: "The new in point would discard source keyframes. Choose a later in point."
+target: "새 인 지점은 원본 키프레임을 버리게 됩니다. 더 나중 지점을 선택하세요."
+status: translated
+
+<pictureOnly>
+source: "Picture only"
+target: "영상만"
+status: translated
+
+<replacePicture>
+source: "Replace selected picture"
+target: "선택 영상 교체"
+status: translated
+
+<replaceHint>
+source: "Keep the selected clip's timing and original audio. Use the new source from its in point."
+target: "선택 클립의 타이밍과 원본 오디오를 유지합니다. 새 원본의 인 지점부터 사용합니다."
+status: translated
+
+<curveSelectionHint>
+source: "Select a video or motion clip to edit its keyframes."
+target: "비디오 또는 모션 클립을 선택해 키프레임을 편집하세요."
+status: translated
+
+<sourceStale>
+source: "The timeline changed. Reopen the source monitor."
+target: "타임라인이 변경되었습니다. 원본 모니터를 다시 여세요."
+status: translated
+
+<dockMove>
+source: "Drag to dock"
+target: "끌어 도킹"
+status: translated
+
+<dockSwap>
+source: "Swap panels"
+target: "패널 교환"
+status: translated
+
+<dockPlace>
+source: "Dock here"
+target: "여기에 도킹"
+status: translated
+
+<firstFrame>
+source: "First frame"
+target: "첫 프레임"
+status: translated
+
+<lastFrame>
+source: "Last frame"
+target: "마지막 프레임"
+status: translated
+
+<keyConflict>
+source: "Already assigned"
+target: "이미 할당됨"
+status: translated
+
+<keyUnsupported>
+source: "Unsupported key combination"
+target: "지원되지 않는 키 조합"
+status: translated
+
+<keyChange>
+source: "Change shortcut"
+target: "단축키 변경"
+status: translated
+
+<keyAdd>
+source: "Add shortcut"
+target: "단축키 추가"
+status: translated
+
+<keyListening>
+source: "Press keys…"
+target: "키를 누르세요…"
+status: translated
+
+<keyRemove>
+source: "Remove shortcut"
+target: "단축키 제거"
+status: translated
+
+<keyReset>
+source: "Restore shortcut"
+target: "단축키 복원"
+status: translated
+
+<keyMouse>
+source: "Mouse gestures"
+target: "마우스 제스처"
+status: translated
+
+<keySearch>
+source: "Search commands or shortcuts"
+target: "명령 또는 단축키 검색"
+status: translated
+
+<keyNoMatch>
+source: "No matching commands"
+target: "일치하는 명령 없음"
+status: translated
+
+<keyResetAll>
+source: "Restore defaults"
+target: "기본값 복원"
+status: translated
+
+<keyCancel>
+source: "Press Esc to cancel"
+target: "Esc를 눌러 취소"
+status: translated
+
+<keyEditHint>
+source: "Select a shortcut to change it"
+target: "변경할 단축키 선택"
+status: translated
+
+<historyTools>
+source: "Project actions"
+target: "프로젝트 작업"
+status: translated
+
+<captionBinding>
+source: "Caption and audio links"
+target: "자막 및 오디오 연결"
+status: translated
+
+<captureFrame>
+source: "Use current frame"
+target: "현재 프레임 사용"
+status: translated
+
+<showPlayheadSplit>
+source: "Show split button on playhead"
+target: "재생 헤드에 분할 버튼 표시"
+status: translated
+
+<playheadSplitHint>
+source: "Click to split · Drag to move the playhead"
+target: "클릭해 분할 · 끌어 재생 헤드 이동"
+status: translated

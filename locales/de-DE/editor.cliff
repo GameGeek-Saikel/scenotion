@@ -1,0 +1,5014 @@
+CLIFF 1.2
+namespace: scenotion
+clan: editor
+source-language: en-US
+target-language: de-DE
+format: mf2
+
+[Workspace]
+type: label
+
+<editorPages>
+source: "Editors"
+target: "Editoren"
+status: translated
+
+<openProjects>
+source: "Back to projects"
+target: "Zurück zu den Projekten"
+status: translated
+
+<light>
+source: "Light theme"
+target: "Helles Design"
+status: translated
+
+<dark>
+source: "Dark theme"
+target: "Dunkles Design"
+status: translated
+
+<language>
+source: "Switch interface language"
+target: "Oberflächensprache wechseln"
+status: translated
+
+<export>
+source: "Export"
+target: "Exportieren"
+status: translated
+
+<exportTitle>
+source: "Export project"
+target: "Projekt exportieren"
+status: translated
+
+<subtitleFiles>
+source: "Subtitle files"
+target: "Untertiteldateien"
+status: translated
+
+<close>
+source: "Close"
+target: "Schließen"
+status: translated
+
+<materials>
+source: "Project media"
+target: "Projektmedien"
+status: translated
+
+<all>
+source: "All"
+target: "Alle"
+status: translated
+
+<video>
+source: "Video"
+target: "Video"
+status: translated
+
+<caption>
+source: "Captions"
+target: "Untertitel"
+status: translated
+
+<voice>
+source: "Voice"
+target: "Stimme"
+status: translated
+
+<narrationTrack>
+source: "Narration"
+target: "Sprechertext"
+status: translated
+
+<preview>
+source: "Preview"
+target: "Vorschau"
+status: translated
+
+<timeline>
+source: "Timeline"
+target: "Zeitleiste"
+status: translated
+
+<clipGainDrag>
+source: "Drag up or down to adjust clip gain"
+target: "Nach oben oder unten ziehen, um Clip-Verstärkung anzupassen"
+status: translated
+
+<lockTrack>
+source: "Lock track"
+target: "Spur sperren"
+status: translated
+
+<unlockTrack>
+source: "Unlock track"
+target: "Spur entsperren"
+status: translated
+
+<timelineTimecode>
+source: "Enter timecode (HH:MM:SS:FF) and press Enter"
+target: "Timecode (HH:MM:SS:FF) eingeben und Eingabe drücken"
+status: translated
+
+<invalidTimelineTimecode>
+source: "Enter a valid timecode in HH:MM:SS:FF format."
+target: "Gib einen gültigen Timecode im Format HH:MM:SS:FF ein."
+status: translated
+
+<addCaption>
+source: "Add caption"
+target: "Untertitel hinzufügen"
+status: translated
+
+<captionTrack>
+source: "Caption track"
+target: "Untertitelspur"
+status: translated
+
+<showCaptionTrack>
+source: "Enable caption track"
+target: "Untertitelspur aktivieren"
+status: translated
+
+<hideCaptionTrack>
+source: "Disable caption track"
+target: "Untertitelspur deaktivieren"
+status: translated
+
+<showNarrationTrack>
+source: "Add narration track"
+target: "Sprechertextspur hinzufügen"
+status: translated
+
+<hideNarrationTrack>
+source: "Disable narration track"
+target: "Sprechertextspur deaktivieren"
+status: translated
+
+<align>
+source: "Position"
+target: "Position"
+status: translated
+
+<left>
+source: "Top left"
+target: "Oben links"
+status: translated
+
+<center>
+source: "Top center"
+target: "Oben mittig"
+status: translated
+
+<right>
+source: "Top right"
+target: "Oben rechts"
+status: translated
+
+<start>
+source: "Start (s)"
+target: "Start (s)"
+status: translated
+
+<end>
+source: "End (s)"
+target: "Ende (s)"
+status: translated
+
+<save>
+source: "Save"
+target: "Speichern"
+status: translated
+
+<record>
+source: "Record"
+target: "Aufnehmen"
+status: translated
+
+<stop>
+source: "Stop recording"
+target: "Aufnahme stoppen"
+status: translated
+
+<noVoice>
+source: "No recordings in this language yet"
+target: "Noch keine Aufnahmen in dieser Sprache"
+status: translated
+
+<noCaption>
+source: "No captions yet"
+target: "Noch keine Untertitel"
+status: translated
+
+<importVideo>
+source: "Import video"
+target: "Video importieren"
+status: translated
+
+<take>
+source: "Take"
+target: "Take"
+status: translated
+
+<back>
+source: "Back to media"
+target: "Zurück zu den Medien"
+status: translated
+
+<previous>
+source: "Previous frame"
+target: "Vorheriges Bild"
+status: translated
+
+<next>
+source: "Next frame"
+target: "Nächstes Bild"
+status: translated
+
+<play>
+source: "Play"
+target: "Wiedergabe"
+status: translated
+
+<pause>
+source: "Pause"
+target: "Pause"
+status: translated
+
+<loop>
+source: "Loop playback"
+target: "Wiedergabe wiederholen"
+status: translated
+
+<previewFps>
+source: "Actual preview frame rate"
+target: "Tatsächliche Vorschau-Bildrate"
+status: translated
+
+<previewPlaybackMode>
+source: "Playback mode"
+target: "Wiedergabemodus"
+status: translated
+
+<previewPlayOnce>
+source: "Play once"
+target: "Einmal abspielen"
+status: translated
+
+<previewPlayReverse>
+source: "Reverse playback"
+target: "Rückwärtswiedergabe"
+status: translated
+
+<previewPlayPingPong>
+source: "Ping-pong playback"
+target: "Vorwärts- und Rückwärtswiedergabe"
+status: translated
+
+<fullscreen>
+source: "Full screen"
+target: "Vollbild"
+status: translated
+
+<fullscreenFailed>
+source: "The browser could not switch full screen mode. Bring this window to the front and try again."
+target: "Der Browser konnte nicht in den Vollbildmodus wechseln. Hole dieses Fenster in den Vordergrund und versuche es erneut."
+status: translated
+
+<fullscreenUnavailable>
+source: "Full screen is unavailable on this page. Check the browser’s full screen permissions."
+target: "Vollbild ist auf dieser Seite nicht verfügbar. Prüfe die Vollbild-Berechtigungen des Browsers."
+status: translated
+
+<zoom>
+source: "Timeline zoom"
+target: "Zeitleisten-Zoom"
+status: translated
+
+<zoomIn>
+source: "Zoom in"
+target: "Vergrößern"
+status: translated
+
+<zoomOut>
+source: "Zoom out"
+target: "Verkleinern"
+status: translated
+
+<fit>
+source: "Fit timeline"
+target: "Zeitleiste einpassen"
+status: translated
+
+<showCaptions>
+source: "Show captions in preview and export"
+target: "Untertitel in Vorschau und Export anzeigen"
+status: translated
+
+<hideCaptions>
+source: "Hide captions in preview and export"
+target: "Untertitel in Vorschau und Export ausblenden"
+status: translated
+
+<search>
+source: "Search projects"
+target: "Projekte suchen"
+status: translated
+
+<empty>
+source: "No matching projects"
+target: "Keine passenden Projekte"
+status: translated
+
+<exportVideo>
+source: "Video"
+target: "Video"
+status: translated
+
+<cancel>
+source: "Cancel"
+target: "Abbrechen"
+status: translated
+
+<audioOn>
+source: "Unmute"
+target: "Ton einschalten"
+status: translated
+
+<audioOff>
+source: "Mute"
+target: "Stummschalten"
+status: translated
+
+<noTake>
+source: "No take"
+target: "Kein Take"
+status: translated
+
+<editScript>
+source: "Script and voice"
+target: "Skript und Stimme"
+status: translated
+
+<sourceVideo>
+source: "Original video"
+target: "Originalvideo"
+status: translated
+
+<saveFirst>
+source: "Save or discard the script changes first"
+target: "Skriptänderungen zuerst speichern oder verwerfen"
+status: translated
+
+<nothingToUndo>
+source: "No script edit to undo"
+target: "Keine Skriptänderung zum Rückgängigmachen"
+status: translated
+
+<recognizing>
+source: "Recognizing locally…"
+target: "Lokale Erkennung läuft…"
+status: translated
+
+<importing>
+source: "Importing…"
+target: "Import läuft…"
+status: translated
+
+<videoFirst>
+source: "Import footage first"
+target: "Zuerst Aufnahmen importieren"
+status: translated
+
+<retryChunk>
+source: "Chunk save interrupted. Retrying the full take on stop."
+target: "Speichern des Abschnitts unterbrochen. Beim Stoppen wird der ganze Take erneut gespeichert."
+status: translated
+
+<interrupted>
+source: "Mic interrupted. Saved chunks remain on disk."
+target: "Mikrofon unterbrochen. Gespeicherte Abschnitte bleiben auf dem Datenträger."
+status: translated
+
+<savedTake>
+source: "Take saved"
+target: "Take gespeichert"
+status: translated
+
+<offset>
+source: "Offset (s)"
+target: "Versatz (s)"
+status: translated
+
+<trimStart>
+source: "Trim in"
+target: "Eingang trimmen"
+status: translated
+
+<trimEnd>
+source: "Trim out"
+target: "Ausgang trimmen"
+status: translated
+
+<gain>
+source: "Gain (dB)"
+target: "Verstärkung (dB)"
+status: translated
+
+<fadeIn>
+source: "Fade in"
+target: "Einblenden"
+status: translated
+
+<fadeOut>
+source: "Fade out"
+target: "Ausblenden"
+status: translated
+
+<applyMix>
+source: "Apply mix"
+target: "Mischung anwenden"
+status: translated
+
+<deleteTakePrompt>
+source: "Delete this take?"
+target: "Diesen Take löschen?"
+status: translated
+
+<deleteTake>
+source: "Delete take"
+target: "Take löschen"
+status: translated
+
+<conflict>
+source: "The same field changed elsewhere. Copy your draft, discard it and merge the latest changes."
+target: "Dasselbe Feld wurde andernorts geändert. Kopiere und verwirf deinen Entwurf und führe die neuesten Änderungen zusammen."
+status: translated
+
+<savedScript>
+source: "Script saved"
+target: "Skript gespeichert"
+status: translated
+
+<scriptHint>
+source: "Write a script or record to transcribe"
+target: "Skript schreiben oder zur Transkription aufnehmen"
+status: translated
+
+<scene>
+source: "Scene"
+target: "Szene"
+status: translated
+
+<cueStart>
+source: "Cue start (s)"
+target: "Cue-Start (s)"
+status: translated
+
+<linkedDuration>
+source: "Linked duration (s)"
+target: "Verknüpfte Dauer (s)"
+status: translated
+
+<unsaved>
+source: "Unsaved changes"
+target: "Ungespeicherte Änderungen"
+status: translated
+
+<saveBoth>
+source: "Save script"
+target: "Skript speichern"
+status: translated
+
+<discard>
+source: "Discard"
+target: "Verwerfen"
+status: translated
+
+<undo>
+source: "Undo"
+target: "Rückgängig"
+status: translated
+
+<removePrompt>
+source: "Remove this line in all languages? Recordings stay on disk."
+target: "Diese Zeile in allen Sprachen entfernen? Aufnahmen bleiben auf dem Datenträger."
+status: translated
+
+<remove>
+source: "Remove"
+target: "Entfernen"
+status: translated
+
+<quality>
+source: "Project quality"
+target: "Projektqualität"
+status: translated
+
+<exportBoth>
+source: "Export both"
+target: "Beides exportieren"
+status: translated
+
+<rendering>
+source: "Rendering"
+target: "Rendern"
+status: translated
+
+<exportWarnings>
+source: "Export warnings"
+target: "Exportwarnungen"
+status: translated
+
+<missingText>
+source: "No text"
+target: "Kein Text"
+status: translated
+
+<missingVoice>
+source: "No voice"
+target: "Keine Stimme"
+status: translated
+
+<outOfBounds>
+source: "Overlap or negative start"
+target: "Überlappung oder negativer Start"
+status: translated
+
+<staleVoice>
+source: "Script changed since recording"
+target: "Skript seit der Aufnahme geändert"
+status: translated
+
+<overrun>
+source: "Voice exceeds fixed interval"
+target: "Stimme überschreitet festes Intervall"
+status: translated
+
+<mic>
+source: "Microphone"
+target: "Mikrofon"
+status: translated
+
+<defaultMic>
+source: "Default mic"
+target: "Standardmikrofon"
+status: translated
+
+<countdown>
+source: "3-second count-in"
+target: "3-Sekunden-Countdown"
+status: translated
+
+<recordHint>
+source: "Start or stop recording. Chunks save locally. Only blank lines are transcribed."
+target: "Aufnahme starten oder stoppen. Abschnitte werden lokal gespeichert. Nur leere Zeilen werden transkribiert."
+status: translated
+
+<recover>
+source: "Recover unfinished take"
+target: "Unvollständigen Take wiederherstellen"
+status: translated
+
+<importRecording>
+source: "Import recording"
+target: "Aufnahme importieren"
+status: translated
+
+<speechReview>
+source: "Review transcript · current caption"
+target: "Transkript prüfen · aktueller Untertitel"
+status: translated
+
+<speechChanges>
+source: "Differences in the original recognition"
+target: "Unterschiede zur ursprünglichen Erkennung"
+status: translated
+
+<speechNumbers>
+source: "Numbers differ. Check the recording before applying."
+target: "Zahlen weichen ab. Prüfe vor dem Anwenden die Aufnahme."
+status: translated
+
+<speechTruncated>
+source: "Only part of the changes are shown. Read the full text."
+target: "Es wird nur ein Teil der Änderungen angezeigt. Lies den vollständigen Text."
+status: translated
+
+<speechCandidate>
+source: "Edit recognition result"
+target: "Erkennungsergebnis bearbeiten"
+status: translated
+
+<speechKeep>
+source: "Keep original"
+target: "Original behalten"
+status: translated
+
+<speechApply>
+source: "Apply caption"
+target: "Untertitel anwenden"
+status: translated
+
+<transcribe>
+source: "Transcribe"
+target: "Transkribieren"
+status: translated
+
+<recordKey>
+source: "Start or stop recording"
+target: "Aufnahme starten oder stoppen"
+status: translated
+
+<level>
+source: "Mic level"
+target: "Mikrofonpegel"
+status: translated
+
+<sourceAudio>
+source: "Original audio"
+target: "Originalton"
+status: translated
+
+<noSpeech>
+source: "No speech detected. The audio is saved. Check the Windows speech pack or edit the captions manually."
+target: "Keine Sprache erkannt. Audio ist gespeichert. Prüfe das Windows-Sprachpaket oder bearbeite die Untertitel manuell."
+status: translated
+
+<badAudio>
+source: "Cannot decode audio. Check for a playable audio stream or try WAV."
+target: "Audio kann nicht dekodiert werden. Prüfe den Audiostream oder versuche WAV."
+status: translated
+
+<changed>
+source: "Project changed. Refresh and retry."
+target: "Projekt geändert. Aktualisiere und versuche es erneut."
+status: translated
+
+<largeFile>
+source: "Import a video smaller than 2 GB."
+target: "Importiere ein Video kleiner als 2 GB."
+status: translated
+
+<requestError>
+source: "Narration request failed."
+target: "Sprechertext-Anfrage fehlgeschlagen."
+status: translated
+
+<permission>
+source: "Allow microphone access in your browser to record."
+target: "Erlaube im Browser den Mikrofonzugriff zum Aufnehmen."
+status: translated
+
+<recordingActive>
+source: "A recording is already in progress."
+target: "Eine Aufnahme läuft bereits."
+status: translated
+
+<unavailable>
+source: "This browser cannot access the microphone."
+target: "Dieser Browser kann nicht auf das Mikrofon zugreifen."
+status: translated
+
+<inactive>
+source: "No recording in progress."
+target: "Keine Aufnahme läuft."
+status: translated
+
+<micFailed>
+source: "The microphone recorder failed."
+target: "Mikrofonrekorder fehlgeschlagen."
+status: translated
+
+<videoError>
+source: "Cannot decode video. Check for a playable video stream or try H.264."
+target: "Video kann nicht dekodiert werden. Prüfe den Videostream oder versuche H.264."
+status: translated
+
+<missingMotion>
+source: "Motion scene unavailable"
+target: "Bewegungsszene nicht verfügbar"
+status: translated
+
+<audioTail>
+source: "Audio extends past video · Holding last frame"
+target: "Audio reicht über Video hinaus · Letztes Bild bleibt stehen"
+status: translated
+
+<splitHint>
+source: "Move the playhead inside a clip to split it"
+target: "Setze die Abspielmarke zum Teilen in einen Clip"
+status: translated
+
+<split>
+source: "Split at playhead"
+target: "An der Abspielmarke teilen"
+status: translated
+
+<stretchHint>
+source: "Drag to trim, Shift-drag to change speed"
+target: "Zum Trimmen ziehen, mit Umschalt die Geschwindigkeit ändern"
+status: translated
+
+<dropVideo>
+source: "Drag video or motion here"
+target: "Video oder Bewegung hierher ziehen"
+status: translated
+
+<freeze>
+source: "Hold frame"
+target: "Bild halten"
+status: translated
+
+<original>
+source: "Original"
+target: "Original"
+status: translated
+
+<motion>
+source: "Motion"
+target: "Bewegung"
+status: translated
+
+<motionFiles>
+source: "Project scene folder"
+target: "Projektszenen-Ordner"
+status: translated
+
+<assetHint>
+source: "Click to append or drag to the video track"
+target: "Klicken zum Anhängen oder auf die Videospur ziehen"
+status: translated
+
+<noVideo>
+source: "Import recordings to start editing"
+target: "Aufnahmen importieren, um die Bearbeitung zu starten"
+status: translated
+
+<clipEditor>
+source: "Video clip"
+target: "Video-Clip"
+status: translated
+
+<sourceIn>
+source: "In (s)"
+target: "Ein (s)"
+status: translated
+
+<sourceOut>
+source: "Out (s)"
+target: "Aus (s)"
+status: translated
+
+<speed>
+source: "Speed (×)"
+target: "Geschwindigkeit (×)"
+status: translated
+
+<length>
+source: "Duration (s)"
+target: "Dauer (s)"
+status: translated
+
+<removeClip>
+source: "Remove clip"
+target: "Clip entfernen"
+status: translated
+
+<independentAudio>
+source: "Video edits leave audio and captions in place."
+target: "Videobearbeitungen lassen Audio und Untertitel an ihrer Position."
+status: translated
+
+<earlier>
+source: "Move left"
+target: "Nach links verschieben"
+status: translated
+
+<later>
+source: "Move right"
+target: "Nach rechts verschieben"
+status: translated
+
+<previousKey>
+source: "Previous keyframe"
+target: "Vorheriger Keyframe"
+status: translated
+
+<nextKey>
+source: "Next keyframe"
+target: "Nächster Keyframe"
+status: translated
+
+<interpolation>
+source: "Interpolation"
+target: "Interpolation"
+status: translated
+
+<linear>
+source: "Linear"
+target: "Linear"
+status: translated
+
+<smooth>
+source: "Smooth"
+target: "Sanft"
+status: translated
+
+<hold>
+source: "Hold"
+target: "Halten"
+status: translated
+
+<resetTransform>
+source: "Reset picture"
+target: "Bild zurücksetzen"
+status: translated
+
+<resetKeys>
+source: "Reset the settings in this tab and clear their keyframes?"
+target: "Einstellungen in diesem Tab zurücksetzen und ihre Keyframes löschen?"
+status: translated
+
+<returnClip>
+source: "Go to clip start"
+target: "Zum Clip-Anfang"
+status: translated
+
+<deleteKey>
+source: "Remove keyframe"
+target: "Keyframe entfernen"
+status: translated
+
+<addKey>
+source: "Add keyframe"
+target: "Keyframe hinzufügen"
+status: translated
+
+<keyHint>
+source: "Click a diamond to set a keyframe. Move the playhead and edit that value to add another. Time is in source seconds."
+target: "Klicke auf eine Raute für einen Keyframe. Versetze die Abspielmarke und ändere den Wert für einen weiteren. Die Zeit gilt in Quellsekunden."
+status: translated
+
+<transform>
+source: "Transform"
+target: "Transformieren"
+status: translated
+
+<crop>
+source: "Crop"
+target: "Zuschneiden"
+status: translated
+
+<perspective>
+source: "Corner offsets (%)"
+target: "Eckenversatz (%)"
+status: translated
+
+<x>
+source: "Position X (%)"
+target: "Position X (%)"
+status: translated
+
+<y>
+source: "Position Y (%)"
+target: "Position Y (%)"
+status: translated
+
+<scaleAll>
+source: "Scale (%)"
+target: "Skalierung (%)"
+status: translated
+
+<width>
+source: "Width (%)"
+target: "Breite (%)"
+status: translated
+
+<height>
+source: "Height (%)"
+target: "Höhe (%)"
+status: translated
+
+<rotate>
+source: "Rotation (°)"
+target: "Drehung (°)"
+status: translated
+
+<skewX>
+source: "Skew X (°)"
+target: "Neigung X (°)"
+status: translated
+
+<skewY>
+source: "Skew Y (°)"
+target: "Neigung Y (°)"
+status: translated
+
+<opacity>
+source: "Opacity (%)"
+target: "Deckkraft (%)"
+status: translated
+
+<cropLeft>
+source: "Left (%)"
+target: "Links (%)"
+status: translated
+
+<cropTop>
+source: "Top (%)"
+target: "Oben (%)"
+status: translated
+
+<cropRight>
+source: "Right (%)"
+target: "Rechts (%)"
+status: translated
+
+<cropBottom>
+source: "Bottom (%)"
+target: "Unten (%)"
+status: translated
+
+<tlX>
+source: "Top left X"
+target: "Oben links X"
+status: translated
+
+<tlY>
+source: "Top left Y"
+target: "Oben links Y"
+status: translated
+
+<trX>
+source: "Top right X"
+target: "Oben rechts X"
+status: translated
+
+<trY>
+source: "Top right Y"
+target: "Oben rechts Y"
+status: translated
+
+<blX>
+source: "Bottom left X"
+target: "Unten links X"
+status: translated
+
+<blY>
+source: "Bottom left Y"
+target: "Unten links Y"
+status: translated
+
+<brX>
+source: "Bottom right X"
+target: "Unten rechts X"
+status: translated
+
+<brY>
+source: "Bottom right Y"
+target: "Unten rechts Y"
+status: translated
+
+<audioOnly>
+source: "Audio only · Black background"
+target: "Nur Audio · Schwarzer Hintergrund"
+status: translated
+
+<recognizeOriginal>
+source: "Transcribe original audio to subtitles"
+target: "Originalton als Untertitel transkribieren"
+status: translated
+
+<captionConflict>
+source: "Transcription overlaps existing lines. Adjust times first."
+target: "Transkription überlappt vorhandene Zeilen. Passe zuerst die Zeiten an."
+status: translated
+
+<inspector>
+source: "Inspector"
+target: "Inspektor"
+status: translated
+
+<resetLayout>
+source: "Reset layout"
+target: "Layout zurücksetzen"
+status: translated
+
+<audio>
+source: "Audio"
+target: "Audio"
+status: translated
+
+<music>
+source: "Music"
+target: "Musik"
+status: translated
+
+<sfx>
+source: "Sound effects"
+target: "Soundeffekte"
+status: translated
+
+<stream>
+source: "Audio track"
+target: "Audiospur"
+status: translated
+
+<linkCaption>
+source: "Link at caption start"
+target: "Am Untertitelanfang verknüpfen"
+status: translated
+
+<linkVoice>
+source: "Link at audio start"
+target: "Am Audioanfang verknüpfen"
+status: translated
+
+<unlink>
+source: "Unlink"
+target: "Verknüpfung lösen"
+status: translated
+
+<linkHint>
+source: "Ctrl-select a caption and audio, then link them in the timeline toolbar."
+target: "Wähle mit Strg einen Untertitel und Audio und verknüpfe sie in der Zeitleisten-Symbolleiste."
+status: translated
+
+<linked>
+source: "Linked to audio"
+target: "Mit Audio verknüpft"
+status: translated
+
+<micAccess>
+source: "Allow microphone access and refresh inputs"
+target: "Mikrofonzugriff erlauben und Eingänge aktualisieren"
+status: translated
+
+<silent>
+source: "No microphone signal detected. Check the selected input and its volume."
+target: "Kein Mikrofonsignal erkannt. Prüfe den gewählten Eingang und seine Lautstärke."
+status: translated
+
+<monitorTake>
+source: "Play recording"
+target: "Aufnahme abspielen"
+status: translated
+
+<moveClip>
+source: "Drag to overwrite. Shift-drag to insert at a clip boundary. Hold Alt to bypass snapping."
+target: "Ziehe zum Überschreiben. Ziehe mit Umschalt zum Einfügen an einer Clip-Grenze. Halte Alt, um Einrasten zu umgehen."
+status: translated
+
+<insertEdit>
+source: "Insert"
+target: "Einfügen"
+status: translated
+
+<overwriteEdit>
+source: "Overwrite"
+target: "Überschreiben"
+status: translated
+
+<dragClip>
+source: "Drag clip"
+target: "Clip ziehen"
+status: translated
+
+<insertDrag>
+source: "Insert at a clip boundary"
+target: "An Clip-Grenze einfügen"
+status: translated
+
+<fitView>
+source: "Fit"
+target: "Einpassen"
+status: translated
+
+<actualViewSize>
+source: "Actual size"
+target: "Originalgröße"
+status: translated
+
+<viewZoom>
+source: "Preview zoom"
+target: "Vorschau-Zoom"
+status: translated
+
+<editFrame>
+source: "Move or scale"
+target: "Verschieben oder skalieren"
+status: translated
+
+<frameTools>
+source: "Viewer tools"
+target: "Viewer-Werkzeuge"
+status: translated
+
+<hideHandles>
+source: "Hide controls"
+target: "Bedienelemente ausblenden"
+status: translated
+
+<resetFrameFields>
+source: "Reset visible parameters at this frame"
+target: "Sichtbare Parameter bei diesem Bild zurücksetzen"
+status: translated
+
+<micLost>
+source: "Microphone disconnected. Select an available input."
+target: "Mikrofon getrennt. Wähle einen verfügbaren Eingang."
+status: translated
+
+<audioRole>
+source: "Track"
+target: "Spur"
+status: translated
+
+<addMusic>
+source: "Add music"
+target: "Musik hinzufügen"
+status: translated
+
+<addSfx>
+source: "Add sound effects"
+target: "Soundeffekte hinzufügen"
+status: translated
+
+<captionDuration>
+source: "Caption duration (s)"
+target: "Untertiteldauer (s)"
+status: translated
+
+<independent>
+source: "Independent caption"
+target: "Unabhängiger Untertitel"
+status: translated
+
+<clipStart>
+source: "Timeline start (s)"
+target: "Zeitleistenstart (s)"
+status: translated
+
+<zoomHint>
+source: "Wheel to scroll tracks · Ctrl + wheel to scroll horizontally · Shift + wheel to resize tracks in this group · Alt + wheel to zoom at the pointer"
+target: "Mausrad zum Scrollen der Spuren · Strg + Rad horizontal scrollen · Umschalt + Rad Spurhöhe dieser Gruppe ändern · Alt + Rad am Zeiger zoomen"
+status: translated
+
+<wheel>
+source: "Wheel"
+target: "Mausrad"
+status: translated
+
+<scrollTracks>
+source: "Scroll tracks vertically"
+target: "Spuren vertikal scrollen"
+status: translated
+
+<trackHeight>
+source: "Adjust track height in this group"
+target: "Spurhöhe dieser Gruppe anpassen"
+status: translated
+
+<panTimeline>
+source: "Scroll timeline horizontally"
+target: "Zeitleiste horizontal scrollen"
+status: translated
+
+<autoSpeech>
+source: "Transcribe after recording"
+target: "Nach Aufnahme transkribieren"
+status: translated
+
+<lineWorkflow>
+source: "Line workflow"
+target: "Zeilen-Workflow"
+status: translated
+
+<inherit>
+source: "Language default"
+target: "Sprachstandard"
+status: translated
+
+<scriptFirst>
+source: "Script first"
+target: "Skript zuerst"
+status: translated
+
+<voiceFirst>
+source: "Voice first"
+target: "Stimme zuerst"
+status: translated
+
+<pictureFirst>
+source: "Picture first"
+target: "Bild zuerst"
+status: translated
+
+<redo>
+source: "Redo"
+target: "Wiederholen"
+status: translated
+
+<nothingToRedo>
+source: "No edits to redo"
+target: "Keine Bearbeitung zum Wiederholen"
+status: translated
+
+<projectSaved>
+source: "Project saved"
+target: "Projekt gespeichert"
+status: translated
+
+<blade>
+source: "Blade tool"
+target: "Klingenwerkzeug"
+status: translated
+
+<bladeHint>
+source: "Click the dashed line to split. Press A or Esc to exit."
+target: "Klicke auf die gestrichelte Linie zum Teilen. Drücke A oder Esc zum Beenden."
+status: translated
+
+<bladeEdge>
+source: "Move the blade farther from the clip edge."
+target: "Bewege die Klinge weiter vom Clip-Rand weg."
+status: translated
+
+<snapping>
+source: "Snapping"
+target: "Einrasten"
+status: translated
+
+<snapHint>
+source: "Snap across tracks to clip edges and the playhead. Snap to the original time when changing tracks. Hold Alt to bypass."
+target: "Raste spurübergreifend an Clip-Rändern und Abspielmarke ein. Beim Spurwechsel am ursprünglichen Zeitpunkt einrasten. Halte Alt zum Umgehen."
+status: translated
+
+<previousEdit>
+source: "Previous edit"
+target: "Vorheriger Schnitt"
+status: translated
+
+<nextEdit>
+source: "Next edit"
+target: "Nächster Schnitt"
+status: translated
+
+<stopPlayback>
+source: "Stop playback"
+target: "Wiedergabe stoppen"
+status: translated
+
+<seekPreview>
+source: "Preview position"
+target: "Vorschauposition"
+status: translated
+
+<pointerTool>
+source: "Selection tool"
+target: "Auswahlwerkzeug"
+status: translated
+
+<toggleClipPick>
+source: "Toggle clip selection"
+target: "Clip-Auswahl umschalten"
+status: translated
+
+<addClipPick>
+source: "Add a clip to the selection"
+target: "Clip zur Auswahl hinzufügen"
+status: translated
+
+<addMarquee>
+source: "Add a selection box"
+target: "Auswahlrahmen hinzufügen"
+status: translated
+
+<clipClick>
+source: "Click"
+target: "Klicken"
+status: translated
+
+<marqueeDrag>
+source: "Drag"
+target: "Ziehen"
+status: translated
+
+<saveProject>
+source: "Save project"
+target: "Projekt speichern"
+status: translated
+
+<shortcuts>
+source: "Keyboard shortcuts"
+target: "Tastenkürzel"
+status: translated
+
+<removeSelected>
+source: "Remove selected clip"
+target: "Ausgewählten Clip entfernen"
+status: translated
+
+<rippleDelete>
+source: "Ripple delete selected clip"
+target: "Ausgewählten Clip mit Lückenschluss löschen"
+status: translated
+
+<addAudioTrack>
+source: "Add audio track"
+target: "Audiospur hinzufügen"
+status: translated
+
+<audioTrackFormat>
+source: "Audio track format"
+target: "Audiospurformat"
+status: translated
+
+<addVideoTrack>
+source: "Add video track"
+target: "Videospur hinzufügen"
+status: translated
+
+<resizeCaptionTracks>
+source: "Resize the caption and narration group and the video tracks"
+target: "Untertitel- und Sprechertextgruppe sowie Videospuren skalieren"
+status: translated
+
+<resizeTrackLabels>
+source: "Resize track titles"
+target: "Spurtitel skalieren"
+status: translated
+
+<resizeVideoTracks>
+source: "Resize video and audio tracks"
+target: "Video- und Audiospuren skalieren"
+status: translated
+
+<importSound>
+source: "Import audio here"
+target: "Audio hier importieren"
+status: translated
+
+<importAudio>
+source: "Import audio"
+target: "Audio importieren"
+status: translated
+
+<collapse>
+source: "Collapse"
+target: "Einklappen"
+status: translated
+
+<expand>
+source: "Expand"
+target: "Ausklappen"
+status: translated
+
+<maximizePane>
+source: "Maximize panel"
+target: "Panel maximieren"
+status: translated
+
+<restorePane>
+source: "Restore panel"
+target: "Panel wiederherstellen"
+status: translated
+
+<trackName>
+source: "Track name"
+target: "Spurname"
+status: translated
+
+<audioTrack>
+source: "Audio track"
+target: "Audiospur"
+status: translated
+
+<videoTrack>
+source: "Video track"
+target: "Videospur"
+status: translated
+
+<muteTrack>
+source: "Mute track"
+target: "Spur stummschalten"
+status: translated
+
+<unmuteTrack>
+source: "Unmute track"
+target: "Spurton einschalten"
+status: translated
+
+<showTrack>
+source: "Show track"
+target: "Spur anzeigen"
+status: translated
+
+<hideTrack>
+source: "Hide track"
+target: "Spur ausblenden"
+status: translated
+
+<trackLimit>
+source: "Track limit reached"
+target: "Spurlimit erreicht"
+status: translated
+
+<addTrack>
+source: "Add track"
+target: "Spur hinzufügen"
+status: translated
+
+<seekFrame>
+source: "Previous / next frame"
+target: "Vorheriges / nächstes Bild"
+status: translated
+
+<playPause>
+source: "Play / pause"
+target: "Wiedergabe / Pause"
+status: translated
+
+<renameTrackHint>
+source: "Double-click to rename"
+target: "Doppelklicken zum Umbenennen"
+status: translated
+
+<trackSortHint>
+source: "Drag up or down to reorder"
+target: "Zum Umordnen nach oben oder unten ziehen"
+status: translated
+
+<dragMediaTrack>
+source: "Drag up or down to reorder, or right to delete"
+target: "Zum Umordnen vertikal, zum Löschen nach rechts ziehen"
+status: translated
+
+<dragCloseTrack>
+source: "Drag right to close this track"
+target: "Zum Schließen der Spur nach rechts ziehen"
+status: translated
+
+<dropDeleteTrack>
+source: "Drag here to delete the track and its clips"
+target: "Hierher ziehen, um Spur und Clips zu löschen"
+status: translated
+
+<releaseDeleteTrack>
+source: "Release to delete the track and its clips"
+target: "Loslassen, um Spur und Clips zu löschen"
+status: translated
+
+<dropCloseTrack>
+source: "Drag here to close the track and keep its contents"
+target: "Hierher ziehen, um die Spur zu schließen und Inhalt zu behalten"
+status: translated
+
+<releaseCloseTrack>
+source: "Release to close the track and keep its contents"
+target: "Loslassen, um die Spur zu schließen und Inhalt zu behalten"
+status: translated
+
+<dragCancel>
+source: "Esc to cancel"
+target: "Esc zum Abbrechen"
+status: translated
+
+<lastVideoTrack>
+source: "Keep at least one video track"
+target: "Mindestens eine Videospur behalten"
+status: translated
+
+<lastAudioTrack>
+source: "Keep at least one audio track"
+target: "Mindestens eine Audiospur behalten"
+status: translated
+
+<trackChanged>
+source: "The timeline changed. Drag the track again."
+target: "Die Zeitleiste hat sich geändert. Ziehe die Spur erneut."
+status: translated
+
+<trackMoveLocked>
+source: "Unlock the affected tracks first"
+target: "Zuerst betroffene Spuren entsperren"
+status: translated
+
+<clipCollision>
+source: "Move the selection to an open space on these tracks."
+target: "Verschiebe die Auswahl auf freien Platz dieser Spuren."
+status: translated
+
+<deleteClips>
+source: "Delete %count% selected clips"
+target: "%count% ausgewählte Clips löschen"
+status: translated
+
+<clipLinks>
+source: "%count% linked clips are outside your selection. Original files will be kept."
+target: "%count% verknüpfte Clips liegen außerhalb der Auswahl. Originaldateien bleiben erhalten."
+status: translated
+
+<deleteTrack>
+source: "Delete track"
+target: "Spur löschen"
+status: translated
+
+<oneTrackClip>
+source: "1 clip"
+target: "1 Clip"
+status: translated
+
+<trackClipCount>
+source: "%count% clips"
+target: "%count% Clips"
+status: translated
+
+<linkedTrackCount>
+source: "Linked clips on other tracks (%count%) will be affected. Original media files will be kept."
+target: "Verknüpfte Clips auf anderen Spuren (%count%) sind betroffen. Originalmedien bleiben erhalten."
+status: translated
+
+<unlinkTrack>
+source: "Unlink and keep the other clips"
+target: "Verknüpfung lösen und andere Clips behalten"
+status: translated
+
+<deleteLinkedTrack>
+source: "Also delete linked clips on other tracks"
+target: "Auch verknüpfte Clips auf anderen Spuren löschen"
+status: translated
+
+<effects>
+source: "Effects"
+target: "Effekte"
+status: translated
+
+<filters>
+source: "Filters"
+target: "Filter"
+status: translated
+
+<brightness>
+source: "Brightness (%)"
+target: "Helligkeit (%)"
+status: translated
+
+<contrast>
+source: "Contrast (%)"
+target: "Kontrast (%)"
+status: translated
+
+<saturation>
+source: "Saturation (%)"
+target: "Sättigung (%)"
+status: translated
+
+<hue>
+source: "Hue (°)"
+target: "Farbton (°)"
+status: translated
+
+<blur>
+source: "Blur (px)"
+target: "Unschärfe (px)"
+status: translated
+
+<grayscale>
+source: "Grayscale (%)"
+target: "Graustufen (%)"
+status: translated
+
+<sepia>
+source: "Sepia (%)"
+target: "Sepia (%)"
+status: translated
+
+<invert>
+source: "Invert (%)"
+target: "Invertieren (%)"
+status: translated
+
+<resetFilters>
+source: "Reset filters"
+target: "Filter zurücksetzen"
+status: translated
+
+<resetMotion>
+source: "Reset motion parameters"
+target: "Bewegungsparameter zurücksetzen"
+status: translated
+
+<motionStart>
+source: "Initial scene type"
+target: "Anfänglicher Szenentyp"
+status: translated
+
+<motionNew>
+source: "New motion scene"
+target: "Neue Bewegungsszene"
+status: translated
+
+<motionEdit>
+source: "Edit shared scene"
+target: "Gemeinsame Szene bearbeiten"
+status: translated
+
+<motionName>
+source: "Scene name"
+target: "Szenenname"
+status: translated
+
+<motionTime>
+source: "Source time"
+target: "Quellzeit"
+status: translated
+
+<motionDuration>
+source: "Duration (s)"
+target: "Dauer (s)"
+status: translated
+
+<motionKind>
+source: "Object type"
+target: "Objekttyp"
+status: translated
+
+<motionObject>
+source: "Object"
+target: "Objekt"
+status: translated
+
+<motionShape>
+source: "Geometry"
+target: "Geometrie"
+status: translated
+
+<motionLines>
+source: "LaTeX, one step per line"
+target: "LaTeX, ein Schritt pro Zeile"
+status: translated
+
+<motionStep>
+source: "Animation step"
+target: "Animationsschritt"
+status: translated
+
+<motionDropObject>
+source: "Remove object"
+target: "Objekt entfernen"
+status: translated
+
+<motionShared>
+source: "Clips sharing this scene"
+target: "Clips mit dieser gemeinsamen Szene"
+status: translated
+
+<motionHint>
+source: "Use JSON to edit object IDs, camera parameters, data and timing. Click a saved scene in the media bin to add a clip."
+target: "Bearbeite Objekt-IDs, Kameraparameter, Daten und Timing mit JSON. Klicke auf eine gespeicherte Szene im Medienordner, um einen Clip hinzuzufügen."
+status: translated
+
+<motionJSON>
+source: "Scene JSON"
+target: "Szenen-JSON"
+status: translated
+
+<motionRemove>
+source: "Remove scene"
+target: "Szene entfernen"
+status: translated
+
+<motionRemoveConfirm>
+source: "Remove this unused scene from the project?"
+target: "Diese ungenutzte Szene aus dem Projekt entfernen?"
+status: translated
+
+<motionCopy>
+source: "Save a copy"
+target: "Kopie speichern"
+status: translated
+
+<cameraFov>
+source: "Camera field of view (°)"
+target: "Kamera-Sichtfeld (°)"
+status: translated
+
+<motion_color>
+source: "Color"
+target: "Farbe"
+status: translated
+
+<motion_scale>
+source: "Scale"
+target: "Skalierung"
+status: translated
+
+<motion_text>
+source: "Text"
+target: "Text"
+status: translated
+
+<motionDetails>
+source: "Object and camera settings"
+target: "Objekt- und Kameraeinstellungen"
+status: translated
+
+<motionInvalidData>
+source: "Enter a valid JSON array."
+target: "Gib ein gültiges JSON-Array ein."
+status: translated
+
+<motionParam_type>
+source: "Light type"
+target: "Lichttyp"
+status: translated
+
+<motionParam_fontSize>
+source: "Font size"
+target: "Schriftgröße"
+status: translated
+
+<motionParam_progress>
+source: "Progress (0–1)"
+target: "Fortschritt (0–1)"
+status: translated
+
+<motionParam_x>
+source: "X range"
+target: "X-Bereich"
+status: translated
+
+<motionParam_y>
+source: "Y range"
+target: "Y-Bereich"
+status: translated
+
+<motionParam_stroke>
+source: "Line width"
+target: "Linienbreite"
+status: translated
+
+<motionParam_points>
+source: "Points (JSON)"
+target: "Punkte (JSON)"
+status: translated
+
+<motionParam_closed>
+source: "Close path"
+target: "Pfad schließen"
+status: translated
+
+<motionParam_from>
+source: "Start point"
+target: "Startpunkt"
+status: translated
+
+<motionParam_to>
+source: "End point"
+target: "Endpunkt"
+status: translated
+
+<motionParam_radius>
+source: "Radius"
+target: "Radius"
+status: translated
+
+<motionParam_length>
+source: "Miss length"
+target: "Fehllänge"
+status: translated
+
+<motionParam_size>
+source: "Grid size"
+target: "Rastergröße"
+status: translated
+
+<motionParam_position>
+source: "Position"
+target: "Position"
+status: translated
+
+<motionParam_rotation>
+source: "Rotation (°)"
+target: "Drehung (°)"
+status: translated
+
+<motionParam_scale>
+source: "Scale"
+target: "Skalierung"
+status: translated
+
+<motionParam_angle>
+source: "Angle (°)"
+target: "Winkel (°)"
+status: translated
+
+<motionParam_color>
+source: "Color"
+target: "Farbe"
+status: translated
+
+<motionParam_opacity>
+source: "Opacity (0–1)"
+target: "Deckkraft (0–1)"
+status: translated
+
+<motionParam_at>
+source: "Start (s)"
+target: "Start (s)"
+status: translated
+
+<motionParam_duration>
+source: "Duration (s)"
+target: "Dauer (s)"
+status: translated
+
+<motionParam_ease>
+source: "Easing"
+target: "Übergangskurve"
+status: translated
+
+<motionChoice_linear>
+source: "Linear"
+target: "Linear"
+status: translated
+
+<motionChoice_smooth>
+source: "Smooth"
+target: "Sanft"
+status: translated
+
+<motionChoice_in>
+source: "Ease in"
+target: "Sanft beschleunigen"
+status: translated
+
+<motionChoice_out>
+source: "Ease out"
+target: "Sanft abbremsen"
+status: translated
+
+<motionChoice_hold>
+source: "Hold"
+target: "Halten"
+status: translated
+
+<motionParameters>
+source: "Motion parameters"
+target: "Bewegungsparameter"
+status: translated
+
+<chapterText>
+source: "Chapter title"
+target: "Kapiteltitel"
+status: translated
+
+<seedRadius>
+source: "Moon radius"
+target: "Mondradius"
+status: translated
+
+<canvasColor>
+source: "Canvas color"
+target: "Leinwandfarbe"
+status: translated
+
+<captionStyle>
+source: "Caption style"
+target: "Untertitelstil"
+status: translated
+
+<resetStyle>
+source: "Reset style"
+target: "Stil zurücksetzen"
+status: translated
+
+<captionFont>
+source: "Font"
+target: "Schriftart"
+status: translated
+
+<caption_color>
+source: "Text color"
+target: "Textfarbe"
+status: translated
+
+<caption_size>
+source: "Font size (px)"
+target: "Schriftgröße (px)"
+status: translated
+
+<caption_outline>
+source: "Outline (px)"
+target: "Kontur (px)"
+status: translated
+
+<caption_outlineColor>
+source: "Outline color"
+target: "Konturfarbe"
+status: translated
+
+<caption_bottom>
+source: "Bottom margin (%)"
+target: "Unterer Rand (%)"
+status: translated
+
+<caption_background>
+source: "Background"
+target: "Hintergrund"
+status: translated
+
+<caption_backgroundOpacity>
+source: "Background opacity (%)"
+target: "Hintergrunddeckkraft (%)"
+status: translated
+
+<addMarker>
+source: "Add marker"
+target: "Markierung hinzufügen"
+status: translated
+
+<removeMarker>
+source: "Remove marker"
+target: "Markierung entfernen"
+status: translated
+
+<nextMarker>
+source: "Next marker"
+target: "Nächste Markierung"
+status: translated
+
+<previousMarker>
+source: "Previous marker"
+target: "Vorherige Markierung"
+status: translated
+
+<zoomSelection>
+source: "Zoom to selected clip"
+target: "Auf ausgewählten Clip zoomen"
+status: translated
+
+<monitorVolume>
+source: "Monitor volume"
+target: "Abhörlautstärke"
+status: translated
+
+<dim>
+source: "Dim monitoring by 20 dB"
+target: "Abhörpegel um 20 dB senken"
+status: translated
+
+<marker>
+source: "Timeline marker"
+target: "Zeitleistenmarkierung"
+status: translated
+
+<markerTime>
+source: "Time"
+target: "Zeit"
+status: translated
+
+<markerDuration>
+source: "Duration"
+target: "Dauer"
+status: translated
+
+<markerDuplicateTime>
+source: "A marker already exists at this frame."
+target: "Bei diesem Bild gibt es bereits eine Markierung."
+status: translated
+
+<markerInvalidTime>
+source: "Enter a valid timecode within the timeline."
+target: "Gib einen gültigen Timecode innerhalb der Zeitleiste ein."
+status: translated
+
+<markerInvalidDuration>
+source: "Enter a duration of at least one frame within the timeline."
+target: "Gib eine Dauer von mindestens einem Bild innerhalb der Zeitleiste ein."
+status: translated
+
+<markerName>
+source: "Name"
+target: "Name"
+status: translated
+
+<markerNotes>
+source: "Notes"
+target: "Notizen"
+status: translated
+
+<markerKeywords>
+source: "Keywords"
+target: "Schlüsselwörter"
+status: translated
+
+<markerDone>
+source: "Done"
+target: "Fertig"
+status: translated
+
+<markerColor>
+source: "Marker color"
+target: "Markierungsfarbe"
+status: translated
+
+<markerColorBlue>
+source: "Blue"
+target: "Blau"
+status: translated
+
+<markerColorCyan>
+source: "Cyan"
+target: "Cyan"
+status: translated
+
+<markerColorGreen>
+source: "Green"
+target: "Grün"
+status: translated
+
+<markerColorYellow>
+source: "Yellow"
+target: "Gelb"
+status: translated
+
+<markerColorRed>
+source: "Red"
+target: "Rot"
+status: translated
+
+<markerColorPink>
+source: "Pink"
+target: "Rosa"
+status: translated
+
+<markerColorPurple>
+source: "Purple"
+target: "Violett"
+status: translated
+
+<markerColorMagenta>
+source: "Magenta"
+target: "Magenta"
+status: translated
+
+<markerColorRose>
+source: "Rose"
+target: "Rosenrot"
+status: translated
+
+<markerColorLavender>
+source: "Lavender"
+target: "Lavendel"
+status: translated
+
+<markerColorSky>
+source: "Sky blue"
+target: "Himmelblau"
+status: translated
+
+<markerColorMint>
+source: "Mint green"
+target: "Mintgrün"
+status: translated
+
+<markerColorLemon>
+source: "Lemon yellow"
+target: "Zitronengelb"
+status: translated
+
+<markerColorSand>
+source: "Sand"
+target: "Sand"
+status: translated
+
+<markerColorCocoa>
+source: "Cocoa"
+target: "Kakao"
+status: translated
+
+<markerColorCream>
+source: "Cream"
+target: "Creme"
+status: translated
+
+<dynamicZoom>
+source: "Dynamic zoom"
+target: "Dynamischer Zoom"
+status: translated
+
+<zoomFrom>
+source: "Start (%)"
+target: "Anfang (%)"
+status: translated
+
+<zoomTo>
+source: "End (%)"
+target: "Ende (%)"
+status: translated
+
+<swapZoom>
+source: "Reverse zoom"
+target: "Zoom umkehren"
+status: translated
+
+<enableZoom>
+source: "Apply zoom"
+target: "Zoom anwenden"
+status: translated
+
+<clearZoom>
+source: "Remove dynamic zoom"
+target: "Dynamischen Zoom entfernen"
+status: translated
+
+<quickEffects>
+source: "Quick effects"
+target: "Schnelleffekte"
+status: translated
+
+<frameTransform>
+source: "Transform"
+target: "Transformieren"
+status: translated
+
+<voiceSettings>
+source: "Recording settings"
+target: "Aufnahmeeinstellungen"
+status: translated
+
+<linkAV>
+source: "Link video and audio"
+target: "Video und Audio verknüpfen"
+status: translated
+
+<unlinkAV>
+source: "Unlink video and audio"
+target: "Video und Audio trennen"
+status: translated
+
+<linkAVHint>
+source: "Ctrl/⌘-select a video and audio clips, then link them. Unlink to edit independently."
+target: "Wähle Video- und Audioclips mit Strg/⌘ und verknüpfe sie. Löse die Verknüpfung für getrennte Bearbeitung."
+status: translated
+
+<linkedAV>
+source: "Linked audio and video move, trim, split and delete together. Use the chain button to unlink."
+target: "Verknüpftes Audio und Video werden gemeinsam verschoben, getrimmt, geteilt und gelöscht. Nutze die Kettenschaltfläche zum Trennen."
+status: translated
+
+<linkBounds>
+source: "Linked media would exceed its bounds. Adjust the edit or unlink first."
+target: "Verknüpfte Medien würden ihre Grenzen überschreiten. Passe den Schnitt an oder löse zuerst die Verknüpfung."
+status: translated
+
+<switchProject>
+source: "Switch project"
+target: "Projekt wechseln"
+status: translated
+
+<shortcutEdit>
+source: "Editing"
+target: "Bearbeitung"
+status: translated
+
+<shortcutPlayback>
+source: "Playback"
+target: "Wiedergabe"
+status: translated
+
+<shortcutProject>
+source: "Project"
+target: "Projekt"
+status: translated
+
+<jumpEnds>
+source: "Start / end"
+target: "Anfang / Ende"
+status: translated
+
+<skipSnap>
+source: "Temporarily disable snapping"
+target: "Einrasten vorübergehend deaktivieren"
+status: translated
+
+<shortcutNavigation>
+source: "Navigation"
+target: "Navigation"
+status: translated
+
+<projectSettings>
+source: "Project settings"
+target: "Projekteinstellungen"
+status: translated
+
+<ps_format>
+source: "Timeline format"
+target: "Zeitleistenformat"
+status: translated
+
+<ps_preset>
+source: "Resolution"
+target: "Auflösung"
+status: translated
+
+<ps_custom>
+source: "Custom"
+target: "Benutzerdefiniert"
+status: translated
+
+<ps_width>
+source: "Width (px)"
+target: "Breite (px)"
+status: translated
+
+<ps_height>
+source: "Height (px)"
+target: "Höhe (px)"
+status: translated
+
+<ps_fps>
+source: "Timeline frame rate"
+target: "Zeitleisten-Bildrate"
+status: translated
+
+<ps_exportFps>
+source: "Output frame rate"
+target: "Ausgabe-Bildrate"
+status: translated
+
+<ps_image>
+source: "Scaling & retiming"
+target: "Skalierung und Zeitsteuerung"
+status: translated
+
+<ps_fit>
+source: "Image scaling"
+target: "Bildskalierung"
+status: translated
+
+<ps_filter>
+source: "Resize filter"
+target: "Skalierungsfilter"
+status: translated
+
+<ps_retime>
+source: "Frame interpolation"
+target: "Bildinterpolation"
+status: translated
+
+<ps_contain>
+source: "Fit"
+target: "Einpassen"
+status: translated
+
+<ps_cover>
+source: "Fill"
+target: "Füllen"
+status: translated
+
+<ps_stretch>
+source: "Stretch"
+target: "Strecken"
+status: translated
+
+<ps_nearest>
+source: "Nearest neighbor"
+target: "Nächster Nachbar"
+status: translated
+
+<ps_bilinear>
+source: "Bilinear"
+target: "Bilinear"
+status: translated
+
+<ps_bicubic>
+source: "Bicubic"
+target: "Bikubisch"
+status: translated
+
+<ps_sample>
+source: "Frame sampling"
+target: "Bildabtastung"
+status: translated
+
+<ps_blend>
+source: "Frame blending"
+target: "Bildüberblendung"
+status: translated
+
+<ps_flow>
+source: "Optical flow"
+target: "Optischer Fluss"
+status: translated
+
+<ps_flowNote>
+source: "Optical flow takes longer to preview and export. Fast motion may cause ghosting."
+target: "Optischer Fluss braucht länger für Vorschau und Export. Schnelle Bewegung kann Geisterbilder verursachen."
+status: translated
+
+<ps_imageNote>
+source: "Scaling and interpolation apply to footage during preview and export."
+target: "Skalierung und Interpolation gelten bei Vorschau und Export für Aufnahmen."
+status: translated
+
+<ps_quality>
+source: "Preview resolution"
+target: "Vorschauauflösung"
+status: translated
+
+<ps_background>
+source: "Background"
+target: "Hintergrund"
+status: translated
+
+<ps_grid>
+source: "Grid"
+target: "Raster"
+status: translated
+
+<ps_guides>
+source: "Safe areas"
+target: "Sichere Bereiche"
+status: translated
+
+<ps_sampleRate>
+source: "Sample rate"
+target: "Abtastrate"
+status: translated
+
+<ps_channels>
+source: "Output channels"
+target: "Ausgabekanäle"
+status: translated
+
+<ps_mono>
+source: "Mono"
+target: "Mono"
+status: translated
+
+<ps_stereo>
+source: "Stereo"
+target: "Stereo"
+status: translated
+
+<ps_defaults>
+source: "Restore defaults"
+target: "Standardwerte wiederherstellen"
+status: translated
+
+<ps_monitor>
+source: "Video monitoring"
+target: "Videoüberwachung"
+status: translated
+
+<ps_cache>
+source: "Media & render cache"
+target: "Medien- und Render-Cache"
+status: translated
+
+<ps_captureTab>
+source: "Capture & playback"
+target: "Aufnahme und Wiedergabe"
+status: translated
+
+<ps_subtitles>
+source: "Subtitles"
+target: "Untertitel"
+status: translated
+
+<ps_zoom>
+source: "Scale (%)"
+target: "Skalierung (%)"
+status: translated
+
+<ps_original>
+source: "Original"
+target: "Original"
+status: translated
+
+<ps_off>
+source: "Off"
+target: "Aus"
+status: translated
+
+<ps_proxy>
+source: "Proxy height limit"
+target: "Proxy-Höhenlimit"
+status: translated
+
+<ps_cacheMB>
+source: "Preview frame cache"
+target: "Vorschau-Bildcache"
+status: translated
+
+<ps_proxyFormat>
+source: "Proxy and cache format"
+target: "Proxy- und Cache-Format"
+status: translated
+
+<ps_cacheMode>
+source: "Timeline pre-render"
+target: "Zeitleiste vorrendern"
+status: translated
+
+<cacheIdle>
+source: "Entire timeline when idle"
+target: "Gesamte Zeitleiste im Leerlauf"
+status: translated
+
+<cacheManual>
+source: "Manual"
+target: "Manuell"
+status: translated
+
+<cacheRemaining>
+source: "Estimated time remaining"
+target: "Geschätzte Restzeit"
+status: translated
+
+<cacheDisk>
+source: "Pre-render timeline from playhead"
+target: "Zeitleiste ab Abspielmarke vorrendern"
+status: translated
+
+<ps_cacheNote>
+source: "ProRes and DNxHR require Format Extensions. A silent H.264 copy supports browser playback. Exports use original media."
+target: "ProRes und DNxHR benötigen Format-Erweiterungen. Eine stumme H.264-Kopie ermöglicht Browser-Wiedergabe. Exporte nutzen Originalmedien."
+status: translated
+
+<ps_capture>
+source: "Microphone codec"
+target: "Mikrofon-Codec"
+status: translated
+
+<ps_bitrate>
+source: "Capture bitrate (kb/s)"
+target: "Aufnahme-Bitrate (kb/s)"
+status: translated
+
+<ps_pcm>
+source: "Recording format"
+target: "Aufnahmeformat"
+status: translated
+
+<ps_aac>
+source: "Export AAC (kb/s)"
+target: "AAC exportieren (kb/s)"
+status: translated
+
+<ps_auto>
+source: "Browser default"
+target: "Browserstandard"
+status: translated
+
+<ps_unsupported>
+source: "Unsupported microphone codec. Select the browser default."
+target: "Nicht unterstützter Mikrofon-Codec. Wähle den Browserstandard."
+status: translated
+
+<ps_captureNote>
+source: "Record dry mono WAV at the project rate. Audio decoders follow the source. Enable headphone monitoring in the recording panel."
+target: "Nimm trockenes Mono-WAV mit der Projekt-Abtastrate auf. Audio-Decoder folgen der Quelle. Aktiviere Kopfhörer-Monitoring im Aufnahme-Panel."
+status: translated
+
+<ps_minChars>
+source: "Preferred minimum characters per line"
+target: "Bevorzugte Mindestzeichenzahl pro Zeile"
+status: translated
+
+<ps_maxChars>
+source: "Maximum characters per line"
+target: "Maximale Zeichen pro Zeile"
+status: translated
+
+<ps_linesPerCue>
+source: "Maximum rows per cue"
+target: "Maximale Zeilen pro Cue"
+status: translated
+
+<ps_subtitleNote>
+source: "Balance short last lines and preserve explicit breaks. Extra pages share time by character count in the viewer, video and SRT/VTT files."
+target: "Gleiche kurze Schlusszeilen aus und erhalte explizite Umbrüche. Zusätzliche Seiten teilen die Zeit nach Zeichenzahl im Viewer, Video und in SRT/VTT-Dateien."
+status: translated
+
+<ps_dimensionError>
+source: "Use even dimensions from 64 to 8192."
+target: "Nutze gerade Abmessungen von 64 bis 8192."
+status: translated
+
+<ps_limitError>
+source: "The minimum cannot exceed the maximum."
+target: "Das Minimum darf das Maximum nicht überschreiten."
+status: translated
+
+<armTrack>
+source: "Arm track · Keep microphone on"
+target: "Spur scharf schalten · Mikrofon anlassen"
+status: translated
+
+<disarmTrack>
+source: "Disarm track and release microphone"
+target: "Spur deaktivieren und Mikrofon freigeben"
+status: translated
+
+<micOpening>
+source: "Opening microphone · Click to cancel"
+target: "Mikrofon wird geöffnet · Klicken zum Abbrechen"
+status: translated
+
+<micStarting>
+source: "Opening microphone…"
+target: "Mikrofon wird geöffnet…"
+status: translated
+
+<dl_deliver>
+source: "Deliver"
+target: "Ausliefern"
+status: translated
+
+<dl_back>
+source: "Back to editing"
+target: "Zurück zur Bearbeitung"
+status: translated
+
+<dl_settings>
+source: "Render settings"
+target: "Render-Einstellungen"
+status: translated
+
+<dl_preset>
+source: "Preset"
+target: "Voreinstellung"
+status: translated
+
+<dl_master>
+source: "Project settings"
+target: "Projekteinstellungen"
+status: translated
+
+<dl_share>
+source: "Web video"
+target: "Webvideo"
+status: translated
+
+<dl_archive>
+source: "Editing master"
+target: "Schnittmaster"
+status: translated
+
+<dl_animation>
+source: "Animated image"
+target: "Animiertes Bild"
+status: translated
+
+<dl_music>
+source: "Audio only"
+target: "Nur Audio"
+status: translated
+
+<dl_name>
+source: "File name"
+target: "Dateiname"
+status: translated
+
+<dl_folder>
+source: "Location"
+target: "Speicherort"
+status: translated
+
+<dl_choose>
+source: "Choose folder"
+target: "Ordner wählen"
+status: translated
+
+<dl_folder_openError>
+source: "Could not open the system folder picker."
+target: "System-Ordnerauswahl konnte nicht geöffnet werden."
+status: translated
+
+<dl_default>
+source: "Use default folder"
+target: "Standardordner nutzen"
+status: translated
+
+<dl_single>
+source: "Single clip"
+target: "Einzelner Clip"
+status: translated
+
+<dl_multiple>
+source: "Individual clips"
+target: "Einzelclips"
+status: translated
+
+<dl_source>
+source: "Export each visible clip with its transforms, color and linked or source audio."
+target: "Exportiere jeden sichtbaren Clip mit Transformationen, Farbe und verknüpftem oder Quell-Audio."
+status: translated
+
+<dl_codec>
+source: "Codec"
+target: "Codec"
+status: translated
+
+<dl_container>
+source: "Format"
+target: "Format"
+status: translated
+
+<dl_encoder>
+source: "Encoder"
+target: "Encoder"
+status: translated
+
+<dl_bitrate>
+source: "Bit rate (kb/s)"
+target: "Bitrate (kb/s)"
+status: translated
+
+<dl_auto>
+source: "Automatic"
+target: "Automatisch"
+status: translated
+
+<dl_video>
+source: "Export video"
+target: "Video exportieren"
+status: translated
+
+<dl_audio>
+source: "Export audio"
+target: "Audio exportieren"
+status: translated
+
+<dl_burn>
+source: "Burn into video"
+target: "In Video einbrennen"
+status: translated
+
+<dl_sidecar>
+source: "Subtitle file"
+target: "Untertiteldatei"
+status: translated
+
+<dl_off>
+source: "Off"
+target: "Aus"
+status: translated
+
+<dl_images>
+source: "This image format has no audio track."
+target: "Dieses Bildformat hat keine Audiospur."
+status: translated
+
+<dl_allLanguages>
+source: "All project languages"
+target: "Alle Projektsprachen"
+status: translated
+
+<dl_add>
+source: "Add to export queue"
+target: "Zur Exportwarteschlange hinzufügen"
+status: translated
+
+<dl_queue>
+source: "Export queue"
+target: "Exportwarteschlange"
+status: translated
+
+<dl_empty>
+source: "No export jobs"
+target: "Keine Exportaufträge"
+status: translated
+
+<dl_hint>
+source: "Choose settings on the left, then add a job."
+target: "Wähle links Einstellungen und füge einen Auftrag hinzu."
+status: translated
+
+<dl_run>
+source: "Export selected"
+target: "Auswahl exportieren"
+status: translated
+
+<dl_all>
+source: "Export all"
+target: "Alles exportieren"
+status: translated
+
+<dl_queued>
+source: "Ready"
+target: "Bereit"
+status: translated
+
+<dl_waiting>
+source: "Waiting"
+target: "Warten"
+status: translated
+
+<dl_running>
+source: "Rendering"
+target: "Rendern"
+status: translated
+
+<dl_cancelRender>
+source: "Cancel export"
+target: "Export abbrechen"
+status: translated
+
+<dl_confirmCancel>
+source: "Cancel this export at the next safe point? Completed files will be kept."
+target: "Export am nächsten sicheren Punkt abbrechen? Fertige Dateien bleiben erhalten."
+status: translated
+
+<dl_cancelFailed>
+source: "Could not cancel this run. Check the queue for its latest status."
+target: "Dieser Lauf konnte nicht abgebrochen werden. Prüfe den aktuellen Status in der Warteschlange."
+status: translated
+
+<dl_stopping>
+source: "Stopping…"
+target: "Wird gestoppt…"
+status: translated
+
+<dl_cancelled>
+source: "Cancelled"
+target: "Abgebrochen"
+status: translated
+
+<dl_publish>
+source: "Saving files"
+target: "Dateien speichern"
+status: translated
+
+<dl_done>
+source: "Export complete"
+target: "Export abgeschlossen"
+status: translated
+
+<dl_error>
+source: "Export failed"
+target: "Export fehlgeschlagen"
+status: translated
+
+<dl_prepare>
+source: "Preparing"
+target: "Vorbereitung"
+status: translated
+
+<dl_mix>
+source: "Mixing audio"
+target: "Audio wird gemischt"
+status: translated
+
+<dl_frameETA>
+source: "Time left in this pass"
+target: "Restzeit dieses Durchlaufs"
+status: translated
+
+<dl_throughput>
+source: "Rendering speed"
+target: "Render-Geschwindigkeit"
+status: translated
+
+<dl_recoveries>
+source: "Resumes"
+target: "Fortsetzungen"
+status: translated
+
+<dl_frames>
+source: "Rendering frames"
+target: "Bilder rendern"
+status: translated
+
+<dl_finish>
+source: "Writing files"
+target: "Dateien schreiben"
+status: translated
+
+<dl_remove>
+source: "Remove job from queue"
+target: "Auftrag aus Warteschlange entfernen"
+status: translated
+
+<dl_strip>
+source: "Timeline clips"
+target: "Zeitleisten-Clips"
+status: translated
+
+<dl_tracks>
+source: "Delivery timeline"
+target: "Auslieferungs-Zeitleiste"
+status: translated
+
+<dl_local>
+source: "Track switches apply to preview and new jobs only."
+target: "Spurschalter gelten nur für Vorschau und neue Aufträge."
+status: translated
+
+<dl_hardware>
+source: "Hardware"
+target: "Hardware"
+status: translated
+
+<dl_noHardware>
+source: "No compatible hardware encoder detected."
+target: "Kein kompatibler Hardware-Encoder erkannt."
+status: translated
+
+<dl_offline>
+source: "Lost connection to the renderer. Reconnecting…"
+target: "Verbindung zum Renderer verloren. Verbindung wird wiederhergestellt…"
+status: translated
+
+<dl_interrupted>
+source: "The renderer restarted. Check the output folder and add the interrupted job again."
+target: "Renderer neu gestartet. Prüfe den Ausgabeordner und füge den unterbrochenen Auftrag erneut hinzu."
+status: translated
+
+<dl_invalid>
+source: "Select an output and enter a valid file name."
+target: "Wähle eine Ausgabe und gib einen gültigen Dateinamen ein."
+status: translated
+
+<dl_noCaption>
+source: "No enabled subtitles in this language."
+target: "Keine aktivierten Untertitel in dieser Sprache."
+status: translated
+
+<dl_noSource>
+source: "No visible source clips."
+target: "Keine sichtbaren Quellclips."
+status: translated
+
+<dl_captions>
+source: "Export subtitles"
+target: "Untertitel exportieren"
+status: translated
+
+<dl_muted>
+source: "Silent"
+target: "Stumm"
+status: translated
+
+<dl_live>
+source: "Live render"
+target: "Live-Rendering"
+status: translated
+
+<dl_noOutput>
+source: "No matching audio or subtitles to export"
+target: "Kein passendes Audio oder Untertitel zum Export"
+status: translated
+
+<dl_stale>
+source: "The project changed. Add this task again."
+target: "Das Projekt wurde geändert. Füge diese Aufgabe erneut hinzu."
+status: translated
+
+<dl_stall>
+source: "No new frames for 120 seconds. Check the decoder and encoder."
+target: "Seit 120 Sekunden keine neuen Bilder. Prüfe Decoder und Encoder."
+status: translated
+
+<dl_crash>
+source: "The render browser crashed."
+target: "Render-Browser abgestürzt."
+status: translated
+
+<dl_noAudio>
+source: "No audible clips. Check the audio track switches."
+target: "Keine hörbaren Clips. Prüfe die Audiospur-Schalter."
+status: translated
+
+<dl_timeout>
+source: "The encoder timed out. Check disk space and encoder availability."
+target: "Zeitlimit des Encoders überschritten. Prüfe Speicherplatz und Encoder-Verfügbarkeit."
+status: translated
+
+<dl_clips>
+source: "Clips"
+target: "Clips"
+status: translated
+
+<dl_timeline>
+source: "Timeline"
+target: "Zeitleiste"
+status: translated
+
+<dl_edit>
+source: "Edit job"
+target: "Auftrag bearbeiten"
+status: translated
+
+<dl_editing>
+source: "Editing"
+target: "Bearbeitung"
+status: translated
+
+<dl_job>
+source: "Job"
+target: "Auftrag"
+status: translated
+
+<dl_update>
+source: "Update job"
+target: "Auftrag aktualisieren"
+status: translated
+
+<dl_new>
+source: "Add new job"
+target: "Neuen Auftrag hinzufügen"
+status: translated
+
+<dl_size>
+source: "Estimated size"
+target: "Geschätzte Größe"
+status: translated
+
+<dl_chapters>
+source: "Chapters"
+target: "Kapitel"
+status: translated
+
+<dl_boardChapters>
+source: "Marked shot titles"
+target: "Markierte Aufnahmetitel"
+status: translated
+
+<dl_markerChapters>
+source: "Named timeline markers"
+target: "Benannte Zeitleistenmarkierungen"
+status: translated
+
+<dl_customChapters>
+source: "Supplied titles"
+target: "Vorgegebene Titel"
+status: translated
+
+<dl_reviewChapters>
+source: "Review chapter titles before export"
+target: "Kapiteltitel vor Export prüfen"
+status: translated
+
+<dl_fast>
+source: "Optimize for web"
+target: "Für Web optimieren"
+status: translated
+
+<dl_advanced>
+source: "Advanced settings"
+target: "Erweiterte Einstellungen"
+status: translated
+
+<dl_keyframe>
+source: "Keyframe interval"
+target: "Keyframe-Intervall"
+status: translated
+
+<dl_resolution>
+source: "Timeline resolution"
+target: "Zeitleistenauflösung"
+status: translated
+
+<dl_normalize>
+source: "Audio normalization"
+target: "Audio-Normalisierung"
+status: translated
+
+<dl_lufs>
+source: "Target loudness"
+target: "Ziellautheit"
+status: translated
+
+<dl_av1>
+source: "AV1 · MKV"
+target: "AV1 · MKV"
+status: translated
+
+<dl_hevc>
+source: "H.265 · MP4"
+target: "H.265 · MP4"
+status: translated
+
+<dl_gif>
+source: "Animated GIF"
+target: "Animiertes GIF"
+status: translated
+
+<dl_render>
+source: "Render"
+target: "Rendern"
+status: translated
+
+<dl_solo>
+source: "Solo"
+target: "Solo"
+status: translated
+
+<dl_compact>
+source: "Compact tracks"
+target: "Spuren kompakt anzeigen"
+status: translated
+
+<dl_fit>
+source: "Fit"
+target: "Einpassen"
+status: translated
+
+<dl_range>
+source: "In and out"
+target: "Ein- und Ausstieg"
+status: translated
+
+<dl_whole>
+source: "Entire timeline"
+target: "Gesamte Zeitleiste"
+status: translated
+
+<dl_zoom>
+source: "Timeline zoom"
+target: "Zeitleisten-Zoom"
+status: translated
+
+<dl_inZoom>
+source: "Zoom in"
+target: "Vergrößern"
+status: translated
+
+<dl_outZoom>
+source: "Zoom out"
+target: "Verkleinern"
+status: translated
+
+<dl_view>
+source: "Viewer magnification"
+target: "Viewer-Vergrößerung"
+status: translated
+
+<dl_in>
+source: "In"
+target: "In-Punkt"
+status: translated
+
+<dl_out>
+source: "Out"
+target: "Out-Punkt"
+status: translated
+
+<dl_duration>
+source: "Duration"
+target: "Dauer"
+status: translated
+
+<dl_previousCut>
+source: "Previous edit"
+target: "Vorheriger Schnitt"
+status: translated
+
+<dl_nextCut>
+source: "Next edit"
+target: "Nächster Schnitt"
+status: translated
+
+<dl_reverse>
+source: "Play reverse"
+target: "Rückwärts abspielen"
+status: translated
+
+<dl_loop>
+source: "Loop"
+target: "Endlosschleife"
+status: translated
+
+<dl_stop>
+source: "Stop"
+target: "Stopp"
+status: translated
+
+<dl_noClips>
+source: "No video clips"
+target: "Keine Videoclips"
+status: translated
+
+<dl_simple>
+source: "Simple"
+target: "Einfach"
+status: translated
+
+<dl_advancedMode>
+source: "Advanced"
+target: "Erweitert"
+status: translated
+
+<dl_control>
+source: "Rate control and keyframes"
+target: "Bitratensteuerung und Keyframes"
+status: translated
+
+<dl_rateControl>
+source: "Rate control"
+target: "Bitratensteuerung"
+status: translated
+
+<dl_cqp>
+source: "Constant QP"
+target: "Konstantes QP"
+status: translated
+
+<dl_crf>
+source: "Constant quality (CRF)"
+target: "Konstante Qualität (CRF)"
+status: translated
+
+<dl_cbr>
+source: "Constant bit rate (CBR)"
+target: "Konstante Bitrate (CBR)"
+status: translated
+
+<dl_vbr>
+source: "Variable bit rate (VBR)"
+target: "Variable Bitrate (VBR)"
+status: translated
+
+<dl_cqvbr>
+source: "Quality-targeted VBR (CQVBR)"
+target: "Qualitätsgesteuertes VBR (CQVBR)"
+status: translated
+
+<dl_lossless>
+source: "Lossless encoding"
+target: "Verlustfreie Kodierung"
+status: translated
+
+<dl_qp>
+source: "Constant QP"
+target: "Konstantes QP"
+status: translated
+
+<dl_quality>
+source: "Quality"
+target: "Qualität"
+status: translated
+
+<dl_lower>
+source: "Lower values retain more detail and usually increase file size."
+target: "Niedrigere Werte erhalten mehr Details und vergrößern meist die Datei."
+status: translated
+
+<dl_maxBitrate>
+source: "Max rate (kb/s)"
+target: "Maximalrate (kb/s)"
+status: translated
+
+<dl_keySeconds>
+source: "Interval (s)"
+target: "Intervall (s)"
+status: translated
+
+<dl_keyHint>
+source: "Use 0 for automatic keyframes. The interval is rounded to whole frames."
+target: "Nutze 0 für automatische Keyframes. Das Intervall wird auf ganze Bilder gerundet."
+status: translated
+
+<dl_encoderOptions>
+source: "Encoder options"
+target: "Encoder-Optionen"
+status: translated
+
+<dl_profile>
+source: "Profile"
+target: "Profil"
+status: translated
+
+<dl_speed>
+source: "Preset"
+target: "Voreinstellung"
+status: translated
+
+<dl_tune>
+source: "Tuning"
+target: "Abstimmung"
+status: translated
+
+<dl_hq>
+source: "High quality"
+target: "Hohe Qualität"
+status: translated
+
+<dl_ll>
+source: "Low latency"
+target: "Niedrige Latenz"
+status: translated
+
+<dl_ull>
+source: "Ultra-low latency"
+target: "Ultraniedrige Latenz"
+status: translated
+
+<dl_film>
+source: "Film"
+target: "Film"
+status: translated
+
+<dl_animationTune>
+source: "Animation"
+target: "Animation"
+status: translated
+
+<dl_grain>
+source: "Film grain"
+target: "Filmkorn"
+status: translated
+
+<dl_stillimage>
+source: "Still image"
+target: "Standbild"
+status: translated
+
+<dl_fastdecode>
+source: "Fast decode"
+target: "Schnelle Dekodierung"
+status: translated
+
+<dl_zerolatency>
+source: "Zero latency"
+target: "Keine Latenz"
+status: translated
+
+<dl_multipass>
+source: "Multipass"
+target: "Mehrfachdurchlauf"
+status: translated
+
+<dl_disabled>
+source: "Single pass"
+target: "Ein Durchlauf"
+status: translated
+
+<dl_qres>
+source: "Two passes (quarter resolution)"
+target: "Zwei Durchläufe (Viertelauflösung)"
+status: translated
+
+<dl_fullres>
+source: "Two passes (full resolution)"
+target: "Zwei Durchläufe (volle Auflösung)"
+status: translated
+
+<dl_legacy>
+source: "Two passes"
+target: "Zwei Durchläufe"
+status: translated
+
+<dl_twopass>
+source: "Two passes (full video)"
+target: "Zwei Durchläufe (ganzes Video)"
+status: translated
+
+<dl_passHint>
+source: "Renders twice to distribute the target bit rate across the video."
+target: "Rendert zweimal, um die Zielbitrate über das Video zu verteilen."
+status: translated
+
+<dl_bFrames>
+source: "B-frames"
+target: "B-Frames"
+status: translated
+
+<dl_lookahead>
+source: "Look-ahead"
+target: "Vorausschau"
+status: translated
+
+<dl_customLookahead>
+source: "Override look-ahead depth"
+target: "Vorausschau-Tiefe überschreiben"
+status: translated
+
+<dl_lookaheadFrames>
+source: "Look-ahead frames"
+target: "Vorausschau-Bilder"
+status: translated
+
+<dl_aq>
+source: "Adaptive quantization"
+target: "Adaptive Quantisierung"
+status: translated
+
+<dl_spatialAQ>
+source: "Spatial adaptive quantization"
+target: "Räumlich adaptive Quantisierung"
+status: translated
+
+<dl_temporalAQ>
+source: "Temporal adaptive quantization"
+target: "Zeitlich adaptive Quantisierung"
+status: translated
+
+<dl_aqStrength>
+source: "AQ strength"
+target: "AQ-Stärke"
+status: translated
+
+<dl_p1>
+source: "Fastest"
+target: "Am schnellsten"
+status: translated
+
+<dl_p2>
+source: "Faster"
+target: "Schneller"
+status: translated
+
+<dl_p3>
+source: "Fast"
+target: "Schnell"
+status: translated
+
+<dl_p4>
+source: "Balanced"
+target: "Ausgewogen"
+status: translated
+
+<dl_p5>
+source: "Slow (high quality)"
+target: "Langsam (hohe Qualität)"
+status: translated
+
+<dl_p6>
+source: "Slower"
+target: "Langsamer"
+status: translated
+
+<dl_p7>
+source: "Slowest (best quality)"
+target: "Am langsamsten (beste Qualität)"
+status: translated
+
+<dl_audioRate>
+source: "Target bit rate"
+target: "Zielbitrate"
+status: translated
+
+<dl_audioVbr>
+source: "Variable quality mode (VBR)"
+target: "Variabler Qualitätsmodus (VBR)"
+status: translated
+
+<dl_aacCoder>
+source: "AAC coder"
+target: "AAC-Kodierer"
+status: translated
+
+<dl_constrained>
+source: "Constrained VBR"
+target: "Begrenztes VBR"
+status: translated
+
+<dl_application>
+source: "Application"
+target: "Anwendung"
+status: translated
+
+<dl_musicMode>
+source: "Music"
+target: "Musik"
+status: translated
+
+<dl_voip>
+source: "Speech"
+target: "Sprache"
+status: translated
+
+<dl_lowdelay>
+source: "Low delay"
+target: "Geringe Verzögerung"
+status: translated
+
+<dl_best>
+source: "Highest quality"
+target: "Höchste Qualität"
+status: translated
+
+<dl_compression>
+source: "Compression level"
+target: "Kompressionsstufe"
+status: translated
+
+<dl_processing>
+source: "Scaling and interpolation"
+target: "Skalierung und Interpolation"
+status: translated
+
+<dl_sourceFilter>
+source: "Resize footage"
+target: "Aufnahmen skalieren"
+status: translated
+
+<dl_audioMode>
+source: "Output"
+target: "Ausgabe"
+status: translated
+
+<dl_mode_mix>
+source: "Mix only"
+target: "Nur Mischung"
+status: translated
+
+<dl_mode_tracks>
+source: "Separate streams"
+target: "Separate Streams"
+status: translated
+
+<dl_mode_mixTracks>
+source: "Mix + separate streams"
+target: "Mischung + separate Streams"
+status: translated
+
+<dl_mode_files>
+source: "Separate audio files"
+target: "Separate Audiodateien"
+status: translated
+
+<dl_mode_mixFiles>
+source: "Mix + separate files"
+target: "Mischung + separate Dateien"
+status: translated
+
+<dl_laneHint>
+source: "Muted tracks and tracks excluded by Solo are skipped."
+target: "Stummgeschaltete und durch Solo ausgeschlossene Spuren werden übersprungen."
+status: translated
+
+<dl_audioEncoder>
+source: "Audio encoder"
+target: "Audio-Encoder"
+status: translated
+
+<dl_embed>
+source: "Embed a selectable track"
+target: "Auswählbare Spur einbetten"
+status: translated
+
+<dl_textEncoding>
+source: "Text encoding"
+target: "Textkodierung"
+status: translated
+
+<dl_subtitleOffset>
+source: "Offset (ms)"
+target: "Versatz (ms)"
+status: translated
+
+<dl_offsetHint>
+source: "Positive values delay subtitles. The offset applies to all subtitle outputs."
+target: "Positive Werte verzögern Untertitel. Der Versatz gilt für alle Untertitelausgaben."
+status: translated
+
+<dl_noLanes>
+source: "Select an audible track."
+target: "Wähle eine hörbare Spur."
+status: translated
+
+<dl_invalidTuning>
+source: "Check encoder settings"
+target: "Encoder-Einstellungen prüfen"
+status: translated
+
+<lib_welcome>
+source: "Welcome to Scenotion"
+target: "Willkommen bei Scenotion"
+status: translated
+
+<lib_new>
+source: "New project"
+target: "Neues Projekt"
+status: translated
+
+<lib_group>
+source: "New group"
+target: "Neue Gruppe"
+status: translated
+
+<lib_import>
+source: "Import folder"
+target: "Ordner importieren"
+status: translated
+
+<lib_importHint>
+source: "Select a folder containing project.scenotion or group.scenotion."
+target: "Wähle einen Ordner mit project.scenotion oder group.scenotion."
+status: translated
+
+<lib_recent>
+source: "Recent"
+target: "Zuletzt verwendet"
+status: translated
+
+<lib_all>
+source: "All projects"
+target: "Alle Projekte"
+status: translated
+
+<lib_groups>
+source: "Project groups"
+target: "Projektgruppen"
+status: translated
+
+<lib_library>
+source: "Library"
+target: "Bibliothek"
+status: translated
+
+<lib_local>
+source: "Local library"
+target: "Lokale Bibliothek"
+status: translated
+
+<lib_sample>
+source: "Sample"
+target: "Beispiel"
+status: translated
+
+<lib_preferences>
+source: "Preferences"
+target: "Einstellungen"
+status: translated
+
+<lib_path>
+source: "Location"
+target: "Speicherort"
+status: translated
+
+<lib_root>
+source: "Default project folder"
+target: "Standard-Projektordner"
+status: translated
+
+<lib_name>
+source: "Name"
+target: "Name"
+status: translated
+
+<lib_rename>
+source: "Rename"
+target: "Umbenennen"
+status: translated
+
+<lib_modified>
+source: "Last modified"
+target: "Zuletzt geändert"
+status: translated
+
+<lib_grid>
+source: "Grid"
+target: "Raster"
+status: translated
+
+<lib_list>
+source: "List"
+target: "Liste"
+status: translated
+
+<lib_size>
+source: "Thumbnail size"
+target: "Miniaturgröße"
+status: translated
+
+<lib_manage>
+source: "Manage projects"
+target: "Projekte verwalten"
+status: translated
+
+<lib_join>
+source: "Add to group"
+target: "Gruppe hinzufügen"
+status: translated
+
+<lib_members>
+source: "projects"
+target: "Projekte"
+status: translated
+
+<lib_none>
+source: "No projects here yet"
+target: "Noch keine Projekte hier"
+status: translated
+
+<lib_matches>
+source: "No matching results"
+target: "Keine passenden Ergebnisse"
+status: translated
+
+<lib_emptyRecent>
+source: "Projects you open will appear here."
+target: "Geöffnete Projekte erscheinen hier."
+status: translated
+
+<lib_emptyGroup>
+source: "Add an existing project or create one here."
+target: "Füge ein vorhandenes Projekt hinzu oder erstelle hier eines."
+status: translated
+
+<lib_emptyGroups>
+source: "Groups reference projects without moving them."
+target: "Gruppen verweisen auf Projekte, ohne sie zu verschieben."
+status: translated
+
+<lib_references>
+source: "Projects stay in their original folders and can belong to multiple groups."
+target: "Projekte bleiben in ihren ursprünglichen Ordnern und können mehreren Gruppen angehören."
+status: translated
+
+<lib_resolve>
+source: "Register these referenced project folders too?"
+target: "Diese referenzierten Projektordner ebenfalls registrieren?"
+status: translated
+
+<lib_missing>
+source: "Unavailable. Import the project folder again."
+target: "Nicht verfügbar. Importiere den Projektordner erneut."
+status: translated
+
+<lib_forget>
+source: "Remove from library"
+target: "Aus Bibliothek entfernen"
+status: translated
+
+<lib_confirmForget>
+source: "Remove this entry from the library? Files on disk will stay in place."
+target: "Diesen Eintrag aus der Bibliothek entfernen? Dateien bleiben auf dem Datenträger."
+status: translated
+
+<lib_backup>
+source: "Back up project"
+target: "Projekt sichern"
+status: translated
+
+<lib_backed>
+source: "Backup saved"
+target: "Sicherung gespeichert"
+status: translated
+
+<lib_backupHint>
+source: "Includes history and local media. Collect linked originals first to move the project to another computer."
+target: "Enthält Verlauf und lokale Medien. Sammle verknüpfte Originale, bevor du das Projekt auf einen anderen Computer überträgst."
+status: translated
+
+<lib_history>
+source: "Save points and recovery"
+target: "Speicherpunkte und Wiederherstellung"
+status: translated
+
+<lib_snapshot>
+source: "Save a checkpoint"
+target: "Speicherpunkt anlegen"
+status: translated
+
+<lib_restore>
+source: "Restore"
+target: "Wiederherstellen"
+status: translated
+
+<lib_restoreHint>
+source: "Restore this version? A checkpoint of the current edit will be kept."
+target: "Diese Version wiederherstellen? Ein Speicherpunkt der aktuellen Bearbeitung bleibt erhalten."
+status: translated
+
+<lib_auto>
+source: "Automatic save"
+target: "Automatisches Speichern"
+status: translated
+
+<lib_before>
+source: "Before restore"
+target: "Vor Wiederherstellung"
+status: translated
+
+<lib_upgrade>
+source: "Before upgrade"
+target: "Vor Upgrade"
+status: translated
+
+<lib_manual>
+source: "Named checkpoint"
+target: "Benannter Speicherpunkt"
+status: translated
+
+<lib_noHistory>
+source: "No save points yet"
+target: "Noch keine Speicherpunkte"
+status: translated
+
+<lib_minutes>
+source: "Interval (minutes)"
+target: "Intervall (Minuten)"
+status: translated
+
+<lib_keep>
+source: "Versions to keep"
+target: "Zu behaltende Versionen"
+status: translated
+
+<lib_saveHint>
+source: "Edits are saved immediately. Set the interval to 0 to disable automatic history. Named checkpoints are always kept."
+target: "Änderungen werden sofort gespeichert. Setze das Intervall auf 0, um den automatischen Verlauf zu deaktivieren. Benannte Speicherpunkte bleiben immer erhalten."
+status: translated
+
+<lib_general>
+source: "General"
+target: "Allgemein"
+status: translated
+
+<lib_resources>
+source: "Hardware and codecs"
+target: "Hardware und Codecs"
+status: translated
+
+<lib_style>
+source: "Style"
+target: "Stil"
+status: translated
+
+<lib_appearance>
+source: "Appearance"
+target: "Darstellung"
+status: translated
+
+<lib_dark>
+source: "Dark"
+target: "Dunkel"
+status: translated
+
+<lib_light>
+source: "Light"
+target: "Hell"
+status: translated
+
+<lib_links>
+source: "Manage sources"
+target: "Quellen verwalten"
+status: translated
+
+<lib_link>
+source: "Link original"
+target: "Original verknüpfen"
+status: translated
+
+<lib_collect>
+source: "Collect"
+target: "Sammeln"
+status: translated
+
+<lib_relink>
+source: "Relink"
+target: "Neu verknüpfen"
+status: translated
+
+<lib_collected>
+source: "In project"
+target: "Im Projekt"
+status: translated
+
+<lib_offline>
+source: "Offline"
+target: "Offline"
+status: translated
+
+<lib_copy>
+source: "Import working copies"
+target: "Arbeitskopien importieren"
+status: translated
+
+<lib_sourceHint>
+source: "Link originals using the system picker. Collect them before moving the project. Browser uploads keep a transcoded copy only."
+target: "Verknüpfe Originale über die Systemauswahl. Sammle sie vor dem Verschieben des Projekts. Browser-Uploads behalten nur eine transkodierte Kopie."
+status: translated
+
+<lib_empty>
+source: "Empty project"
+target: "Leeres Projekt"
+status: translated
+
+<lib_open>
+source: "Open"
+target: "Öffnen"
+status: translated
+
+<lib_more>
+source: "More actions"
+target: "Weitere Aktionen"
+status: translated
+
+<lib_copyPath>
+source: "Copy folder path"
+target: "Ordnerpfad kopieren"
+status: translated
+
+<lib_copied>
+source: "Path copied"
+target: "Pfad kopiert"
+status: translated
+
+<lib_migrate>
+source: "Open an editable copy"
+target: "Bearbeitbare Kopie öffnen"
+status: translated
+
+<lib_working>
+source: "Working…"
+target: "In Bearbeitung…"
+status: translated
+
+<lib_source>
+source: "Original"
+target: "Original"
+status: translated
+
+<lib_noMedia>
+source: "No linked media"
+target: "Keine verknüpften Medien"
+status: translated
+
+<lib_save>
+source: "Save"
+target: "Speichern"
+status: translated
+
+<lib_sampleHint>
+source: "A local copy is created the first time you open this sample."
+target: "Beim ersten Öffnen dieses Beispiels wird eine lokale Kopie erstellt."
+status: translated
+
+<lib_freshSample>
+source: "New copy from built-in sample"
+target: "Neue Kopie des integrierten Beispiels"
+status: translated
+
+<lib_interface>
+source: "Interface"
+target: "Oberfläche"
+status: translated
+
+<lib_storage>
+source: "Project storage"
+target: "Projektspeicher"
+status: translated
+
+<lib_keepHint>
+source: "When this limit is reached, the oldest automatic save is replaced. Named checkpoints are kept."
+target: "Bei Erreichen des Limits wird die älteste automatische Speicherung ersetzt. Benannte Speicherpunkte bleiben erhalten."
+status: translated
+
+<barLogo>
+source: "Scenotion menu"
+target: "Scenotion-Menü"
+status: translated
+
+<barProjects>
+source: "Projects"
+target: "Projekte"
+status: translated
+
+<barHome>
+source: "Project library"
+target: "Projektbibliothek"
+status: translated
+
+<barImport>
+source: "Import project or group"
+target: "Projekt oder Gruppe importieren"
+status: translated
+
+<barRename>
+source: "Rename project"
+target: "Projekt umbenennen"
+status: translated
+
+<barView>
+source: "View"
+target: "Ansicht"
+status: translated
+
+<barPanels>
+source: "Workspace panels"
+target: "Arbeitsbereich-Panels"
+status: translated
+
+<barLast>
+source: "Keep at least one panel visible"
+target: "Mindestens ein Panel sichtbar lassen"
+status: translated
+
+<barRestore>
+source: "Restore layout"
+target: "Layout wiederherstellen"
+status: translated
+
+<barShow>
+source: "Show all panels"
+target: "Alle Panels anzeigen"
+status: translated
+
+<barMax>
+source: "Maximize"
+target: "Maximieren"
+status: translated
+
+<barFull>
+source: "Full screen"
+target: "Vollbild"
+status: translated
+
+<barExit>
+source: "Exit full screen"
+target: "Vollbild verlassen"
+status: translated
+
+<barHelp>
+source: "Help"
+target: "Hilfe"
+status: translated
+
+<barGuide>
+source: "Quick start"
+target: "Schnellstart"
+status: translated
+
+<barAbout>
+source: "About Scenotion"
+target: "Über Scenotion"
+status: translated
+
+<barFeedback>
+source: "Feedback"
+target: "Feedback"
+status: translated
+
+<barCopy>
+source: "Copy feedback"
+target: "Feedback kopieren"
+status: translated
+
+<barCopied>
+source: "Feedback copied"
+target: "Feedback kopiert"
+status: translated
+
+<barHint>
+source: "Describe the issue, steps and expected result. Copy your feedback to share it with the team."
+target: "Beschreibe das Problem, die Schritte und das erwartete Ergebnis. Kopiere dein Feedback zum Teilen mit dem Team."
+status: translated
+
+<barIntro>
+source: "Import media and drag it to the timeline. Use Space to play or pause."
+target: "Importiere Medien und ziehe sie auf die Zeitleiste. Mit Leertaste abspielen oder pausieren."
+status: translated
+
+<barLayout>
+source: "Drag headers to an outer edge for a full row or column, a panel edge to split, or the center to swap. Double-click to maximize or restore."
+target: "Ziehe Köpfe an den Außenrand für eine ganze Zeile oder Spalte, an einen Panel-Rand zum Teilen oder zur Mitte zum Tauschen. Doppelklicke zum Maximieren oder Wiederherstellen."
+status: translated
+
+<barFinish>
+source: "Open the project name menu to save. Choose Export in the top right to render your video."
+target: "Öffne das Menü des Projektnamens zum Speichern. Wähle oben rechts Export, um das Video zu rendern."
+status: translated
+
+<barSource>
+source: "Use More to relink or collect media"
+target: "Nutze Weitere Aktionen zum Neuverknüpfen oder Sammeln von Medien"
+status: translated
+
+<barProjectMenu>
+source: "Project menu"
+target: "Projektmenü"
+status: translated
+
+<pluginManager>
+source: "Plugins"
+target: "Plugins"
+status: translated
+
+<pluginProject>
+source: "This project"
+target: "Dieses Projekt"
+status: translated
+
+<pluginGlobal>
+source: "Global"
+target: "Global"
+status: translated
+
+<pluginInherit>
+source: "Use global settings"
+target: "Globale Einstellungen nutzen"
+status: translated
+
+<pluginOverride>
+source: "Project override"
+target: "Projektüberschreibung"
+status: translated
+
+<pluginFolder>
+source: "Add folder"
+target: "Ordner hinzufügen"
+status: translated
+
+<pluginZip>
+source: "Import ZIP"
+target: "ZIP importieren"
+status: translated
+
+<pluginCategories>
+source: "All categories"
+target: "Alle Kategorien"
+status: translated
+
+<pluginFind>
+source: "Name, feature, ID or author"
+target: "Name, Funktion, ID oder Autor"
+status: translated
+
+<pluginSave>
+source: "Save and reload"
+target: "Speichern und neu laden"
+status: translated
+
+<pluginDefault>
+source: "System default"
+target: "Systemstandard"
+status: translated
+
+<pluginProfile>
+source: "Combinations"
+target: "Kombinationen"
+status: translated
+
+<pluginNew>
+source: "Save combination"
+target: "Kombination speichern"
+status: translated
+
+<pluginName>
+source: "Combination name"
+target: "Kombinationsname"
+status: translated
+
+<pluginRemove>
+source: "Uninstall"
+target: "Deinstallieren"
+status: translated
+
+<pluginRemoveHint>
+source: "Uninstall this plugin globally? Projects keep their settings."
+target: "Dieses Plugin global deinstallieren? Projekte behalten ihre Einstellungen."
+status: translated
+
+<pluginApply>
+source: "Apply"
+target: "Anwenden"
+status: translated
+
+<pluginEnabled>
+source: "Enabled"
+target: "Aktiviert"
+status: translated
+
+<pluginBuiltIn>
+source: "Built-in"
+target: "Integriert"
+status: translated
+
+<pluginLocal>
+source: "Local"
+target: "Lokal"
+status: translated
+
+<pluginMissing>
+source: "Restore these plugins before export. Your data is preserved."
+target: "Stelle diese Plugins vor dem Export wieder her. Deine Daten bleiben erhalten."
+status: translated
+
+<pluginRestore>
+source: "Restore"
+target: "Wiederherstellen"
+status: translated
+
+<pluginForget>
+source: "Disable missing plugin"
+target: "Fehlendes Plugin deaktivieren"
+status: translated
+
+<pluginRequires>
+source: "Requires"
+target: "Erfordert"
+status: translated
+
+<pluginOptional>
+source: "Optional"
+target: "Optional"
+status: translated
+
+<pluginConflicts>
+source: "Conflicts"
+target: "Konflikte"
+status: translated
+
+<pluginReview>
+source: "Review local plugin"
+target: "Lokales Plugin prüfen"
+status: translated
+
+<pluginInstall>
+source: "Install"
+target: "Installieren"
+status: translated
+
+<pluginReplace>
+source: "Replace installed version"
+target: "Installierte Version ersetzen"
+status: translated
+
+<pluginTrust>
+source: "I trust this exact code. Browser entries can access editor data. Server entries have my local Node.js permissions."
+target: "Ich vertraue genau diesem Code. Browser-Einträge können auf Editor-Daten zugreifen. Server-Einträge haben meine lokalen Node.js-Berechtigungen."
+status: translated
+
+<pluginInactive>
+source: "New installations start disabled. Enable them after review."
+target: "Neue Installationen sind zunächst deaktiviert. Aktiviere sie nach der Prüfung."
+status: translated
+
+<pluginResources>
+source: "Resource pack"
+target: "Ressourcenpaket"
+status: translated
+
+<pluginCommands>
+source: "Commands"
+target: "Befehle"
+status: translated
+
+<pluginReload>
+source: "Plugin configuration changed. Reload the page."
+target: "Plugin-Konfiguration geändert. Lade die Seite neu."
+status: translated
+
+<inspectorHint>
+source: "Click a track to view properties."
+target: "Klicke auf eine Spur, um Eigenschaften zu sehen."
+status: translated
+
+<pluginFont>
+source: "Interface font"
+target: "Oberflächenschrift"
+status: translated
+
+<pluginMotion>
+source: "Interface animations"
+target: "Oberflächenanimationen"
+status: translated
+
+<pluginLarge>
+source: "Select up to 256 files totaling at most 8 MiB."
+target: "Wähle bis zu 256 Dateien mit insgesamt höchstens 8 MiB."
+status: translated
+
+<pluginNone>
+source: "No matches"
+target: "Keine Treffer"
+status: translated
+
+<pluginDirty>
+source: "Save changes before installing or uninstalling."
+target: "Speichere Änderungen vor Installation oder Deinstallation."
+status: translated
+
+<pluginToggle>
+source: "Toggle group"
+target: "Gruppe ein-/ausklappen"
+status: translated
+
+<pluginDefaults>
+source: "Built-in defaults"
+target: "Integrierte Standardwerte"
+status: translated
+
+<pluginDiscard>
+source: "Discard unsaved changes?"
+target: "Ungespeicherte Änderungen verwerfen?"
+status: translated
+
+<pluginAll>
+source: "All"
+target: "Alle"
+status: translated
+
+<pluginZoom>
+source: "Enlarge preview"
+target: "Vorschau vergrößern"
+status: translated
+
+<pluginOverwrite>
+source: "Replace this saved combination?"
+target: "Diese gespeicherte Kombination ersetzen?"
+status: translated
+
+<pluginOverview>
+source: "Overview"
+target: "Übersicht"
+status: translated
+
+<pluginSettings>
+source: "Settings"
+target: "Einstellungen"
+status: translated
+
+<pluginDependencies>
+source: "Dependencies"
+target: "Abhängigkeiten"
+status: translated
+
+<pluginProvides>
+source: "Provides"
+target: "Bietet"
+status: translated
+
+<pluginIndependent>
+source: "None"
+target: "Keine"
+status: translated
+
+<pluginPrevious>
+source: "Previous image"
+target: "Vorheriges Bild"
+status: translated
+
+<pluginNext>
+source: "Next image"
+target: "Nächstes Bild"
+status: translated
+
+<pluginImageError>
+source: "Preview unavailable"
+target: "Vorschau nicht verfügbar"
+status: translated
+
+<pluginNoDescription>
+source: "No description provided."
+target: "Keine Beschreibung vorhanden."
+status: translated
+
+<pluginBrowser>
+source: "Browser preferences · All projects"
+target: "Browser-Einstellungen · Alle Projekte"
+status: translated
+
+<pluginEnableFirst>
+source: "Enable this plugin and reload to edit its settings."
+target: "Aktiviere dieses Plugin und lade neu, um seine Einstellungen zu bearbeiten."
+status: translated
+
+<pluginOpenProject>
+source: "Open a project to edit these settings."
+target: "Öffne ein Projekt, um diese Einstellungen zu bearbeiten."
+status: translated
+
+<pluginNoSettings>
+source: "This plugin has no separate settings."
+target: "Dieses Plugin hat keine separaten Einstellungen."
+status: translated
+
+<pluginReset>
+source: "Reset to default"
+target: "Auf Standard zurücksetzen"
+status: translated
+
+<pluginFieldHint>
+source: "Values follow global settings until you change them. Reset a field to follow global settings again."
+target: "Werte folgen den globalen Einstellungen, bis du sie änderst. Setze ein Feld zurück, um wieder den globalen Wert zu nutzen."
+status: translated
+
+<pluginDisabled>
+source: "Disabled"
+target: "Deaktiviert"
+status: translated
+
+<pluginCustom>
+source: "Custom"
+target: "Benutzerdefiniert"
+status: translated
+
+<pluginDeleteProfile>
+source: "Remove combination"
+target: "Kombination entfernen"
+status: translated
+
+<pluginLimit>
+source: "Save up to 100 combinations."
+target: "Speichere bis zu 100 Kombinationen."
+status: translated
+
+<pluginPending>
+source: "Unsaved changes"
+target: "Ungespeicherte Änderungen"
+status: translated
+
+<pluginSame>
+source: "No switch changes"
+target: "Keine Schalteränderungen"
+status: translated
+
+<pluginSaved>
+source: "No pending changes"
+target: "Keine ausstehenden Änderungen"
+status: translated
+
+<pluginSaveFirst>
+source: "Save pending changes before opening preferences."
+target: "Speichere ausstehende Änderungen vor dem Öffnen der Einstellungen."
+status: translated
+
+<checkProject>
+source: "Project checks"
+target: "Projektprüfungen"
+status: translated
+
+<checkReview>
+source: "Review"
+target: "Prüfen"
+status: translated
+
+<checkClear>
+source: "No issues found"
+target: "Keine Probleme gefunden"
+status: translated
+
+<checkScope>
+source: "Checks the full cut in all languages at the chosen frame rate. Click a time to review the current language."
+target: "Prüft den gesamten Schnitt in allen Sprachen mit der gewählten Bildrate. Klicke auf eine Zeit, um die aktuelle Sprache zu prüfen."
+status: translated
+
+<checkSource>
+source: "Compared with source"
+target: "Mit Quelle verglichen"
+status: translated
+
+<checkBoard>
+source: "Compared with storyboard"
+target: "Mit Storyboard verglichen"
+status: translated
+
+<checkTail>
+source: "Audio beyond picture"
+target: "Audio länger als Bild"
+status: translated
+
+<checkCaptions>
+source: "cues"
+target: "Cues"
+status: translated
+
+<checkFrames>
+source: "frames"
+target: "Bilder"
+status: translated
+
+<checkShort>
+source: "Caption under 0.8 s"
+target: "Untertitel unter 0,8 s"
+status: translated
+
+<checkTransition>
+source: "Shortened transition"
+target: "Verkürzter Übergang"
+status: translated
+
+<checkShot>
+source: "Nearest cut from planned shot"
+target: "Nächster Schnitt zur geplanten Aufnahme"
+status: translated
+
+<checkNumbers>
+source: "Check translated numbers"
+target: "Übersetzte Zahlen prüfen"
+status: translated
+
+<checkOverlap>
+source: "Overlapping captions"
+target: "Überlappende Untertitel"
+status: translated
+
+<checkSwitch>
+source: "Select this video language to jump to a time."
+target: "Wähle diese Videosprache, um zu einer Zeit zu springen."
+status: translated
+
+<checkLimit>
+source: "Showing the first eight items per category."
+target: "Die ersten acht Einträge je Kategorie werden angezeigt."
+status: translated
+
+<checkMeasure>
+source: "Compare mix levels"
+target: "Mischpegel vergleichen"
+status: translated
+
+<checkMeasuring>
+source: "Measuring mixes…"
+target: "Mischungen messen…"
+status: translated
+
+<checkMixScope>
+source: "Measures full timelines before export normalization or encoding."
+target: "Misst ganze Zeitleisten vor Export-Normalisierung oder Kodierung."
+status: translated
+
+<checkMixFailed>
+source: "Measurement failed. Check audio sources and refresh the project."
+target: "Messung fehlgeschlagen. Prüfe Audioquellen und aktualisiere das Projekt."
+status: translated
+
+<checkMixTarget>
+source: "Target"
+target: "Ziel"
+status: translated
+
+<checkMixGap>
+source: "Loudness spread"
+target: "Lautheitsdifferenz"
+status: translated
+
+<checkMixEmpty>
+source: "No measurable sound"
+target: "Kein messbarer Ton"
+status: translated
+
+<checkPace>
+source: "Mean caption density"
+target: "Mittlere Untertiteldichte"
+status: translated
+
+<checkCps>
+source: "char/s"
+target: "Zeichen/s"
+status: translated
+
+<checkFastest>
+source: "Densest pages in this language, excluding spaces"
+target: "Dichteste Seiten dieser Sprache, ohne Leerzeichen"
+status: translated
+
+<checkOverrun>
+source: "Voice exceeds picture-first line"
+target: "Stimme überschreitet bildbasierte Zeile"
+status: translated
+
+<checkMixCurve>
+source: "Momentary loudness · seek in mix"
+target: "Momentanlautheit · Im Mix springen"
+status: translated
+
+<checkMixPeak>
+source: "True peak"
+target: "Echte Spitze"
+status: translated
+
+<checkMixLoudest>
+source: "Loudest 400 ms"
+target: "Lauteste 400 ms"
+status: translated
+
+<checkCopy>
+source: "Copy report for AI"
+target: "Bericht für KI kopieren"
+status: translated
+
+<checkManual>
+source: "Select and copy the report below."
+target: "Wähle und kopiere den Bericht unten."
+status: translated
+
+<checkCopied>
+source: "Report copied."
+target: "Bericht kopiert."
+status: translated
+
+<cachePrepare>
+source: "Pre-render from the playhead up to the preview cache limit"
+target: "Ab Abspielmarke bis zum Vorschau-Cache-Limit vorrendern"
+status: translated
+
+<cacheCancel>
+source: "Cancel pre-render"
+target: "Vorrendern abbrechen"
+status: translated
+
+<pluginReplaceView>
+source: "Replace view"
+target: "Ansicht ersetzen"
+status: translated
+
+<cacheLocation>
+source: "Adjust this computer's cache in Hardware acceleration settings."
+target: "Passe den Cache dieses Computers unter Hardwarebeschleunigung an."
+status: translated
+
+<editRange>
+source: "Mark a range"
+target: "Bereich markieren"
+status: translated
+
+<rangeLength>
+source: "Duration"
+target: "Dauer"
+status: translated
+
+<markClip>
+source: "Mark clip under playhead"
+target: "Clip an Abspielmarke markieren"
+status: translated
+
+<markSelection>
+source: "Mark selection"
+target: "Auswahl markieren"
+status: translated
+
+<clearIn>
+source: "Clear in point"
+target: "In-Punkt löschen"
+status: translated
+
+<clearOut>
+source: "Clear out point"
+target: "Out-Punkt löschen"
+status: translated
+
+<clearRange>
+source: "Clear in and out"
+target: "In- und Out-Punkt löschen"
+status: translated
+
+<gotoIn>
+source: "Go to in point"
+target: "Zum In-Punkt"
+status: translated
+
+<gotoOut>
+source: "Go to out point"
+target: "Zum Out-Punkt"
+status: translated
+
+<deliverRange>
+source: "Open range in Delivery"
+target: "Bereich in Auslieferung öffnen"
+status: translated
+
+<editMarker>
+source: "Edit marker"
+target: "Markierung bearbeiten"
+status: translated
+
+<addEditMarker>
+source: "Add and edit marker"
+target: "Markierung hinzufügen und bearbeiten"
+status: translated
+
+<selectAllClips>
+source: "Select all timeline clips"
+target: "Alle Zeitleisten-Clips auswählen"
+status: translated
+
+<deselectClips>
+source: "Deselect clips"
+target: "Clip-Auswahl aufheben"
+status: translated
+
+<gotoTimecode>
+source: "Go to timecode"
+target: "Zu Timecode wechseln"
+status: translated
+
+<toggleTimelineFit>
+source: "Toggle full timeline"
+target: "Gesamte Zeitleiste umschalten"
+status: translated
+
+<shortcutMarkers>
+source: "Markers"
+target: "Markierungen"
+status: translated
+
+<shortcutZoom>
+source: "Timeline zoom"
+target: "Zeitleisten-Zoom"
+status: translated
+
+<copyClips>
+source: "Copy clips and captions"
+target: "Clips und Untertitel kopieren"
+status: translated
+
+<cutClips>
+source: "Cut media clips"
+target: "Medienclips ausschneiden"
+status: translated
+
+<pasteClips>
+source: "Paste and overwrite at playhead"
+target: "An Abspielmarke einfügen und überschreiben"
+status: translated
+
+<clipboardMediaOnly>
+source: "Select a picture, sound or caption. To reuse narration, copy its caption and choose Paste to."
+target: "Wähle Bild, Ton oder Untertitel. Kopiere für die Wiederverwendung einer Vertonung ihren Untertitel und wähle Einfügen in."
+status: translated
+
+<copyCaptionOnly>
+source: "Copy captions to keep the original translations and recordings. Drag to move them."
+target: "Kopiere Untertitel, um Übersetzungen und Aufnahmen zu behalten. Ziehe sie zum Verschieben."
+status: translated
+
+<pasteCaptionHint>
+source: "Each caption gets a new script line. Translations keep their duration. Copied sounds keep their caption links."
+target: "Jeder Untertitel erhält eine neue Skriptzeile. Übersetzungen behalten ihre Dauer. Kopierte Töne behalten ihre Untertitelverknüpfung."
+status: translated
+
+<pasteLinkVoice>
+source: "Follow the original active recordings and their timing"
+target: "Aktive Originalaufnahmen und ihr Timing übernehmen"
+status: translated
+
+<pasteCaptionLimit>
+source: "The paste would exceed the script limit of 2,000 lines or 24 hours."
+target: "Einfügen würde das Skriptlimit von 2.000 Zeilen oder 24 Stunden überschreiten."
+status: translated
+
+<clipboardEmpty>
+source: "Copy media in this project first."
+target: "Kopiere zuerst Medien aus diesem Projekt."
+status: translated
+
+<clipboardBoundCaption>
+source: "Unlink captions before cutting this audio, or move the linked clips by dragging."
+target: "Löse vor dem Ausschneiden dieses Audios die Untertitelverknüpfung oder verschiebe die verknüpften Clips durch Ziehen."
+status: translated
+
+<clipsCopied>
+source: "Copied %count% clips"
+target: "%count% Clips kopiert"
+status: translated
+
+<clipsCut>
+source: "Cut %count% clips"
+target: "%count% Clips ausgeschnitten"
+status: translated
+
+<clipClipboard>
+source: "Media clipboard"
+target: "Medien-Zwischenablage"
+status: translated
+
+<insertClips>
+source: "Paste insert"
+target: "Einfügen und einschieben"
+status: translated
+
+<pasteAttributes>
+source: "Paste attributes"
+target: "Attribute einfügen"
+status: translated
+
+<pasteTo>
+source: "Paste to tracks"
+target: "In Spuren einfügen"
+status: translated
+
+<pasteConfirm>
+source: "Paste"
+target: "Einfügen"
+status: translated
+
+<pasteNoTrack>
+source: "No unlocked track available"
+target: "Keine entsperrte Spur verfügbar"
+status: translated
+
+<pasteLocked>
+source: "Locked"
+target: "Gesperrt"
+status: translated
+
+<pasteMethod>
+source: "Placement"
+target: "Platzierung"
+status: translated
+
+<pasteTrackHint>
+source: "Choose the first destination track for each type. The other clips keep their relative positions."
+target: "Wähle je Typ die erste Zielspur. Die anderen Clips behalten ihre relativen Positionen."
+status: translated
+
+<attributeHint>
+source: "Replace only the checked groups on selected clips. Source files and timing stay intact."
+target: "Ersetze nur markierte Gruppen der ausgewählten Clips. Quelldateien und Timing bleiben erhalten."
+status: translated
+
+<attributeKeys>
+source: "Fit keyframes to target duration"
+target: "Keyframes an Zieldauer anpassen"
+status: translated
+
+<attributeSelection>
+source: "Copy one picture or an audio clip, then select matching destination clips."
+target: "Kopiere ein Bild oder einen Audioclip und wähle passende Zielclips."
+status: translated
+
+<attributeSource>
+source: "Source channel"
+target: "Quellkanal"
+status: translated
+
+<pasteStale>
+source: "The timeline has changed. Open the paste options again."
+target: "Die Zeitleiste wurde geändert. Öffne die Einfügeoptionen erneut."
+status: translated
+
+<insertShortEdge>
+source: "The insert would leave a fragment shorter than the minimum. Move the playhead to the cut."
+target: "Einfügen würde ein zu kurzes Fragment hinterlassen. Setze die Abspielmarke an den Schnitt."
+status: translated
+
+<trimTool>
+source: "Trim edit mode"
+target: "Trimmbearbeitungsmodus"
+status: translated
+
+<trimToolHint>
+source: "Drag a shared edge to roll. Drag a clip to slip, or Shift-drag it to slide."
+target: "Ziehe eine gemeinsame Kante für Roll. Ziehe einen Clip für Slip oder mit Umschalt für Slide."
+status: translated
+
+<trim_roll>
+source: "Roll edit"
+target: "Roll-Schnitt"
+status: translated
+
+<trim_slip>
+source: "Slip source"
+target: "Quellinhalt verschieben"
+status: translated
+
+<trim_slide>
+source: "Slide clip"
+target: "Clip gleiten lassen"
+status: translated
+
+<trimNeighbors>
+source: "Use a shared edge for a roll or a clip with adjacent clips on both sides for a slide."
+target: "Nutze eine gemeinsame Kante für Roll oder einen Clip mit Nachbarclips auf beiden Seiten für Slide."
+status: translated
+
+<trimLimit>
+source: "Trim limit reached"
+target: "Trimmlimit erreicht"
+status: translated
+
+<trimFrames>
+source: "frames"
+target: "Bilder"
+status: translated
+
+<trimCancel>
+source: "Esc to cancel"
+target: "Esc zum Abbrechen"
+status: translated
+
+<trackDisplay>
+source: "Timeline display"
+target: "Zeitleistenanzeige"
+status: translated
+
+<showFilmstrip>
+source: "Show video thumbnails"
+target: "Video-Miniaturen anzeigen"
+status: translated
+
+<showCurves>
+source: "Keyframe curve"
+target: "Keyframe-Kurve"
+status: translated
+
+<waveScale>
+source: "Waveform height"
+target: "Wellenformhöhe"
+status: translated
+
+<waveScaleHint>
+source: "Display only. Monitoring and exports are unchanged."
+target: "Nur Anzeige. Abhören und Export bleiben unverändert."
+status: translated
+
+<resetWaveScale>
+source: "Reset waveform to 100%"
+target: "Wellenform auf 100% zurücksetzen"
+status: translated
+
+<curveField>
+source: "Curve parameter"
+target: "Kurvenparameter"
+status: translated
+
+<curveHint>
+source: "Double-click to add a keyframe. Drag to edit. Shift locks the value. Drag a box or Ctrl-click to select several keys, then drag to shift them together. Delete removes the focused keyframe."
+target: "Doppelklicke für einen Keyframe. Ziehe zum Bearbeiten. Umschalt sperrt den Wert. Ziehe einen Rahmen oder klicke mit Strg für mehrere Keys und ziehe sie gemeinsam. Entf löscht den fokussierten Keyframe."
+status: translated
+
+<sourceMonitor>
+source: "Source monitor"
+target: "Quellmonitor"
+status: translated
+
+<sourceBounds>
+source: "Choose at least one complete frame of available media."
+target: "Wähle mindestens ein vollständiges Bild des verfügbaren Mediums."
+status: translated
+
+<sourceStream>
+source: "Source stream"
+target: "Quellstream"
+status: translated
+
+<sourceNoAudio>
+source: "No audio in this range. Choose picture only."
+target: "Kein Audio in diesem Bereich. Wähle nur Bild."
+status: translated
+
+<sourceSelect>
+source: "Select a video clip on the timeline first."
+target: "Wähle zuerst einen Videoclip auf der Zeitleiste."
+status: translated
+
+<sourceTooShort>
+source: "Choose enough frames to replace the entire selected clip."
+target: "Wähle genügend Bilder für den gesamten ausgewählten Clip."
+status: translated
+
+<sourceRegional>
+source: "This picture has regional overrides. Update the assets in video localization."
+target: "Dieses Bild hat regionale Überschreibungen. Aktualisiere die Medien in der Video-Lokalisierung."
+status: translated
+
+<sourceKeyBounds>
+source: "The new in point would discard source keyframes. Choose a later in point."
+target: "Der neue In-Punkt würde Quell-Keyframes verwerfen. Wähle einen späteren In-Punkt."
+status: translated
+
+<pictureOnly>
+source: "Picture only"
+target: "Nur Bild"
+status: translated
+
+<replacePicture>
+source: "Replace selected picture"
+target: "Ausgewähltes Bild ersetzen"
+status: translated
+
+<replaceHint>
+source: "Keep the selected clip's timing and original audio. Use the new source from its in point."
+target: "Behalte Timing und Originalton des ausgewählten Clips. Nutze die neue Quelle ab ihrem In-Punkt."
+status: translated
+
+<curveSelectionHint>
+source: "Select a video or motion clip to edit its keyframes."
+target: "Wähle einen Video- oder Bewegungsclip zum Bearbeiten seiner Keyframes."
+status: translated
+
+<sourceStale>
+source: "The timeline changed. Reopen the source monitor."
+target: "Die Zeitleiste wurde geändert. Öffne den Quellmonitor erneut."
+status: translated
+
+<dockMove>
+source: "Drag to dock"
+target: "Zum Andocken ziehen"
+status: translated
+
+<dockSwap>
+source: "Swap panels"
+target: "Panels tauschen"
+status: translated
+
+<dockPlace>
+source: "Dock here"
+target: "Hier andocken"
+status: translated
+
+<firstFrame>
+source: "First frame"
+target: "Erstes Bild"
+status: translated
+
+<lastFrame>
+source: "Last frame"
+target: "Letztes Bild"
+status: translated
+
+<keyConflict>
+source: "Already assigned"
+target: "Bereits zugewiesen"
+status: translated
+
+<keyUnsupported>
+source: "Unsupported key combination"
+target: "Nicht unterstützte Tastenkombination"
+status: translated
+
+<keyChange>
+source: "Change shortcut"
+target: "Tastenkürzel ändern"
+status: translated
+
+<keyAdd>
+source: "Add shortcut"
+target: "Tastenkürzel hinzufügen"
+status: translated
+
+<keyListening>
+source: "Press keys…"
+target: "Tasten drücken…"
+status: translated
+
+<keyRemove>
+source: "Remove shortcut"
+target: "Tastenkürzel entfernen"
+status: translated
+
+<keyReset>
+source: "Restore shortcut"
+target: "Tastenkürzel wiederherstellen"
+status: translated
+
+<keyMouse>
+source: "Mouse gestures"
+target: "Mausgesten"
+status: translated
+
+<keySearch>
+source: "Search commands or shortcuts"
+target: "Befehle oder Kürzel suchen"
+status: translated
+
+<keyNoMatch>
+source: "No matching commands"
+target: "Keine passenden Befehle"
+status: translated
+
+<keyResetAll>
+source: "Restore defaults"
+target: "Standardwerte wiederherstellen"
+status: translated
+
+<keyCancel>
+source: "Press Esc to cancel"
+target: "Esc zum Abbrechen drücken"
+status: translated
+
+<keyEditHint>
+source: "Select a shortcut to change it"
+target: "Wähle ein Kürzel zum Ändern"
+status: translated
+
+<historyTools>
+source: "Project actions"
+target: "Projektaktionen"
+status: translated
+
+<captionBinding>
+source: "Caption and audio links"
+target: "Untertitel-Audio-Verknüpfungen"
+status: translated
+
+<captureFrame>
+source: "Use current frame"
+target: "Aktuelles Bild verwenden"
+status: translated
+
+<showPlayheadSplit>
+source: "Show split button on playhead"
+target: "Teilen-Schaltfläche an Abspielmarke anzeigen"
+status: translated
+
+<playheadSplitHint>
+source: "Click to split · Drag to move the playhead"
+target: "Klicken zum Teilen · Ziehen zum Bewegen der Abspielmarke"
+status: translated

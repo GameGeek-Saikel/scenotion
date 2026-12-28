@@ -1,0 +1,817 @@
+CLIFF 1.2
+namespace: scenotion
+clan: color
+source-language: en-US
+target-language: ru-RU
+format: mf2
+
+[Workspace]
+type: label
+
+<ps_color>
+source: "Color management"
+target: "Управление цветом"
+status: translated
+
+<ps_gamut>
+source: "Working primaries"
+target: "Рабочие основные цвета"
+status: translated
+
+<ps_hdrMode>
+source: "Working dynamic range"
+target: "Рабочий динамический диапазон"
+status: translated
+
+<ps_defaultSpace>
+source: "Untagged input space"
+target: "Входное пространство без метки"
+status: translated
+
+<ps_sourceTransfer>
+source: "Input transfer"
+target: "Входная передаточная функция"
+status: translated
+
+<ps_defaultRange>
+source: "Untagged input transfer"
+target: "Входная передаточная функция без метки"
+status: translated
+
+<ps_outputRange>
+source: "Output transfer"
+target: "Выходная передаточная функция"
+status: translated
+
+<ps_detectColor>
+source: "Auto"
+target: "Авто"
+status: translated
+
+<ps_wideNote>
+source: "SDR displays use tone mapping. PQ and HLG exports require HEVC Main 10 or ProRes. Automatic output uses sRGB for SDR and working primaries for HDR."
+target: "Дисплеи SDR используют тональное отображение. Для экспорта PQ и HLG нужен HEVC Main 10 или ProRes. Автовывод использует sRGB для SDR и рабочие основные цвета для HDR."
+status: translated
+
+<ps_autoOutput>
+source: "Automatic"
+target: "Автоматически"
+status: translated
+
+<ps_managedLut>
+source: "LUTs operate on working RGB values. HDR uses PQ with 203 nit graphics white."
+target: "LUT работают с рабочими значениями RGB. HDR использует PQ с графическим белым 203 нит."
+status: translated
+
+<ps_space>
+source: "Input color space"
+target: "Входное цветовое пространство"
+status: translated
+
+<ps_lut>
+source: "Conversion LUT"
+target: "LUT преобразования"
+status: translated
+
+<ps_lutMix>
+source: "LUT strength (%)"
+target: "Сила LUT (%)"
+status: translated
+
+<ps_importLut>
+source: "Import 3D LUT"
+target: "Импортировать 3D LUT"
+status: translated
+
+<ps_chooseLut>
+source: "Choose a .cube file"
+target: "Выбрать файл .cube"
+status: translated
+
+<ps_warm>
+source: "Warm"
+target: "Тёплый"
+status: translated
+
+<ps_bw>
+source: "Monochrome"
+target: "Монохром"
+status: translated
+
+<ps_contrast>
+source: "Contrast"
+target: "Контрастность"
+status: translated
+
+<ps_badLut>
+source: "Check the .cube size, domain and data."
+target: "Проверьте размер, диапазон и данные файла .cube."
+status: translated
+
+<pluginShot_grading>
+source: "Nodes, color wheels, curves and RGB parade"
+target: "Узлы, цветовые круги, кривые и парад RGB"
+status: translated
+
+<pluginShot_color>
+source: "Project color spaces and 3D LUT settings"
+target: "Цветовые пространства проекта и настройки 3D LUT"
+status: translated
+
+<pluginAbout_color>
+source: "Open **Color** and choose a shot in the clip strip. Combine wheels, curves and LUTs in serial nodes, then check exposure and color balance on the scopes. Switch to **Timeline** to grade all shots. Set working and output spaces in **Color management**."
+target: "Откройте раздел **Цвет** и выберите план на ленте клипов. Сочетайте цветовые круги, кривые и LUT в последовательных узлах. Проверьте экспозицию и цветовой баланс с помощью видеоскопов. Перейдите в раздел **Таймлайн**, чтобы применить цветокоррекцию ко всем планам сразу. Рабочее и выходное цветовые пространства задайте в разделе **Управление цветом**."
+status: translated
+
+<ps_adobeOutput>
+source: "Adobe RGB (1998) · untagged primaries"
+target: "Adobe RGB (1998) · основные цвета без метки"
+status: translated
+
+<ps_outputSpace>
+source: "Export color space"
+target: "Цветовое пространство экспорта"
+status: translated
+
+<ps_sourceColors>
+source: "Source primaries, transfer and matrix"
+target: "Исходные основные цвета, передаточная функция и матрица"
+status: translated
+
+<ps_unspecified>
+source: "Unspecified"
+target: "Не задано"
+status: translated
+
+<cgPage>
+source: "Color"
+target: "Цвет"
+status: translated
+
+<cgPrimary>
+source: "Primary correction"
+target: "Первичная коррекция"
+status: translated
+
+<cgWheels>
+source: "Color wheels"
+target: "Цветовые круги"
+status: translated
+
+<cgSliders>
+source: "Sliders"
+target: "Ползунки"
+status: translated
+
+<cgResetPrimary>
+source: "Reset primary correction"
+target: "Сбросить первичную коррекцию"
+status: translated
+
+<cg_lift>
+source: "Lift"
+target: "Подъём"
+status: translated
+
+<cg_gamma>
+source: "Gamma"
+target: "Гамма"
+status: translated
+
+<cg_gain>
+source: "Gain"
+target: "Усиление"
+status: translated
+
+<cg_offset>
+source: "Offset"
+target: "Смещение"
+status: translated
+
+<cg_temperature>
+source: "Temp"
+target: "Температура"
+status: translated
+
+<cg_tint>
+source: "Tint"
+target: "Оттенок"
+status: translated
+
+<cg_exposure>
+source: "Exposure"
+target: "Экспозиция"
+status: translated
+
+<cg_contrast>
+source: "Contrast"
+target: "Контрастность"
+status: translated
+
+<cg_pivot>
+source: "Pivot"
+target: "Опорная точка"
+status: translated
+
+<cg_vibrance>
+source: "Vibrance"
+target: "Красочность"
+status: translated
+
+<cg_shadows>
+source: "Shadows"
+target: "Тени"
+status: translated
+
+<cg_highlights>
+source: "Highlights"
+target: "Света"
+status: translated
+
+<cg_saturation>
+source: "Saturation"
+target: "Насыщенность"
+status: translated
+
+<cg_hue>
+source: "Hue"
+target: "Цветовой тон"
+status: translated
+
+<cg_lightness>
+source: "Lightness"
+target: "Светлота"
+status: translated
+
+<cg_softness>
+source: "Softness"
+target: "Мягкость"
+status: translated
+
+<cgDrag>
+source: "Drag to adjust, hold Shift for finer control"
+target: "Перетащите для настройки, удерживайте Shift для точности"
+status: translated
+
+<cgWheelHint>
+source: "Drag to change color. Hold Shift for fine control or double-click to center."
+target: "Перетащите для изменения цвета. Удерживайте Shift для точности или дважды щёлкните для центрирования."
+status: translated
+
+<cgReset>
+source: "Reset"
+target: "Сбросить"
+status: translated
+
+<cgScopes>
+source: "Scopes"
+target: "Видеоскопы"
+status: translated
+
+<cg_wave>
+source: "Waveform"
+target: "Волновая форма"
+status: translated
+
+<cg_parade>
+source: "RGB parade"
+target: "Парад RGB"
+status: translated
+
+<cg_vector>
+source: "Vectorscope"
+target: "Вектороскоп"
+status: translated
+
+<cg_histogram>
+source: "Histogram"
+target: "Гистограмма"
+status: translated
+
+<cg_curves>
+source: "Curves"
+target: "Кривые"
+status: translated
+
+<cg_hsl>
+source: "HSL"
+target: "HSL"
+status: translated
+
+<cg_key>
+source: "Qualifier"
+target: "Квалификатор"
+status: translated
+
+<cg_window>
+source: "Window"
+target: "Окно"
+status: translated
+
+<cgRemovePoint>
+source: "Remove point"
+target: "Удалить точку"
+status: translated
+
+<cgResetCurve>
+source: "Reset this curve"
+target: "Сбросить эту кривую"
+status: translated
+
+<cgCurveHint>
+source: "Click to add a point. Drag to move it or select it and press Delete."
+target: "Нажмите, чтобы добавить точку. Перетащите её или выберите и нажмите Delete."
+status: translated
+
+<cg_red>
+source: "Red"
+target: "Красный"
+status: translated
+
+<cg_orange>
+source: "Orange"
+target: "Оранжевый"
+status: translated
+
+<cg_yellow>
+source: "Yellow"
+target: "Жёлтый"
+status: translated
+
+<cg_green>
+source: "Green"
+target: "Зелёный"
+status: translated
+
+<cg_cyan>
+source: "Cyan"
+target: "Голубой"
+status: translated
+
+<cg_blue>
+source: "Blue"
+target: "Синий"
+status: translated
+
+<cg_purple>
+source: "Purple"
+target: "Фиолетовый"
+status: translated
+
+<cg_magenta>
+source: "Magenta"
+target: "Пурпурный"
+status: translated
+
+<cgResetBands>
+source: "Reset all HSL bands"
+target: "Сбросить все полосы HSL"
+status: translated
+
+<cgEllipse>
+source: "Ellipse"
+target: "Эллипс"
+status: translated
+
+<cgRectangle>
+source: "Rectangle"
+target: "Прямоугольник"
+status: translated
+
+<cgPick>
+source: "Pick color"
+target: "Выбрать цвет"
+status: translated
+
+<cgPickHint>
+source: "Pick a color in the viewer"
+target: "Выберите цвет в просмотрщике"
+status: translated
+
+<cgInvert>
+source: "Invert selection"
+target: "Инвертировать выделение"
+status: translated
+
+<cgMatte>
+source: "Show matte"
+target: "Показать маску"
+status: translated
+
+<cgWindowHint>
+source: "Choose a shape, then drag it in the viewer to move it. Drag a corner to resize."
+target: "Выберите форму и перетащите её в просмотрщике. Для изменения размера потяните за угол."
+status: translated
+
+<cgKeyHint>
+source: "Pick a color in the viewer to limit this node to similar colors."
+target: "Выберите цвет в просмотрщике, чтобы ограничить узел похожими цветами."
+status: translated
+
+<cg_x>
+source: "Center X"
+target: "Центр X"
+status: translated
+
+<cg_y>
+source: "Center Y"
+target: "Центр Y"
+status: translated
+
+<cg_width>
+source: "Width"
+target: "Ширина"
+status: translated
+
+<cg_height>
+source: "Height"
+target: "Высота"
+status: translated
+
+<cg_feather>
+source: "Feather"
+target: "Растушёвка"
+status: translated
+
+<cgNodes>
+source: "Nodes"
+target: "Узлы"
+status: translated
+
+<cgNode>
+source: "Node"
+target: "Узел"
+status: translated
+
+<cgClip>
+source: "Clip"
+target: "Клип"
+status: translated
+
+<cgTimeline>
+source: "Timeline"
+target: "Таймлайн"
+status: translated
+
+<cgEnable>
+source: "Enable node"
+target: "Включить узел"
+status: translated
+
+<cgName>
+source: "Node name"
+target: "Имя узла"
+status: translated
+
+<cgCopy>
+source: "Copy grade"
+target: "Копировать цветокоррекцию"
+status: translated
+
+<cgPaste>
+source: "Paste grade"
+target: "Вставить цветокоррекцию"
+status: translated
+
+<cgMix>
+source: "Strength"
+target: "Сила"
+status: translated
+
+<cgAdd>
+source: "Add node"
+target: "Добавить узел"
+status: translated
+
+<cgEarlier>
+source: "Move earlier"
+target: "Переместить раньше"
+status: translated
+
+<cgLater>
+source: "Move later"
+target: "Переместить позже"
+status: translated
+
+<cgResetNode>
+source: "Reset node"
+target: "Сбросить узел"
+status: translated
+
+<cgRemoveNode>
+source: "Remove node"
+target: "Удалить узел"
+status: translated
+
+<cgGallery>
+source: "Gallery"
+target: "Галерея"
+status: translated
+
+<cgLuts>
+source: "LUTs"
+target: "LUT"
+status: translated
+
+<cgGrab>
+source: "Grab still"
+target: "Снять стоп-кадр"
+status: translated
+
+<cgNoStills>
+source: "Grab a still to compare shots or reuse a grade."
+target: "Снимите стоп-кадр для сравнения кадров или повторного использования цветокоррекции."
+status: translated
+
+<cgCompareStill>
+source: "Wipe with still"
+target: "Сравнить шторкой со стоп-кадром"
+status: translated
+
+<cgApplyStill>
+source: "Apply saved grade"
+target: "Применить сохранённую цветокоррекцию"
+status: translated
+
+<cgRemoveStill>
+source: "Remove from gallery"
+target: "Удалить из галереи"
+status: translated
+
+<cgNoLut>
+source: "No LUT"
+target: "Без LUT"
+status: translated
+
+<cgLutMix>
+source: "LUT mix"
+target: "Смешивание LUT"
+status: translated
+
+<cgMissing>
+source: "This clip is no longer on the timeline."
+target: "Этого клипа больше нет на таймлайне."
+status: translated
+
+<cgBypass>
+source: "Bypass clip and timeline grades"
+target: "Обойти коррекцию клипа и таймлайна"
+status: translated
+
+<cgWipe>
+source: "Drag to compare"
+target: "Перетащите для сравнения"
+status: translated
+
+<cgBefore>
+source: "Before grading"
+target: "До цветокоррекции"
+status: translated
+
+<cgEmpty>
+source: "Add a visible video clip to begin grading."
+target: "Добавьте видимый видеоклип, чтобы начать цветокоррекцию."
+status: translated
+
+<cgLibrary>
+source: "Gallery and LUTs"
+target: "Галерея и LUT"
+status: translated
+
+<cgLocked>
+source: "Track locked"
+target: "Дорожка заблокирована"
+status: translated
+
+<cgDisabled>
+source: "Node bypassed"
+target: "Узел обойдён"
+status: translated
+
+<cgGap>
+source: "No clip at playhead"
+target: "Нет клипа под курсором"
+status: translated
+
+<cgNoSample>
+source: "No usable frame at the playhead."
+target: "Нет пригодного кадра под курсором."
+status: translated
+
+<cgAuto>
+source: "Auto color from current frame"
+target: "Автоцвет по текущему кадру"
+status: translated
+
+<cgWhite>
+source: "White balance picker"
+target: "Пипетка баланса белого"
+status: translated
+
+<cgWhiteHint>
+source: "Pick a neutral gray or white area"
+target: "Выберите нейтральный серый или белый участок"
+status: translated
+
+<cgNeutral>
+source: "Pick a lighter neutral area for white balance."
+target: "Выберите более светлый нейтральный участок для баланса белого."
+status: translated
+
+<cgBars>
+source: "Primary bars"
+target: "Первичные полосы"
+status: translated
+
+<cgCurveType>
+source: "Curve type"
+target: "Тип кривой"
+status: translated
+
+<cg_custom>
+source: "Custom"
+target: "Пользовательский"
+status: translated
+
+<cg_hueHue>
+source: "Hue vs Hue"
+target: "Тон к тону"
+status: translated
+
+<cg_hueSat>
+source: "Hue vs Sat"
+target: "Тон к насыщенности"
+status: translated
+
+<cg_hueLum>
+source: "Hue vs Lum"
+target: "Тон к яркости"
+status: translated
+
+<cg_lumSat>
+source: "Lum vs Sat"
+target: "Яркость к насыщенности"
+status: translated
+
+<cg_satSat>
+source: "Sat vs Sat"
+target: "Насыщенность к насыщенности"
+status: translated
+
+<cg_satLum>
+source: "Sat vs Lum"
+target: "Насыщенность к яркости"
+status: translated
+
+<cgCurvePick>
+source: "Pick a range in the viewer"
+target: "Выберите диапазон в просмотрщике"
+status: translated
+
+<cgPickRange>
+source: "Pick a color or add a point"
+target: "Выберите цвет или добавьте точку"
+status: translated
+
+<cgInput>
+source: "Input"
+target: "Вход"
+status: translated
+
+<cgOutput>
+source: "Output"
+target: "Вывод"
+status: translated
+
+<cgCenter>
+source: "Center"
+target: "Центр"
+status: translated
+
+<cgRadius>
+source: "Radius"
+target: "Радиус"
+status: translated
+
+<cgLow>
+source: "Low"
+target: "Низкий"
+status: translated
+
+<cgHigh>
+source: "High"
+target: "Высокий"
+status: translated
+
+<cgBandHint>
+source: "Drag the range or either edge. Hold Shift for fine control."
+target: "Перетащите диапазон или его край. Удерживайте Shift для точной настройки."
+status: translated
+
+<cgAddSample>
+source: "Add to selection"
+target: "Добавить к выделению"
+status: translated
+
+<cgSubtractSample>
+source: "Subtract from selection"
+target: "Вычесть из выделения"
+status: translated
+
+<cgRemoveSample>
+source: "Remove selected sample"
+target: "Удалить выбранный образец"
+status: translated
+
+<cgRefine>
+source: "Matte finesse"
+target: "Уточнение маски"
+status: translated
+
+<cg_denoise>
+source: "Denoise"
+target: "Подавление шума"
+status: translated
+
+<cg_black>
+source: "Clean black"
+target: "Очистить чёрный"
+status: translated
+
+<cg_white>
+source: "Clean white"
+target: "Очистить белый"
+status: translated
+
+<cg_blur>
+source: "Blur radius"
+target: "Радиус размытия"
+status: translated
+
+<cgLock>
+source: "Lock node"
+target: "Заблокировать узел"
+status: translated
+
+<cgUnlock>
+source: "Unlock node"
+target: "Разблокировать узел"
+status: translated
+
+<cgNodeLocked>
+source: "Node locked"
+target: "Узел заблокирован"
+status: translated
+
+<cgRename>
+source: "Node label"
+target: "Метка узла"
+status: translated
+
+<cgDisable>
+source: "Disable node"
+target: "Отключить узел"
+status: translated
+
+<cgSerial>
+source: "Add serial node"
+target: "Добавить последовательный узел"
+status: translated
+
+<cgBeforeNode>
+source: "Add serial node before"
+target: "Добавить последовательный узел перед текущим"
+status: translated
+
+<cgDuplicate>
+source: "Duplicate node"
+target: "Дублировать узел"
+status: translated
+
+<cgSecondary>
+source: "Secondary correction"
+target: "Вторичная коррекция"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Color management"
+target: "Управление цветом"
+status: translated
+
+<category>
+source: "Video"
+target: "Видео"
+status: translated
+
+<group>
+source: "Media processing"
+target: "Обработка медиа"
+status: translated
+
+<description>
+source: "Grade individual shots and match the timeline"
+target: "Корректировать отдельные кадры и согласовывать таймлайн"
+status: translated

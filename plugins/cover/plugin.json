@@ -1,0 +1,31 @@
+{
+  "id": "scenotion.cover",
+  "name": "封面制作",
+  "author": "Saikel-Orado-Liu",
+  "category": "视频",
+  "group": "创作工具",
+  "description": "用同一份图层设计制作多种比例的封面",
+  "version": "1.0.0",
+  "api": "^1.0.0",
+  "entries": {
+    "editor": "src/editor.tsx"
+  },
+  "optional": {
+    "scenotion.appearance": "^1",
+    "scenotion.ui-locales": "^1",
+    "scenotion.video-locales": "^1",
+    "scenotion.formats": "^1",
+    "scenotion.code": "^1"
+  },
+  "icon": "icon.svg",
+  "previews": [
+    "previews/cover.png",
+    "previews/cover-export.png",
+    "previews/cover-guides.png",
+    "previews/cover-encoding.png"
+  ],
+  "builtin": {
+    "key": "cover",
+    "order": 13
+  }
+}

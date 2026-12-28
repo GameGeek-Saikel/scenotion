@@ -1,0 +1,26 @@
+{
+  "id": "scenotion.appearance",
+  "name": "界面外观",
+  "author": "Saikel-Orado-Liu",
+  "category": "界面",
+  "group": "工作环境",
+  "description": "按剪辑习惯安排卡片、控件和快捷键",
+  "version": "1.0.0",
+  "api": "^1.0.0",
+  "entries": {
+    "editor": "src/editor.ts"
+  },
+  "provides": [
+    "appearance"
+  ],
+  "icon": "icon.svg",
+  "previews": [
+    "previews/dark.png",
+    "previews/light.png",
+    "previews/style.png"
+  ],
+  "builtin": {
+    "key": "appearance",
+    "order": 2
+  }
+}

@@ -1,0 +1,462 @@
+CLIFF 1.2
+namespace: scenotion
+clan: storyboard
+source-language: en-US
+target-language: ru-RU
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_storyboard>
+source: "Outline, shot notes and storyboard thumbnails"
+target: "План, заметки о кадрах и миниатюры раскадровки"
+status: translated
+
+<pluginShot_storyboard_capture>
+source: "Assigning a captured frame to a shot"
+target: "Назначение снятого кадра плану"
+status: translated
+
+<pluginShot_storyboard_marker>
+source: "Shot reference on the timeline ruler"
+target: "Ссылка на кадр на линейке таймлайна"
+status: translated
+
+<pluginShot_storyboard_view>
+source: "Script panels in the View menu"
+target: "Панели сценария в меню «Вид»"
+status: translated
+
+<sbScript>
+source: "Script"
+target: "Сценарий"
+status: translated
+
+<pluginAbout_storyboard>
+source: "Open **Script** to outline a sequence and set each shot’s timing, dialogue and sound. Capture a frame in the viewer for the shot thumbnail. Pin a shot to the ruler and hover over its marker while editing. All languages share the same board."
+target: "Откройте **Сценарий**, чтобы наметить последовательность и задать время, диалог и звук каждого кадра. Захватите изображение в просмотрщике для миниатюры. Закрепите кадр на линейке и наведите указатель на маркер при монтаже. Все языки используют одну доску."
+status: translated
+
+<sb_outline>
+source: "Outline"
+target: "План"
+status: translated
+
+<sb_draft>
+source: "Draft"
+target: "Черновик"
+status: translated
+
+<sb_music>
+source: "Music"
+target: "Музыка"
+status: translated
+
+<sb_hint_outline>
+source: "What should the audience take away?\n\nSketch the opening, turning points and ending. Separate beats with a blank line to turn them into shots."
+target: "Что зритель должен вынести?\n\nНабросайте начало, поворотные моменты и конец. Разделите эпизоды пустой строкой, чтобы превратить их в кадры."
+status: translated
+
+<sb_hint_draft>
+source: "Start writing here…\n\nSelect a passage to turn it into shots, or separate paragraphs with a blank line."
+target: "Начните писать здесь…\n\nВыберите фрагмент для преобразования в кадры или разделите абзацы пустой строкой."
+status: translated
+
+<sb_hint_music>
+source: "Describe the rhythm, instrumentation or a cue for a cut. You can link audio before writing the script."
+target: "Опишите ритм, инструменты или сигнал для склейки. Аудио можно привязать до написания сценария."
+status: translated
+
+<sb_hint_scene>
+source: "Scene or location"
+target: "Сцена или место"
+status: translated
+
+<sb_hint_visual>
+source: "What is in frame? Describe action, framing and camera movement."
+target: "Что в кадре? Опишите действие, композицию и движение камеры."
+status: translated
+
+<sb_hint_dialogue>
+source: "Voice-over, dialogue or on-screen text"
+target: "Закадровый голос, диалог или текст на экране"
+status: translated
+
+<sb_hint_sound>
+source: "Ambience, effects or music cues"
+target: "Атмосфера, эффекты или музыкальные сигналы"
+status: translated
+
+<sb_visual>
+source: "Picture & camera"
+target: "Изображение и камера"
+status: translated
+
+<sb_dialogue>
+source: "Dialogue & narration"
+target: "Диалог и озвучка"
+status: translated
+
+<sb_sound>
+source: "Sound"
+target: "Звук"
+status: translated
+
+<sbImages>
+source: "Shot images"
+target: "Изображения кадра"
+status: translated
+
+<sbImportImages>
+source: "Add images"
+target: "Добавить изображения"
+status: translated
+
+<sbImageDrop>
+source: "Drop images or paste a screenshot"
+target: "Перетащите изображения или вставьте снимок экрана"
+status: translated
+
+<sbImageHint>
+source: "PNG, JPEG or WebP · Up to 20 MiB each · Paste with Ctrl+V"
+target: "PNG, JPEG или WebP · До 20 МиБ каждый · Вставка Ctrl+V"
+status: translated
+
+<sbImageFormat>
+source: "Use a valid PNG, JPEG or WebP image up to 40 megapixels."
+target: "Используйте корректное изображение PNG, JPEG или WebP до 40 мегапикселей."
+status: translated
+
+<sbImageSize>
+source: "Select a nonempty image up to 20 MiB."
+target: "Выберите непустое изображение до 20 МиБ."
+status: translated
+
+<sbImageLimit>
+source: "A shot can have up to 64 images."
+target: "К кадру можно добавить до 64 изображений."
+status: translated
+
+<sbImageBusy>
+source: "Finish saving before adding images."
+target: "Дождитесь сохранения перед добавлением изображений."
+status: translated
+
+<sbEnlarge>
+source: "View full image"
+target: "Показать всё изображение"
+status: translated
+
+<sbPreviousImage>
+source: "Previous image"
+target: "Предыдущее изображение"
+status: translated
+
+<sbNextImage>
+source: "Next image"
+target: "Следующее изображение"
+status: translated
+
+<sbCover>
+source: "Cover"
+target: "Обложка"
+status: translated
+
+<sbMakeCover>
+source: "Set as cover"
+target: "Назначить обложкой"
+status: translated
+
+<sbDetachImage>
+source: "Unlink this image"
+target: "Отвязать изображение"
+status: translated
+
+<sbCapture>
+source: "Capture a storyboard frame"
+target: "Захватить кадр раскадровки"
+status: translated
+
+<sbFrame>
+source: "Preview frame"
+target: "Предпросмотр кадра"
+status: translated
+
+<sbDestination>
+source: "Target shot"
+target: "Целевой кадр"
+status: translated
+
+<sbAttach>
+source: "Add to shot"
+target: "Добавить к кадру"
+status: translated
+
+<sbCaptured>
+source: "Frame added"
+target: "Кадр добавлен"
+status: translated
+
+<sbFrameError>
+source: "Wait for the preview to load and try again."
+target: "Дождитесь загрузки предпросмотра и повторите попытку."
+status: translated
+
+<sb_picture>
+source: "Link video"
+target: "Привязать видео"
+status: translated
+
+<sb_audio>
+source: "Link audio"
+target: "Привязать аудио"
+status: translated
+
+<sb_soundtrack>
+source: "Choose music from project media"
+target: "Выбрать музыку из медиа проекта"
+status: translated
+
+<sbBlank>
+source: "Untitled shot"
+target: "Кадр без названия"
+status: translated
+
+<sbFirst>
+source: "Plan your first shot"
+target: "Спланируйте первый кадр"
+status: translated
+
+<sbIntro>
+source: "Add a shot or split a passage from the script."
+target: "Добавьте кадр или разделите фрагмент сценария."
+status: translated
+
+<sbWriting>
+source: "Writing"
+target: "Написание"
+status: translated
+
+<sbShot>
+source: "Shot"
+target: "Кадр"
+status: translated
+
+<sbBoard>
+source: "Storyboard"
+target: "Раскадровка"
+status: translated
+
+<sbDuration>
+source: "Duration"
+target: "Длительность"
+status: translated
+
+<sbAdd>
+source: "Add shot"
+target: "Добавить кадр"
+status: translated
+
+<sbSplit>
+source: "Create shots"
+target: "Создать кадры"
+status: translated
+
+<sbSplitHint>
+source: "Use the selection or the full text. Blank lines separate shots. The original stays intact."
+target: "Используйте выделение или весь текст. Пустые строки разделяют кадры. Оригинал сохраняется."
+status: translated
+
+<sbChars>
+source: "characters"
+target: "символов"
+status: translated
+
+<sbExpand>
+source: "Expand writing area"
+target: "Развернуть область ввода"
+status: translated
+
+<sbCollapse>
+source: "Show storyboard"
+target: "Показать раскадровку"
+status: translated
+
+<sbUp>
+source: "Move shot up"
+target: "Переместить кадр вверх"
+status: translated
+
+<sbDown>
+source: "Move shot down"
+target: "Переместить кадр вниз"
+status: translated
+
+<sbDuplicate>
+source: "Duplicate shot"
+target: "Дублировать кадр"
+status: translated
+
+<sbRemove>
+source: "Remove shot"
+target: "Удалить кадр"
+status: translated
+
+<sbRemoveHint>
+source: "Remove this shot and its pin?"
+target: "Удалить кадр и его метку?"
+status: translated
+
+<sbMarkerGroup>
+source: "Overlapping markers. Hover or use the left and right arrow keys to preview."
+target: "Метки перекрываются. Наведите указатель или используйте стрелки влево и вправо для просмотра."
+status: translated
+
+<sbReference>
+source: "Script references"
+target: "Ссылки на сценарий"
+status: translated
+
+<sbOpen>
+source: "Open in Script"
+target: "Открыть в сценарии"
+status: translated
+
+<sbPinText>
+source: "Pin this document at the playhead"
+target: "Закрепить документ под курсором"
+status: translated
+
+<sbUnpin>
+source: "Remove reference"
+target: "Удалить ссылку"
+status: translated
+
+<sbMarkAll>
+source: "Pin all shots"
+target: "Закрепить все кадры"
+status: translated
+
+<sbMarkAllHint>
+source: "Pin unmarked shots at their planned starts. Keep existing pins."
+target: "Закрепите непомеченные кадры в запланированном начале. Сохраните существующие метки."
+status: translated
+
+<sbClearMarks>
+source: "Unpin all shots"
+target: "Открепить все кадры"
+status: translated
+
+<sbClearHint>
+source: "Remove shot references only. Keep the script and regular markers."
+target: "Удалить только ссылки на кадры. Сохранить сценарий и обычные метки."
+status: translated
+
+<sbAuto>
+source: "Follow timing"
+target: "Следовать времени"
+status: translated
+
+<sbAutoHint>
+source: "Pin at the planned start. The pin moves as you reorder shots or change durations. Click again to unpin."
+target: "Закрепить в запланированном начале. Метка перемещается при смене порядка или длительности. Нажмите снова для открепления."
+status: translated
+
+<sbAtPlayhead>
+source: "At playhead"
+target: "Под курсором"
+status: translated
+
+<sbPinHint>
+source: "Pin at the current playhead time, independent of shot order. Click again to unpin."
+target: "Закрепить в текущей позиции курсора независимо от порядка кадров. Нажмите снова для открепления."
+status: translated
+
+<sbLocate>
+source: "View on video ruler"
+target: "Показать на видеолинейке"
+status: translated
+
+<sbPlace>
+source: "Add to audio track at playhead"
+target: "Добавить на аудиодорожку под курсором"
+status: translated
+
+<sbPlaced>
+source: "Added to audio track"
+target: "Добавлено на аудиодорожку"
+status: translated
+
+<sbLimit>
+source: "Use up to 2,000 shots, 50,000 characters per shot field and 24 hours in total."
+target: "Не более 2 000 кадров, 50 000 символов в поле кадра и 24 часов в сумме."
+status: translated
+
+<sbTooLong>
+source: "This change exceeds the character limit"
+target: "Изменение превышает лимит символов"
+status: translated
+
+<sbConflict>
+source: "The storyboard changed elsewhere. Copy your draft before loading the current version."
+target: "Раскадровка изменена в другом месте. Скопируйте черновик перед загрузкой текущей версии."
+status: translated
+
+<sbSaved>
+source: "Saved to project"
+target: "Сохранено в проекте"
+status: translated
+
+<sbSaving>
+source: "Saving…"
+target: "Сохранение…"
+status: translated
+
+<sbUnsaved>
+source: "Unsaved changes"
+target: "Несохранённые изменения"
+status: translated
+
+<sbRetry>
+source: "Retry"
+target: "Повторить"
+status: translated
+
+<sbDiscard>
+source: "Load saved version"
+target: "Загрузить сохранённую версию"
+status: translated
+
+<sbDiscardHint>
+source: "Discard unsaved script changes and load the saved version?"
+target: "Отбросить несохранённые изменения сценария и загрузить сохранённую версию?"
+status: translated
+
+<sbBoardEmpty>
+source: "Shots appear here in order"
+target: "Кадры появятся здесь по порядку"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Script and storyboard"
+target: "Сценарий и раскадровка"
+status: translated
+
+<category>
+source: "Video"
+target: "Видео"
+status: translated
+
+<group>
+source: "Production"
+target: "Производство"
+status: translated
+
+<description>
+source: "Turn a script into shots and reference them while editing"
+target: "Преобразовать сценарий в кадры и ссылаться на них при монтаже"
+status: translated

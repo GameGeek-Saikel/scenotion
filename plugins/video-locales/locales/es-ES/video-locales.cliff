@@ -1,0 +1,227 @@
+CLIFF 1.2
+namespace: scenotion
+clan: video-locales
+source-language: en-US
+target-language: es-ES
+format: mf2
+
+[Workspace]
+type: label
+
+<ps_burn>
+source: "Captions"
+target: "Subtítulos"
+status: translated
+
+<videoLanguage>
+source: "Video language"
+target: "Idioma del vídeo"
+status: translated
+
+<workflow>
+source: "Language workflow"
+target: "Flujo de trabajo de idiomas"
+status: translated
+
+<scriptPlan>
+source: "Plan scenes and motion from the script. Adapt to the actual recording when it arrives."
+target: "Planifica escenas y movimiento a partir del guion. Adáptalos a la grabación real cuando llegue."
+status: translated
+
+<picturePlan>
+source: "Keep motion timing fixed when replacing narration. Check overlaps before delivery."
+target: "Mantén fija la sincronización del movimiento al sustituir la narración. Comprueba las superposiciones antes de entregar."
+status: translated
+
+<voicePlan>
+source: "Use the linked audio for picture timing. Camera footage stays at its original speed."
+target: "Usa el audio vinculado para sincronizar la imagen. La grabación de cámara conserva su velocidad original."
+status: translated
+
+<ps_local>
+source: "Localization"
+target: "Localización"
+status: translated
+
+<ps_sourceLanguage>
+source: "Source language"
+target: "Idioma de origen"
+status: translated
+
+<ps_languageExample>
+source: "BCP 47 tag, e.g. en-US"
+target: "Etiqueta BCP 47, p. ej. en-US"
+status: translated
+
+<ps_addLanguage>
+source: "Add language"
+target: "Añadir idioma"
+status: translated
+
+<ps_removeLanguage>
+source: "Remove localization"
+target: "Quitar localización"
+status: translated
+
+<ps_languageExists>
+source: "This language has already been added."
+target: "Este idioma ya se ha añadido."
+status: translated
+
+<ps_invalidLanguageTag>
+source: "Enter a BCP 47 language tag."
+target: "Introduce una etiqueta de idioma BCP 47."
+status: translated
+
+<ps_texts>
+source: "lines"
+target: "líneas"
+status: translated
+
+<ps_takes>
+source: "takes"
+target: "tomas"
+status: translated
+
+<pluginShot_video>
+source: "Side-by-side Chinese and English previews, captions and timelines"
+target: "Vistas previas, subtítulos y líneas de tiempo en chino e inglés lado a lado"
+status: translated
+
+<pluginAbout_video>
+source: "In **Project settings → Localization**, add a language, import CLIFF translations and link regional media. Use the **viewer** language menu to compare two versions side by side and check caption wrapping, motion text and narration timing."
+target: "En **Ajustes del proyecto → Localización**, añade un idioma, importa traducciones CLIFF y vincula medios regionales. Usa el menú de idioma del **visor** para comparar dos versiones y comprobar los saltos de línea, el texto en movimiento y la sincronización de la narración."
+status: translated
+
+<compareLink>
+source: "Linked"
+target: "Vinculado"
+status: translated
+
+<compareSolo>
+source: "Independent"
+target: "Independiente"
+status: translated
+
+<compareLinkHint>
+source: "Link matching edits · Hold Ctrl+Shift for this language only"
+target: "Vincular ediciones coincidentes · Mantén Ctrl+Mayús solo para este idioma"
+status: translated
+
+<compareCommon>
+source: "Shared"
+target: "Compartido"
+status: translated
+
+<compareAssign>
+source: "Media language"
+target: "Idioma del medio"
+status: translated
+
+<compareImport>
+source: "Import into"
+target: "Importar en"
+status: translated
+
+<compareGroup>
+source: "Group selected clips"
+target: "Agrupar clips seleccionados"
+status: translated
+
+<compareUngroup>
+source: "Ungroup clips"
+target: "Desagrupar clips"
+status: translated
+
+<compareGroupHint>
+source: "Ctrl-click video and audio clips on either side to group them"
+target: "Haz Ctrl+clic en clips de vídeo y audio de cualquiera de los lados para agruparlos"
+status: translated
+
+<compare>
+source: "Compare"
+target: "Comparar"
+status: translated
+
+<compareClose>
+source: "Exit"
+target: "Salir"
+status: translated
+
+<compareLanguages>
+source: "Compare languages"
+target: "Comparar idiomas"
+status: translated
+
+<compareExit>
+source: "Exit language comparison"
+target: "Salir de la comparación de idiomas"
+status: translated
+
+<comparePair>
+source: "Side by side"
+target: "Lado a lado"
+status: translated
+
+<compareWipe>
+source: "Wipe comparison"
+target: "Comparación por barrido"
+status: translated
+
+<compareRight>
+source: "Right language"
+target: "Idioma derecho"
+status: translated
+
+<compareLeft>
+source: "Left language"
+target: "Idioma izquierdo"
+status: translated
+
+<compareEdit>
+source: "Edit"
+target: "Editar"
+status: translated
+
+<compareEditing>
+source: "Editing"
+target: "Edición"
+status: translated
+
+<compareListen>
+source: "Edit and monitor this language"
+target: "Editar y monitorizar este idioma"
+status: translated
+
+<compareSwap>
+source: "Swap sides"
+target: "Intercambiar lados"
+status: translated
+
+<compareDivider>
+source: "Comparison divider · Double-click to center"
+target: "Divisor de comparación · Doble clic para centrar"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Video localization"
+target: "Localización de vídeo"
+status: translated
+
+<category>
+source: "Video"
+target: "Vídeo"
+status: translated
+
+<group>
+source: "Localization"
+target: "Localización"
+status: translated
+
+<description>
+source: "Compare language versions on a shared timeline"
+target: "Comparar versiones lingüísticas en una línea de tiempo compartida"
+status: translated

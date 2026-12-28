@@ -1,0 +1,97 @@
+CLIFF 1.2
+namespace: scenotion
+clan: cliff
+source-language: en-US
+target-language: zh-CN
+format: mf2
+
+[Workspace]
+type: label
+
+<ps_languageTag>
+source: "BCP 47 language tag"
+target: "BCP 47 语言标签"
+status: final
+
+<pluginShot_cliff>
+source: "CLIFF translation import and project template download"
+target: "CLIFF 译文导入和项目模板下载"
+status: final
+
+<pluginAbout_cliff>
+source: "Download a translation template in **Project settings**. Keep the entry IDs and fill in the translations. CLIFF 1.2 validates the file on import. **Interface languages** and **Video localization** both depend on this service and turn off with it."
+target: "从**项目设置**下载翻译模板，保留条目标识并填写译文。导入时，CLIFF 1.2 会校验文档结构，供**界面语言**和**视频本地化**匹配译文与素材。停用此服务会同时停用这两个插件。"
+status: final
+
+<cliffReady>
+source: "Ready to save"
+target: "已读取，保存后生效"
+status: final
+
+<cliffInvalid>
+source: "Cannot import CLIFF"
+target: "无法导入 CLIFF"
+status: final
+
+<cliffVideo>
+source: "Regional resources"
+target: "地区资源"
+status: final
+
+<cliffVideoHint>
+source: "Add a language to download its template. Import captions, scene text and media references by ID. Save to apply."
+target: "添加语言后可下载模板。按 ID 关联字幕、动效文本和已导入的素材，保存后生效。"
+status: final
+
+<cliffUIHint>
+source: "Import a CLIFF Workspace dictionary. After saving, select its language in Preferences. Missing messages use Chinese."
+target: "导入 CLIFF 的 Workspace 词典。保存后在偏好设置中选择界面语言。缺失的译文回退到简体中文。"
+status: final
+
+<cliffImport>
+source: "Import .cliff"
+target: "导入 .cliff"
+status: final
+
+<cliffParams>
+source: "MessageFormat arguments (optional)"
+target: "MessageFormat 参数（可选）"
+status: final
+
+<cliffParamsHint>
+source: "For CLIFF 1.2 messages marked mf1 or mf2, enter a JSON object before import. Scenotion saves the formatted text."
+target: "在导入 CLIFF 1.2 文件前，可为 mf1 和 mf2 消息填写 JSON 对象。项目保存填入参数后得到的文本。"
+status: final
+
+<cliffTemplate>
+source: "Download template"
+target: "下载模板"
+status: final
+
+<cliffAssets>
+source: "Media names and file IDs"
+target: "素材名称与文件标识"
+status: final
+
+[Manifest]
+type: label
+
+<name>
+source: "CLIFF"
+target: "CLIFF"
+status: final
+
+<category>
+source: "Core services"
+target: "基础服务"
+status: final
+
+<group>
+source: "Localization"
+target: "本地化"
+status: final
+
+<description>
+source: "Read and validate CLIFF files for the editor and your videos"
+target: "读取并校验界面和视频共用的 CLIFF 翻译文件"
+status: final

@@ -1,0 +1,67 @@
+CLIFF 1.2
+namespace: scenotion
+clan: video-tracks
+source-language: en-US
+target-language: zh-CN
+format: mf2
+
+[Workspace]
+type: label
+
+<vtBus>
+source: "Video bus"
+target: "视频总线"
+status: final
+
+<vtAll>
+source: "All video tracks"
+target: "全部视频轨道"
+status: final
+
+<vtShared>
+source: "These settings apply to all languages. Clip settings stay intact."
+target: "所有语言共用这些设置，片段参数保持不变。"
+status: final
+
+<vtReset>
+source: "Reset all transforms"
+target: "重置全部变换"
+status: final
+
+<vtResetField>
+source: "Reset"
+target: "重置"
+status: final
+
+<pluginShot_video_tracks>
+source: "Video track transforms in the Inspector"
+target: "在检查器中调整整条视频轨道"
+status: final
+
+<pluginAbout_videoTracks>
+source: "Click **V1** or another video track header to set position, scale, rotation and opacity. Click empty track space to adjust the **video bus** after compositing. Changes apply across languages and leave captions in place. Enable the plugin again before exporting with saved transforms."
+target: "点击 **V1** 等视频轨道标题栏，调整位置、缩放、旋转和不透明度。点击轨道空白处可调整合成后的**视频总线**。各语言共用变换，字幕位置保持不变。停用后参数仍会保留，导出带变换的视频前请重新启用。"
+status: final
+
+[Manifest]
+type: label
+
+<name>
+source: "Video track extensions"
+target: "视频轨道扩展"
+status: final
+
+<category>
+source: "Video"
+target: "视频"
+status: final
+
+<group>
+source: "Production"
+target: "创作工具"
+status: final
+
+<description>
+source: "Reframe a whole track or the final composite"
+target: "一次调整整轨画面，或统一变换合成结果"
+status: final

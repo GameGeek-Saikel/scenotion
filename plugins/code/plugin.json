@@ -1,0 +1,31 @@
+{
+  "id": "scenotion.code",
+  "name": "代码演示动效包",
+  "author": "Saikel-Orado-Liu",
+  "category": "动效",
+  "group": "创作工具",
+  "description": "用七个预设演示代码高亮、差异对比、滚动、文件切换和注释",
+  "version": "1.0.0",
+  "api": "^1.0.0",
+  "entries": {
+    "render": "src/render.ts"
+  },
+  "motions": [
+    "CodeWorkflow",
+    "CodeDiffScene",
+    "CodeScrollScene",
+    "CodeTabsScene",
+    "CodeAnnotations",
+    "CodeTransitionDebug",
+    "CodeSeedAlgorithm"
+  ],
+  "icon": "icon.svg",
+  "previews": [
+    "previews/code.png",
+    "previews/code-inspector.png"
+  ],
+  "builtin": {
+    "key": "code",
+    "order": 3
+  }
+}

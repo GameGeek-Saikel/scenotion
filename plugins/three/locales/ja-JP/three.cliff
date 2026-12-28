@@ -1,0 +1,147 @@
+CLIFF 1.2
+namespace: scenotion
+clan: three
+source-language: en-US
+target-language: ja-JP
+format: mf2
+
+[Workspace]
+type: label
+
+<motion_mesh>
+source: "3D mesh"
+target: "3D メッシュ"
+status: translated
+
+<motion_light>
+source: "Light"
+target: "ライト"
+status: translated
+
+<motion_box>
+source: "Box"
+target: "ボックス"
+status: translated
+
+<motion_sphere>
+source: "Sphere"
+target: "球"
+status: translated
+
+<motion_cone>
+source: "Cone"
+target: "円錐"
+status: translated
+
+<motion_cylinder>
+source: "Cylinder"
+target: "円柱"
+status: translated
+
+<motion_torus>
+source: "Torus"
+target: "トーラス"
+status: translated
+
+<motion_torusKnot>
+source: "Torus knot"
+target: "トーラス結び目"
+status: translated
+
+<motion_plane>
+source: "Plane"
+target: "平面"
+status: translated
+
+<motion_icosahedron>
+source: "Icosahedron"
+target: "二十面体"
+status: translated
+
+<motionParam_dimensions>
+source: "Dimensions (XYZ)"
+target: "寸法 (XYZ)"
+status: translated
+
+<motionParam_roughness>
+source: "Roughness"
+target: "粗さ"
+status: translated
+
+<motionParam_metalness>
+source: "Metalness"
+target: "メタルネス"
+status: translated
+
+<motionParam_wireframe>
+source: "Wireframe"
+target: "ワイヤーフレーム"
+status: translated
+
+<motionParam_intensity>
+source: "Intensity"
+target: "強度"
+status: translated
+
+<motionParam_cameraPosition>
+source: "Camera position"
+target: "カメラ位置"
+status: translated
+
+<motionParam_lookAt>
+source: "Look at"
+target: "注視点"
+status: translated
+
+<motionParam_fov>
+source: "Field of view (°)"
+target: "視野角 (°)"
+status: translated
+
+<motionChoice_ambient>
+source: "Ambient"
+target: "環境光"
+status: translated
+
+<motionChoice_directional>
+source: "Directional"
+target: "平行光"
+status: translated
+
+<motionChoice_point>
+source: "Point"
+target: "点光源"
+status: translated
+
+<pluginShot_three>
+source: "Geometry and material settings for a torus knot"
+target: "トーラス結び目のジオメトリとマテリアル設定"
+status: translated
+
+<pluginAbout_three>
+source: "Create a scene in **Project media → Motion** and add geometry and lights. In **JSON**, use object IDs to animate rotations or camera moves. Scrub the preview before saving. The renderer uses WebGPU when available and falls back to WebGL 2."
+target: "**プロジェクトメディア → モーション** でシーンを作成し、ジオメトリとライトを追加します。**JSON** ではオブジェクト ID を使って回転やカメラの移動をアニメーション化します。保存前にプレビューをスクラブして確認します。利用可能なら WebGPU を、そうでなければ WebGL 2 を使います。"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "3D Motion Extension"
+target: "3D モーション拡張機能"
+status: translated
+
+<category>
+source: "Motion"
+target: "モーション"
+status: translated
+
+<group>
+source: "Production"
+target: "制作"
+status: translated
+
+<description>
+source: "Animate geometry, lighting and cameras with Three.js"
+target: "Three.js でジオメトリ、照明、カメラをアニメーション化"
+status: translated

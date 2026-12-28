@@ -1,0 +1,142 @@
+CLIFF 1.2
+namespace: scenotion
+clan: appearance
+source-language: en-US
+target-language: pt-BR
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_dark>
+source: "Dark theme with raised panels"
+target: "Tema escuro com painéis elevados"
+status: translated
+
+<pluginShot_light>
+source: "Light theme with flat panels"
+target: "Tema claro com painéis planos"
+status: translated
+
+<pluginShot_style>
+source: "Style preview in Preferences"
+target: "Prévia do estilo nas Preferências"
+status: translated
+
+<pluginAbout_appearance>
+source: "Drag a **panel header** to a highlighted area to swap or dock panels. Choose a theme, shadows and motion in **Preferences → Style**. Remap keys in **Help → Keyboard shortcuts**. Disabling this plugin opens projects in the Motion Canvas editor."
+target: "Arraste o **cabeçalho de um painel** para uma área destacada para trocar ou encaixar painéis. Escolha tema, sombras e movimento em **Preferências → Estilo**. Reatribua teclas em **Ajuda → Atalhos de teclado**. Ao desativar este plugin, os projetos são abertos no editor do Motion Canvas."
+status: translated
+
+<style_density>
+source: "Control density"
+target: "Densidade de controles"
+status: translated
+
+<style_compact>
+source: "Compact"
+target: "Compacto"
+status: translated
+
+<style_comfortable>
+source: "Comfortable"
+target: "Confortável"
+status: translated
+
+<style_cards>
+source: "Panel style"
+target: "Estilo do painel"
+status: translated
+
+<style_raised>
+source: "Raised"
+target: "Elevado"
+status: translated
+
+<style_flat>
+source: "Flat"
+target: "Plano"
+status: translated
+
+<style_inspectorSide>
+source: "Inspector position"
+target: "Posição do Inspetor"
+status: translated
+
+<style_right>
+source: "Right"
+target: "Direita"
+status: translated
+
+<style_left>
+source: "Left"
+target: "Esquerda"
+status: translated
+
+<style_controls>
+source: "Header controls"
+target: "Controles do cabeçalho"
+status: translated
+
+<style_start>
+source: "Default order"
+target: "Ordem padrão"
+status: translated
+
+<style_end>
+source: "Reverse order"
+target: "Ordem inversa"
+status: translated
+
+<style_keys>
+source: "Keyboard layout"
+target: "Layout do teclado"
+status: translated
+
+<style_resolve>
+source: "Scenotion default"
+target: "Padrão do Scenotion"
+status: translated
+
+<style_classic>
+source: "Classic"
+target: "Clássico"
+status: translated
+
+<style_maximize>
+source: "Maximize panel"
+target: "Maximizar painel"
+status: translated
+
+<style_doubleClick>
+source: "Double-click header"
+target: "Clique duplo no cabeçalho"
+status: translated
+
+<style_disabled>
+source: "Disabled"
+target: "Desativado"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Appearance"
+target: "Aparência"
+status: translated
+
+<category>
+source: "Interface"
+target: "Interface"
+status: translated
+
+<group>
+source: "Workspace"
+target: "Área de trabalho"
+status: translated
+
+<description>
+source: "Arrange panels, controls and shortcuts around your workflow"
+target: "Organize painéis, controles e atalhos conforme seu fluxo de trabalho"
+status: translated

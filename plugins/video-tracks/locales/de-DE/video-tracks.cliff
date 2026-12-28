@@ -1,0 +1,67 @@
+CLIFF 1.2
+namespace: scenotion
+clan: video-tracks
+source-language: en-US
+target-language: de-DE
+format: mf2
+
+[Workspace]
+type: label
+
+<vtBus>
+source: "Video bus"
+target: "Video-Bus"
+status: translated
+
+<vtAll>
+source: "All video tracks"
+target: "Alle Videospuren"
+status: translated
+
+<vtShared>
+source: "These settings apply to all languages. Clip settings stay intact."
+target: "Diese Einstellungen gelten für alle Sprachen. Die Clip-Einstellungen bleiben erhalten."
+status: translated
+
+<vtReset>
+source: "Reset all transforms"
+target: "Alle Transformationen zurücksetzen"
+status: translated
+
+<vtResetField>
+source: "Reset"
+target: "Zurücksetzen"
+status: translated
+
+<pluginShot_video_tracks>
+source: "Video track transforms in the Inspector"
+target: "Videospur-Transformationen im Inspektor"
+status: translated
+
+<pluginAbout_videoTracks>
+source: "Click **V1** or another video track header to set position, scale, rotation and opacity. Click empty track space to adjust the **video bus** after compositing. Changes apply across languages and leave captions in place. Enable the plugin again before exporting with saved transforms."
+target: "Klicke auf **V1** oder den Kopf einer anderen Videospur, um Position, Skalierung, Drehung und Deckkraft festzulegen. Klicke auf einen leeren Spurbereich, um den **Video-Bus** nach dem Compositing anzupassen. Die Änderungen gelten sprachübergreifend und lassen Untertitel an ihrer Position. Aktiviere das Plugin vor dem Export mit gespeicherten Transformationen erneut."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Video track extensions"
+target: "Erweiterungen für Videospuren"
+status: translated
+
+<category>
+source: "Video"
+target: "Video"
+status: translated
+
+<group>
+source: "Production"
+target: "Produktion"
+status: translated
+
+<description>
+source: "Reframe a whole track or the final composite"
+target: "Eine ganze Spur oder das fertige Composite neu kadrieren"
+status: translated

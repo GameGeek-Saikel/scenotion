@@ -1,0 +1,64 @@
+CLIFF 1.2
+namespace: scenotion
+clan: scenes
+source-language: en-US
+target-language: ja-JP
+format: mf2
+
+[Scenes]
+type: label
+
+<frame__meta>
+source: "MOTION CANVAS / 4K60 READY"
+target: "MOTION CANVAS / 4K60 READY"
+status: translated
+
+<architectureMap__source__title>
+source: "Source"
+target: "入力元"
+status: translated
+
+<architectureMap__source__detail>
+source: "code / data"
+target: "コード / データ"
+status: translated
+
+<architectureMap__transform__title>
+source: "Transform"
+target: "変換"
+status: translated
+
+<architectureMap__transform__detail>
+source: "rules + context"
+target: "ルール + コンテキスト"
+status: translated
+
+<architectureMap__render__title>
+source: "Render"
+target: "レンダリング"
+status: translated
+
+<architectureMap__render__detail>
+source: "frames / video"
+target: "フレーム / 動画"
+status: translated
+
+<architectureMap__caption>
+source: "abstract pipeline / one possible decomposition"
+target: "抽象パイプライン / 分解の一例"
+status: translated
+
+<algorithmBars__header>
+source: "array / active index"
+target: "配列 / アクティブなインデックス"
+status: translated
+
+<algorithmBars__complexity>
+source: "O(n log n)"
+target: "O(n log n)"
+status: translated
+
+<algorithmBars__footer>
+source: "visualization layer / deterministic trace goes here"
+target: "可視化レイヤー / 決定的なトレースをここに表示"
+status: translated

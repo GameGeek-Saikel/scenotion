@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="292" viewBox="0 0 1200 292" role="img" aria-labelledby="title desc">
+  <title id="title">Seed Geometry · 00:00–00:09</title>
+  <desc id="desc">The same nine-second shot with two alternate narration takes. Both start at 0.30 seconds. The English take lasts 4.92 seconds and the Mandarin take lasts 6.03 seconds.</desc>
+  <rect width="1200" height="292" fill="#0b1a24" rx="16"/>
+  <g font-family="Consolas, monospace" font-size="21" fill="#abc2ca">
+    <g text-anchor="middle">
+      <text x="148" y="39">00s</text>
+      <text x="255" y="39">01s</text>
+      <text x="362" y="39">02s</text>
+      <text x="469" y="39">03s</text>
+      <text x="576" y="39">04s</text>
+      <text x="683" y="39">05s</text>
+      <text x="790" y="39">06s</text>
+      <text x="897" y="39">07s</text>
+      <text x="1004" y="39">08s</text>
+      <text x="1111" y="39">09s</text>
+    </g>
+    <path stroke="#35505b" stroke-dasharray="4 5" d="M148 52V266M255 52V266M362 52V266M469 52V266M576 52V266M683 52V266M790 52V266M897 52V266M1004 52V266M1111 52V266"/>
+    <g fill="#f6faf9" font-weight="bold" font-size="24">
+      <text x="36" y="102">V1</text>
+      <text x="36" y="176">en-US</text>
+      <text x="36" y="250">zh-CN</text>
+    </g>
+    <rect x="148" y="62" width="963" height="58" rx="7" fill="#493620" stroke="#ffbf62"/>
+    <text x="172" y="100" fill="#ffe2ac" font-size="24">Sunflower.webm</text>
+    <text x="1089" y="100" fill="#ffe2ac" text-anchor="end">9.00 s</text>
+    <!-- Peak amplitudes from take-seed-0.wav, normalized per take in 37.5 ms windows. -->
+    <g transform="translate(0 165)">
+      <rect x="180" y="-29" width="527" height="58" rx="7" fill="#143e37" stroke="#7edab8"/>
+      <path stroke="#91e8bf" stroke-width="2.8" d="M182 -1v2M186 -1v2M190 -1v2M194 -1v2M198 -1v2M202 -1v2M206 -1v2M210 -10v20M214 -21v42M218 -21v42M222 -10v20M226 -8v16M230 -15v30M234 -12v24M238 -11v22M242 -11v22M246 -9v18M250 -18v36M254 -21v42M258 -4v8M262 -3v6M266 -3v6M270 -3v6M274 -18v36M278 -21v42M282 -21v42M286 -18v36M290 -12v24M294 -9v18M298 -1v2M302 -1v2M306 -17v34M310 -4v8M314 -13v26M318 -14v28M322 -10v20M326 -10v20M330 -11v22M334 -16v32M338 -13v26M342 -11v22M346 -11v22M350 -8v16M354 -2v4M358 -10v20M362 -16v32M366 -13v26M370 -7v14M374 -7v14M378 -9v18M382 -7v14M386 -4v8M390 -3v6M394 -2v4M398 -1v2M402 -1v2M406 -1v2M410 -1v2M414 -1v2M418 -1v2M422 -1v2M426 -1v2M430 -1v2M434 -1v2M438 -1v2M442 -1v2M446 -1v2M450 -1v2M454 -1v2M458 -1v2M462 -1v2M466 -10v20M470 -19v38M474 -17v34M478 -4v8M482 -10v20M486 -7v14M490 -3v6M494 -3v6M498 -7v14M502 -11v22M506 -13v26M510 -15v30M514 -17v34M518 -4v8M522 -4v8M526 -14v28M530 -16v32M534 -10v20M538 -6v12M542 -12v24M546 -12v24M550 -12v24M554 -15v30M558 -11v22M562 -12v24M566 -11v22M570 -10v20M574 -8v16M578 -1v2M582 -1v2M586 -18v36M590 -14v28M594 -11v22M598 -12v24M602 -12v24M606 -12v24M610 -10v20M614 -5v10M618 -2v4M622 -1v2M626 -15v30M630 -16v32M634 -11v22M638 -5v10M642 -3v6M646 -2v4M650 -4v8M654 -6v12M658 -5v10M662 -1v2M666 -2v4M670 -1v2M674 -1v2M678 -1v2M682 -1v2M686 -1v2M690 -1v2M694 -1v2M698 -1v2M702 -1v2M706 -1v2"/>
+      <text x="728" y="8" fill="#91e8bf">4.92 s</text>
+    </g>
+    <g transform="translate(0 239)">
+      <rect x="180" y="-29" width="646" height="58" rx="7" fill="#183950" stroke="#81c7f8"/>
+      <path stroke="#96d6ff" stroke-width="2.8" d="M182 -1v2M186 -1v2M190 -1v2M194 -1v2M198 -1v2M202 -3v6M206 -10v20M210 -15v30M214 -13v26M218 -13v26M222 -12v24M226 -10v20M230 -7v14M234 -9v18M238 -10v20M242 -11v22M246 -21v42M250 -18v36M254 -11v22M258 -5v10M262 -6v12M266 -13v26M270 -18v36M274 -17v34M278 -14v28M282 -13v26M286 -12v24M290 -6v12M294 -11v22M298 -17v34M302 -17v34M306 -1v2M310 -3v6M314 -9v18M318 -18v36M322 -15v30M326 -9v18M330 -17v34M334 -20v40M338 -15v30M342 -6v12M346 -12v24M350 -12v24M354 -10v20M358 -9v18M362 -5v10M366 -6v12M370 -6v12M374 -6v12M378 -10v20M382 -15v30M386 -14v28M390 -8v16M394 -4v8M398 -1v2M402 -1v2M406 -1v2M410 -1v2M414 -1v2M418 -1v2M422 -1v2M426 -1v2M430 -1v2M434 -1v2M438 -1v2M442 -1v2M446 -1v2M450 -1v2M454 -1v2M458 -7v14M462 -9v18M466 -12v24M470 -16v32M474 -13v26M478 -15v30M482 -17v34M486 -14v28M490 -9v18M494 -8v16M498 -8v16M502 -11v22M506 -14v28M510 -4v8M514 -4v8M518 -20v40M522 -21v42M526 -20v40M530 -12v24M534 -11v22M538 -9v18M542 -5v10M546 -1v2M550 -1v2M554 -1v2M558 -1v2M562 -1v2M566 -1v2M570 -1v2M574 -1v2M578 -1v2M582 -1v2M586 -1v2M590 -1v2M594 -1v2M598 -1v2M602 -1v2M606 -2v4M610 -5v10M614 -7v14M618 -14v28M622 -12v24M626 -12v24M630 -8v16M634 -9v18M638 -19v38M642 -15v30M646 -14v28M650 -12v24M654 -11v22M658 -13v26M662 -10v20M666 -9v18M670 -12v24M674 -12v24M678 -12v24M682 -3v6M686 -2v4M690 -10v20M694 -15v30M698 -13v26M702 -8v16M706 -1v2M710 -6v12M714 -15v30M718 -15v30M722 -4v8M726 -5v10M730 -13v26M734 -12v24M738 -11v22M742 -12v24M746 -13v26M750 -7v14M754 -5v10M758 -16v32M762 -17v34M766 -20v40M770 -19v38M774 -13v26M778 -7v14M782 -2v4M786 -1v2M790 -1v2M794 -1v2M798 -1v2M802 -1v2M806 -1v2M810 -1v2M814 -1v2M818 -1v2M822 -1v2"/>
+      <text x="847" y="8" fill="#96d6ff">6.03 s</text>
+    </g>
+    <path d="M576 54V274" stroke="#ff796c" stroke-width="3"/>
+    <path d="M566 47h20v12l-10 9-10-9Z" fill="#ff796c"/>
+  </g>
+</svg>

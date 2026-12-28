@@ -1,0 +1,142 @@
+CLIFF 1.2
+namespace: scenotion
+clan: appearance
+source-language: en-US
+target-language: ko-KR
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_dark>
+source: "Dark theme with raised panels"
+target: "입체 패널이 있는 어두운 테마"
+status: translated
+
+<pluginShot_light>
+source: "Light theme with flat panels"
+target: "평면 패널이 있는 밝은 테마"
+status: translated
+
+<pluginShot_style>
+source: "Style preview in Preferences"
+target: "환경 설정의 스타일 미리 보기"
+status: translated
+
+<pluginAbout_appearance>
+source: "Drag a **panel header** to a highlighted area to swap or dock panels. Choose a theme, shadows and motion in **Preferences → Style**. Remap keys in **Help → Keyboard shortcuts**. Disabling this plugin opens projects in the Motion Canvas editor."
+target: "**패널 헤더**를 강조 표시된 영역으로 끌어 패널을 교환하거나 도킹합니다. **환경 설정 → 스타일**에서 테마, 그림자, 움직임을 선택합니다. **도움말 → 키보드 단축키**에서 키를 다시 지정합니다. 이 플러그인을 비활성화하면 프로젝트가 Motion Canvas 편집기에서 열립니다."
+status: translated
+
+<style_density>
+source: "Control density"
+target: "컨트롤 밀도"
+status: translated
+
+<style_compact>
+source: "Compact"
+target: "간결하게"
+status: translated
+
+<style_comfortable>
+source: "Comfortable"
+target: "여유롭게"
+status: translated
+
+<style_cards>
+source: "Panel style"
+target: "패널 스타일"
+status: translated
+
+<style_raised>
+source: "Raised"
+target: "돌출"
+status: translated
+
+<style_flat>
+source: "Flat"
+target: "평면"
+status: translated
+
+<style_inspectorSide>
+source: "Inspector position"
+target: "인스펙터 위치"
+status: translated
+
+<style_right>
+source: "Right"
+target: "오른쪽"
+status: translated
+
+<style_left>
+source: "Left"
+target: "왼쪽"
+status: translated
+
+<style_controls>
+source: "Header controls"
+target: "헤더 컨트롤"
+status: translated
+
+<style_start>
+source: "Default order"
+target: "기본 순서"
+status: translated
+
+<style_end>
+source: "Reverse order"
+target: "역순"
+status: translated
+
+<style_keys>
+source: "Keyboard layout"
+target: "키보드 배열"
+status: translated
+
+<style_resolve>
+source: "Scenotion default"
+target: "Scenotion 기본값"
+status: translated
+
+<style_classic>
+source: "Classic"
+target: "클래식"
+status: translated
+
+<style_maximize>
+source: "Maximize panel"
+target: "패널 최대화"
+status: translated
+
+<style_doubleClick>
+source: "Double-click header"
+target: "헤더 두 번 클릭"
+status: translated
+
+<style_disabled>
+source: "Disabled"
+target: "비활성화됨"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Appearance"
+target: "모양"
+status: translated
+
+<category>
+source: "Interface"
+target: "인터페이스"
+status: translated
+
+<group>
+source: "Workspace"
+target: "작업 영역"
+status: translated
+
+<description>
+source: "Arrange panels, controls and shortcuts around your workflow"
+target: "작업 흐름에 맞게 패널, 컨트롤, 단축키를 배치"
+status: translated

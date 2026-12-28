@@ -1,0 +1,227 @@
+CLIFF 1.2
+namespace: scenotion
+clan: effects
+source-language: en-US
+target-language: zh-CN
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_effects>
+source: "Wipe transition at the cut and its settings"
+target: "划像转场的切点与参数"
+status: final
+
+<pluginAbout_effects>
+source: "Hover over a video preset in the **Effects library** to preview it. Drag it to a cut or select a clip and click the preset. Trim the transition edges to change its duration. In the **Inspector**, adjust parameters or override them for one language."
+target: "在**特效库**中悬停预览视频转场，拖到同轨相邻片段的接缝。也可以选中片段后点击预设。拖动转场两端改变时长，在**检查器**中调整参数或为某个语言单独设置。"
+status: final
+
+<fxLibrary>
+source: "Effects library"
+target: "特效库"
+status: final
+
+<fxVideo>
+source: "Video transitions"
+target: "视频转场"
+status: final
+
+<fxAudio>
+source: "Audio transitions"
+target: "音频转场"
+status: final
+
+<fxTransition>
+source: "Transition"
+target: "转场"
+status: final
+
+<fxDissolve>
+source: "Cross dissolve"
+target: "交叉溶解"
+status: final
+
+<fxBlack>
+source: "Dip to black"
+target: "淡至黑色"
+status: final
+
+<fxWhite>
+source: "Dip to white"
+target: "淡至白色"
+status: final
+
+<fxWipe>
+source: "Wipe"
+target: "划像"
+status: final
+
+<fxPush>
+source: "Push"
+target: "推移"
+status: final
+
+<fxPowerFade>
+source: "Equal power crossfade"
+target: "等功率交叉淡化"
+status: final
+
+<fxLinearFade>
+source: "Linear crossfade"
+target: "线性交叉淡化"
+status: final
+
+<fxDirection>
+source: "Direction"
+target: "方向"
+status: final
+
+<fxLeft>
+source: "Left"
+target: "向左"
+status: final
+
+<fxRight>
+source: "Right"
+target: "向右"
+status: final
+
+<fxUp>
+source: "Up"
+target: "向上"
+status: final
+
+<fxDown>
+source: "Down"
+target: "向下"
+status: final
+
+<fxSoftness>
+source: "Soft edge (%)"
+target: "柔边 (%)"
+status: final
+
+<fxHint>
+source: "Drag to a cut between adjacent clips on one track, or select a clip and click a preset."
+target: "拖到同轨相邻片段的切点，或选中片段后点击预设。"
+status: final
+
+<fxSearch>
+source: "Search transitions"
+target: "搜索转场"
+status: final
+
+<fxEmpty>
+source: "No matching transitions"
+target: "没有匹配的转场"
+status: final
+
+<fxShared>
+source: "All languages"
+target: "所有语言共享"
+status: final
+
+<fxOverride>
+source: "This language"
+target: "仅此语言"
+status: final
+
+<fxScope>
+source: "Switch the scope for new transitions"
+target: "切换新转场的应用范围"
+status: final
+
+<fxFollow>
+source: "Use shared"
+target: "恢复共享"
+status: final
+
+<fxRestore>
+source: "Clear this language’s override and follow shared settings"
+target: "移除此语言的独立设置，跟随共享转场"
+status: final
+
+<fxHardCut>
+source: "Hard cut"
+target: "硬切"
+status: final
+
+<fxHardCutHint>
+source: "This language cuts directly between clips. Restore sharing to use the shared transition."
+target: "此语言已改为硬切。恢复共享后，将再次使用共享转场。"
+status: final
+
+<fxRemove>
+source: "Remove transition"
+target: "移除转场"
+status: final
+
+<fxPreset>
+source: "Preset"
+target: "转场预设"
+status: final
+
+<fxDuration>
+source: "Duration (s)"
+target: "时长（秒）"
+status: final
+
+<fxLimited>
+source: "Limited by adjacent clips or transitions"
+target: "受相邻片段或转场限制，实际时长"
+status: final
+
+<fxEase>
+source: "Easing"
+target: "缓动"
+status: final
+
+<fxIn>
+source: "Ease in"
+target: "缓入"
+status: final
+
+<fxOut>
+source: "Ease out"
+target: "缓出"
+status: final
+
+<fxOverlap>
+source: "Using extra source audio for a crossfade across the cut."
+target: "使用切点外的素材余量，交叠混合两段音频。"
+status: final
+
+<fxSeparate>
+source: "Insufficient source audio for overlap. Fading out and in within each clip."
+target: "素材余量不足，已在前一段内淡出、后一段内淡入。"
+status: final
+
+<fxReset>
+source: "Reset transition"
+target: "重置转场"
+status: final
+
+[Manifest]
+type: label
+
+<name>
+source: "Effects library"
+target: "特效库"
+status: final
+
+<category>
+source: "Video"
+target: "视频"
+status: final
+
+<group>
+source: "Production"
+target: "创作工具"
+status: final
+
+<description>
+source: "Add video transitions and audio fades at cuts"
+target: "在剪辑点添加视频转场或音频淡变"
+status: final

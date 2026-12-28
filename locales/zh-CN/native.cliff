@@ -1,0 +1,504 @@
+CLIFF 1.2
+namespace: scenotion
+clan: native
+source-language: en-US
+target-language: zh-CN
+format: mf2
+
+[MotionCanvas]
+type: label
+
+<Project_Selection>
+source: "Project Selection"
+target: "项目选择"
+status: final
+
+<Projects>
+source: "Projects"
+target: "项目"
+status: final
+
+<Video_Settings>
+source: "Video Settings"
+target: "视频设置"
+status: final
+
+<Scene_Graph>
+source: "Scene Graph"
+target: "场景图"
+status: final
+
+<Threads>
+source: "Threads"
+target: "线程"
+status: final
+
+<Thread_Debugger>
+source: "Thread Debugger"
+target: "线程调试"
+status: final
+
+<Console>
+source: "Console"
+target: "控制台"
+status: final
+
+<Settings>
+source: "Settings"
+target: "设置"
+status: final
+
+<Timeline>
+source: "Timeline"
+target: "时间轴"
+status: final
+
+<Docs>
+source: "Docs"
+target: "文档"
+status: final
+
+<Narration>
+source: "Narration"
+target: "旁白"
+status: final
+
+<Experimental_features_enabled>
+source: "Experimental features enabled"
+target: "已启用实验性功能"
+status: final
+
+<Render>
+source: "Render"
+target: "渲染"
+status: final
+
+<Present>
+source: "Present"
+target: "演示"
+status: final
+
+<Abort>
+source: "Abort"
+target: "中止"
+status: final
+
+<Aborting>
+source: "Aborting"
+target: "正在中止"
+status: final
+
+<Output_Directory>
+source: "Output Directory"
+target: "输出目录"
+status: final
+
+<Reveal_the_output_directory_in_file_explorer>
+source: "Reveal the output directory in file explorer"
+target: "在文件资源管理器中打开输出目录"
+status: final
+
+<General>
+source: "General"
+target: "常规"
+status: final
+
+<background>
+source: "background"
+target: "背景"
+status: final
+
+<range>
+source: "range"
+target: "范围"
+status: final
+
+<end>
+source: "end"
+target: "结束"
+status: final
+
+<resolution>
+source: "resolution"
+target: "分辨率"
+status: final
+
+<Preview>
+source: "Preview"
+target: "预览"
+status: final
+
+<frame_rate>
+source: "frame rate"
+target: "帧率"
+status: final
+
+<scale>
+source: "scale"
+target: "缩放"
+status: final
+
+<Rendering>
+source: "Rendering"
+target: "渲染"
+status: final
+
+<color_space>
+source: "color space"
+target: "色彩空间"
+status: final
+
+<exporter>
+source: "exporter"
+target: "导出器"
+status: final
+
+<fast_start>
+source: "fast start"
+target: "快速启动"
+status: final
+
+<include_audio>
+source: "include audio"
+target: "包含音频"
+status: final
+
+<audio_offset>
+source: "audio offset"
+target: "音频偏移"
+status: final
+
+<label30_FPS>
+source: "30 FPS"
+target: "30 FPS"
+status: final
+
+<label60_FPS>
+source: "60 FPS"
+target: "60 FPS"
+status: final
+
+<label0_25x_Quarter>
+source: "0.25x (Quarter)"
+target: "0.25x（四分之一）"
+status: final
+
+<label0_5x_Half>
+source: "0.5x (Half)"
+target: "0.5x（一半）"
+status: final
+
+<label1_0x_Full>
+source: "1.0x (Full)"
+target: "1.0x（完整）"
+status: final
+
+<label2_0x_Double>
+source: "2.0x (Double)"
+target: "2.0x（双倍）"
+status: final
+
+<sRGB>
+source: "sRGB"
+target: "sRGB"
+status: final
+
+<DCI_P3>
+source: "DCI-P3"
+target: "DCI-P3"
+status: final
+
+<Image_sequence>
+source: "Image sequence"
+target: "图像序列"
+status: final
+
+<Video_FFmpeg>
+source: "Video (FFmpeg)"
+target: "视频（FFmpeg）"
+status: final
+
+<Current_time_HH_MM_SS_FF>
+source: "Current time [HH:MM:SS:FF]"
+target: "当前时间 [HH:MM:SS:FF]"
+status: final
+
+<Current_frame>
+source: "Current frame"
+target: "当前帧"
+status: final
+
+<Playback_speed>
+source: "Playback speed"
+target: "播放速度"
+status: final
+
+<Mute_audio_M>
+source: "Mute audio [M]"
+target: "静音 [M]"
+status: final
+
+<Unmute_audio_M>
+source: "Unmute audio [M]"
+target: "取消静音 [M]"
+status: final
+
+<Start_Shift_Left_arrow>
+source: "Start [Shift + Left arrow]"
+target: "开头 [Shift + 左箭头]"
+status: final
+
+<Previous_frame_Left_arrow>
+source: "Previous frame [Left arrow]"
+target: "上一帧 [左箭头]"
+status: final
+
+<Play_Space>
+source: "Play [Space]"
+target: "播放 [Space]"
+status: final
+
+<Pause_Space>
+source: "Pause [Space]"
+target: "暂停 [Space]"
+status: final
+
+<Next_frame_Right_arrow>
+source: "Next frame [Right arrow]"
+target: "下一帧 [右箭头]"
+status: final
+
+<End_Shift_Right_arrow>
+source: "End [Shift + Right arrow]"
+target: "结尾 [Shift + 右箭头]"
+status: final
+
+<Enable_looping_L>
+source: "Enable looping [L]"
+target: "开启循环 [L]"
+status: final
+
+<Disable_looping_L>
+source: "Disable looping [L]"
+target: "关闭循环 [L]"
+status: final
+
+<Current_framerate>
+source: "Current framerate"
+target: "当前帧率"
+status: final
+
+<Save_snapshot>
+source: "Save snapshot"
+target: "保存快照"
+status: final
+
+<Duration_in_frames>
+source: "Duration in frames"
+target: "持续帧数"
+status: final
+
+<Duration_HH_MM_SS_FF>
+source: "Duration [HH:MM:SS:FF]"
+target: "时长 [HH:MM:SS:FF]"
+status: final
+
+<Go_to_source>
+source: "Go to source"
+target: "转到源码"
+status: final
+
+<Copy_version_information>
+source: "Copy version information"
+target: "复制版本信息"
+status: final
+
+<Change_zoom>
+source: "Change zoom"
+target: "改变缩放"
+status: final
+
+<Recenter>
+source: "Recenter"
+target: "重新居中"
+status: final
+
+<Toggle_grid>
+source: "Toggle grid [']"
+target: "切换网格 [']"
+status: final
+
+<Use_color_picker_I>
+source: "Use color picker [I]"
+target: "使用取色器 [I]"
+status: final
+
+<Coordinates>
+source: "Coordinates"
+target: "坐标"
+status: final
+
+<Show_inspector>
+source: "Show inspector"
+target: "显示检查器"
+status: final
+
+<Clear_console>
+source: "Clear console"
+target: "清空控制台"
+status: final
+
+<Related_object>
+source: "Related object:"
+target: "相关对象："
+status: final
+
+<Select_related_node>
+source: "Select related node"
+target: "选择相关节点"
+status: final
+
+<The_problem_occurred_here>
+source: "The problem occurred here:"
+target: "问题发生在这里："
+status: final
+
+<Zoom_to_fit>
+source: "Zoom to fit"
+target: "缩放以适应"
+status: final
+
+<PAUSED>
+source: "PAUSED"
+target: "已暂停"
+status: final
+
+<Elapsed>
+source: "Elapsed"
+target: "已用时间"
+status: final
+
+<ETA>
+source: "ETA:"
+target: "预计剩余："
+status: final
+
+<Duration>
+source: "Duration"
+target: "时长"
+status: final
+
+<Appearance>
+source: "Appearance"
+target: "外观"
+status: final
+
+<Defaults>
+source: "Defaults"
+target: "默认值"
+status: final
+
+<Application_Settings>
+source: "Application Settings"
+target: "应用设置"
+status: final
+
+<accent_color>
+source: "accent color"
+target: "强调色"
+status: final
+
+<legacy_font>
+source: "legacy font"
+target: "传统字体"
+status: final
+
+<coordinates>
+source: "coordinates"
+target: "坐标"
+status: final
+
+<The_current_scene_doesn_t_support_threading>
+source: "The current scene doesn't support threading"
+target: "当前场景不支持线程"
+status: final
+
+<UPDATE_AVAILABLE>
+source: "UPDATE AVAILABLE"
+target: "有可用更新"
+status: final
+
+<See_what_s_new>
+source: "See what's new"
+target: "查看新内容"
+status: final
+
+<SLIDES>
+source: "SLIDES"
+target: "幻灯片"
+status: final
+
+<none>
+source: "none"
+target: "无"
+status: final
+
+<alpha>
+source: "alpha"
+target: "透明度"
+status: final
+
+<red>
+source: "red"
+target: "红"
+status: final
+
+<green>
+source: "green"
+target: "绿"
+status: final
+
+<blue>
+source: "blue"
+target: "蓝"
+status: final
+
+<top>
+source: "top"
+target: "上"
+status: final
+
+<right>
+source: "right"
+target: "右"
+status: final
+
+<bottom>
+source: "bottom"
+target: "下"
+status: final
+
+<left>
+source: "left"
+target: "左"
+status: final
+
+<Version>
+source: "Version"
+target: "版本"
+status: final
+
+<consoleCount>
+source: "Console ({$count})"
+target: "控制台 ({$count})"
+status: final
+
+<elapsedTime>
+source: "Elapsed: {$time}"
+target: "已用时间：{$time}"
+status: final
+
+<remainingTime>
+source: "ETA: {$time}"
+target: "预计剩余：{$time}"
+status: final

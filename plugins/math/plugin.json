@@ -1,0 +1,26 @@
+{
+  "id": "scenotion.math",
+  "name": "数学与算法动效包",
+  "author": "Saikel-Orado-Liu",
+  "category": "动效",
+  "group": "创作工具",
+  "description": "把公式、函数图和算法步骤做成可播放的演示",
+  "version": "1.0.0",
+  "api": "^1.0.0",
+  "entries": {
+    "render": "src/render.ts"
+  },
+  "optional": {
+    "scenotion.ui-locales": "^1",
+    "scenotion.video-locales": "^1",
+    "scenotion.three": "^1"
+  },
+  "icon": "icon.svg",
+  "previews": [
+    "previews/math.png"
+  ],
+  "builtin": {
+    "key": "math",
+    "order": 5
+  }
+}

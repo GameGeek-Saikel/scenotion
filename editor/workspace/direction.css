@@ -1,0 +1,66 @@
+:root {
+  --ui-direction: ltr;
+  --ui-reverse: rtl;
+}
+:root[dir="rtl"] {
+  --ui-direction: rtl;
+  --ui-reverse: ltr;
+}
+
+/* Dock positions use physical coordinates. Localize the contents of each pane. */
+.sn.workspace .dock-surface[data-docked] [data-dock-pane],
+.sn .dropdown,
+.sn dialog {
+  direction: var(--ui-direction);
+}
+
+/* Native ranges map their minimum to the inline start. */
+.sn :is(.transport, .dl-transport, .cg-transport, .preview-seek, .source-wave input, .source-scrub input) {
+  direction: var(--ui-direction);
+}
+:root[dir="rtl"] .sn .preview-seek {
+  --seek-direction: to left;
+}
+:root[dir="rtl"] .sn .source-wave canvas {
+  scale: -1 1;
+}
+:root[dir="rtl"][data-appearance] .sn.workspace .transport .play[data-playing=false] svg {
+  translate: -1px;
+}
+
+.sn :is(.dl-time, .dl-mix-graph, .source-monitor b, .trim-monitor,
+  .stage, .screen, .cv-stage, .cg-stage, .cg-strip, .cg-plot,
+  .cg-ramp, .cg-wheel-body, .cg-path, .cg-columns, .mx-plot, .mx-pad, .mx-metering,
+  .mx-analysis, .vo-wave, .clock, .cg-clock, .viewer-size, .ruler-timecode),
+:where(input[type="number"], input[type="range"], input[inputmode="decimal"],
+  input[inputmode="numeric"], input[type="url"], pre, code, kbd, .cm-editor,
+  textarea[spellcheck="false"], .cv-code, .lib-home .brand) {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+:root[dir="rtl"] .sn :is(.lib-top > svg, .flow-icon, .dl-back svg, .history-tools button[aria-keyshortcuts] svg) {
+  scale: -1 1;
+}
+:root[dir="rtl"] .lib-title small[dir="ltr"] {
+  text-align: right;
+}
+
+/* Center time markers on their logical start without flipping their contents. */
+:root[dir="rtl"] .sn.workspace :is(.track-label-splitter, .ruler > .ruler-marker,
+  .ruler-stack, .lane .fx-block, .lane .fx-target) {
+  transform: translateX(50%);
+}
+:root[dir="rtl"] .sn.workspace .curve-field .curve-point {
+  transform: translate(50%, -50%);
+}
+:root[dir="rtl"] .sn.workspace .timeline .key-mark {
+  transform: translateX(50%) rotate(45deg);
+}
+:root[dir="rtl"] .sn.workspace :is(.timeline, .dl-tracks) :is(.vo-wave canvas, .dl-segment canvas, .curve-field > svg),
+:root[dir="rtl"] .sn.workspace .ruler > span::after {
+  scale: -1 1;
+}
+:root[dir="rtl"] .delivery :is(.dl-window > .dl-bed, .dl-cursor > div) {
+  transform: translateX(calc(-1 * var(--pan, 0px)));
+}

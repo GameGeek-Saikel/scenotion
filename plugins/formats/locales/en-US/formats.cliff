@@ -1,0 +1,152 @@
+CLIFF 1.2
+namespace: scenotion
+clan: formats
+source-language: en-US
+target-language: en-US
+format: mf2
+
+[Workspace]
+type: label
+
+<ps_codecs>
+source: "Hardware & codecs"
+target: "Hardware & codecs"
+status: final
+
+<ps_videoFormat>
+source: "MP4 video codec"
+target: "MP4 video codec"
+status: final
+
+<ps_exportEncoder>
+source: "Export encoder"
+target: "Export encoder"
+status: final
+
+<ps_exportDecoder>
+source: "Export decoder"
+target: "Export decoder"
+status: final
+
+<ps_previewDecoder>
+source: "Timeline decoder"
+target: "Timeline decoder"
+status: final
+
+<ps_importDecoder>
+source: "Import decoder"
+target: "Import decoder"
+status: final
+
+<ps_importEncoder>
+source: "Import encoder"
+target: "Import encoder"
+status: final
+
+<ps_proxyDecoder>
+source: "Proxy decoder"
+target: "Proxy decoder"
+status: final
+
+<ps_proxyEncoder>
+source: "Proxy encoder"
+target: "Proxy encoder"
+status: final
+
+<ps_browser>
+source: "Automatic (browser)"
+target: "Automatic (browser)"
+status: final
+
+<ps_software>
+source: "Software (CPU)"
+target: "Software (CPU)"
+status: final
+
+<ps_probing>
+source: "Checking devices"
+target: "Checking devices"
+status: final
+
+<ps_refresh>
+source: "Rescan"
+target: "Rescan"
+status: final
+
+<ps_intermediate>
+source: "Import and proxy creation · H.264 output"
+target: "Import and proxy creation · H.264 output"
+status: final
+
+<ps_codecNote>
+source: "Available hardware encoders depend on the GPU, driver and FFmpeg build."
+target: "Available hardware encoders depend on the GPU, driver and FFmpeg build."
+status: final
+
+<ps_probeFailed>
+source: "Hardware scan failed. Check FFmpeg and rescan."
+target: "Hardware scan failed. Check FFmpeg and rescan."
+status: final
+
+<ps_decodeFailed>
+source: "Video decoding failed. Check the GPU or select software decoding in Project Settings → Video codecs."
+target: "Video decoding failed. Check the GPU or select software decoding in Project Settings → Video codecs."
+status: final
+
+<ps_transcodeFailed>
+source: "The selected device could not transcode this clip. Check the format and GPU or choose software codecs."
+target: "The selected device could not transcode this clip. Check the format and GPU or choose software codecs."
+status: final
+
+<ps_processing>
+source: "Video codecs"
+target: "Video codecs"
+status: final
+
+<pluginShot_formats>
+source: "ProRes 422 editing master in the export workspace"
+target: "ProRes 422 editing master in the export workspace"
+status: final
+
+<pluginFormatSettings>
+source: "Select GPUs and configure decoding, transcoding and the default encoder. Choose the output format in Delivery."
+target: "Select GPUs and configure decoding, transcoding and the default encoder. Choose the output format in Delivery."
+status: final
+
+<pluginAbout_formats>
+source: "In **Export**, choose a container and codec such as HEVC, AV1 or ProRes for the intended delivery. **Cover designer** can also read and write AVIF and JPEG XL images. Existing imports remain available if you disable this plugin."
+target: "In **Export**, choose a container and codec such as HEVC, AV1 or ProRes for the intended delivery. **Cover designer** can also read and write AVIF and JPEG XL images. Existing imports remain available if you disable this plugin."
+status: final
+
+<pluginExtendedSettings>
+source: "Choose a preset, container and encoder in Delivery. Import detects the file format automatically. Basic formats include MP4 (H.264/AAC), MP3, WAV (PCM) and AAC (.aac or .m4a)."
+target: "Choose a preset, container and encoder in Delivery. Import detects the file format automatically. Basic formats include MP4 (H.264/AAC), MP3, WAV (PCM) and AAC (.aac or .m4a)."
+status: final
+
+<pluginFormatsOff>
+source: "Enable Format Extensions or use MP4 (H.264/AAC), MP3, WAV (PCM) or AAC (.aac or .m4a)."
+target: "Enable Format Extensions or use MP4 (H.264/AAC), MP3, WAV (PCM) or AAC (.aac or .m4a)."
+status: final
+
+[Manifest]
+type: label
+
+<name>
+source: "Extended formats"
+target: "Extended formats"
+status: final
+
+<category>
+source: "Media"
+target: "Media"
+status: final
+
+<group>
+source: "Media processing"
+target: "Media processing"
+status: final
+
+<description>
+source: "Add import formats and encoding options for videos and covers"
+target: "Add import formats and encoding options for videos and covers"
+status: final

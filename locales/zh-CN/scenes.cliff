@@ -1,0 +1,64 @@
+CLIFF 1.2
+namespace: scenotion
+clan: scenes
+source-language: en-US
+target-language: zh-CN
+format: mf2
+
+[Scenes]
+type: label
+
+<frame__meta>
+source: "MOTION CANVAS / 4K60 READY"
+target: "MOTION CANVAS / 4K60 READY"
+status: final
+
+<architectureMap__source__title>
+source: "Source"
+target: "源"
+status: final
+
+<architectureMap__source__detail>
+source: "code / data"
+target: "代码 / 数据"
+status: final
+
+<architectureMap__transform__title>
+source: "Transform"
+target: "转换"
+status: final
+
+<architectureMap__transform__detail>
+source: "rules + context"
+target: "规则 + 上下文"
+status: final
+
+<architectureMap__render__title>
+source: "Render"
+target: "渲染"
+status: final
+
+<architectureMap__render__detail>
+source: "frames / video"
+target: "帧 / 视频"
+status: final
+
+<architectureMap__caption>
+source: "abstract pipeline / one possible decomposition"
+target: "抽象流水线 / 一种可能的分解"
+status: final
+
+<algorithmBars__header>
+source: "array / active index"
+target: "数组 / 活动索引"
+status: final
+
+<algorithmBars__complexity>
+source: "O(n log n)"
+target: "O(n log n)"
+status: final
+
+<algorithmBars__footer>
+source: "visualization layer / deterministic trace goes here"
+target: "可视化层 / 确定性追踪将在这里实现"
+status: final

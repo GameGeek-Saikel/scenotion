@@ -1,0 +1,192 @@
+CLIFF 1.2
+namespace: scenotion
+clan: math
+source-language: en-US
+target-language: fr-FR
+format: mf2
+
+[Workspace]
+type: label
+
+<motionMath>
+source: "Math"
+target: "Mathématiques"
+status: translated
+
+<motion_formula>
+source: "Equation"
+target: "Équation"
+status: translated
+
+<motion_axes>
+source: "Axes"
+target: "Axes"
+status: translated
+
+<motion_function>
+source: "Function"
+target: "Fonction"
+status: translated
+
+<motion_plot>
+source: "Path"
+target: "Chemin"
+status: translated
+
+<motion_vector>
+source: "Vector"
+target: "Vecteur"
+status: translated
+
+<motion_circle>
+source: "Circle"
+target: "Cercle"
+status: translated
+
+<motion_matrix>
+source: "Matrix"
+target: "Matrice"
+status: translated
+
+<motion_array>
+source: "Array"
+target: "Tableau"
+status: translated
+
+<motion_fft>
+source: "FFT butterflies"
+target: "Papillons FFT"
+status: translated
+
+<motion_ray>
+source: "Ray tracing"
+target: "Lancer de rayons"
+status: translated
+
+<motion_voxels>
+source: "Voxel traversal"
+target: "Parcours des voxels"
+status: translated
+
+<motionParam_unit>
+source: "Pixels per unit"
+target: "Pixels par unité"
+status: translated
+
+<motionParam_grid>
+source: "Show grid"
+target: "Afficher la grille"
+status: translated
+
+<motionParam_fn>
+source: "Function"
+target: "Fonction"
+status: translated
+
+<motionParam_domain>
+source: "Domain"
+target: "Domaine"
+status: translated
+
+<motionParam_coefficients>
+source: "Coefficients (ascending)"
+target: "Coefficients (ordre croissant)"
+status: translated
+
+<motionParam_frequency>
+source: "Frequency factor"
+target: "Facteur de fréquence"
+status: translated
+
+<motionParam_amplitude>
+source: "Amplitude"
+target: "Amplitude"
+status: translated
+
+<motionParam_phase>
+source: "Phase (rad)"
+target: "Phase (rad)"
+status: translated
+
+<motionParam_values>
+source: "Values (JSON)"
+target: "Valeurs (JSON)"
+status: translated
+
+<motionParam_samples>
+source: "Samples (JSON)"
+target: "Échantillons (JSON)"
+status: translated
+
+<motionParam_origin>
+source: "Ray origin"
+target: "Origine du rayon"
+status: translated
+
+<motionParam_direction>
+source: "Direction"
+target: "Direction"
+status: translated
+
+<motionParam_spheres>
+source: "Spheres (JSON)"
+target: "Sphères (JSON)"
+status: translated
+
+<motionParam_bounces>
+source: "Max reflections"
+target: "Réflexions max."
+status: translated
+
+<motionChoice_sin>
+source: "Sine"
+target: "Sinus"
+status: translated
+
+<motionChoice_cos>
+source: "Cosine"
+target: "Cosinus"
+status: translated
+
+<motionChoice_exp>
+source: "Exponential"
+target: "Exponentielle"
+status: translated
+
+<motionChoice_polynomial>
+source: "Polynomial"
+target: "Polynôme"
+status: translated
+
+<pluginShot_math>
+source: "Sine and cosine curves on shared axes"
+target: "Courbes sinus et cosinus sur des axes communs"
+status: translated
+
+<pluginAbout_math>
+source: "Add axes and curves to a **motion scene**, or build a proof with equations, vectors and matrices. Animate progress in source time. Enable **3D Motion Extension** for ray reflections and voxel traversal."
+target: "Ajoutez des axes et des courbes à une **scène de mouvement**, ou créez une démonstration avec des équations, vecteurs et matrices. Animez la progression dans le temps source. Activez l’**Extension de mouvement 3D** pour les réflexions de rayons et le parcours des voxels."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Math and algorithms"
+target: "Mathématiques et algorithmes"
+status: translated
+
+<category>
+source: "Motion"
+target: "Mouvement"
+status: translated
+
+<group>
+source: "Production"
+target: "Production"
+status: translated
+
+<description>
+source: "Animate equations, graphs and algorithm steps"
+target: "Animez des équations, des graphiques et des étapes d’algorithmes"
+status: translated

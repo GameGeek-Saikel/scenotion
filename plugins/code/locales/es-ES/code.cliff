@@ -1,0 +1,240 @@
+CLIFF 1.2
+namespace: scenotion
+clan: code
+source-language: en-US
+target-language: es-ES
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginCodeSettings>
+source: "Select a code clip on the timeline to edit its properties in the inspector."
+target: "Selecciona un clip de código en la línea de tiempo para editar sus propiedades en el Inspector."
+status: translated
+
+<pluginShot_code>
+source: "Line highlighting in a code scene"
+target: "Resaltado de líneas en una escena de código"
+status: translated
+
+<pluginShot_code_inspector>
+source: "Code clip and scene parameters on the timeline"
+target: "Clip de código y parámetros de escena en la línea de tiempo"
+status: translated
+
+<pluginAbout_code>
+source: "Drag a preset from **Project media → Motion** to a video track. Select the clip to adjust its title in the **Inspector**. Disabling these presets leaves custom Motion Canvas TSX scenes available. Three.js scenes require the 3D extension."
+target: "Arrastra un preajuste desde **Medios del proyecto → Movimiento** a una pista de vídeo. Selecciona el clip para ajustar su título en el **Inspector**. Si desactivas estos preajustes, las escenas TSX personalizadas de Motion Canvas siguen disponibles. Las escenas Three.js requieren la extensión 3D."
+status: translated
+
+[Scenes]
+type: label
+
+<status__source>
+source: "SOURCE"
+target: "ORIGEN"
+status: translated
+
+<status__edited>
+source: "EDITED"
+target: "EDITADO"
+status: translated
+
+<status__before>
+source: "BEFORE"
+target: "ANTES"
+status: translated
+
+<status__after>
+source: "AFTER"
+target: "DESPUÉS"
+status: translated
+
+<codeWorkflow__index>
+source: "00 / CODE"
+target: "00 / CÓDIGO"
+status: translated
+
+<codeWorkflow__label>
+source: "CODE WORKFLOW"
+target: "FLUJO DE CÓDIGO"
+status: translated
+
+<codeWorkflow__title>
+source: "Code is a timeline."
+target: "El código es una línea de tiempo."
+status: translated
+
+<codeWorkflow__subtitle>
+source: "A generic code scene: syntax highlighting, line numbers, selection, a code transition and a code-bound callout."
+target: "Una escena de código genérica con resaltado de sintaxis, números de línea, selección, transición de código y una anotación vinculada al código."
+status: translated
+
+<codeWorkflow__footer>
+source: "scenotion / code-workflow"
+target: "scenotion / code-workflow"
+status: translated
+
+<codeWorkflow__annotation>
+source: "trim + fallback"
+target: "recorte + alternativa"
+status: translated
+
+<codeDiff__index>
+source: "01 / CODE"
+target: "01 / CÓDIGO"
+status: translated
+
+<codeDiff__label>
+source: "CODE DIFF"
+target: "DIFERENCIA DE CÓDIGO"
+status: translated
+
+<codeDiff__title>
+source: "Show the change."
+target: "Muestra el cambio."
+status: translated
+
+<codeDiff__subtitle>
+source: "Two synchronized code panes. The changed line is selected, while the rest of the code stays visible for comparison."
+target: "Dos paneles de código sincronizados. La línea modificada está seleccionada y el resto del código sigue visible para comparar."
+status: translated
+
+<codeDiff__footer>
+source: "scenotion / code-diff"
+target: "scenotion / code-diff"
+status: translated
+
+<codeScroll__index>
+source: "02 / CODE"
+target: "02 / CÓDIGO"
+status: translated
+
+<codeScroll__label>
+source: "CODE VIEWPORT"
+target: "VISTA DE CÓDIGO"
+status: translated
+
+<codeScroll__title>
+source: "Scroll the window."
+target: "Desplaza la ventana."
+status: translated
+
+<codeScroll__subtitle>
+source: "A long code file stays inside a fixed viewport while the gutter keeps the original line numbers."
+target: "Un archivo de código largo permanece en una vista fija mientras el margen conserva los números de línea originales."
+status: translated
+
+<codeScroll__footer>
+source: "scenotion / code-scroll"
+target: "scenotion / code-scroll"
+status: translated
+
+<codeTabs__index>
+source: "03 / CODE"
+target: "03 / CÓDIGO"
+status: translated
+
+<codeTabs__label>
+source: "FILE TABS"
+target: "PESTAÑAS DE ARCHIVO"
+status: translated
+
+<codeTabs__title>
+source: "Files are a timeline."
+target: "Los archivos son una línea de tiempo."
+status: translated
+
+<codeTabs__subtitle>
+source: "Switch files without losing continuity. Tabs lead with their own spring; code wipes on a separate track."
+target: "Cambia de archivo sin perder continuidad. Las pestañas avanzan con su propio resorte y el código se barre en una pista aparte."
+status: translated
+
+<codeTabs__footer>
+source: "scenotion / code-tabs"
+target: "scenotion / code-tabs"
+status: translated
+
+<codeAnnotations__index>
+source: "04 / CODE"
+target: "04 / CÓDIGO"
+status: translated
+
+<codeAnnotations__label>
+source: "ANNOTATIONS"
+target: "ANOTACIONES"
+status: translated
+
+<codeAnnotations__title>
+source: "Annotations follow the code."
+target: "Las anotaciones siguen al código."
+status: translated
+
+<codeAnnotations__subtitle>
+source: "Callout, error underline, bracket pair and line note all re-anchor after the edit."
+target: "La llamada, el subrayado de error, el par de corchetes y la nota de línea se vuelven a anclar tras la edición."
+status: translated
+
+<codeAnnotations__footer>
+source: "scenotion / code-annotations"
+target: "scenotion / code-annotations"
+status: translated
+
+<codeAnnotations__fallback>
+source: "fallback path"
+target: "ruta alternativa"
+status: translated
+
+<codeAnnotations__target>
+source: "target branch"
+target: "rama de destino"
+status: translated
+
+<codeTransitionDebug__index>
+source: "05 / CODE"
+target: "05 / CÓDIGO"
+status: translated
+
+<codeTransitionDebug__label>
+source: "/ TRANSITION DEBUG"
+target: "/ DEPURACIÓN DE TRANSICIÓN"
+status: translated
+
+<codeTransitionDebug__title>
+source: "Five transitions, one API."
+target: "Cinco transiciones, una API."
+status: translated
+
+<codeTransitionDebug__subtitle>
+source: "Fixed validation: snappy, smooth, cinematic, wipe and quick."
+target: "Validación fija: ágil, suave, cinematográfica, barrido y rápida."
+status: translated
+
+<codeTransitionDebug__footer>
+source: "scenotion / code-transition-debug"
+target: "scenotion / code-transition-debug"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Code demonstration presets"
+target: "Preajustes de demostración de código"
+status: translated
+
+<category>
+source: "Motion"
+target: "Movimiento"
+status: translated
+
+<group>
+source: "Production"
+target: "Producción"
+status: translated
+
+<description>
+source: "Seven presets for code highlighting, diffs, scrolling, file switching and annotations"
+target: "Siete preajustes para resaltar código, comparar cambios, desplazar, cambiar archivos y anotar"
+status: translated

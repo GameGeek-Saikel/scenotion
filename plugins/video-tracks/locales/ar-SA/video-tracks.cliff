@@ -1,0 +1,67 @@
+CLIFF 1.2
+namespace: scenotion
+clan: video-tracks
+source-language: en-US
+target-language: ar-SA
+format: mf2
+
+[Workspace]
+type: label
+
+<vtBus>
+source: "Video bus"
+target: "ناقل الفيديو"
+status: translated
+
+<vtAll>
+source: "All video tracks"
+target: "جميع مسارات الفيديو"
+status: translated
+
+<vtShared>
+source: "These settings apply to all languages. Clip settings stay intact."
+target: "تنطبق هذه الإعدادات على جميع اللغات. تظل إعدادات المقاطع كما هي."
+status: translated
+
+<vtReset>
+source: "Reset all transforms"
+target: "إعادة تعيين جميع التحويلات"
+status: translated
+
+<vtResetField>
+source: "Reset"
+target: "إعادة تعيين"
+status: translated
+
+<pluginShot_video_tracks>
+source: "Video track transforms in the Inspector"
+target: "تحويلات مسارات الفيديو في الفاحص"
+status: translated
+
+<pluginAbout_videoTracks>
+source: "Click **V1** or another video track header to set position, scale, rotation and opacity. Click empty track space to adjust the **video bus** after compositing. Changes apply across languages and leave captions in place. Enable the plugin again before exporting with saved transforms."
+target: "انقر على **V1** أو رأس مسار فيديو آخر لتعيين الموضع والمقياس والدوران والعتامة. انقر على مساحة فارغة في المسار لضبط **ناقل الفيديو** بعد التركيب. تسري التغييرات على جميع اللغات وتترك التسميات التوضيحية في مواضعها. أعد تمكين الملحق قبل التصدير باستخدام التحويلات المحفوظة."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Video track extensions"
+target: "امتدادات مسارات الفيديو"
+status: translated
+
+<category>
+source: "Video"
+target: "فيديو"
+status: translated
+
+<group>
+source: "Production"
+target: "الإنتاج"
+status: translated
+
+<description>
+source: "Reframe a whole track or the final composite"
+target: "إعادة تأطير مسار كامل أو التركيب النهائي"
+status: translated

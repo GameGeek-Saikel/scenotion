@@ -1,0 +1,28 @@
+{
+  "id": "scenotion.storyboard",
+  "name": "脚本与分镜",
+  "author": "Saikel-Orado-Liu",
+  "category": "视频",
+  "group": "创作工具",
+  "description": "把文稿拆成镜头，在时间尺上对照分镜",
+  "version": "1.0.0",
+  "api": "^1.0.0",
+  "entries": {
+    "editor": "src/editor.tsx"
+  },
+  "optional": {
+    "scenotion.appearance": "^1",
+    "scenotion.ui-locales": "^1"
+  },
+  "icon": "icon.svg",
+  "previews": [
+    "previews/storyboard.png",
+    "previews/storyboard-capture.png",
+    "previews/storyboard-marker.png",
+    "previews/storyboard-view.png"
+  ],
+  "builtin": {
+    "key": "storyboard",
+    "order": 12
+  }
+}

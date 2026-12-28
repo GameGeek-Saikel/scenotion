@@ -1,0 +1,24 @@
+{
+  "id": "scenotion.ui-locales",
+  "name": "界面语言",
+  "author": "Saikel-Orado-Liu",
+  "category": "界面",
+  "group": "本地化",
+  "description": "单独切换编辑器语言，为项目补充界面译文",
+  "version": "1.0.0",
+  "api": "^1.0.0",
+  "entries": {
+    "editor": "src/editor.ts"
+  },
+  "requires": {
+    "scenotion.cliff": "^1.0.0"
+  },
+  "icon": "icon.svg",
+  "previews": [
+    "previews/language.png"
+  ],
+  "builtin": {
+    "key": "ui",
+    "order": 7
+  }
+}

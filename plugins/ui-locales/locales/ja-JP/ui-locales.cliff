@@ -1,0 +1,52 @@
+CLIFF 1.2
+namespace: scenotion
+clan: ui-locales
+source-language: en-US
+target-language: ja-JP
+format: mf2
+
+[Workspace]
+type: label
+
+<lib_lang>
+source: "Interface language"
+target: "インターフェースの言語"
+status: translated
+
+<pluginShot_language>
+source: "Importing a project UI dictionary"
+target: "プロジェクトの UI 辞書をインポート"
+status: translated
+
+<pluginAbout_ui>
+source: "Choose the editor language in **Preferences → General**. Import a CLIFF dictionary under **Project UI translations** for this project. Missing labels fall back to Simplified Chinese. Captions and narration stay in their original languages."
+target: "**環境設定 → 一般** でエディターの言語を選択します。このプロジェクト用の CLIFF 辞書を **プロジェクト UI 翻訳** でインポートします。翻訳のないラベルには簡体字中国語が使用されます。字幕とナレーションは元の言語のままです。"
+status: translated
+
+<ps_uiLanguages>
+source: "Project UI translations"
+target: "プロジェクト UI 翻訳"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Interface languages"
+target: "インターフェースの言語"
+status: translated
+
+<category>
+source: "Interface"
+target: "インターフェース"
+status: translated
+
+<group>
+source: "Localization"
+target: "ローカライズ"
+status: translated
+
+<description>
+source: "Choose an editor language and import project UI translations"
+target: "エディターの言語を選択し、プロジェクト UI の翻訳をインポートします"
+status: translated

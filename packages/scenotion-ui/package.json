@@ -1,0 +1,32 @@
+{
+  "name": "@scenotion/ui",
+  "version": "1.0.0-rc.1",
+  "description": "Scenotion editor UI, forked from Motion Canvas UI",
+  "main": "dist/main.js",
+  "types": "dist/main.d.ts",
+  "author": "scenotion",
+  "license": "MIT",
+  "type": "module",
+  "files": [
+    "dist",
+    "LICENSE",
+    "LICENSE.scenotion",
+    "NOTICE.md"
+  ],
+  "scripts": {
+    "build": "vite build && node ../../node_modules/typescript/bin/tsc --noCheck --emitDeclarationOnly --noEmit false --outDir dist --rootDir src"
+  },
+  "peerDependencies": {
+    "@motion-canvas/core": "3.17.2",
+    "@preact/signals": "^2.12.0",
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "clsx": "^2.1.1",
+    "highlight.js": "^11.13.0",
+    "sass": "^2.3.0",
+    "source-map-js": "^1.3.0",
+    "vite": "^8.4.6",
+    "typescript": "^7.1.2"
+  }
+}

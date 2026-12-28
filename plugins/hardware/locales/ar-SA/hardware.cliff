@@ -1,0 +1,147 @@
+CLIFF 1.2
+namespace: scenotion
+clan: hardware
+source-language: en-US
+target-language: ar-SA
+format: mf2
+
+[Workspace]
+type: label
+
+<ps_resources>
+source: "System resources"
+target: "موارد النظام"
+status: translated
+
+<ps_gpuSelection>
+source: "GPU selection"
+target: "اختيار وحدة الرسومات"
+status: translated
+
+<ps_automatic>
+source: "Automatic"
+target: "تلقائي"
+status: translated
+
+<ps_adapter>
+source: "Graphics card"
+target: "بطاقة الرسومات"
+status: translated
+
+<ps_vram>
+source: "VRAM"
+target: "ذاكرة الرسومات"
+status: translated
+
+<ps_displayActive>
+source: "Display active"
+target: "العرض نشط"
+status: translated
+
+<ps_decoding>
+source: "Decoding"
+target: "فك الترميز"
+status: translated
+
+<ps_encoding>
+source: "Encoding"
+target: "الترميز"
+status: translated
+
+<ps_gpuHint>
+source: "Turn off automatic selection to pick GPUs. Each task uses one compatible card. Clear all selections to use the CPU."
+target: "أوقف الاختيار التلقائي لتحديد وحدات الرسومات. تستخدم كل مهمة بطاقة متوافقة واحدة. ألغِ جميع التحديدات لاستخدام المعالج."
+status: translated
+
+<ps_hardware>
+source: "Hardware (GPU)"
+target: "الأجهزة (GPU)"
+status: translated
+
+<ps_systemMemory>
+source: "System memory"
+target: "ذاكرة النظام"
+status: translated
+
+<ps_memoryPreset>
+source: "Preview cache budget"
+target: "حد ذاكرة المعاينة المؤقتة"
+status: translated
+
+<ps_cpuOnly>
+source: "No GPU selected. All stages use software codecs."
+target: "لم تُحدد وحدة رسومات. تستخدم جميع المراحل برامج الترميز البرمجية."
+status: translated
+
+<ps_decodeMode>
+source: "Decoding mode"
+target: "وضع فك الترميز"
+status: translated
+
+<ps_decodeScope>
+source: "Applies to import, proxy generation, timeline preview and export."
+target: "ينطبق على الاستيراد وإنشاء الملفات البديلة ومعاينة المخطط الزمني والتصدير."
+status: translated
+
+<ps_oldDecoders>
+source: "Previous per-stage settings"
+target: "الإعدادات السابقة لكل مرحلة"
+status: translated
+
+<ps_missingDevice>
+source: "Device unavailable"
+target: "الجهاز غير متاح"
+status: translated
+
+<ps_reselect>
+source: "Choose an available device that supports the selected format."
+target: "اختر جهازًا متاحًا يدعم التنسيق المحدد."
+status: translated
+
+<ps_noGpu>
+source: "No supported hardware codecs detected."
+target: "لم تُكتشف برامج ترميز عتادية مدعومة."
+status: translated
+
+<ps_ramHint>
+source: "Limits the memory used to cache preview frames. Editing clears the frame cache."
+target: "يحدّ الذاكرة المستخدمة لتخزين إطارات المعاينة مؤقتًا. يمسح التحرير ذاكرة الإطارات المؤقتة."
+status: translated
+
+<pluginShot_hardware>
+source: "Detected GPUs and hardware codec options"
+target: "وحدات الرسومات المكتشفة وخيارات الترميز العتادي"
+status: translated
+
+<pluginAbout_hardware>
+source: "Open **Preferences → Hardware and codecs** to check your GPUs and supported codecs. Choose how to process proxies, previews and exports. For demanding clips, use the timeline to pre-render frames ahead of the playhead."
+target: "افتح **التفضيلات → الأجهزة وبرامج الترميز** لفحص وحدات الرسومات والبرامج المدعومة. اختر طريقة معالجة الملفات البديلة والمعاينات والتصدير. للمقاطع الثقيلة، استخدم المخطط الزمني لتصيير الإطارات قبل رأس التشغيل مسبقًا."
+status: translated
+
+<pluginHardwareOff>
+source: "Hardware acceleration is disabled. Video processing uses the CPU."
+target: "تسريع الأجهزة معطل. تستخدم معالجة الفيديو المعالج."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Hardware acceleration"
+target: "تسريع الأجهزة"
+status: translated
+
+<category>
+source: "Media"
+target: "الوسائط"
+status: translated
+
+<group>
+source: "Media processing"
+target: "معالجة الوسائط"
+status: translated
+
+<description>
+source: "Choose GPUs for decoding, transcoding and export"
+target: "اختيار وحدات الرسومات لفك الترميز وتحويله والتصدير"
+status: translated

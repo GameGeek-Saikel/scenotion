@@ -1,0 +1,462 @@
+CLIFF 1.2
+namespace: scenotion
+clan: storyboard
+source-language: en-US
+target-language: ja-JP
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_storyboard>
+source: "Outline, shot notes and storyboard thumbnails"
+target: "構成、ショットメモ、絵コンテのサムネイル"
+status: translated
+
+<pluginShot_storyboard_capture>
+source: "Assigning a captured frame to a shot"
+target: "取得したフレームをショットに割り当て"
+status: translated
+
+<pluginShot_storyboard_marker>
+source: "Shot reference on the timeline ruler"
+target: "タイムラインルーラー上のショット参照"
+status: translated
+
+<pluginShot_storyboard_view>
+source: "Script panels in the View menu"
+target: "表示メニューの台本パネル"
+status: translated
+
+<sbScript>
+source: "Script"
+target: "台本"
+status: translated
+
+<pluginAbout_storyboard>
+source: "Open **Script** to outline a sequence and set each shot’s timing, dialogue and sound. Capture a frame in the viewer for the shot thumbnail. Pin a shot to the ruler and hover over its marker while editing. All languages share the same board."
+target: "**台本**を開いてシーケンスを構成し、各ショットのタイミング、台詞、音声を設定します。ビューアーでフレームを取得してサムネイルにします。ショットをルーラーに固定し、編集中にマーカーにポインターを合わせます。すべての言語で同じボードを共有します。"
+status: translated
+
+<sb_outline>
+source: "Outline"
+target: "構成"
+status: translated
+
+<sb_draft>
+source: "Draft"
+target: "下書き"
+status: translated
+
+<sb_music>
+source: "Music"
+target: "音楽"
+status: translated
+
+<sb_hint_outline>
+source: "What should the audience take away?\n\nSketch the opening, turning points and ending. Separate beats with a blank line to turn them into shots."
+target: "観客に何を伝えたいですか？\n\n冒頭、転換点、結末を描きます。空行で区切ると各部分をショットにできます。"
+status: translated
+
+<sb_hint_draft>
+source: "Start writing here…\n\nSelect a passage to turn it into shots, or separate paragraphs with a blank line."
+target: "ここに書き始めます…\n\n範囲を選択してショットにするか、段落を空行で区切ります。"
+status: translated
+
+<sb_hint_music>
+source: "Describe the rhythm, instrumentation or a cue for a cut. You can link audio before writing the script."
+target: "リズム、楽器構成、カットの合図を記述します。台本を書く前に音声をリンクできます。"
+status: translated
+
+<sb_hint_scene>
+source: "Scene or location"
+target: "シーンまたは場所"
+status: translated
+
+<sb_hint_visual>
+source: "What is in frame? Describe action, framing and camera movement."
+target: "画面に何が映りますか？動作、構図、カメラの動きを記述します。"
+status: translated
+
+<sb_hint_dialogue>
+source: "Voice-over, dialogue or on-screen text"
+target: "ナレーション、台詞、画面テキスト"
+status: translated
+
+<sb_hint_sound>
+source: "Ambience, effects or music cues"
+target: "環境音、効果音、音楽キュー"
+status: translated
+
+<sb_visual>
+source: "Picture & camera"
+target: "映像とカメラ"
+status: translated
+
+<sb_dialogue>
+source: "Dialogue & narration"
+target: "台詞とナレーション"
+status: translated
+
+<sb_sound>
+source: "Sound"
+target: "音声"
+status: translated
+
+<sbImages>
+source: "Shot images"
+target: "ショット画像"
+status: translated
+
+<sbImportImages>
+source: "Add images"
+target: "画像を追加"
+status: translated
+
+<sbImageDrop>
+source: "Drop images or paste a screenshot"
+target: "画像をドロップまたはスクリーンショットを貼り付け"
+status: translated
+
+<sbImageHint>
+source: "PNG, JPEG or WebP · Up to 20 MiB each · Paste with Ctrl+V"
+target: "PNG、JPEG、WebP · 各 20 MiB まで · Ctrl+V で貼り付け"
+status: translated
+
+<sbImageFormat>
+source: "Use a valid PNG, JPEG or WebP image up to 40 megapixels."
+target: "4,000 万画素以下の有効な PNG、JPEG、WebP 画像を使用してください。"
+status: translated
+
+<sbImageSize>
+source: "Select a nonempty image up to 20 MiB."
+target: "サイズが 0 バイトを超え、20 MiB 以下の画像を選択してください。"
+status: translated
+
+<sbImageLimit>
+source: "A shot can have up to 64 images."
+target: "1 ショットに最大 64 枚の画像を追加できます。"
+status: translated
+
+<sbImageBusy>
+source: "Finish saving before adding images."
+target: "保存が完了してから画像を追加してください。"
+status: translated
+
+<sbEnlarge>
+source: "View full image"
+target: "画像全体を表示"
+status: translated
+
+<sbPreviousImage>
+source: "Previous image"
+target: "前の画像"
+status: translated
+
+<sbNextImage>
+source: "Next image"
+target: "次の画像"
+status: translated
+
+<sbCover>
+source: "Cover"
+target: "カバー"
+status: translated
+
+<sbMakeCover>
+source: "Set as cover"
+target: "カバーに設定"
+status: translated
+
+<sbDetachImage>
+source: "Unlink this image"
+target: "画像のリンクを解除"
+status: translated
+
+<sbCapture>
+source: "Capture a storyboard frame"
+target: "絵コンテのフレームを取得"
+status: translated
+
+<sbFrame>
+source: "Preview frame"
+target: "フレームをプレビュー"
+status: translated
+
+<sbDestination>
+source: "Target shot"
+target: "対象ショット"
+status: translated
+
+<sbAttach>
+source: "Add to shot"
+target: "ショットに追加"
+status: translated
+
+<sbCaptured>
+source: "Frame added"
+target: "フレームを追加しました"
+status: translated
+
+<sbFrameError>
+source: "Wait for the preview to load and try again."
+target: "プレビューの読み込み後に再試行してください。"
+status: translated
+
+<sb_picture>
+source: "Link video"
+target: "動画をリンク"
+status: translated
+
+<sb_audio>
+source: "Link audio"
+target: "音声をリンク"
+status: translated
+
+<sb_soundtrack>
+source: "Choose music from project media"
+target: "プロジェクトメディアから音楽を選択"
+status: translated
+
+<sbBlank>
+source: "Untitled shot"
+target: "無題のショット"
+status: translated
+
+<sbFirst>
+source: "Plan your first shot"
+target: "最初のショットを計画"
+status: translated
+
+<sbIntro>
+source: "Add a shot or split a passage from the script."
+target: "ショットを追加するか台本の一節を分割します。"
+status: translated
+
+<sbWriting>
+source: "Writing"
+target: "執筆"
+status: translated
+
+<sbShot>
+source: "Shot"
+target: "ショット"
+status: translated
+
+<sbBoard>
+source: "Storyboard"
+target: "絵コンテ"
+status: translated
+
+<sbDuration>
+source: "Duration"
+target: "デュレーション"
+status: translated
+
+<sbAdd>
+source: "Add shot"
+target: "ショットを追加"
+status: translated
+
+<sbSplit>
+source: "Create shots"
+target: "ショットを作成"
+status: translated
+
+<sbSplitHint>
+source: "Use the selection or the full text. Blank lines separate shots. The original stays intact."
+target: "選択範囲または全文を使います。空行でショットを区切ります。元のテキストは保持されます。"
+status: translated
+
+<sbChars>
+source: "characters"
+target: "文字"
+status: translated
+
+<sbExpand>
+source: "Expand writing area"
+target: "入力領域を拡大"
+status: translated
+
+<sbCollapse>
+source: "Show storyboard"
+target: "絵コンテを表示"
+status: translated
+
+<sbUp>
+source: "Move shot up"
+target: "ショットを上へ移動"
+status: translated
+
+<sbDown>
+source: "Move shot down"
+target: "ショットを下へ移動"
+status: translated
+
+<sbDuplicate>
+source: "Duplicate shot"
+target: "ショットを複製"
+status: translated
+
+<sbRemove>
+source: "Remove shot"
+target: "ショットを削除"
+status: translated
+
+<sbRemoveHint>
+source: "Remove this shot and its pin?"
+target: "このショットと固定マーカーを削除しますか？"
+status: translated
+
+<sbMarkerGroup>
+source: "Overlapping markers. Hover or use the left and right arrow keys to preview."
+target: "マーカーが重なっています。ポインターを合わせるか左右の矢印キーでプレビューします。"
+status: translated
+
+<sbReference>
+source: "Script references"
+target: "台本の参照"
+status: translated
+
+<sbOpen>
+source: "Open in Script"
+target: "台本で開く"
+status: translated
+
+<sbPinText>
+source: "Pin this document at the playhead"
+target: "再生ヘッド位置に文書を固定"
+status: translated
+
+<sbUnpin>
+source: "Remove reference"
+target: "参照を削除"
+status: translated
+
+<sbMarkAll>
+source: "Pin all shots"
+target: "すべてのショットを固定"
+status: translated
+
+<sbMarkAllHint>
+source: "Pin unmarked shots at their planned starts. Keep existing pins."
+target: "未固定のショットを予定開始位置に固定します。既存の固定は維持します。"
+status: translated
+
+<sbClearMarks>
+source: "Unpin all shots"
+target: "すべてのショットの固定を解除"
+status: translated
+
+<sbClearHint>
+source: "Remove shot references only. Keep the script and regular markers."
+target: "ショット参照のみ削除します。台本と通常のマーカーは保持します。"
+status: translated
+
+<sbAuto>
+source: "Follow timing"
+target: "タイミングに追従"
+status: translated
+
+<sbAutoHint>
+source: "Pin at the planned start. The pin moves as you reorder shots or change durations. Click again to unpin."
+target: "予定開始位置に固定します。順序や長さを変えると固定位置も移動します。再クリックで解除します。"
+status: translated
+
+<sbAtPlayhead>
+source: "At playhead"
+target: "再生ヘッド位置"
+status: translated
+
+<sbPinHint>
+source: "Pin at the current playhead time, independent of shot order. Click again to unpin."
+target: "ショット順序に関係なく現在の再生ヘッド時刻に固定します。再クリックで解除します。"
+status: translated
+
+<sbLocate>
+source: "View on video ruler"
+target: "動画ルーラーで表示"
+status: translated
+
+<sbPlace>
+source: "Add to audio track at playhead"
+target: "再生ヘッド位置で音声トラックに追加"
+status: translated
+
+<sbPlaced>
+source: "Added to audio track"
+target: "音声トラックに追加済み"
+status: translated
+
+<sbLimit>
+source: "Use up to 2,000 shots, 50,000 characters per shot field and 24 hours in total."
+target: "最大 2,000 ショット、各フィールド 50,000 文字、合計 24 時間までです。"
+status: translated
+
+<sbTooLong>
+source: "This change exceeds the character limit"
+target: "文字数制限を超えています"
+status: translated
+
+<sbConflict>
+source: "The storyboard changed elsewhere. Copy your draft before loading the current version."
+target: "絵コンテが別の場所で変更されました。現行版を読み込む前に下書きをコピーしてください。"
+status: translated
+
+<sbSaved>
+source: "Saved to project"
+target: "プロジェクトに保存済み"
+status: translated
+
+<sbSaving>
+source: "Saving…"
+target: "保存中…"
+status: translated
+
+<sbUnsaved>
+source: "Unsaved changes"
+target: "未保存の変更"
+status: translated
+
+<sbRetry>
+source: "Retry"
+target: "再試行"
+status: translated
+
+<sbDiscard>
+source: "Load saved version"
+target: "保存済みバージョンを読み込む"
+status: translated
+
+<sbDiscardHint>
+source: "Discard unsaved script changes and load the saved version?"
+target: "未保存の台本変更を破棄して保存済み版を読み込みますか？"
+status: translated
+
+<sbBoardEmpty>
+source: "Shots appear here in order"
+target: "ショットが順番に表示されます"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Script and storyboard"
+target: "台本と絵コンテ"
+status: translated
+
+<category>
+source: "Video"
+target: "ビデオ"
+status: translated
+
+<group>
+source: "Production"
+target: "制作"
+status: translated
+
+<description>
+source: "Turn a script into shots and reference them while editing"
+target: "台本をショットに変換し、編集中に参照"
+status: translated

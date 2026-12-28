@@ -1,0 +1,13 @@
+CLIFF 1.2
+namespace: scenotion
+clan: video
+source-language: zh-CN
+target-language: en-US
+
+[Scenes]
+type: label
+
+<codeWorkflow__title>
+source: "代码就是时间轴。"
+target: "Code is a timeline."
+status: final

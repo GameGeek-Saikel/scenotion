@@ -1,0 +1,351 @@
+.sn-tooltip {
+  position: fixed;
+  inset: auto;
+  margin: 0;
+  box-sizing: border-box;
+  width: max-content;
+  max-width: min(330px, calc(100vw - 16px));
+  padding: 8px 11px;
+  border-radius: 6px;
+  background: var(--surface, #25282e);
+  color: var(--text, #f3f5f9);
+  border: 1px solid var(--outline, #3a3e47);
+  font:
+    400 12px/1.6 "Segoe UI",
+    "Microsoft YaHei",
+    sans-serif;
+  box-shadow: 0 5px 18px #0003;
+  pointer-events: none;
+  white-space: pre-line;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.sn dialog.sn-preferences {
+  --pref-pad: 28px;
+  font-family: "Segoe UI", "Microsoft YaHei UI", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+  width: min(668px, 95vw);
+  height: min(652px, 94dvh);
+  max-height: none;
+  border: 1px solid var(--outline);
+  border-radius: 13px;
+  background: var(--panel);
+  color: var(--text);
+  box-shadow: 0 22px 80px #0006;
+  padding: 0;
+  overflow: hidden;
+  font-size: 13px;
+}
+.sn dialog.sn-preferences[open] {
+  display: grid;
+  grid-template-rows: auto auto minmax(0, 1fr);
+}
+.sn .sn-preferences > header {
+  padding: 16px calc(var(--pref-pad) - 6px) 6px var(--pref-pad);
+}
+.sn .sn-preferences h2 {
+  font-size: 17px;
+  font-weight: 600;
+}
+.sn .sn-preferences h2 svg {
+  color: var(--accent);
+  width: 20px;
+  height: 20px;
+}
+.sn .pref-tabs {
+  display: flex;
+  gap: clamp(10px, 3vw, 24px);
+  overflow-x: auto;
+  padding-inline: var(--pref-pad);
+  border-bottom: 1px solid var(--line);
+}
+.sn .pref-tabs button {
+  position: relative;
+  flex: none;
+  padding: 10px 2px 13px;
+  background: none;
+  border: 0;
+  font-weight: 500;
+  color: var(--muted);
+  transition: none;
+}
+.sn .pref-tabs button:hover:not(:disabled) {
+  background: transparent;
+  color: var(--text);
+}
+.sn .pref-tabs button[aria-pressed="true"],
+.sn .pref-tabs button[aria-pressed="true"]:hover:not(:disabled) {
+  color: var(--accent);
+  font-weight: 600;
+}
+.sn .pref-tabs button[aria-pressed="true"]::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -1px;
+  height: 2px;
+  background: var(--accent);
+}
+.sn .sn-preferences form {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  min-height: 0;
+}
+.sn .pref-body {
+  overflow: auto;
+  padding: 18px var(--pref-pad);
+  overscroll-behavior: contain;
+}
+.sn .pref-fields,
+.sn.workspace .project-options section.ps-codecs {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  font-size: 13px;
+}
+.sn .pref-body .ps-codecs {
+  gap: 10px;
+}
+.sn.workspace .project-options section.ps-codecs {
+  max-height: min(630px, 69dvh);
+  padding-block: 18px;
+  overflow: auto;
+}
+.sn .pref-fields h3,
+.sn.workspace .project-options .ps-codecs h3 {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+  min-height: 28px;
+  margin: 0;
+}
+.sn .pref-fields h3:not(:first-child),
+.sn.workspace .project-options .ps-codecs h3:not(:first-child) {
+  border-top: 1px solid var(--line);
+  margin-top: 8px;
+  padding-top: 18px;
+}
+.sn .pref-fields h3 svg {
+  width: 17px;
+  height: 17px;
+  color: var(--muted);
+}
+.sn .pref-fields .pref-rescan {
+  padding: 4px 10px;
+  font-size: 12px;
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid var(--outline);
+  border-radius: 6px;
+}
+.sn .pref-fields .pref-rescan svg {
+  width: 14px;
+  height: 14px;
+}
+.sn .pref-fields > label,
+.sn.workspace .project-options .ps-codecs > label {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  align-items: center;
+  gap: 16px;
+  color: color-mix(in srgb, var(--text) 74%, var(--muted));
+  line-height: 1.45;
+  min-width: 0;
+}
+.sn .pref-fields > label > input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  margin: 0;
+  justify-self: start;
+  accent-color: var(--accent);
+}
+.sn .pref-ai-settings { line-height: 1.6; }
+.sn .pref-ai-settings h3 { font-size: 14px; }
+.sn .pref-ai-settings p { color: var(--muted); margin: 10px 0; }
+.sn .pref-ai-settings .pm-field { display: flex; align-items: center; gap: 10px; }
+.sn .pref-ai-settings .pm-field :is(select, input) {
+  min-width: 0;
+  height: 34px;
+  padding: 4px 10px;
+  color: var(--text);
+  border: 1px solid var(--outline);
+  border-radius: 6px;
+  background: var(--surface);
+}
+.sn .pref-appearance { gap: 0; }
+.sn .pref-appearance > label { padding-block: 7px; }
+.sn .pref-appearance > label + label { border-top: 1px solid var(--line); }
+.sn .pref-fields > label > :is(select, input:not([type="checkbox"]), button),
+.sn.workspace .project-options .ps-codecs select {
+  min-width: 0;
+  height: 34px;
+  width: 100%;
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--text);
+  border: 1px solid var(--outline);
+  border-radius: 6px;
+  padding: 4px 11px;
+  background-color: var(--surface);
+}
+.sn .pref-fields > label > :is(select, input, button):hover:not(:disabled) {
+  border-color: var(--muted);
+}
+.sn .pref-fields :is(input, select, button):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.sn .pref-fields select:disabled {
+  opacity: 0.55;
+}
+.sn .pref-fields .pref-folder {
+  justify-content: flex-start;
+  gap: 9px;
+}
+.sn .pref-folder span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.sn .pref-folder svg {
+  color: var(--muted);
+  width: 16px;
+}
+.sn .ps-gpus {
+  display: grid;
+  gap: 9px;
+  min-width: 0;
+}
+.sn .pref-gpu-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 26px;
+}
+.sn .pref-gpu-title .pref-auto,
+.sn.workspace .project-options .pref-gpu-title .pref-auto {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  flex: none;
+  cursor: pointer;
+}
+.sn .pref-gpu-title input[name="automaticGpu"],
+.sn.workspace .project-options .pref-gpu-title input[name="automaticGpu"] {
+  appearance: none;
+  position: relative;
+  width: 30px;
+  height: 17px;
+  margin: 0;
+  padding: 0;
+  border-radius: 100px;
+  background: var(--outline);
+  border: none;
+  cursor: pointer;
+}
+.sn .pref-gpu-title input[name="automaticGpu"]::before {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--text);
+}
+.sn .pref-gpu-title .pref-auto input[name="automaticGpu"]:checked,
+.sn.workspace .project-options .pref-gpu-title input[name="automaticGpu"]:checked {
+  background: var(--accent);
+}
+.sn .pref-auto input[name="automaticGpu"]:checked::before {
+  transform: translateX(13px);
+  background: var(--panel);
+}
+.sn .pref-auto input:disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+.sn .pref-adapters {
+  overflow: auto;
+  border-radius: 7px;
+  border: 1px solid var(--line);
+}
+.sn .pref-adapters table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  text-align: start;
+}
+.sn .pref-adapters :is(th, td) {
+  padding: 8px 12px;
+  line-height: 1.5;
+}
+.sn .pref-adapters th {
+  font-weight: 500;
+  text-align: start;
+  white-space: nowrap;
+  color: var(--muted);
+  background: var(--surface);
+}
+.sn .pref-adapters td {
+  border-top: 1px solid var(--line);
+  background: var(--lane);
+  padding-block: 11px;
+}
+.sn .pref-adapters td:first-child {
+  width: 43%;
+  overflow-wrap: anywhere;
+}
+.sn .pref-adapters td:nth-child(2) {
+  white-space: nowrap;
+}
+.sn .pref-adapters td label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+}
+.sn .pref-adapters input {
+  margin: 0;
+  flex: none;
+}
+.sn .pref-adapters .ps-inactive {
+  color: var(--muted);
+}
+.sn .pref-body [role="alert"],
+.sn.workspace .project-options .ps-codecs [role="alert"] {
+  color: var(--red);
+}
+.sn .sn-preferences footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  border-top: 1px solid var(--line);
+  padding: 15px var(--pref-pad);
+  gap: 10px;
+}
+.sn .sn-preferences footer button {
+  min-width: 78px;
+  border-radius: 6px;
+}
+@media (max-width: 540px) {
+  .sn dialog.sn-preferences {
+    --pref-pad: 16px;
+  }
+  .sn .pref-fields > label {
+    gap: 8px;
+  }
+  .sn .pref-adapters :is(th, td) {
+    padding: 7px;
+  }
+  .sn .pref-adapters td:first-child {
+    min-width: 135px;
+  }
+}
+
+.sn .cliff-import { display: grid; gap: 10px; margin-top: 16px; }
+.sn .cliff-import p { color: var(--muted); overflow-wrap: anywhere; }
+.sn .cliff-import [role=status] { color: var(--text); }
+.sn .cliff-params summary { cursor: pointer; }
+.sn .cliff-params textarea { box-sizing: border-box; width: 100%; resize: vertical; font-family: monospace; }

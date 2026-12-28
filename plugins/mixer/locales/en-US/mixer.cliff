@@ -1,0 +1,632 @@
+CLIFF 1.2
+namespace: scenotion
+clan: mixer
+source-language: en-US
+target-language: en-US
+format: mf2
+
+[Workspace]
+type: label
+
+<mx_mixer>
+source: "Mixer"
+target: "Mixer"
+status: final
+
+<mx_bus>
+source: "Master"
+target: "Master"
+status: final
+
+<mx_monitor>
+source: "Monitor processed mic · Use headphones to prevent feedback"
+target: "Monitor processed mic · Use headphones to prevent feedback"
+status: final
+
+<mx_momentary>
+source: "Momentary"
+target: "Momentary"
+status: final
+
+<mx_short>
+source: "Short-term"
+target: "Short-term"
+status: final
+
+<mx_integrated>
+source: "Integrated"
+target: "Integrated"
+status: final
+
+<mx_resetMeter>
+source: "Reset meters"
+target: "Reset meters"
+status: final
+
+<mx_ess>
+source: "Ess reduction"
+target: "Ess reduction"
+status: final
+
+<mx_gr>
+source: "Gain reduction"
+target: "Gain reduction"
+status: final
+
+<mx_deEss>
+source: "De-esser"
+target: "De-esser"
+status: final
+
+<mx_dynamics>
+source: "Dynamics"
+target: "Dynamics"
+status: final
+
+<mx_eq>
+source: "EQ"
+target: "EQ"
+status: final
+
+<mx_pan>
+source: "Pan"
+target: "Pan"
+status: final
+
+<mx_normalize>
+source: "Normalize"
+target: "Normalize"
+status: final
+
+<mx_listen>
+source: "Listen to sibilance"
+target: "Listen to sibilance"
+status: final
+
+<mx_gate>
+source: "Gate"
+target: "Gate"
+status: final
+
+<mx_compressor>
+source: "Compressor"
+target: "Compressor"
+status: final
+
+<mx_limiter>
+source: "Limiter"
+target: "Limiter"
+status: final
+
+<mx_trim>
+source: "Gain"
+target: "Gain"
+status: final
+
+<mx_frequency>
+source: "Frequency"
+target: "Frequency"
+status: final
+
+<mx_amount>
+source: "Amount"
+target: "Amount"
+status: final
+
+<mx_range>
+source: "Band"
+target: "Band"
+status: final
+
+<mx_narrow>
+source: "Narrow"
+target: "Narrow"
+status: final
+
+<mx_wide>
+source: "Wide"
+target: "Wide"
+status: final
+
+<mx_high>
+source: "High pass"
+target: "High pass"
+status: final
+
+<mx_response>
+source: "Response"
+target: "Response"
+status: final
+
+<mx_slow>
+source: "Slow"
+target: "Slow"
+status: final
+
+<mx_medium>
+source: "Medium"
+target: "Medium"
+status: final
+
+<mx_fast>
+source: "Fast"
+target: "Fast"
+status: final
+
+<mx_threshold>
+source: "Threshold"
+target: "Threshold"
+status: final
+
+<mx_ratio>
+source: "Ratio"
+target: "Ratio"
+status: final
+
+<mx_attack>
+source: "Attack"
+target: "Attack"
+status: final
+
+<mx_release>
+source: "Release"
+target: "Release"
+status: final
+
+<mx_hold>
+source: "Hold"
+target: "Hold"
+status: final
+
+<mx_knee>
+source: "Knee"
+target: "Knee"
+status: final
+
+<mx_dry>
+source: "Dry mix"
+target: "Dry mix"
+status: final
+
+<mx_makeup>
+source: "Makeup"
+target: "Makeup"
+status: final
+
+<mx_floor>
+source: "Gate threshold"
+target: "Gate threshold"
+status: final
+
+<mx_ceiling>
+source: "Ceiling"
+target: "Ceiling"
+status: final
+
+<mx_mono>
+source: "Panning requires stereo output. Switch to stereo in project settings."
+target: "Panning requires stereo output. Switch to stereo in project settings."
+status: final
+
+<mx_depth>
+source: "Depth"
+target: "Depth"
+status: final
+
+<mx_width>
+source: "Width"
+target: "Width"
+status: final
+
+<mx_rotation>
+source: "Rotation"
+target: "Rotation"
+status: final
+
+<mx_stereo>
+source: "Drag the dot. Depth uses stereo distance attenuation."
+target: "Drag the dot. Depth uses stereo distance attenuation."
+status: final
+
+<mx_adaptive>
+source: "Smoothly correct recent loudness by up to ±12 dB."
+target: "Smoothly correct recent loudness by up to ±12 dB."
+status: final
+
+<mx_name>
+source: "Global preset name"
+target: "Global preset name"
+status: final
+
+<mx_replace>
+source: "Replace this global preset? Existing tracks will keep their settings."
+target: "Replace this global preset? Existing tracks will keep their settings."
+status: final
+
+<mx_saved>
+source: "Saved to the global library"
+target: "Saved to the global library"
+status: final
+
+<mx_vo>
+source: "Speech preset"
+target: "Speech preset"
+status: final
+
+<mx_loudness>
+source: "Loudness statistics"
+target: "Loudness statistics"
+status: final
+
+<mx_solo>
+source: "Solo · Monitor only"
+target: "Solo · Monitor only"
+status: final
+
+<mx_chain>
+source: "Effect presets"
+target: "Effect presets"
+status: final
+
+<mx_library>
+source: "Load global preset"
+target: "Load global preset"
+status: final
+
+<mx_saveAs>
+source: "Save preset"
+target: "Save preset"
+status: final
+
+<mx_applied>
+source: "Applied"
+target: "Applied"
+status: final
+
+<mx_enableEffects>
+source: "Enable effects"
+target: "Enable effects"
+status: final
+
+<mx_disableEffects>
+source: "Disable effects"
+target: "Disable effects"
+status: final
+
+<mx_enableEffect>
+source: "Enable effect"
+target: "Enable effect"
+status: final
+
+<mx_disableEffect>
+source: "Disable effect"
+target: "Disable effect"
+status: final
+
+<mx_effectDisabled>
+source: "Disabled"
+target: "Disabled"
+status: final
+
+<mx_reset>
+source: "Reset parameters"
+target: "Reset parameters"
+status: final
+
+<ps_loudness>
+source: "Audio & loudness"
+target: "Audio & loudness"
+status: final
+
+<ps_standard>
+source: "Loudness standard"
+target: "Loudness standard"
+status: final
+
+<ps_target>
+source: "Target loudness (LUFS)"
+target: "Target loudness (LUFS)"
+status: final
+
+<ps_targetRange>
+source: "Enter a target loudness between −40 and −5 LUFS."
+target: "Enter a target loudness between −40 and −5 LUFS."
+status: final
+
+<ps_audioNote>
+source: "Set the target loudness independently of the measurement standard. Enable normalization in the mixer."
+target: "Set the target loudness independently of the measurement standard. Enable normalization in the mixer."
+status: final
+
+<mx_dynamic>
+source: "Dynamic EQ · Δ sets the maximum cut in dB. Set to 0 to disable. T sets the threshold in dB."
+target: "Dynamic EQ · Δ sets the maximum cut in dB. Set to 0 to disable. T sets the threshold in dB."
+status: final
+
+<mx_volume>
+source: "Volume"
+target: "Volume"
+status: final
+
+<mx_retry>
+source: "Retry"
+target: "Retry"
+status: final
+
+<mx_restoreEdit>
+source: "Revert edits"
+target: "Revert edits"
+status: final
+
+<mx_detachEdit>
+source: "Open effect in a separate window"
+target: "Open effect in a separate window"
+status: final
+
+<mx_popupBlocked>
+source: "Allow pop-ups for this site to open a separate effect window."
+target: "Allow pop-ups for this site to open a separate effect window."
+status: final
+
+<mx_add>
+source: "Add effect"
+target: "Add effect"
+status: final
+
+<mx_builtin>
+source: "Built-in effects"
+target: "Built-in effects"
+status: final
+
+<mx_savedPresets>
+source: "Saved presets"
+target: "Saved presets"
+status: final
+
+<mx_deEssDescription>
+source: "Soften harsh S and SH sounds in speech."
+target: "Soften harsh S and SH sounds in speech."
+status: final
+
+<mx_dynamicsDescription>
+source: "Tame loud peaks and reduce background noise."
+target: "Tame loud peaks and reduce background noise."
+status: final
+
+<mx_eqDescription>
+source: "Boost or cut frequency ranges to shape the tone."
+target: "Boost or cut frequency ranges to shape the tone."
+status: final
+
+<mx_panDescription>
+source: "Position sound and adjust stereo width."
+target: "Position sound and adjust stereo width."
+status: final
+
+<mx_normalizeDescription>
+source: "Smoothly adjust loudness toward the project target."
+target: "Smoothly adjust loudness toward the project target."
+status: final
+
+<mx_remove>
+source: "Remove effect"
+target: "Remove effect"
+status: final
+
+<mx_reorder>
+source: "Drag or use arrow keys to reorder"
+target: "Drag or use arrow keys to reorder"
+status: final
+
+<mx_list>
+source: "Effects"
+target: "Effects"
+status: final
+
+<mx_expander>
+source: "Expander"
+target: "Expander"
+status: final
+
+<mx_gateRange>
+source: "Range"
+target: "Range"
+status: final
+
+<mx_gateRatio>
+source: "Ratio"
+target: "Ratio"
+status: final
+
+<mx_gateAttack>
+source: "Attack"
+target: "Attack"
+status: final
+
+<mx_gateHold>
+source: "Hold"
+target: "Hold"
+status: final
+
+<mx_gateRelease>
+source: "Release"
+target: "Release"
+status: final
+
+<mx_limitAttack>
+source: "Attack"
+target: "Attack"
+status: final
+
+<mx_limitHold>
+source: "Hold"
+target: "Hold"
+status: final
+
+<mx_limitRelease>
+source: "Release"
+target: "Release"
+status: final
+
+<mx_input>
+source: "Input"
+target: "Input"
+status: final
+
+<mx_output>
+source: "Output"
+target: "Output"
+status: final
+
+<mx_spread>
+source: "Spread"
+target: "Spread"
+status: final
+
+<mx_extend>
+source: "Extension"
+target: "Extension"
+status: final
+
+<mx_gain>
+source: "Gain"
+target: "Gain"
+status: final
+
+<mx_quality>
+source: "Quality factor"
+target: "Quality factor"
+status: final
+
+<mx_lr>
+source: "Left / right"
+target: "Left / right"
+status: final
+
+<mx_region>
+source: "Frequency range"
+target: "Frequency range"
+status: final
+
+<mx_ab>
+source: "Copy A to B"
+target: "Copy A to B"
+status: final
+
+<mx_key>
+source: "Sidechain"
+target: "Sidechain"
+status: final
+
+<mx_keyListen>
+source: "Listen"
+target: "Listen"
+status: final
+
+<mx_internal>
+source: "Internal"
+target: "Internal"
+status: final
+
+<mx_peak>
+source: "Bell"
+target: "Bell"
+status: final
+
+<mx_lowShelf>
+source: "Low shelf"
+target: "Low shelf"
+status: final
+
+<mx_highShelf>
+source: "High shelf"
+target: "High shelf"
+status: final
+
+<mx_highPass>
+source: "High pass"
+target: "High pass"
+status: final
+
+<mx_lowPass>
+source: "Low pass"
+target: "Low pass"
+status: final
+
+<mx_eqType>
+source: "EQ type"
+target: "EQ type"
+status: final
+
+<mx_digital>
+source: "Digital"
+target: "Digital"
+status: final
+
+<mx_ssl4k>
+source: "SSL 4K"
+target: "SSL 4K"
+status: final
+
+<mx_nevev>
+source: "Neve V"
+target: "Neve V"
+status: final
+
+<mx_focusrite>
+source: "Focusrite"
+target: "Focusrite"
+status: final
+
+<mx_variable>
+source: "Proportional Q"
+target: "Proportional Q"
+status: final
+
+<mx_fixed>
+source: "Constant Q"
+target: "Constant Q"
+status: final
+
+<mx_perspective>
+source: "Perspective view (stereo output)"
+target: "Perspective view (stereo output)"
+status: final
+
+<pluginShot_equalizer>
+source: "Six-band equalizer and frequency response"
+target: "Six-band equalizer and frequency response"
+status: final
+
+<pluginShot_mixer>
+source: "Track levels and effects during playback"
+target: "Track levels and effects during playback"
+status: final
+
+<pluginAbout_audio>
+source: "Click an **audio track header** to open the mixer. Solo a track, set gain and pan, then bypass the EQ or dynamics processor to compare the result. Set the project target under **Audio & loudness**."
+target: "Click an **audio track header** to open the mixer. Solo a track, set gain and pan, then bypass the EQ or dynamics processor to compare the result. Set the project target under **Audio & loudness**."
+status: final
+
+[Manifest]
+type: label
+
+<name>
+source: "Audio track extensions"
+target: "Audio track extensions"
+status: final
+
+<category>
+source: "Audio"
+target: "Audio"
+status: final
+
+<group>
+source: "Production"
+target: "Production"
+status: final
+
+<description>
+source: "Balance voice, source audio and music while watching levels"
+target: "Balance voice, source audio and music while watching levels"
+status: final

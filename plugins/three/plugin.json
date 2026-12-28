@@ -1,0 +1,25 @@
+{
+  "id": "scenotion.three",
+  "name": "三维动效扩展",
+  "author": "Saikel-Orado-Liu",
+  "category": "动效",
+  "group": "创作工具",
+  "description": "用 Three.js 编排模型、灯光和镜头运动",
+  "version": "1.0.0",
+  "api": "^1.0.0",
+  "entries": {
+    "render": "src/render.ts"
+  },
+  "optional": {
+    "scenotion.ui-locales": "^1",
+    "scenotion.video-locales": "^1"
+  },
+  "icon": "icon.svg",
+  "previews": [
+    "previews/three.png"
+  ],
+  "builtin": {
+    "key": "three",
+    "order": 4
+  }
+}

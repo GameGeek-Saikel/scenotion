@@ -1,0 +1,227 @@
+CLIFF 1.2
+namespace: scenotion
+clan: effects
+source-language: en-US
+target-language: fr-FR
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_effects>
+source: "Wipe transition at the cut and its settings"
+target: "Transition par balayage au raccord et ses réglages"
+status: translated
+
+<pluginAbout_effects>
+source: "Hover over a video preset in the **Effects library** to preview it. Drag it to a cut or select a clip and click the preset. Trim the transition edges to change its duration. In the **Inspector**, adjust parameters or override them for one language."
+target: "Survolez un préréglage vidéo dans la **Bibliothèque d’effets** pour l’apercevoir. Glissez-le sur un raccord ou sélectionnez un clip et cliquez sur le préréglage. Rognez les bords de la transition pour changer sa durée. Dans l’**Inspecteur**, ajustez les paramètres ou remplacez-les pour une langue."
+status: translated
+
+<fxLibrary>
+source: "Effects library"
+target: "Bibliothèque d’effets"
+status: translated
+
+<fxVideo>
+source: "Video transitions"
+target: "Transitions vidéo"
+status: translated
+
+<fxAudio>
+source: "Audio transitions"
+target: "Transitions audio"
+status: translated
+
+<fxTransition>
+source: "Transition"
+target: "Transition"
+status: translated
+
+<fxDissolve>
+source: "Cross dissolve"
+target: "Fondu enchaîné"
+status: translated
+
+<fxBlack>
+source: "Dip to black"
+target: "Fondu au noir"
+status: translated
+
+<fxWhite>
+source: "Dip to white"
+target: "Fondu au blanc"
+status: translated
+
+<fxWipe>
+source: "Wipe"
+target: "Balayage"
+status: translated
+
+<fxPush>
+source: "Push"
+target: "Poussée"
+status: translated
+
+<fxPowerFade>
+source: "Equal power crossfade"
+target: "Fondu à puissance constante"
+status: translated
+
+<fxLinearFade>
+source: "Linear crossfade"
+target: "Fondu croisé linéaire"
+status: translated
+
+<fxDirection>
+source: "Direction"
+target: "Direction"
+status: translated
+
+<fxLeft>
+source: "Left"
+target: "Vers la gauche"
+status: translated
+
+<fxRight>
+source: "Right"
+target: "Vers la droite"
+status: translated
+
+<fxUp>
+source: "Up"
+target: "Vers le haut"
+status: translated
+
+<fxDown>
+source: "Down"
+target: "Vers le bas"
+status: translated
+
+<fxSoftness>
+source: "Soft edge (%)"
+target: "Bord doux (%)"
+status: translated
+
+<fxHint>
+source: "Drag to a cut between adjacent clips on one track, or select a clip and click a preset."
+target: "Glissez sur un raccord entre clips adjacents d’une piste ou sélectionnez un clip et cliquez sur un préréglage."
+status: translated
+
+<fxSearch>
+source: "Search transitions"
+target: "Rechercher des transitions"
+status: translated
+
+<fxEmpty>
+source: "No matching transitions"
+target: "Aucune transition correspondante"
+status: translated
+
+<fxShared>
+source: "All languages"
+target: "Toutes les langues"
+status: translated
+
+<fxOverride>
+source: "This language"
+target: "Cette langue"
+status: translated
+
+<fxScope>
+source: "Switch the scope for new transitions"
+target: "Changer la portée des nouvelles transitions"
+status: translated
+
+<fxFollow>
+source: "Use shared"
+target: "Rétablir les réglages partagés"
+status: translated
+
+<fxRestore>
+source: "Clear this language’s override and follow shared settings"
+target: "Effacer la substitution de cette langue et reprendre les réglages partagés"
+status: translated
+
+<fxHardCut>
+source: "Hard cut"
+target: "Coupe franche"
+status: translated
+
+<fxHardCutHint>
+source: "This language cuts directly between clips. Restore sharing to use the shared transition."
+target: "Cette version utilise une coupe franche entre les clips. Rétablissez les réglages partagés pour utiliser la transition commune."
+status: translated
+
+<fxRemove>
+source: "Remove transition"
+target: "Supprimer la transition"
+status: translated
+
+<fxPreset>
+source: "Preset"
+target: "Préréglage"
+status: translated
+
+<fxDuration>
+source: "Duration (s)"
+target: "Durée (s)"
+status: translated
+
+<fxLimited>
+source: "Limited by adjacent clips or transitions"
+target: "Limité par les clips ou transitions adjacents"
+status: translated
+
+<fxEase>
+source: "Easing"
+target: "Interpolation"
+status: translated
+
+<fxIn>
+source: "Ease in"
+target: "Accélération progressive"
+status: translated
+
+<fxOut>
+source: "Ease out"
+target: "Décélération progressive"
+status: translated
+
+<fxOverlap>
+source: "Using extra source audio for a crossfade across the cut."
+target: "Utilisation d’audio source supplémentaire pour un fondu au raccord."
+status: translated
+
+<fxSeparate>
+source: "Insufficient source audio for overlap. Fading out and in within each clip."
+target: "Audio source insuffisant pour le chevauchement. Fondu sortant et entrant dans chaque clip."
+status: translated
+
+<fxReset>
+source: "Reset transition"
+target: "Réinitialiser la transition"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Effects library"
+target: "Bibliothèque d’effets"
+status: translated
+
+<category>
+source: "Video"
+target: "Vidéo"
+status: translated
+
+<group>
+source: "Production"
+target: "Production"
+status: translated
+
+<description>
+source: "Add video transitions and audio fades at cuts"
+target: "Ajouter des transitions vidéo et des fondus audio aux raccords"
+status: translated

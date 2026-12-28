@@ -1,0 +1,97 @@
+CLIFF 1.2
+namespace: scenotion
+clan: cliff
+source-language: en-US
+target-language: ru-RU
+format: mf2
+
+[Workspace]
+type: label
+
+<ps_languageTag>
+source: "BCP 47 language tag"
+target: "Языковой тег BCP 47"
+status: translated
+
+<pluginShot_cliff>
+source: "CLIFF translation import and project template download"
+target: "Импорт переводов CLIFF и загрузка шаблона проекта"
+status: translated
+
+<pluginAbout_cliff>
+source: "Download a translation template in **Project settings**. Keep the entry IDs and fill in the translations. CLIFF 1.2 validates the file on import. **Interface languages** and **Video localization** both depend on this service and turn off with it."
+target: "Скачайте шаблон перевода в разделе **Настройки проекта**. Сохраните идентификаторы записей и заполните переводы. CLIFF 1.2 проверяет файл при импорте. **Языки интерфейса** и **Локализация видео** зависят от этой службы и отключаются вместе с ней."
+status: translated
+
+<cliffReady>
+source: "Ready to save"
+target: "Готово к сохранению"
+status: translated
+
+<cliffInvalid>
+source: "Cannot import CLIFF"
+target: "Не удалось импортировать CLIFF"
+status: translated
+
+<cliffVideo>
+source: "Regional resources"
+target: "Региональные ресурсы"
+status: translated
+
+<cliffVideoHint>
+source: "Add a language to download its template. Import captions, scene text and media references by ID. Save to apply."
+target: "Добавьте язык, чтобы скачать его шаблон. Импортируйте субтитры, тексты сцен и ссылки на медиа по идентификаторам. Сохраните изменения."
+status: translated
+
+<cliffUIHint>
+source: "Import a CLIFF Workspace dictionary. After saving, select its language in Preferences. Missing messages use Chinese."
+target: "Импортируйте словарь CLIFF рабочей области. После сохранения выберите его язык в настройках. Отсутствующие сообщения отображаются на китайском."
+status: translated
+
+<cliffImport>
+source: "Import .cliff"
+target: "Импортировать .cliff"
+status: translated
+
+<cliffParams>
+source: "MessageFormat arguments (optional)"
+target: "Аргументы MessageFormat (необязательно)"
+status: translated
+
+<cliffParamsHint>
+source: "For CLIFF 1.2 messages marked mf1 or mf2, enter a JSON object before import. Scenotion saves the formatted text."
+target: "Для сообщений CLIFF 1.2 с меткой mf1 или mf2 введите объект JSON перед импортом. Scenotion сохраняет отформатированный текст."
+status: translated
+
+<cliffTemplate>
+source: "Download template"
+target: "Скачать шаблон"
+status: translated
+
+<cliffAssets>
+source: "Media names and file IDs"
+target: "Имена медиа и идентификаторы файлов"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "CLIFF"
+target: "CLIFF"
+status: translated
+
+<category>
+source: "Core services"
+target: "Основные службы"
+status: translated
+
+<group>
+source: "Localization"
+target: "Локализация"
+status: translated
+
+<description>
+source: "Read and validate CLIFF files for the editor and your videos"
+target: "Чтение и проверка файлов CLIFF для редактора и видео"
+status: translated

@@ -1,0 +1,67 @@
+CLIFF 1.2
+namespace: scenotion
+clan: video-tracks
+source-language: en-US
+target-language: fr-FR
+format: mf2
+
+[Workspace]
+type: label
+
+<vtBus>
+source: "Video bus"
+target: "Bus vidéo"
+status: translated
+
+<vtAll>
+source: "All video tracks"
+target: "Toutes les pistes vidéo"
+status: translated
+
+<vtShared>
+source: "These settings apply to all languages. Clip settings stay intact."
+target: "Ces réglages s’appliquent à toutes les langues. Les réglages des clips restent inchangés."
+status: translated
+
+<vtReset>
+source: "Reset all transforms"
+target: "Réinitialiser toutes les transformations"
+status: translated
+
+<vtResetField>
+source: "Reset"
+target: "Réinitialiser"
+status: translated
+
+<pluginShot_video_tracks>
+source: "Video track transforms in the Inspector"
+target: "Transformations des pistes vidéo dans l’Inspecteur"
+status: translated
+
+<pluginAbout_videoTracks>
+source: "Click **V1** or another video track header to set position, scale, rotation and opacity. Click empty track space to adjust the **video bus** after compositing. Changes apply across languages and leave captions in place. Enable the plugin again before exporting with saved transforms."
+target: "Cliquez sur **V1** ou sur l’en-tête d’une autre piste vidéo pour définir la position, l’échelle, la rotation et l’opacité. Cliquez dans une zone vide de la piste pour régler le **bus vidéo** après le compositing. Les modifications s’appliquent à toutes les langues et laissent les sous-titres en place. Réactivez le plugin avant d’exporter avec les transformations enregistrées."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Video track extensions"
+target: "Extensions de pistes vidéo"
+status: translated
+
+<category>
+source: "Video"
+target: "Vidéo"
+status: translated
+
+<group>
+source: "Production"
+target: "Production"
+status: translated
+
+<description>
+source: "Reframe a whole track or the final composite"
+target: "Recadrer une piste entière ou le composite final"
+status: translated

@@ -1,0 +1,147 @@
+CLIFF 1.2
+namespace: scenotion
+clan: three
+source-language: en-US
+target-language: fr-FR
+format: mf2
+
+[Workspace]
+type: label
+
+<motion_mesh>
+source: "3D mesh"
+target: "Maillage 3D"
+status: translated
+
+<motion_light>
+source: "Light"
+target: "Lumière"
+status: translated
+
+<motion_box>
+source: "Box"
+target: "Boîte"
+status: translated
+
+<motion_sphere>
+source: "Sphere"
+target: "Sphère"
+status: translated
+
+<motion_cone>
+source: "Cone"
+target: "Cône"
+status: translated
+
+<motion_cylinder>
+source: "Cylinder"
+target: "Cylindre"
+status: translated
+
+<motion_torus>
+source: "Torus"
+target: "Tore"
+status: translated
+
+<motion_torusKnot>
+source: "Torus knot"
+target: "Nœud torique"
+status: translated
+
+<motion_plane>
+source: "Plane"
+target: "Plan"
+status: translated
+
+<motion_icosahedron>
+source: "Icosahedron"
+target: "Icosaèdre"
+status: translated
+
+<motionParam_dimensions>
+source: "Dimensions (XYZ)"
+target: "Dimensions (XYZ)"
+status: translated
+
+<motionParam_roughness>
+source: "Roughness"
+target: "Rugosité"
+status: translated
+
+<motionParam_metalness>
+source: "Metalness"
+target: "Métallicité"
+status: translated
+
+<motionParam_wireframe>
+source: "Wireframe"
+target: "Fil de fer"
+status: translated
+
+<motionParam_intensity>
+source: "Intensity"
+target: "Intensité"
+status: translated
+
+<motionParam_cameraPosition>
+source: "Camera position"
+target: "Position de la caméra"
+status: translated
+
+<motionParam_lookAt>
+source: "Look at"
+target: "Point visé"
+status: translated
+
+<motionParam_fov>
+source: "Field of view (°)"
+target: "Champ de vision (°)"
+status: translated
+
+<motionChoice_ambient>
+source: "Ambient"
+target: "Ambiant"
+status: translated
+
+<motionChoice_directional>
+source: "Directional"
+target: "Directionnel"
+status: translated
+
+<motionChoice_point>
+source: "Point"
+target: "Ponctuel"
+status: translated
+
+<pluginShot_three>
+source: "Geometry and material settings for a torus knot"
+target: "Réglages de géométrie et de matériau d’un nœud torique"
+status: translated
+
+<pluginAbout_three>
+source: "Create a scene in **Project media → Motion** and add geometry and lights. In **JSON**, use object IDs to animate rotations or camera moves. Scrub the preview before saving. The renderer uses WebGPU when available and falls back to WebGL 2."
+target: "Créez une scène dans **Médias du projet → Mouvement** et ajoutez de la géométrie et des éclairages. Dans **JSON**, utilisez les identifiants d’objet pour animer les rotations ou les déplacements de caméra. Parcourez l’aperçu avant d’enregistrer. Le moteur utilise WebGPU si possible, sinon WebGL 2."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "3D Motion Extension"
+target: "Extension de mouvement 3D"
+status: translated
+
+<category>
+source: "Motion"
+target: "Mouvement"
+status: translated
+
+<group>
+source: "Production"
+target: "Production"
+status: translated
+
+<description>
+source: "Animate geometry, lighting and cameras with Three.js"
+target: "Animez la géométrie, l’éclairage et les caméras avec Three.js"
+status: translated

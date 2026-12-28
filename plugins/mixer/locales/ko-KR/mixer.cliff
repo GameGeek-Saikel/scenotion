@@ -1,0 +1,632 @@
+CLIFF 1.2
+namespace: scenotion
+clan: mixer
+source-language: en-US
+target-language: ko-KR
+format: mf2
+
+[Workspace]
+type: label
+
+<mx_mixer>
+source: "Mixer"
+target: "믹서"
+status: translated
+
+<mx_bus>
+source: "Master"
+target: "마스터"
+status: translated
+
+<mx_monitor>
+source: "Monitor processed mic · Use headphones to prevent feedback"
+target: "처리된 마이크 모니터링 · 피드백 방지를 위해 헤드폰 사용"
+status: translated
+
+<mx_momentary>
+source: "Momentary"
+target: "순간"
+status: translated
+
+<mx_short>
+source: "Short-term"
+target: "단기"
+status: translated
+
+<mx_integrated>
+source: "Integrated"
+target: "통합"
+status: translated
+
+<mx_resetMeter>
+source: "Reset meters"
+target: "미터 초기화"
+status: translated
+
+<mx_ess>
+source: "Ess reduction"
+target: "치찰음 감소"
+status: translated
+
+<mx_gr>
+source: "Gain reduction"
+target: "게인 감소"
+status: translated
+
+<mx_deEss>
+source: "De-esser"
+target: "디에서"
+status: translated
+
+<mx_dynamics>
+source: "Dynamics"
+target: "다이내믹스"
+status: translated
+
+<mx_eq>
+source: "EQ"
+target: "EQ"
+status: translated
+
+<mx_pan>
+source: "Pan"
+target: "팬"
+status: translated
+
+<mx_normalize>
+source: "Normalize"
+target: "정규화"
+status: translated
+
+<mx_listen>
+source: "Listen to sibilance"
+target: "치찰음 듣기"
+status: translated
+
+<mx_gate>
+source: "Gate"
+target: "노이즈 게이트"
+status: translated
+
+<mx_compressor>
+source: "Compressor"
+target: "컴프레서"
+status: translated
+
+<mx_limiter>
+source: "Limiter"
+target: "리미터"
+status: translated
+
+<mx_trim>
+source: "Gain"
+target: "게인"
+status: translated
+
+<mx_frequency>
+source: "Frequency"
+target: "주파수"
+status: translated
+
+<mx_amount>
+source: "Amount"
+target: "양"
+status: translated
+
+<mx_range>
+source: "Band"
+target: "대역"
+status: translated
+
+<mx_narrow>
+source: "Narrow"
+target: "좁게"
+status: translated
+
+<mx_wide>
+source: "Wide"
+target: "넓게"
+status: translated
+
+<mx_high>
+source: "High pass"
+target: "하이패스"
+status: translated
+
+<mx_response>
+source: "Response"
+target: "응답"
+status: translated
+
+<mx_slow>
+source: "Slow"
+target: "느림"
+status: translated
+
+<mx_medium>
+source: "Medium"
+target: "중간"
+status: translated
+
+<mx_fast>
+source: "Fast"
+target: "빠름"
+status: translated
+
+<mx_threshold>
+source: "Threshold"
+target: "임계값"
+status: translated
+
+<mx_ratio>
+source: "Ratio"
+target: "압축비"
+status: translated
+
+<mx_attack>
+source: "Attack"
+target: "어택"
+status: translated
+
+<mx_release>
+source: "Release"
+target: "릴리스"
+status: translated
+
+<mx_hold>
+source: "Hold"
+target: "홀드"
+status: translated
+
+<mx_knee>
+source: "Knee"
+target: "니"
+status: translated
+
+<mx_dry>
+source: "Dry mix"
+target: "드라이 믹스"
+status: translated
+
+<mx_makeup>
+source: "Makeup"
+target: "메이크업 게인"
+status: translated
+
+<mx_floor>
+source: "Gate threshold"
+target: "게이트 임계값"
+status: translated
+
+<mx_ceiling>
+source: "Ceiling"
+target: "상한"
+status: translated
+
+<mx_mono>
+source: "Panning requires stereo output. Switch to stereo in project settings."
+target: "패닝에는 스테레오 출력이 필요합니다. 프로젝트 설정에서 스테레오로 전환하세요."
+status: translated
+
+<mx_depth>
+source: "Depth"
+target: "깊이"
+status: translated
+
+<mx_width>
+source: "Width"
+target: "너비"
+status: translated
+
+<mx_rotation>
+source: "Rotation"
+target: "회전"
+status: translated
+
+<mx_stereo>
+source: "Drag the dot. Depth uses stereo distance attenuation."
+target: "점을 끕니다. 깊이는 스테레오 거리 감쇠를 사용합니다."
+status: translated
+
+<mx_adaptive>
+source: "Smoothly correct recent loudness by up to ±12 dB."
+target: "최근 라우드니스를 최대 ±12 dB까지 부드럽게 보정합니다."
+status: translated
+
+<mx_name>
+source: "Global preset name"
+target: "전역 사전 설정 이름"
+status: translated
+
+<mx_replace>
+source: "Replace this global preset? Existing tracks will keep their settings."
+target: "이 전역 사전 설정을 교체할까요? 기존 트랙은 설정을 유지합니다."
+status: translated
+
+<mx_saved>
+source: "Saved to the global library"
+target: "전역 라이브러리에 저장됨"
+status: translated
+
+<mx_vo>
+source: "Speech preset"
+target: "음성 사전 설정"
+status: translated
+
+<mx_loudness>
+source: "Loudness statistics"
+target: "라우드니스 통계"
+status: translated
+
+<mx_solo>
+source: "Solo · Monitor only"
+target: "솔로 · 모니터링 전용"
+status: translated
+
+<mx_chain>
+source: "Effect presets"
+target: "효과 사전 설정"
+status: translated
+
+<mx_library>
+source: "Load global preset"
+target: "전역 사전 설정 불러오기"
+status: translated
+
+<mx_saveAs>
+source: "Save preset"
+target: "사전 설정 저장"
+status: translated
+
+<mx_applied>
+source: "Applied"
+target: "적용됨"
+status: translated
+
+<mx_enableEffects>
+source: "Enable effects"
+target: "효과 활성화"
+status: translated
+
+<mx_disableEffects>
+source: "Disable effects"
+target: "효과 비활성화"
+status: translated
+
+<mx_enableEffect>
+source: "Enable effect"
+target: "효과 활성화"
+status: translated
+
+<mx_disableEffect>
+source: "Disable effect"
+target: "효과 비활성화"
+status: translated
+
+<mx_effectDisabled>
+source: "Disabled"
+target: "비활성화됨"
+status: translated
+
+<mx_reset>
+source: "Reset parameters"
+target: "매개변수 초기화"
+status: translated
+
+<ps_loudness>
+source: "Audio & loudness"
+target: "오디오 및 라우드니스"
+status: translated
+
+<ps_standard>
+source: "Loudness standard"
+target: "라우드니스 표준"
+status: translated
+
+<ps_target>
+source: "Target loudness (LUFS)"
+target: "목표 라우드니스(LUFS)"
+status: translated
+
+<ps_targetRange>
+source: "Enter a target loudness between −40 and −5 LUFS."
+target: "−40~−5 LUFS 사이의 목표 라우드니스를 입력하세요."
+status: translated
+
+<ps_audioNote>
+source: "Set the target loudness independently of the measurement standard. Enable normalization in the mixer."
+target: "측정 표준과 독립적으로 목표 라우드니스를 설정합니다. 믹서에서 정규화를 활성화합니다."
+status: translated
+
+<mx_dynamic>
+source: "Dynamic EQ · Δ sets the maximum cut in dB. Set to 0 to disable. T sets the threshold in dB."
+target: "다이내믹 EQ · Δ는 최대 감쇠량(dB)입니다. 0으로 설정하면 비활성화됩니다. T는 임계값(dB)입니다."
+status: translated
+
+<mx_volume>
+source: "Volume"
+target: "볼륨"
+status: translated
+
+<mx_retry>
+source: "Retry"
+target: "다시 시도"
+status: translated
+
+<mx_restoreEdit>
+source: "Revert edits"
+target: "편집 되돌리기"
+status: translated
+
+<mx_detachEdit>
+source: "Open effect in a separate window"
+target: "별도 창에서 효과 열기"
+status: translated
+
+<mx_popupBlocked>
+source: "Allow pop-ups for this site to open a separate effect window."
+target: "별도 효과 창을 열려면 이 사이트의 팝업을 허용하세요."
+status: translated
+
+<mx_add>
+source: "Add effect"
+target: "효과 추가"
+status: translated
+
+<mx_builtin>
+source: "Built-in effects"
+target: "기본 제공 효과"
+status: translated
+
+<mx_savedPresets>
+source: "Saved presets"
+target: "저장된 사전 설정"
+status: translated
+
+<mx_deEssDescription>
+source: "Soften harsh S and SH sounds in speech."
+target: "음성의 거친 S 및 SH 소리를 부드럽게 합니다."
+status: translated
+
+<mx_dynamicsDescription>
+source: "Tame loud peaks and reduce background noise."
+target: "큰 피크를 억제하고 배경 소음을 줄입니다."
+status: translated
+
+<mx_eqDescription>
+source: "Boost or cut frequency ranges to shape the tone."
+target: "주파수 대역별로 신호를 증폭하거나 감쇠해 음색을 조정합니다."
+status: translated
+
+<mx_panDescription>
+source: "Position sound and adjust stereo width."
+target: "소리 위치와 스테레오 폭을 조정합니다."
+status: translated
+
+<mx_normalizeDescription>
+source: "Smoothly adjust loudness toward the project target."
+target: "프로젝트 목표에 맞춰 라우드니스를 부드럽게 조정합니다."
+status: translated
+
+<mx_remove>
+source: "Remove effect"
+target: "효과 제거"
+status: translated
+
+<mx_reorder>
+source: "Drag or use arrow keys to reorder"
+target: "끌거나 화살표 키로 순서 변경"
+status: translated
+
+<mx_list>
+source: "Effects"
+target: "효과"
+status: translated
+
+<mx_expander>
+source: "Expander"
+target: "익스팬더"
+status: translated
+
+<mx_gateRange>
+source: "Range"
+target: "범위"
+status: translated
+
+<mx_gateRatio>
+source: "Ratio"
+target: "비율"
+status: translated
+
+<mx_gateAttack>
+source: "Attack"
+target: "어택"
+status: translated
+
+<mx_gateHold>
+source: "Hold"
+target: "홀드"
+status: translated
+
+<mx_gateRelease>
+source: "Release"
+target: "릴리스"
+status: translated
+
+<mx_limitAttack>
+source: "Attack"
+target: "어택"
+status: translated
+
+<mx_limitHold>
+source: "Hold"
+target: "홀드"
+status: translated
+
+<mx_limitRelease>
+source: "Release"
+target: "릴리스"
+status: translated
+
+<mx_input>
+source: "Input"
+target: "입력"
+status: translated
+
+<mx_output>
+source: "Output"
+target: "출력"
+status: translated
+
+<mx_spread>
+source: "Spread"
+target: "분산"
+status: translated
+
+<mx_extend>
+source: "Extension"
+target: "확장"
+status: translated
+
+<mx_gain>
+source: "Gain"
+target: "게인"
+status: translated
+
+<mx_quality>
+source: "Quality factor"
+target: "품질 계수"
+status: translated
+
+<mx_lr>
+source: "Left / right"
+target: "왼쪽 / 오른쪽"
+status: translated
+
+<mx_region>
+source: "Frequency range"
+target: "주파수 범위"
+status: translated
+
+<mx_ab>
+source: "Copy A to B"
+target: "A를 B로 복사"
+status: translated
+
+<mx_key>
+source: "Sidechain"
+target: "사이드체인"
+status: translated
+
+<mx_keyListen>
+source: "Listen"
+target: "듣기"
+status: translated
+
+<mx_internal>
+source: "Internal"
+target: "내부"
+status: translated
+
+<mx_peak>
+source: "Bell"
+target: "벨"
+status: translated
+
+<mx_lowShelf>
+source: "Low shelf"
+target: "로우 셸프"
+status: translated
+
+<mx_highShelf>
+source: "High shelf"
+target: "하이 셸프"
+status: translated
+
+<mx_highPass>
+source: "High pass"
+target: "하이패스"
+status: translated
+
+<mx_lowPass>
+source: "Low pass"
+target: "로우패스"
+status: translated
+
+<mx_eqType>
+source: "EQ type"
+target: "EQ 유형"
+status: translated
+
+<mx_digital>
+source: "Digital"
+target: "디지털"
+status: translated
+
+<mx_ssl4k>
+source: "SSL 4K"
+target: "SSL 4K"
+status: translated
+
+<mx_nevev>
+source: "Neve V"
+target: "Neve V"
+status: translated
+
+<mx_focusrite>
+source: "Focusrite"
+target: "Focusrite"
+status: translated
+
+<mx_variable>
+source: "Proportional Q"
+target: "비례 Q"
+status: translated
+
+<mx_fixed>
+source: "Constant Q"
+target: "일정 Q"
+status: translated
+
+<mx_perspective>
+source: "Perspective view (stereo output)"
+target: "원근 보기(스테레오 출력)"
+status: translated
+
+<pluginShot_equalizer>
+source: "Six-band equalizer and frequency response"
+target: "6밴드 이퀄라이저 및 주파수 응답"
+status: translated
+
+<pluginShot_mixer>
+source: "Track levels and effects during playback"
+target: "재생 중 트랙 레벨 및 효과"
+status: translated
+
+<pluginAbout_audio>
+source: "Click an **audio track header** to open the mixer. Solo a track, set gain and pan, then bypass the EQ or dynamics processor to compare the result. Set the project target under **Audio & loudness**."
+target: "**오디오 트랙 헤더**를 클릭해 믹서를 엽니다. 트랙을 솔로로 설정하고 게인과 팬을 조정한 뒤 EQ 또는 다이내믹스 처리를 우회해 비교합니다. **오디오 및 라우드니스**에서 프로젝트 목표를 설정합니다."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Audio track extensions"
+target: "오디오 트랙 확장 기능"
+status: translated
+
+<category>
+source: "Audio"
+target: "오디오"
+status: translated
+
+<group>
+source: "Production"
+target: "제작"
+status: translated
+
+<description>
+source: "Balance voice, source audio and music while watching levels"
+target: "레벨을 보며 음성, 원본 오디오, 음악의 균형 조정"
+status: translated

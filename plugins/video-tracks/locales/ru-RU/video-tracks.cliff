@@ -1,0 +1,67 @@
+CLIFF 1.2
+namespace: scenotion
+clan: video-tracks
+source-language: en-US
+target-language: ru-RU
+format: mf2
+
+[Workspace]
+type: label
+
+<vtBus>
+source: "Video bus"
+target: "Видеошина"
+status: translated
+
+<vtAll>
+source: "All video tracks"
+target: "Все видеодорожки"
+status: translated
+
+<vtShared>
+source: "These settings apply to all languages. Clip settings stay intact."
+target: "Эти настройки применяются ко всем языкам. Настройки клипов сохраняются без изменений."
+status: translated
+
+<vtReset>
+source: "Reset all transforms"
+target: "Сбросить все преобразования"
+status: translated
+
+<vtResetField>
+source: "Reset"
+target: "Сбросить"
+status: translated
+
+<pluginShot_video_tracks>
+source: "Video track transforms in the Inspector"
+target: "Преобразования видеодорожек в инспекторе"
+status: translated
+
+<pluginAbout_videoTracks>
+source: "Click **V1** or another video track header to set position, scale, rotation and opacity. Click empty track space to adjust the **video bus** after compositing. Changes apply across languages and leave captions in place. Enable the plugin again before exporting with saved transforms."
+target: "Нажмите **V1** или заголовок другой видеодорожки, чтобы задать положение, масштаб, поворот и непрозрачность. Нажмите на пустую область дорожки, чтобы настроить **видеошину** после композитинга. Изменения применяются ко всем языкам и сохраняют положение субтитров. Перед экспортом с сохранёнными преобразованиями снова включите плагин."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Video track extensions"
+target: "Расширения видеодорожек"
+status: translated
+
+<category>
+source: "Video"
+target: "Видео"
+status: translated
+
+<group>
+source: "Production"
+target: "Производство"
+status: translated
+
+<description>
+source: "Reframe a whole track or the final composite"
+target: "Изменить кадрирование всей дорожки или итоговой композиции"
+status: translated

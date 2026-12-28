@@ -1,0 +1,817 @@
+CLIFF 1.2
+namespace: scenotion
+clan: color
+source-language: en-US
+target-language: ko-KR
+format: mf2
+
+[Workspace]
+type: label
+
+<ps_color>
+source: "Color management"
+target: "색상 관리"
+status: translated
+
+<ps_gamut>
+source: "Working primaries"
+target: "작업 원색"
+status: translated
+
+<ps_hdrMode>
+source: "Working dynamic range"
+target: "작업 다이내믹 레인지"
+status: translated
+
+<ps_defaultSpace>
+source: "Untagged input space"
+target: "태그 없는 입력 색 공간"
+status: translated
+
+<ps_sourceTransfer>
+source: "Input transfer"
+target: "입력 전달 함수"
+status: translated
+
+<ps_defaultRange>
+source: "Untagged input transfer"
+target: "태그 없는 입력 전달 함수"
+status: translated
+
+<ps_outputRange>
+source: "Output transfer"
+target: "출력 전달 함수"
+status: translated
+
+<ps_detectColor>
+source: "Auto"
+target: "자동"
+status: translated
+
+<ps_wideNote>
+source: "SDR displays use tone mapping. PQ and HLG exports require HEVC Main 10 or ProRes. Automatic output uses sRGB for SDR and working primaries for HDR."
+target: "SDR 디스플레이는 톤 매핑을 사용합니다. PQ 및 HLG 내보내기에는 HEVC Main 10 또는 ProRes가 필요합니다. 자동 출력은 SDR에 sRGB, HDR에 작업 원색을 사용합니다."
+status: translated
+
+<ps_autoOutput>
+source: "Automatic"
+target: "자동"
+status: translated
+
+<ps_managedLut>
+source: "LUTs operate on working RGB values. HDR uses PQ with 203 nit graphics white."
+target: "LUT는 작업 RGB 값에 적용됩니다. HDR은 그래픽 백색 203니트의 PQ를 사용합니다."
+status: translated
+
+<ps_space>
+source: "Input color space"
+target: "입력 색 공간"
+status: translated
+
+<ps_lut>
+source: "Conversion LUT"
+target: "변환 LUT"
+status: translated
+
+<ps_lutMix>
+source: "LUT strength (%)"
+target: "LUT 강도(%)"
+status: translated
+
+<ps_importLut>
+source: "Import 3D LUT"
+target: "3D LUT 가져오기"
+status: translated
+
+<ps_chooseLut>
+source: "Choose a .cube file"
+target: "{{.cube 파일 선택}}"
+status: translated
+
+<ps_warm>
+source: "Warm"
+target: "따뜻하게"
+status: translated
+
+<ps_bw>
+source: "Monochrome"
+target: "흑백"
+status: translated
+
+<ps_contrast>
+source: "Contrast"
+target: "대비"
+status: translated
+
+<ps_badLut>
+source: "Check the .cube size, domain and data."
+target: "{{.cube 파일의 크기, 도메인, 데이터를 확인하세요.}}"
+status: translated
+
+<pluginShot_grading>
+source: "Nodes, color wheels, curves and RGB parade"
+target: "노드, 컬러 휠, 곡선, RGB 퍼레이드"
+status: translated
+
+<pluginShot_color>
+source: "Project color spaces and 3D LUT settings"
+target: "프로젝트 색 공간 및 3D LUT 설정"
+status: translated
+
+<pluginAbout_color>
+source: "Open **Color** and choose a shot in the clip strip. Combine wheels, curves and LUTs in serial nodes, then check exposure and color balance on the scopes. Switch to **Timeline** to grade all shots. Set working and output spaces in **Color management**."
+target: "**색상**을 열고 클립 목록에서 샷을 선택합니다. 직렬 노드에서 컬러 휠, 곡선, LUT를 조합한 다음 스코프로 노출과 색상 균형을 확인합니다. 모든 샷의 색상을 한꺼번에 보정하려면 **타임라인**으로 전환합니다. **색상 관리**에서 작업 색 공간과 출력 색 공간을 설정합니다."
+status: translated
+
+<ps_adobeOutput>
+source: "Adobe RGB (1998) · untagged primaries"
+target: "Adobe RGB (1998) · 태그 없는 원색"
+status: translated
+
+<ps_outputSpace>
+source: "Export color space"
+target: "내보내기 색 공간"
+status: translated
+
+<ps_sourceColors>
+source: "Source primaries, transfer and matrix"
+target: "원본 원색, 전달 함수, 행렬"
+status: translated
+
+<ps_unspecified>
+source: "Unspecified"
+target: "지정되지 않음"
+status: translated
+
+<cgPage>
+source: "Color"
+target: "색상"
+status: translated
+
+<cgPrimary>
+source: "Primary correction"
+target: "1차 보정"
+status: translated
+
+<cgWheels>
+source: "Color wheels"
+target: "컬러 휠"
+status: translated
+
+<cgSliders>
+source: "Sliders"
+target: "슬라이더"
+status: translated
+
+<cgResetPrimary>
+source: "Reset primary correction"
+target: "1차 보정 초기화"
+status: translated
+
+<cg_lift>
+source: "Lift"
+target: "리프트"
+status: translated
+
+<cg_gamma>
+source: "Gamma"
+target: "감마"
+status: translated
+
+<cg_gain>
+source: "Gain"
+target: "게인"
+status: translated
+
+<cg_offset>
+source: "Offset"
+target: "오프셋"
+status: translated
+
+<cg_temperature>
+source: "Temp"
+target: "색온도"
+status: translated
+
+<cg_tint>
+source: "Tint"
+target: "색조"
+status: translated
+
+<cg_exposure>
+source: "Exposure"
+target: "노출"
+status: translated
+
+<cg_contrast>
+source: "Contrast"
+target: "대비"
+status: translated
+
+<cg_pivot>
+source: "Pivot"
+target: "피벗"
+status: translated
+
+<cg_vibrance>
+source: "Vibrance"
+target: "생동감"
+status: translated
+
+<cg_shadows>
+source: "Shadows"
+target: "그림자"
+status: translated
+
+<cg_highlights>
+source: "Highlights"
+target: "하이라이트"
+status: translated
+
+<cg_saturation>
+source: "Saturation"
+target: "채도"
+status: translated
+
+<cg_hue>
+source: "Hue"
+target: "색조"
+status: translated
+
+<cg_lightness>
+source: "Lightness"
+target: "명도"
+status: translated
+
+<cg_softness>
+source: "Softness"
+target: "부드러움"
+status: translated
+
+<cgDrag>
+source: "Drag to adjust, hold Shift for finer control"
+target: "끌어서 조정하고 Shift를 눌러 미세 조정"
+status: translated
+
+<cgWheelHint>
+source: "Drag to change color. Hold Shift for fine control or double-click to center."
+target: "끌어서 색상을 바꿉니다. Shift로 미세 조정하거나 두 번 클릭해 가운데로 맞춥니다."
+status: translated
+
+<cgReset>
+source: "Reset"
+target: "초기화"
+status: translated
+
+<cgScopes>
+source: "Scopes"
+target: "스코프"
+status: translated
+
+<cg_wave>
+source: "Waveform"
+target: "파형"
+status: translated
+
+<cg_parade>
+source: "RGB parade"
+target: "RGB 퍼레이드"
+status: translated
+
+<cg_vector>
+source: "Vectorscope"
+target: "벡터스코프"
+status: translated
+
+<cg_histogram>
+source: "Histogram"
+target: "히스토그램"
+status: translated
+
+<cg_curves>
+source: "Curves"
+target: "곡선"
+status: translated
+
+<cg_hsl>
+source: "HSL"
+target: "HSL"
+status: translated
+
+<cg_key>
+source: "Qualifier"
+target: "퀄리파이어"
+status: translated
+
+<cg_window>
+source: "Window"
+target: "윈도우"
+status: translated
+
+<cgRemovePoint>
+source: "Remove point"
+target: "점 제거"
+status: translated
+
+<cgResetCurve>
+source: "Reset this curve"
+target: "이 곡선 초기화"
+status: translated
+
+<cgCurveHint>
+source: "Click to add a point. Drag to move it or select it and press Delete."
+target: "클릭하여 점을 추가합니다. 끌어서 이동하거나 선택 후 Delete를 누릅니다."
+status: translated
+
+<cg_red>
+source: "Red"
+target: "빨강"
+status: translated
+
+<cg_orange>
+source: "Orange"
+target: "주황"
+status: translated
+
+<cg_yellow>
+source: "Yellow"
+target: "노랑"
+status: translated
+
+<cg_green>
+source: "Green"
+target: "초록"
+status: translated
+
+<cg_cyan>
+source: "Cyan"
+target: "시안"
+status: translated
+
+<cg_blue>
+source: "Blue"
+target: "파랑"
+status: translated
+
+<cg_purple>
+source: "Purple"
+target: "보라"
+status: translated
+
+<cg_magenta>
+source: "Magenta"
+target: "마젠타"
+status: translated
+
+<cgResetBands>
+source: "Reset all HSL bands"
+target: "모든 HSL 밴드 초기화"
+status: translated
+
+<cgEllipse>
+source: "Ellipse"
+target: "타원"
+status: translated
+
+<cgRectangle>
+source: "Rectangle"
+target: "사각형"
+status: translated
+
+<cgPick>
+source: "Pick color"
+target: "색상 선택"
+status: translated
+
+<cgPickHint>
+source: "Pick a color in the viewer"
+target: "뷰어에서 색상 선택"
+status: translated
+
+<cgInvert>
+source: "Invert selection"
+target: "선택 반전"
+status: translated
+
+<cgMatte>
+source: "Show matte"
+target: "매트 표시"
+status: translated
+
+<cgWindowHint>
+source: "Choose a shape, then drag it in the viewer to move it. Drag a corner to resize."
+target: "도형을 선택한 뒤 뷰어에서 끌어 이동합니다. 모서리를 끌어 크기를 바꿉니다."
+status: translated
+
+<cgKeyHint>
+source: "Pick a color in the viewer to limit this node to similar colors."
+target: "뷰어에서 색상을 선택해 이 노드를 비슷한 색상으로 제한합니다."
+status: translated
+
+<cg_x>
+source: "Center X"
+target: "중심 X"
+status: translated
+
+<cg_y>
+source: "Center Y"
+target: "중심 Y"
+status: translated
+
+<cg_width>
+source: "Width"
+target: "너비"
+status: translated
+
+<cg_height>
+source: "Height"
+target: "높이"
+status: translated
+
+<cg_feather>
+source: "Feather"
+target: "페더"
+status: translated
+
+<cgNodes>
+source: "Nodes"
+target: "노드"
+status: translated
+
+<cgNode>
+source: "Node"
+target: "노드"
+status: translated
+
+<cgClip>
+source: "Clip"
+target: "클립"
+status: translated
+
+<cgTimeline>
+source: "Timeline"
+target: "타임라인"
+status: translated
+
+<cgEnable>
+source: "Enable node"
+target: "노드 활성화"
+status: translated
+
+<cgName>
+source: "Node name"
+target: "노드 이름"
+status: translated
+
+<cgCopy>
+source: "Copy grade"
+target: "색 보정 복사"
+status: translated
+
+<cgPaste>
+source: "Paste grade"
+target: "색 보정 붙여넣기"
+status: translated
+
+<cgMix>
+source: "Strength"
+target: "강도"
+status: translated
+
+<cgAdd>
+source: "Add node"
+target: "노드 추가"
+status: translated
+
+<cgEarlier>
+source: "Move earlier"
+target: "앞으로 이동"
+status: translated
+
+<cgLater>
+source: "Move later"
+target: "뒤로 이동"
+status: translated
+
+<cgResetNode>
+source: "Reset node"
+target: "노드 초기화"
+status: translated
+
+<cgRemoveNode>
+source: "Remove node"
+target: "노드 제거"
+status: translated
+
+<cgGallery>
+source: "Gallery"
+target: "갤러리"
+status: translated
+
+<cgLuts>
+source: "LUTs"
+target: "LUT"
+status: translated
+
+<cgGrab>
+source: "Grab still"
+target: "스틸 캡처"
+status: translated
+
+<cgNoStills>
+source: "Grab a still to compare shots or reuse a grade."
+target: "스틸을 캡처하여 샷을 비교하거나 색 보정을 재사용합니다."
+status: translated
+
+<cgCompareStill>
+source: "Wipe with still"
+target: "스틸과 와이프 비교"
+status: translated
+
+<cgApplyStill>
+source: "Apply saved grade"
+target: "저장된 색 보정 적용"
+status: translated
+
+<cgRemoveStill>
+source: "Remove from gallery"
+target: "갤러리에서 제거"
+status: translated
+
+<cgNoLut>
+source: "No LUT"
+target: "LUT 없음"
+status: translated
+
+<cgLutMix>
+source: "LUT mix"
+target: "LUT 혼합"
+status: translated
+
+<cgMissing>
+source: "This clip is no longer on the timeline."
+target: "이 클립은 더 이상 타임라인에 없습니다."
+status: translated
+
+<cgBypass>
+source: "Bypass clip and timeline grades"
+target: "클립 및 타임라인 색 보정 우회"
+status: translated
+
+<cgWipe>
+source: "Drag to compare"
+target: "끌어서 비교"
+status: translated
+
+<cgBefore>
+source: "Before grading"
+target: "색 보정 전"
+status: translated
+
+<cgEmpty>
+source: "Add a visible video clip to begin grading."
+target: "보이는 비디오 클립을 추가해 색 보정을 시작합니다."
+status: translated
+
+<cgLibrary>
+source: "Gallery and LUTs"
+target: "갤러리 및 LUT"
+status: translated
+
+<cgLocked>
+source: "Track locked"
+target: "트랙 잠김"
+status: translated
+
+<cgDisabled>
+source: "Node bypassed"
+target: "노드 우회됨"
+status: translated
+
+<cgGap>
+source: "No clip at playhead"
+target: "재생 헤드에 클립 없음"
+status: translated
+
+<cgNoSample>
+source: "No usable frame at the playhead."
+target: "재생 헤드에 사용 가능한 프레임이 없습니다."
+status: translated
+
+<cgAuto>
+source: "Auto color from current frame"
+target: "현재 프레임에서 자동 색 보정"
+status: translated
+
+<cgWhite>
+source: "White balance picker"
+target: "화이트 밸런스 선택기"
+status: translated
+
+<cgWhiteHint>
+source: "Pick a neutral gray or white area"
+target: "중성 회색 또는 흰색 영역 선택"
+status: translated
+
+<cgNeutral>
+source: "Pick a lighter neutral area for white balance."
+target: "화이트 밸런스를 위해 더 밝은 중성 영역을 선택하세요."
+status: translated
+
+<cgBars>
+source: "Primary bars"
+target: "기본 막대"
+status: translated
+
+<cgCurveType>
+source: "Curve type"
+target: "곡선 유형"
+status: translated
+
+<cg_custom>
+source: "Custom"
+target: "사용자 지정"
+status: translated
+
+<cg_hueHue>
+source: "Hue vs Hue"
+target: "색조 대 색조"
+status: translated
+
+<cg_hueSat>
+source: "Hue vs Sat"
+target: "색조 대 채도"
+status: translated
+
+<cg_hueLum>
+source: "Hue vs Lum"
+target: "색조 대 휘도"
+status: translated
+
+<cg_lumSat>
+source: "Lum vs Sat"
+target: "휘도 대 채도"
+status: translated
+
+<cg_satSat>
+source: "Sat vs Sat"
+target: "채도 대 채도"
+status: translated
+
+<cg_satLum>
+source: "Sat vs Lum"
+target: "채도 대 휘도"
+status: translated
+
+<cgCurvePick>
+source: "Pick a range in the viewer"
+target: "뷰어에서 범위 선택"
+status: translated
+
+<cgPickRange>
+source: "Pick a color or add a point"
+target: "색상 선택 또는 점 추가"
+status: translated
+
+<cgInput>
+source: "Input"
+target: "입력"
+status: translated
+
+<cgOutput>
+source: "Output"
+target: "출력"
+status: translated
+
+<cgCenter>
+source: "Center"
+target: "중심"
+status: translated
+
+<cgRadius>
+source: "Radius"
+target: "반경"
+status: translated
+
+<cgLow>
+source: "Low"
+target: "낮음"
+status: translated
+
+<cgHigh>
+source: "High"
+target: "높음"
+status: translated
+
+<cgBandHint>
+source: "Drag the range or either edge. Hold Shift for fine control."
+target: "범위 또는 양쪽 가장자리 중 하나를 끕니다. Shift로 미세 조정합니다."
+status: translated
+
+<cgAddSample>
+source: "Add to selection"
+target: "선택에 추가"
+status: translated
+
+<cgSubtractSample>
+source: "Subtract from selection"
+target: "선택에서 빼기"
+status: translated
+
+<cgRemoveSample>
+source: "Remove selected sample"
+target: "선택한 샘플 제거"
+status: translated
+
+<cgRefine>
+source: "Matte finesse"
+target: "매트 미세 조정"
+status: translated
+
+<cg_denoise>
+source: "Denoise"
+target: "노이즈 제거"
+status: translated
+
+<cg_black>
+source: "Clean black"
+target: "검정 정리"
+status: translated
+
+<cg_white>
+source: "Clean white"
+target: "흰색 정리"
+status: translated
+
+<cg_blur>
+source: "Blur radius"
+target: "흐림 반경"
+status: translated
+
+<cgLock>
+source: "Lock node"
+target: "노드 잠금"
+status: translated
+
+<cgUnlock>
+source: "Unlock node"
+target: "노드 잠금 해제"
+status: translated
+
+<cgNodeLocked>
+source: "Node locked"
+target: "노드 잠김"
+status: translated
+
+<cgRename>
+source: "Node label"
+target: "노드 레이블"
+status: translated
+
+<cgDisable>
+source: "Disable node"
+target: "노드 비활성화"
+status: translated
+
+<cgSerial>
+source: "Add serial node"
+target: "직렬 노드 추가"
+status: translated
+
+<cgBeforeNode>
+source: "Add serial node before"
+target: "앞에 직렬 노드 추가"
+status: translated
+
+<cgDuplicate>
+source: "Duplicate node"
+target: "노드 복제"
+status: translated
+
+<cgSecondary>
+source: "Secondary correction"
+target: "2차 보정"
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Color management"
+target: "색상 관리"
+status: translated
+
+<category>
+source: "Video"
+target: "비디오"
+status: translated
+
+<group>
+source: "Media processing"
+target: "미디어 처리"
+status: translated
+
+<description>
+source: "Grade individual shots and match the timeline"
+target: "개별 샷 색 보정 및 타임라인 맞추기"
+status: translated

@@ -1,0 +1,147 @@
+CLIFF 1.2
+namespace: scenotion
+clan: three
+source-language: en-US
+target-language: ru-RU
+format: mf2
+
+[Workspace]
+type: label
+
+<motion_mesh>
+source: "3D mesh"
+target: "3D-сетка"
+status: translated
+
+<motion_light>
+source: "Light"
+target: "Свет"
+status: translated
+
+<motion_box>
+source: "Box"
+target: "Параллелепипед"
+status: translated
+
+<motion_sphere>
+source: "Sphere"
+target: "Сфера"
+status: translated
+
+<motion_cone>
+source: "Cone"
+target: "Конус"
+status: translated
+
+<motion_cylinder>
+source: "Cylinder"
+target: "Цилиндр"
+status: translated
+
+<motion_torus>
+source: "Torus"
+target: "Тор"
+status: translated
+
+<motion_torusKnot>
+source: "Torus knot"
+target: "Торический узел"
+status: translated
+
+<motion_plane>
+source: "Plane"
+target: "Плоскость"
+status: translated
+
+<motion_icosahedron>
+source: "Icosahedron"
+target: "Икосаэдр"
+status: translated
+
+<motionParam_dimensions>
+source: "Dimensions (XYZ)"
+target: "Размеры (XYZ)"
+status: translated
+
+<motionParam_roughness>
+source: "Roughness"
+target: "Шероховатость"
+status: translated
+
+<motionParam_metalness>
+source: "Metalness"
+target: "Металличность"
+status: translated
+
+<motionParam_wireframe>
+source: "Wireframe"
+target: "Каркас"
+status: translated
+
+<motionParam_intensity>
+source: "Intensity"
+target: "Интенсивность"
+status: translated
+
+<motionParam_cameraPosition>
+source: "Camera position"
+target: "Положение камеры"
+status: translated
+
+<motionParam_lookAt>
+source: "Look at"
+target: "Точка взгляда"
+status: translated
+
+<motionParam_fov>
+source: "Field of view (°)"
+target: "Угол обзора (°)"
+status: translated
+
+<motionChoice_ambient>
+source: "Ambient"
+target: "Рассеянный свет"
+status: translated
+
+<motionChoice_directional>
+source: "Directional"
+target: "Направленный"
+status: translated
+
+<motionChoice_point>
+source: "Point"
+target: "Точечный"
+status: translated
+
+<pluginShot_three>
+source: "Geometry and material settings for a torus knot"
+target: "Настройки геометрии и материала торического узла"
+status: translated
+
+<pluginAbout_three>
+source: "Create a scene in **Project media → Motion** and add geometry and lights. In **JSON**, use object IDs to animate rotations or camera moves. Scrub the preview before saving. The renderer uses WebGPU when available and falls back to WebGL 2."
+target: "Создайте сцену в разделе **Медиа проекта → Движение** и добавьте геометрию и источники света. В **JSON** используйте идентификаторы объектов для анимации поворотов или перемещений камеры. Перед сохранением прокрутите предпросмотр. При наличии рендерер использует WebGPU, иначе WebGL 2."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "3D Motion Extension"
+target: "Расширение 3D-анимации"
+status: translated
+
+<category>
+source: "Motion"
+target: "Движение"
+status: translated
+
+<group>
+source: "Production"
+target: "Производство"
+status: translated
+
+<description>
+source: "Animate geometry, lighting and cameras with Three.js"
+target: "Анимируйте геометрию, освещение и камеры с помощью Three.js"
+status: translated

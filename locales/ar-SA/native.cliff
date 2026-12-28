@@ -1,0 +1,504 @@
+CLIFF 1.2
+namespace: scenotion
+clan: native
+source-language: en-US
+target-language: ar-SA
+format: mf2
+
+[MotionCanvas]
+type: label
+
+<Project_Selection>
+source: "Project Selection"
+target: "اختيار المشروع"
+status: translated
+
+<Projects>
+source: "Projects"
+target: "المشاريع"
+status: translated
+
+<Video_Settings>
+source: "Video Settings"
+target: "إعدادات الفيديو"
+status: translated
+
+<Scene_Graph>
+source: "Scene Graph"
+target: "مخطط المشهد"
+status: translated
+
+<Threads>
+source: "Threads"
+target: "سلاسل التنفيذ"
+status: translated
+
+<Thread_Debugger>
+source: "Thread Debugger"
+target: "مصحح سلاسل التنفيذ"
+status: translated
+
+<Console>
+source: "Console"
+target: "وحدة التحكم"
+status: translated
+
+<Settings>
+source: "Settings"
+target: "الإعدادات"
+status: translated
+
+<Timeline>
+source: "Timeline"
+target: "المخطط الزمني"
+status: translated
+
+<Docs>
+source: "Docs"
+target: "التوثيق"
+status: translated
+
+<Narration>
+source: "Narration"
+target: "السرد"
+status: translated
+
+<Experimental_features_enabled>
+source: "Experimental features enabled"
+target: "الميزات التجريبية مفعلة"
+status: translated
+
+<Render>
+source: "Render"
+target: "تصيير"
+status: translated
+
+<Present>
+source: "Present"
+target: "عرض تقديمي"
+status: translated
+
+<Abort>
+source: "Abort"
+target: "إيقاف"
+status: translated
+
+<Aborting>
+source: "Aborting"
+target: "جارٍ الإيقاف"
+status: translated
+
+<Output_Directory>
+source: "Output Directory"
+target: "مجلد الإخراج"
+status: translated
+
+<Reveal_the_output_directory_in_file_explorer>
+source: "Reveal the output directory in file explorer"
+target: "إظهار مجلد الإخراج في مستكشف الملفات"
+status: translated
+
+<General>
+source: "General"
+target: "عام"
+status: translated
+
+<background>
+source: "background"
+target: "الخلفية"
+status: translated
+
+<range>
+source: "range"
+target: "النطاق"
+status: translated
+
+<end>
+source: "end"
+target: "النهاية"
+status: translated
+
+<resolution>
+source: "resolution"
+target: "الدقة"
+status: translated
+
+<Preview>
+source: "Preview"
+target: "معاينة"
+status: translated
+
+<frame_rate>
+source: "frame rate"
+target: "معدل الإطارات"
+status: translated
+
+<scale>
+source: "scale"
+target: "المقياس"
+status: translated
+
+<Rendering>
+source: "Rendering"
+target: "التصيير"
+status: translated
+
+<color_space>
+source: "color space"
+target: "فضاء الألوان"
+status: translated
+
+<exporter>
+source: "exporter"
+target: "أداة التصدير"
+status: translated
+
+<fast_start>
+source: "fast start"
+target: "بدء سريع"
+status: translated
+
+<include_audio>
+source: "include audio"
+target: "تضمين الصوت"
+status: translated
+
+<audio_offset>
+source: "audio offset"
+target: "إزاحة الصوت"
+status: translated
+
+<label30_FPS>
+source: "30 FPS"
+target: "30 إطار/ث"
+status: translated
+
+<label60_FPS>
+source: "60 FPS"
+target: "60 إطار/ث"
+status: translated
+
+<label0_25x_Quarter>
+source: "0.25x (Quarter)"
+target: "0.25x (ربع)"
+status: translated
+
+<label0_5x_Half>
+source: "0.5x (Half)"
+target: "0.5x (نصف)"
+status: translated
+
+<label1_0x_Full>
+source: "1.0x (Full)"
+target: "1.0x (كامل)"
+status: translated
+
+<label2_0x_Double>
+source: "2.0x (Double)"
+target: "2.0x (ضعف)"
+status: translated
+
+<sRGB>
+source: "sRGB"
+target: "sRGB"
+status: translated
+
+<DCI_P3>
+source: "DCI-P3"
+target: "DCI-P3"
+status: translated
+
+<Image_sequence>
+source: "Image sequence"
+target: "تسلسل صور"
+status: translated
+
+<Video_FFmpeg>
+source: "Video (FFmpeg)"
+target: "فيديو (FFmpeg)"
+status: translated
+
+<Current_time_HH_MM_SS_FF>
+source: "Current time [HH:MM:SS:FF]"
+target: "الوقت الحالي [HH:MM:SS:FF]"
+status: translated
+
+<Current_frame>
+source: "Current frame"
+target: "الإطار الحالي"
+status: translated
+
+<Playback_speed>
+source: "Playback speed"
+target: "سرعة التشغيل"
+status: translated
+
+<Mute_audio_M>
+source: "Mute audio [M]"
+target: "كتم الصوت [M]"
+status: translated
+
+<Unmute_audio_M>
+source: "Unmute audio [M]"
+target: "إلغاء كتم الصوت [M]"
+status: translated
+
+<Start_Shift_Left_arrow>
+source: "Start [Shift + Left arrow]"
+target: "البداية [Shift + سهم اليسار]"
+status: translated
+
+<Previous_frame_Left_arrow>
+source: "Previous frame [Left arrow]"
+target: "الإطار السابق [سهم اليسار]"
+status: translated
+
+<Play_Space>
+source: "Play [Space]"
+target: "تشغيل [المسافة]"
+status: translated
+
+<Pause_Space>
+source: "Pause [Space]"
+target: "إيقاف مؤقت [المسافة]"
+status: translated
+
+<Next_frame_Right_arrow>
+source: "Next frame [Right arrow]"
+target: "الإطار التالي [سهم اليمين]"
+status: translated
+
+<End_Shift_Right_arrow>
+source: "End [Shift + Right arrow]"
+target: "النهاية [Shift + سهم اليمين]"
+status: translated
+
+<Enable_looping_L>
+source: "Enable looping [L]"
+target: "تفعيل التكرار [L]"
+status: translated
+
+<Disable_looping_L>
+source: "Disable looping [L]"
+target: "تعطيل التكرار [L]"
+status: translated
+
+<Current_framerate>
+source: "Current framerate"
+target: "معدل الإطارات الحالي"
+status: translated
+
+<Save_snapshot>
+source: "Save snapshot"
+target: "حفظ لقطة"
+status: translated
+
+<Duration_in_frames>
+source: "Duration in frames"
+target: "المدة بالإطارات"
+status: translated
+
+<Duration_HH_MM_SS_FF>
+source: "Duration [HH:MM:SS:FF]"
+target: "المدة [HH:MM:SS:FF]"
+status: translated
+
+<Go_to_source>
+source: "Go to source"
+target: "الانتقال إلى المصدر"
+status: translated
+
+<Copy_version_information>
+source: "Copy version information"
+target: "نسخ معلومات الإصدار"
+status: translated
+
+<Change_zoom>
+source: "Change zoom"
+target: "تغيير التكبير"
+status: translated
+
+<Recenter>
+source: "Recenter"
+target: "إعادة التوسيط"
+status: translated
+
+<Toggle_grid>
+source: "Toggle grid [']"
+target: "تبديل الشبكة [']"
+status: translated
+
+<Use_color_picker_I>
+source: "Use color picker [I]"
+target: "استخدام منتقي اللون [I]"
+status: translated
+
+<Coordinates>
+source: "Coordinates"
+target: "الإحداثيات"
+status: translated
+
+<Show_inspector>
+source: "Show inspector"
+target: "إظهار الفاحص"
+status: translated
+
+<Clear_console>
+source: "Clear console"
+target: "مسح وحدة التحكم"
+status: translated
+
+<Related_object>
+source: "Related object:"
+target: "الكائن المرتبط:"
+status: translated
+
+<Select_related_node>
+source: "Select related node"
+target: "تحديد العقدة المرتبطة"
+status: translated
+
+<The_problem_occurred_here>
+source: "The problem occurred here:"
+target: "حدثت المشكلة هنا:"
+status: translated
+
+<Zoom_to_fit>
+source: "Zoom to fit"
+target: "ملاءمة العرض"
+status: translated
+
+<PAUSED>
+source: "PAUSED"
+target: "متوقف مؤقتًا"
+status: translated
+
+<Elapsed>
+source: "Elapsed"
+target: "الوقت المنقضي"
+status: translated
+
+<ETA>
+source: "ETA:"
+target: "الوقت المقدر:"
+status: translated
+
+<Duration>
+source: "Duration"
+target: "المدة"
+status: translated
+
+<Appearance>
+source: "Appearance"
+target: "المظهر"
+status: translated
+
+<Defaults>
+source: "Defaults"
+target: "القيم الافتراضية"
+status: translated
+
+<Application_Settings>
+source: "Application Settings"
+target: "إعدادات التطبيق"
+status: translated
+
+<accent_color>
+source: "accent color"
+target: "لون التمييز"
+status: translated
+
+<legacy_font>
+source: "legacy font"
+target: "الخط القديم"
+status: translated
+
+<coordinates>
+source: "coordinates"
+target: "الإحداثيات"
+status: translated
+
+<The_current_scene_doesn_t_support_threading>
+source: "The current scene doesn't support threading"
+target: "المشهد الحالي لا يدعم تعدد سلاسل التنفيذ"
+status: translated
+
+<UPDATE_AVAILABLE>
+source: "UPDATE AVAILABLE"
+target: "يتوفر تحديث"
+status: translated
+
+<See_what_s_new>
+source: "See what's new"
+target: "عرض الجديد"
+status: translated
+
+<SLIDES>
+source: "SLIDES"
+target: "شرائح"
+status: translated
+
+<none>
+source: "none"
+target: "لا شيء"
+status: translated
+
+<alpha>
+source: "alpha"
+target: "ألفا"
+status: translated
+
+<red>
+source: "red"
+target: "أحمر"
+status: translated
+
+<green>
+source: "green"
+target: "أخضر"
+status: translated
+
+<blue>
+source: "blue"
+target: "أزرق"
+status: translated
+
+<top>
+source: "top"
+target: "أعلى"
+status: translated
+
+<right>
+source: "right"
+target: "يمين"
+status: translated
+
+<bottom>
+source: "bottom"
+target: "أسفل"
+status: translated
+
+<left>
+source: "left"
+target: "يسار"
+status: translated
+
+<Version>
+source: "Version"
+target: "الإصدار"
+status: translated
+
+<consoleCount>
+source: "Console ({$count})"
+target: "وحدة التحكم ({$count})"
+status: translated
+
+<elapsedTime>
+source: "Elapsed: {$time}"
+target: "الوقت المنقضي: {$time}"
+status: translated
+
+<remainingTime>
+source: "ETA: {$time}"
+target: "الوقت المقدر: {$time}"
+status: translated

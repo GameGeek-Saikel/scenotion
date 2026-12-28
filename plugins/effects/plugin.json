@@ -1,0 +1,113 @@
+{
+  "id": "scenotion.effects",
+  "name": "特效库",
+  "author": "Saikel-Orado-Liu",
+  "category": "视频",
+  "group": "创作工具",
+  "description": "在剪辑点添加视频转场或音频淡变",
+  "version": "1.0.0",
+  "api": "^1.0.0",
+  "entries": {
+    "render": "src/render.ts",
+    "editor": "src/editor.tsx"
+  },
+  "transitions": [
+    {
+      "kind": "video",
+      "id": "scenotion.effects/dissolve",
+      "title": "fxDissolve",
+      "duration": 1
+    },
+    {
+      "kind": "video",
+      "id": "scenotion.effects/black",
+      "title": "fxBlack",
+      "duration": 1
+    },
+    {
+      "kind": "video",
+      "id": "scenotion.effects/white",
+      "title": "fxWhite",
+      "duration": 1
+    },
+    {
+      "kind": "video",
+      "id": "scenotion.effects/wipe",
+      "title": "fxWipe",
+      "duration": 1,
+      "fields": {
+        "direction": {
+          "label": "fxDirection",
+          "min": 0,
+          "max": 3,
+          "step": 1,
+          "initial": 0,
+          "options": [
+            "fxLeft",
+            "fxRight",
+            "fxUp",
+            "fxDown"
+          ]
+        },
+        "softness": {
+          "label": "fxSoftness",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "initial": 8
+        }
+      }
+    },
+    {
+      "kind": "video",
+      "id": "scenotion.effects/push",
+      "title": "fxPush",
+      "duration": 1,
+      "fields": {
+        "direction": {
+          "label": "fxDirection",
+          "min": 0,
+          "max": 3,
+          "step": 1,
+          "initial": 0,
+          "options": [
+            "fxLeft",
+            "fxRight",
+            "fxUp",
+            "fxDown"
+          ]
+        }
+      }
+    },
+    {
+      "kind": "audio",
+      "id": "scenotion.effects/linear",
+      "title": "fxLinearFade",
+      "duration": 0.5,
+      "curve": "linear"
+    },
+    {
+      "kind": "audio",
+      "id": "scenotion.effects/power",
+      "title": "fxPowerFade",
+      "duration": 0.5,
+      "curve": "equalPower"
+    }
+  ],
+  "optional": {
+    "scenotion.appearance": "^1",
+    "scenotion.ui-locales": "^1",
+    "scenotion.video-locales": "^1",
+    "scenotion.mixer": "^1",
+    "scenotion.color": "^1",
+    "scenotion.hardware": "^1"
+  },
+  "icon": "icon.svg",
+  "previews": [
+    "previews/effects.png"
+  ],
+  "builtin": {
+    "key": "effects",
+    "order": 14
+  }
+}

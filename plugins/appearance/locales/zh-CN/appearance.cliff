@@ -1,0 +1,142 @@
+CLIFF 1.2
+namespace: scenotion
+clan: appearance
+source-language: en-US
+target-language: zh-CN
+format: mf2
+
+[Workspace]
+type: label
+
+<pluginShot_dark>
+source: "Dark theme with raised panels"
+target: "深色主题与浮起卡片"
+status: final
+
+<pluginShot_light>
+source: "Light theme with flat panels"
+target: "浅色主题与平面卡片"
+status: final
+
+<pluginShot_style>
+source: "Style preview in Preferences"
+target: "在偏好设置中预览工作区风格"
+status: final
+
+<pluginAbout_appearance>
+source: "Drag a **panel header** to a highlighted area to swap or dock panels. Choose a theme, shadows and motion in **Preferences → Style**. Remap keys in **Help → Keyboard shortcuts**. Disabling this plugin opens projects in the Motion Canvas editor."
+target: "拖动**卡片标题栏**，在高亮区松开即可交换位置或停靠。在**偏好设置 → 风格**调整主题、阴影和动效，在**帮助 → 快捷键**修改按键。停用此插件后，项目将使用 Motion Canvas 编辑器。"
+status: final
+
+<style_density>
+source: "Control density"
+target: "控件密度"
+status: final
+
+<style_compact>
+source: "Compact"
+target: "紧凑"
+status: final
+
+<style_comfortable>
+source: "Comfortable"
+target: "宽松"
+status: final
+
+<style_cards>
+source: "Panel style"
+target: "卡片样式"
+status: final
+
+<style_raised>
+source: "Raised"
+target: "浮起"
+status: final
+
+<style_flat>
+source: "Flat"
+target: "平面"
+status: final
+
+<style_inspectorSide>
+source: "Inspector position"
+target: "检查器位置"
+status: final
+
+<style_right>
+source: "Right"
+target: "右侧"
+status: final
+
+<style_left>
+source: "Left"
+target: "左侧"
+status: final
+
+<style_controls>
+source: "Header controls"
+target: "标题栏控件"
+status: final
+
+<style_start>
+source: "Default order"
+target: "默认顺序"
+status: final
+
+<style_end>
+source: "Reverse order"
+target: "反向排列"
+status: final
+
+<style_keys>
+source: "Keyboard layout"
+target: "快捷键方案"
+status: final
+
+<style_resolve>
+source: "Scenotion default"
+target: "Scenotion 默认"
+status: final
+
+<style_classic>
+source: "Classic"
+target: "经典"
+status: final
+
+<style_maximize>
+source: "Maximize panel"
+target: "最大化面板"
+status: final
+
+<style_doubleClick>
+source: "Double-click header"
+target: "双击标题栏"
+status: final
+
+<style_disabled>
+source: "Disabled"
+target: "停用"
+status: final
+
+[Manifest]
+type: label
+
+<name>
+source: "Appearance"
+target: "界面外观"
+status: final
+
+<category>
+source: "Interface"
+target: "界面"
+status: final
+
+<group>
+source: "Workspace"
+target: "工作环境"
+status: final
+
+<description>
+source: "Arrange panels, controls and shortcuts around your workflow"
+target: "按剪辑习惯安排卡片、控件和快捷键"
+status: final

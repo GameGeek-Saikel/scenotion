@@ -1,0 +1,44 @@
+name: Stage npm package
+
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: npm distribution tag
+        type: choice
+        required: true
+        options:
+          - latest
+          - beta
+          - alpha
+
+permissions: {}
+
+concurrency:
+  group: npm-stage
+  cancel-in-progress: false
+
+jobs:
+  stage:
+    if: github.repository == 'GameGeek-Saikel/scenotion' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+      - run: npm ci --ignore-scripts
+      - run: npm run check:licenses
+      - run: npm test
+      - run: git diff --exit-code HEAD
+      - run: npm run package:npm
+      - name: Stage with npm trusted publishing
+        env:
+          CHANNEL: ${{ inputs.channel }}
+        run: npm run stage:npm -- --tag "$CHANNEL"

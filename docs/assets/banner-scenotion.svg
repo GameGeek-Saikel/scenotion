@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">Scenotion</title>
+  <desc id="desc">多轨剪辑时间轴上的视频帧、关键帧曲线、音频波形和播放头。</desc>
+  <defs>
+    <linearGradient id="canvas" x2="1" y2=".25">
+      <stop stop-color="#111216"/>
+      <stop offset="1" stop-color="#181b25"/>
+    </linearGradient>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#5340b6"/>
+      <stop offset=".54" stop-color="#d979aa"/>
+      <stop offset="1" stop-color="#ffbd85"/>
+    </linearGradient>
+    <linearGradient id="night" x2="0" y2="1">
+      <stop stop-color="#252069"/>
+      <stop offset="1" stop-color="#649af2"/>
+    </linearGradient>
+    <linearGradient id="curve">
+      <stop stop-color="#2f2554"/>
+      <stop offset="1" stop-color="#564394"/>
+    </linearGradient>
+    <pattern id="ticks" width="120" height="18" patternUnits="userSpaceOnUse">
+      <path d="M1 1v16m12-5v5m12-5v5m12-5v5m12-5v5m12-10v10m12-5v5m12-5v5m12-5v5m12-5v5" stroke="#b4bbcb" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="audio" width="210" height="56" patternUnits="userSpaceOnUse">
+      <path stroke="#6fe6c4" stroke-width="3" stroke-linecap="round" d="M1 25v6M6 23v10M11 17v22M16 9v38M21 13v30M26 5v46M31 18v20M36 11v34M41 22v12M46 20v16M51 24v8M56 23v10M61 26v4M66 20v16M71 16v24M76 21v14M81 12v32M86 17v22M91 22v12M96 25v6M101 23v10M106 26v4M111 27v2M116 26v4M121 24v8M126 22v12M131 17v22M136 14v28M141 10v36M146 6v44M151 15v26M156 12v32M161 20v16M166 11v34M171 21v14M176 19v18M181 22v12M186 25v6M191 24v8M196 27v2M201 26v4M206 27v2"/>
+    </pattern>
+    <path id="key" d="M0-7 7 0 0 7-7 0Z" fill="#f4eaff"/>
+    <g id="hills">
+      <path d="M-26 54 0 44 14 47 44 26 56 37 67 33 95 54 127 25 145 34 172 23 214 57V88H-26Z" fill="#533d91"/>
+      <path d="M-26 66 8 57 36 62 66 48 92 57 126 44 153 56 192 37 214 62V88H-26Z" fill="#352768"/>
+      <path d="M-26 72 27 65 55 71 115 59 134 62 192 47 214 63V88H-26Z" fill="#1d1c47"/>
+    </g>
+    <clipPath id="film"><rect width="152" height="86" rx="4"/></clipPath>
+    <clipPath id="track"><rect width="618" height="56" rx="8"/></clipPath>
+    <g id="stars" fill="#e8eeff">
+      <circle cx="25" cy="16" r="1.6"/><circle cx="61" cy="26" r="1"/>
+      <circle cx="84" cy="11" r="1.3"/><circle cx="130" cy="19" r="1.1"/>
+    </g>
+  </defs>
+
+  <rect width="1280" height="320" fill="url(#canvas)"/>
+  <g fill="#f7f8fb">
+    <path transform="translate(54 114) scale(2.9)" d="M10 3h20L24 11H12L8 16H1L10 3ZM22 29H2L8 21h12l4-5h7L22 29Z"/>
+    <text x="162" y="191" font-family="Segoe UI,Arial,sans-serif" font-size="90" letter-spacing="-3" font-weight="700">Scenotion</text>
+  </g>
+
+  <!-- Timeline ruler and keyframe interpolation. -->
+  <g transform="translate(639 0)">
+    <rect y="18" width="668" height="18" fill="url(#ticks)"/>
+    <path d="M0 40H668" stroke="#555968"/>
+    <g transform="translate(84 56)">
+      <rect width="394" height="54" rx="7" fill="url(#curve)" stroke="#9472e1"/>
+      <path d="M0 39H66C147 39 108 15 193 15S258 37 323 37H394" fill="none" stroke="#d3bcff" stroke-width="2.5"/>
+      <use xlink:href="#key" x="66" y="39"/>
+      <use xlink:href="#key" x="193" y="15"/>
+      <use xlink:href="#key" x="323" y="37"/>
+    </g>
+    <rect x="508" y="56" width="212" height="54" rx="7" fill="#302656" stroke="#9472e1"/>
+    <path d="M508 92H576Q623 92 652 70L683 68" stroke="#d3bcff" stroke-width="2.5" fill="none"/>
+    <use xlink:href="#key" x="576" y="92"/>
+
+    <!-- Two clips, with a cut under the playhead. -->
+    <g transform="translate(0 128)">
+      <rect x="-5" y="-5" width="318" height="96" rx="8" fill="#262437" stroke="#d1c7fc" stroke-width="2"/>
+      <g clip-path="url(#film)">
+        <rect width="152" height="86" fill="url(#sky)"/>
+        <circle cx="99" cy="27" r="17" fill="#ffedba"/>
+        <use xlink:href="#hills"/>
+      </g>
+      <g transform="translate(156)" clip-path="url(#film)">
+        <rect width="152" height="86" fill="url(#sky)"/>
+        <circle cx="83" cy="36" r="17" fill="#ffedba"/>
+        <use xlink:href="#hills" x="-17"/>
+      </g>
+      <rect x="323" y="-5" width="490" height="96" rx="8" fill="#202338" stroke="#608adc" stroke-width="2"/>
+      <g transform="translate(328)" clip-path="url(#film)">
+        <rect width="152" height="86" fill="url(#night)"/>
+        <use xlink:href="#stars"/>
+        <circle cx="105" cy="34" r="13" fill="#d8e7ff"/>
+        <use xlink:href="#hills" transform="translate(2 7)"/>
+      </g>
+      <g transform="translate(484)" clip-path="url(#film)">
+        <rect width="152" height="86" fill="url(#night)"/>
+        <use xlink:href="#stars" x="-14"/>
+        <circle cx="91" cy="22" r="13" fill="#d8e7ff"/>
+        <use xlink:href="#hills" transform="translate(-14 7)"/>
+      </g>
+      <g transform="translate(640)" clip-path="url(#film)">
+        <rect width="152" height="86" fill="url(#night)"/>
+        <use xlink:href="#hills" transform="translate(-30 7)"/>
+      </g>
+    </g>
+
+    <g transform="translate(36 233)">
+      <rect width="618" height="56" rx="8" fill="#153d38" stroke="#3e9d8b"/>
+      <rect width="618" height="56" fill="url(#audio)" clip-path="url(#track)"/>
+    </g>
+    <path d="M318 40V320" stroke="#ff5b6b" stroke-width="3"/>
+    <path d="M306 15h24v21l-12 12-12-12Z" fill="#ff5b6b"/>
+  </g>
+</svg>

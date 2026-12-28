@@ -1,0 +1,67 @@
+CLIFF 1.2
+namespace: scenotion
+clan: video-tracks
+source-language: en-US
+target-language: pt-BR
+format: mf2
+
+[Workspace]
+type: label
+
+<vtBus>
+source: "Video bus"
+target: "Barramento de vídeo"
+status: translated
+
+<vtAll>
+source: "All video tracks"
+target: "Todas as faixas de vídeo"
+status: translated
+
+<vtShared>
+source: "These settings apply to all languages. Clip settings stay intact."
+target: "Estas configurações se aplicam a todos os idiomas. As configurações dos clipes permanecem intactas."
+status: translated
+
+<vtReset>
+source: "Reset all transforms"
+target: "Redefinir todas as transformações"
+status: translated
+
+<vtResetField>
+source: "Reset"
+target: "Redefinir"
+status: translated
+
+<pluginShot_video_tracks>
+source: "Video track transforms in the Inspector"
+target: "Transformações de faixas de vídeo no Inspetor"
+status: translated
+
+<pluginAbout_videoTracks>
+source: "Click **V1** or another video track header to set position, scale, rotation and opacity. Click empty track space to adjust the **video bus** after compositing. Changes apply across languages and leave captions in place. Enable the plugin again before exporting with saved transforms."
+target: "Clique em **V1** ou no cabeçalho de outra faixa de vídeo para definir posição, escala, rotação e opacidade. Clique em uma área vazia da faixa para ajustar o **barramento de vídeo** após a composição. As alterações se aplicam a todos os idiomas e mantêm as legendas no lugar. Ative o plugin novamente antes de exportar com as transformações salvas."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Video track extensions"
+target: "Extensões de faixas de vídeo"
+status: translated
+
+<category>
+source: "Video"
+target: "Vídeo"
+status: translated
+
+<group>
+source: "Production"
+target: "Produção"
+status: translated
+
+<description>
+source: "Reframe a whole track or the final composite"
+target: "Reenquadrar uma faixa inteira ou a composição final"
+status: translated

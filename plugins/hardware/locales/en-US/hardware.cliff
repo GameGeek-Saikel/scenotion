@@ -1,0 +1,147 @@
+CLIFF 1.2
+namespace: scenotion
+clan: hardware
+source-language: en-US
+target-language: en-US
+format: mf2
+
+[Workspace]
+type: label
+
+<ps_resources>
+source: "System resources"
+target: "System resources"
+status: final
+
+<ps_gpuSelection>
+source: "GPU selection"
+target: "GPU selection"
+status: final
+
+<ps_automatic>
+source: "Automatic"
+target: "Automatic"
+status: final
+
+<ps_adapter>
+source: "Graphics card"
+target: "Graphics card"
+status: final
+
+<ps_vram>
+source: "VRAM"
+target: "VRAM"
+status: final
+
+<ps_displayActive>
+source: "Display active"
+target: "Display active"
+status: final
+
+<ps_decoding>
+source: "Decoding"
+target: "Decoding"
+status: final
+
+<ps_encoding>
+source: "Encoding"
+target: "Encoding"
+status: final
+
+<ps_gpuHint>
+source: "Turn off automatic selection to pick GPUs. Each task uses one compatible card. Clear all selections to use the CPU."
+target: "Turn off automatic selection to pick GPUs. Each task uses one compatible card. Clear all selections to use the CPU."
+status: final
+
+<ps_hardware>
+source: "Hardware (GPU)"
+target: "Hardware (GPU)"
+status: final
+
+<ps_systemMemory>
+source: "System memory"
+target: "System memory"
+status: final
+
+<ps_memoryPreset>
+source: "Preview cache budget"
+target: "Preview cache budget"
+status: final
+
+<ps_cpuOnly>
+source: "No GPU selected. All stages use software codecs."
+target: "No GPU selected. All stages use software codecs."
+status: final
+
+<ps_decodeMode>
+source: "Decoding mode"
+target: "Decoding mode"
+status: final
+
+<ps_decodeScope>
+source: "Applies to import, proxy generation, timeline preview and export."
+target: "Applies to import, proxy generation, timeline preview and export."
+status: final
+
+<ps_oldDecoders>
+source: "Previous per-stage settings"
+target: "Previous per-stage settings"
+status: final
+
+<ps_missingDevice>
+source: "Device unavailable"
+target: "Device unavailable"
+status: final
+
+<ps_reselect>
+source: "Choose an available device that supports the selected format."
+target: "Choose an available device that supports the selected format."
+status: final
+
+<ps_noGpu>
+source: "No supported hardware codecs detected."
+target: "No supported hardware codecs detected."
+status: final
+
+<ps_ramHint>
+source: "Limits the memory used to cache preview frames. Editing clears the frame cache."
+target: "Limits the memory used to cache preview frames. Editing clears the frame cache."
+status: final
+
+<pluginShot_hardware>
+source: "Detected GPUs and hardware codec options"
+target: "Detected GPUs and hardware codec options"
+status: final
+
+<pluginAbout_hardware>
+source: "Open **Preferences → Hardware and codecs** to check your GPUs and supported codecs. Choose how to process proxies, previews and exports. For demanding clips, use the timeline to pre-render frames ahead of the playhead."
+target: "Open **Preferences → Hardware and codecs** to check your GPUs and supported codecs. Choose how to process proxies, previews and exports. For demanding clips, use the timeline to pre-render frames ahead of the playhead."
+status: final
+
+<pluginHardwareOff>
+source: "Hardware acceleration is disabled. Video processing uses the CPU."
+target: "Hardware acceleration is disabled. Video processing uses the CPU."
+status: final
+
+[Manifest]
+type: label
+
+<name>
+source: "Hardware acceleration"
+target: "Hardware acceleration"
+status: final
+
+<category>
+source: "Media"
+target: "Media"
+status: final
+
+<group>
+source: "Media processing"
+target: "Media processing"
+status: final
+
+<description>
+source: "Choose GPUs for decoding, transcoding and export"
+target: "Choose GPUs for decoding, transcoding and export"
+status: final

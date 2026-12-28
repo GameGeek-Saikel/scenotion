@@ -1,0 +1,192 @@
+CLIFF 1.2
+namespace: scenotion
+clan: math
+source-language: en-US
+target-language: ar-SA
+format: mf2
+
+[Workspace]
+type: label
+
+<motionMath>
+source: "Math"
+target: "الرياضيات"
+status: translated
+
+<motion_formula>
+source: "Equation"
+target: "معادلة"
+status: translated
+
+<motion_axes>
+source: "Axes"
+target: "المحاور"
+status: translated
+
+<motion_function>
+source: "Function"
+target: "دالة"
+status: translated
+
+<motion_plot>
+source: "Path"
+target: "مسار"
+status: translated
+
+<motion_vector>
+source: "Vector"
+target: "متجه"
+status: translated
+
+<motion_circle>
+source: "Circle"
+target: "دائرة"
+status: translated
+
+<motion_matrix>
+source: "Matrix"
+target: "مصفوفة"
+status: translated
+
+<motion_array>
+source: "Array"
+target: "مصفوفة"
+status: translated
+
+<motion_fft>
+source: "FFT butterflies"
+target: "عمليات الفراشة في FFT"
+status: translated
+
+<motion_ray>
+source: "Ray tracing"
+target: "تتبع الأشعة"
+status: translated
+
+<motion_voxels>
+source: "Voxel traversal"
+target: "اجتياز الفوكسلات"
+status: translated
+
+<motionParam_unit>
+source: "Pixels per unit"
+target: "بكسلات لكل وحدة"
+status: translated
+
+<motionParam_grid>
+source: "Show grid"
+target: "إظهار الشبكة"
+status: translated
+
+<motionParam_fn>
+source: "Function"
+target: "دالة"
+status: translated
+
+<motionParam_domain>
+source: "Domain"
+target: "المجال"
+status: translated
+
+<motionParam_coefficients>
+source: "Coefficients (ascending)"
+target: "المعاملات (تصاعديًا)"
+status: translated
+
+<motionParam_frequency>
+source: "Frequency factor"
+target: "عامل التردد"
+status: translated
+
+<motionParam_amplitude>
+source: "Amplitude"
+target: "السعة"
+status: translated
+
+<motionParam_phase>
+source: "Phase (rad)"
+target: "الطور (rad)"
+status: translated
+
+<motionParam_values>
+source: "Values (JSON)"
+target: "القيم (JSON)"
+status: translated
+
+<motionParam_samples>
+source: "Samples (JSON)"
+target: "العينات (JSON)"
+status: translated
+
+<motionParam_origin>
+source: "Ray origin"
+target: "منشأ الشعاع"
+status: translated
+
+<motionParam_direction>
+source: "Direction"
+target: "الاتجاه"
+status: translated
+
+<motionParam_spheres>
+source: "Spheres (JSON)"
+target: "الكرات (JSON)"
+status: translated
+
+<motionParam_bounces>
+source: "Max reflections"
+target: "الحد الأقصى للانعكاسات"
+status: translated
+
+<motionChoice_sin>
+source: "Sine"
+target: "جيب"
+status: translated
+
+<motionChoice_cos>
+source: "Cosine"
+target: "جيب التمام"
+status: translated
+
+<motionChoice_exp>
+source: "Exponential"
+target: "دالة أسية"
+status: translated
+
+<motionChoice_polynomial>
+source: "Polynomial"
+target: "كثيرة حدود"
+status: translated
+
+<pluginShot_math>
+source: "Sine and cosine curves on shared axes"
+target: "منحنيا الجيب وجيب التمام على محاور مشتركة"
+status: translated
+
+<pluginAbout_math>
+source: "Add axes and curves to a **motion scene**, or build a proof with equations, vectors and matrices. Animate progress in source time. Enable **3D Motion Extension** for ray reflections and voxel traversal."
+target: "أضف محاور ومنحنيات إلى **مشهد حركة** أو أنشئ برهانًا بالمعادلات والمتجهات والمصفوفات. حرّك التقدم وفق زمن المصدر. فعّل **امتداد الحركة ثلاثية الأبعاد** لانعكاسات الأشعة واجتياز الفوكسلات."
+status: translated
+
+[Manifest]
+type: label
+
+<name>
+source: "Math and algorithms"
+target: "الرياضيات والخوارزميات"
+status: translated
+
+<category>
+source: "Motion"
+target: "الحركة"
+status: translated
+
+<group>
+source: "Production"
+target: "الإنتاج"
+status: translated
+
+<description>
+source: "Animate equations, graphs and algorithm steps"
+target: "حرّك المعادلات والرسوم البيانية وخطوات الخوارزميات"
+status: translated

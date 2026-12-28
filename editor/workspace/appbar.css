@@ -1,0 +1,318 @@
+.sn.workspace > .appbar {
+  padding-inline: 2px 6px;
+  gap: 6px;
+  min-width: 0;
+}
+.sn.workspace .appbar > button[aria-haspopup] {
+  height: 34px;
+  border-radius: 7px;
+  background: transparent;
+  padding: 0 9px;
+  font-weight: 600;
+}
+.sn.workspace .appbar > button.brand {
+  flex: none;
+  font:
+    700 18px/1.2 "Segoe UI",
+    Arial,
+    sans-serif;
+  letter-spacing: -0.6px;
+  padding-inline: 7px;
+  gap: 6px;
+}
+.sn.workspace .appbar .brand > svg:first-child {
+  width: 22px;
+  height: 22px;
+}
+.sn.workspace .appbar > button[aria-haspopup]:hover {
+  background: var(--hover);
+}
+.sn.workspace .appbar > button[aria-expanded="true"] {
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 13%, var(--panel));
+  border-color: color-mix(in srgb, var(--accent) 25%, transparent);
+}
+.sn.workspace .appbar > .brand[aria-expanded="true"] {
+  color: var(--text);
+}
+.sn.workspace .appbar > .project-name {
+  max-width: min(40vw, 500px);
+  min-width: 0;
+  font-size: 14px;
+}
+.sn.workspace .appbar > .icon {
+  flex: 0 0 34px;
+  color: var(--muted);
+}
+.sn.workspace .appbar > .icon svg {
+  width: 18px;
+  height: 18px;
+}
+.sn.workspace .appbar > .divider {
+  margin-inline: 7px;
+  height: 18px;
+}
+.sn.workspace .appbar > .dropdown {
+  background: color-mix(in srgb, var(--surface) 35%, var(--panel));
+  border: 1px solid var(--outline);
+  border-radius: 10px;
+  padding: 6px;
+  width: min(246px, 96vw);
+  box-shadow:
+    0 14px 36px #0005,
+    0 2px 5px #0002;
+  max-height: min(80vh, var(--menu-space, 100vh));
+}
+.sn.workspace .appbar .dropdown :is(button, a) {
+  height: 36px;
+  color: var(--text);
+  border-radius: 6px;
+  padding: 0 10px;
+  gap: 11px;
+  font-weight: 400;
+}
+.sn.workspace .appbar .dropdown svg {
+  color: var(--muted);
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+.sn.workspace .appbar .dropdown :is(.tick, button:hover svg) {
+  color: var(--accent);
+}
+.sn.workspace .appbar .dropdown :is(.tick, kbd) {
+  margin-inline-start: auto;
+}
+.sn.workspace .appbar .dropdown kbd {
+  background: transparent;
+  color: var(--muted);
+  border: none;
+  box-shadow: none;
+  padding: 0;
+  font:
+    12px "Segoe UI",
+    sans-serif;
+}
+.sn.workspace .appbar .dropdown hr {
+  border: 0;
+  border-top: 1px solid var(--outline);
+  margin: 5px 6px;
+}
+.sn.workspace .appbar .app-menu-list {
+  width: min(304px, 96vw);
+  padding: 9px;
+}
+.sn.workspace .appbar .hub-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 6px;
+  min-height: 33px;
+}
+.sn.workspace .appbar .panel-caption,
+.sn.workspace .appbar .recent {
+  font-size: 12px;
+  color: var(--muted);
+}
+.sn.workspace .appbar .panel-caption {
+  padding-inline: 11px;
+}
+.sn.workspace .appbar .hub-line strong {
+  font-size: 15px;
+}
+.sn.workspace .appbar .hub-line :is(button, a) {
+  width: auto;
+  padding: 0 4px;
+  font-size: 12px;
+  color: var(--muted);
+  gap: 4px;
+  height: 28px;
+}
+.sn.workspace .appbar .hub-line .back-to-projects {
+  color: var(--accent);
+  border: none;
+  margin: 0;
+}
+.sn.workspace .appbar .hub-line svg {
+  color: inherit;
+  width: 13px;
+}
+.sn.workspace .appbar .hub-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 0 4px;
+}
+.sn.workspace .appbar .hub-pair button {
+  justify-content: center;
+  gap: 7px;
+  padding: 0 5px;
+}
+.sn.workspace .appbar .tiles {
+  margin-block: 5px 9px;
+}
+.sn.workspace .appbar .tiles button {
+  height: 40px;
+  background: color-mix(in srgb, var(--surface), var(--hover));
+  border-color: var(--outline);
+}
+.sn.workspace .appbar .tiles svg {
+  color: var(--accent);
+}
+.sn.workspace .appbar .hub-item {
+  padding: 6px 9px 6px 6px;
+  height: 50px;
+}
+.sn.workspace .appbar .hub-item b {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-weight: 600;
+}
+.sn.workspace .appbar .hub-cover {
+  flex: 0 0 64px;
+  height: 36px;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  background: var(--lane);
+  border-radius: 5px;
+}
+.sn.workspace .appbar .hub-cover svg {
+  color: var(--muted);
+}
+.sn.workspace .appbar .hub-cover img {
+  width: 64px;
+  height: 36px;
+  object-fit: cover;
+}
+.sn.workspace .appbar .app-menu-list:lang(en) {
+  width: min(394px, 96vw);
+}
+.sn.workspace .appbar .app-menu-list:lang(en) .tiles {
+  grid-template-columns: 2fr 3fr;
+}
+.sn.workspace .appbar .dropdown:not(.app-menu-list):lang(en) {
+  width: min(286px, 96vw);
+}
+.sn.workspace .quick-guide {
+  padding-inline-start: 20px;
+  line-height: 1.7;
+}
+.sn.workspace .quick-guide li + li {
+  margin-top: 10px;
+}
+.sn.workspace .feedback {
+  width: 100%;
+  resize: vertical;
+}
+@media (max-width: 600px) {
+  .sn.workspace > .appbar {
+    gap: 2px;
+    padding: 0;
+  }
+  .sn.workspace .appbar > button.brand {
+    font-size: 15px;
+    gap: 3px;
+  }
+  .sn.workspace .appbar > :is(.export, .dl-back) {
+    flex-basis: auto;
+  }
+  .sn.workspace .appbar > button.project-name {
+    padding: 0 3px;
+    gap: 3px;
+  }
+}
+
+.sn.workspace .appbar > .project-name > span { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.sn.workspace .appbar > .grow:has(.editor-tabs) {
+  display: flex;
+  justify-content: center;
+  min-width: 0;
+}
+.sn.workspace .editor-tabs {
+  display: flex;
+  align-items: center;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  min-width: 0;
+}
+.sn.workspace .editor-tabs button {
+  flex: none;
+  position: relative;
+  height: 38px;
+  gap: 7px;
+  padding: 0 22px;
+  font-size: var(--heading);
+  font-weight: 500;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.sn.workspace .editor-tabs button[aria-selected=false]:hover:not(:disabled) { background: transparent; color: var(--text); }
+.sn.workspace .editor-tabs button[aria-selected=true] {
+  color: var(--text);
+  font-weight: 600;
+}
+.sn.workspace .editor-tabs button svg { width: 17px; height: 17px; }
+.sn.workspace .editor-tabs button[aria-selected=true] svg { color: var(--accent); }
+.sn.workspace .editor-tabs button + button::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  height: 14px;
+  width: 1px;
+  background: var(--outline);
+}
+.sn.workspace .editor-tabs button:focus-visible { outline-offset: -2px; }
+.sn.workspace .editor-page { min-width: 0; min-height: 0; overflow: auto; }
+.sn.workspace .history-tools {
+  display: flex;
+  gap: 1px;
+  border-inline-start: 1px solid var(--line);
+  padding-inline-start: 8px;
+  margin-inline: 4px;
+}
+.sn.workspace .history-tools .icon { width: 28px; height: 28px; }
+.sn.workspace .history-tools .icon:disabled { opacity: .38; }
+@media (max-width: 739px) {
+  .sn.workspace .history-tools { display: none; }
+}
+@media (min-width: 740px) and (max-width: 1099px) {
+  .sn.workspace .appbar > button.brand { font-size: 0; gap: 0; }
+  .sn.workspace .history-tools { gap: 0; margin-inline: 0; padding-inline-start: 3px; }
+  .sn.workspace .appbar:has(.history-tools) > .project-name { max-width: min(11vw, 32vw - 190px); }
+}
+@media (min-width: 1100px) {
+  .sn.workspace .appbar:has(.history-tools) > .project-name { max-width: min(410px, 32vw - 290px); }
+}
+@media (min-width: 900px) {
+  .sn.workspace .appbar:has(.editor-tabs) { position: relative; }
+  .sn.workspace .appbar:has(.editor-tabs):not(:has(.history-tools)) > .project-name { max-width: min(500px, 32vw - 182px); }
+  .sn.workspace .editor-tabs {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 34%;
+  }
+}
+@media (max-width: 899px) {
+  .sn.workspace .appbar:has(.editor-tabs) > .project-name { max-width: 18vw; }
+  .sn.workspace .appbar > .grow:has(.editor-tabs) { flex: 1 0 82px; }
+  .sn.workspace .editor-tabs button { padding-inline: 8px; }
+}
+@media (min-width: 900px) and (max-width: 1400px) {
+  .sn.workspace .editor-tabs button { padding-inline: clamp(5px, 4vw - 31px, 20px); }
+}
+@media (max-width: 1060px) {
+  .sn.workspace .editor-tabs button { gap: 4px; padding-inline: 6px; font-size: var(--body); }
+  .sn.workspace .editor-tabs button svg { width: 14px; height: 14px; }
+}
+@media (max-width: 800px) {
+  .sn.workspace .editor-tabs button { padding-inline: 6px; gap: 4px; }
+  .sn.workspace .appbar:has(.editor-tabs) > .project-name { max-width: 12vw; }
+  .sn.workspace .editor-tabs button svg { display: none; }
+}
