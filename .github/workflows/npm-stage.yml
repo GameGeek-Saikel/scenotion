@@ -34,6 +34,11 @@ jobs:
         with:
           node-version: 26
       - run: npm ci --ignore-scripts
+      - name: Restore ffprobe executable permission for media tests
+        run: |
+          ffprobe=$(node -p "require('@ffprobe-installer/ffprobe').path")
+          chmod u+x "$ffprobe"
+          "$ffprobe" -version
       - run: npm run check:licenses
       - run: npm test
       - run: git diff --exit-code HEAD
