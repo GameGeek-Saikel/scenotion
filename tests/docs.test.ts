@@ -44,18 +44,22 @@ it("links to existing repository files and Markdown sections", () => {
   expect(broken).toEqual([]);
 });
 
-it("documents npm scripts that exist in the root package", () => {
-  const { scripts } = JSON.parse(readFileSync("package.json", "utf8"));
+const { scripts } = JSON.parse(readFileSync("package.json", "utf8"));
+
+it("points to existing npm scripts, Node entry points and unit test files", () => {
   const missing: string[] = [];
   for (const [file, text] of docs) {
     for (const [, name] of text.matchAll(/\bnpm run ([\w:-]+)/g))
       if (!Object.hasOwn(scripts, name)) missing.push(file + " → " + name);
+    for (const [, script] of text.matchAll(/\bnode (scripts\/[\w./-]+\.mjs)\b/g))
+      if (!existsSync(script)) missing.push(file + " → " + script);
+    for (const [, test] of text.matchAll(/\b(tests\/[\w./-]+\.test\.ts)\b/g))
+      if (!existsSync(test)) missing.push(file + " → " + test);
   }
   expect(missing).toEqual([]);
 });
 
 it("exposes one npm test entry and lists the modules used in the docs", () => {
-  const { scripts } = JSON.parse(readFileSync("package.json", "utf8"));
   expect(Object.keys(scripts).filter(name => /^test(?::|$)/.test(name))).toEqual(["test"]);
   expect(scripts.test).toBe("node scripts/test.mjs");
   const list = spawnSync(process.execPath, ["scripts/test.mjs", "--list"], { encoding: "utf8" });
@@ -65,7 +69,8 @@ it("exposes one npm test entry and lists the modules used in the docs", () => {
   expect(list.stdout.trim().split("\n").at(-1)?.split(/\s+/)).toEqual(modules);
   const valid = new Set(["unit", "watch", "types", "release", ...modules]);
   for (const [file, text] of docs) {
-    for (const [, names] of text.matchAll(/\bnpm test -- ([a-z][a-z0-9-]*(?: [a-z][a-z0-9-]*)*)`/g))
+    // Check both inline examples and shell commands in fenced code blocks.
+    for (const [, names] of text.matchAll(/\bnpm test -- ([a-z][a-z0-9-]*(?: [a-z][a-z0-9-]*)*)(?=`|$)/gm))
       for (const name of names.split(" ")) expect(valid.has(name), file + " → " + name).toBe(true);
   }
 });

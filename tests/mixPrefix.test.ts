@@ -1,7 +1,7 @@
 import { mkdtemp, readFile, readdir, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
-import { afterEach, beforeEach, expect, it, vi } from "vitest";
+import { afterAll, afterEach, beforeAll, beforeEach, expect, it, vi } from "vitest";
 import { encode } from "../server/media";
 import { mixdown, stem } from "../server/mixdown";
 import * as mixProvider from "../server/mixProvider";
@@ -26,22 +26,30 @@ const track = timeline({
   master: { ...channel(), dynamics: true, limiter: true, ceiling: -18 },
 }, defaultTakeManifest("test", "zh-CN"));
 
+// Each comparison runs several real FFmpeg processes, including a full reference mix.
+const mixOptions = { timeout: 30_000 };
+let fixtures: string;
 let root: string;
 let cache: string;
 let prefix: { end: number; directory: string };
-const resolve = () => path.join(root, "tone.wav");
+const resolve = () => path.join(fixtures, "tone.wav");
 
-beforeEach(async () => {
-  root = await mkdtemp(path.join(tmpdir(), "scenotion-audio-"));
-  cache = path.join(root, "cache");
-  prefix = { end: 0.205, directory: path.join(root, "job") };
+beforeAll(async () => {
+  fixtures = await mkdtemp(path.join(tmpdir(), "scenotion-audio-"));
   await encode(["-f", "lavfi", "-i", "sine=frequency=440:sample_rate=44100:duration=1.5", resolve()]);
 });
 
-afterEach(async () => {
-  vi.restoreAllMocks();
-  await rm(root, { recursive: true, force: true });
+afterAll(async () => {
+  if (fixtures) await rm(fixtures, { recursive: true, force: true });
 });
+
+beforeEach(async () => {
+  root = await mkdtemp(path.join(fixtures, "case-"));
+  cache = path.join(root, "cache");
+  prefix = { end: 0.205, directory: path.join(root, "job") };
+});
+
+afterEach(() => { vi.restoreAllMocks(); });
 
 async function pcm(file: string) {
   const wav = await readFile(file);
@@ -50,7 +58,10 @@ async function pcm(file: string) {
   return wav.subarray(offset + 8);
 }
 
-it.each([mixer, undefined])("keeps the same PCM through the out point without filling the full cache (%s)", async plugin => {
+it.each([
+  { mode: "built-in mixer", plugin: mixer },
+  { mode: "plain mix", plugin: undefined },
+])("keeps the same PCM through the out point without filling the full cache ($mode)", mixOptions, async ({ plugin }) => {
   const partial = (await mixdown(cache, track, resolve, plugin, prefix))!;
   expect(path.dirname(partial)).toBe(prefix.directory);
   expect(await readdir(root)).not.toContain("cache");
@@ -64,14 +75,14 @@ it.each([mixer, undefined])("keeps the same PCM through the out point without fi
   expect(await mixdown(cache, track, resolve, plugin, prefix)).toBe(full);
 });
 
-it("bounds mixer work even with full-length stems already available", async () => {
+it("bounds mixer work even with full-length stems already available", mixOptions, async () => {
   for (const lane of [0, 1]) await stem(cache, track, lane, resolve);
   const partial = (await mixdown(cache, track, resolve, mixer, prefix))!;
   expect(await readdir(prefix.directory)).toEqual([path.basename(partial)]);
   expect((await pcm(partial)).length).toBe(3 * 8192 * 4);
 });
 
-it("uses complete files for third-party processors and ranges near the end", async () => {
+it("uses complete files for third-party processors and ranges near the end", mixOptions, async () => {
   vi.spyOn(mixProvider, "openMixer").mockResolvedValueOnce(await mixProvider.openMixer(mixer));
   const thirdParty = { ...mixer, digest: "external" };
   const full = (await mixdown(cache, track, resolve, thirdParty, prefix))!;

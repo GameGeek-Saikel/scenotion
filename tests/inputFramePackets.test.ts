@@ -92,8 +92,15 @@ describe("lossless RGBA64 frame packets", () => {
         expect(reader.lastBytes).toBe(packets[i].length);
         expect(Buffer.from(result.buffer).equals(frame)).toBe(true);
       }
-      await expect(reader.next()).rejects.toThrow();
+      await expect(reader.next()).rejects.toThrow("Incomplete RGBA64 packet");
     }
+  });
+
+  it("reports the original size error on a corrupt prefetched packet", async () => {
+    const [key] = await pack([Buffer.alloc(size)]);
+    const reader = unpack(Buffer.concat([key, Buffer.alloc(4, 255)]));
+    await reader.next();
+    await expect(reader.next()).rejects.toThrow("Invalid RGBA64 packet size");
   });
 
   it("starts new streams at a keyframe and rejects truncated or corrupt references", async () => {

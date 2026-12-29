@@ -10,7 +10,7 @@ import { segmentWriter } from "./segmentWriter.ts";
 import { previewBackends, renderWorkers, type PreviewBackend } from "./previewAcceleration.ts";
 import type { Browser } from "playwright-core";
 import { openRenderBrowser } from "./render.ts";
-import { renderPage, renderUrl } from "./renderFrames.ts";
+import { renderPage, renderUrl } from "./renderPage.ts";
 import { PixelUnpacker } from "./pixelDelta.ts";
 import { previewPlan, type PreviewPlan } from "./previewPlan.ts";
 

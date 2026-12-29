@@ -433,6 +433,8 @@ AI 可通过 `read_project` 读取 `tracks[locale].picturePlan`。每行的 `sta
 
 **分辨率** 列表的第一项是 **时间轴分辨率**，其余选项按实际像素数从小到大排列，右侧标出 HD、FHD、QHD、UHD 等规格。3840 × 2160 标为 **UHD**，4096 × 2160 标为 **DCI 4K**。即使时间轴为 UHD，也可以单独选择 **3840 × 2160**。选择 **时间轴分辨率** 会跟随时间轴变化。选择固定尺寸后，重新载入导出设置时会尽量保留选定的短边尺寸。导出保持时间轴宽高比，最长边不超过 8192 像素。
 
+任务卡上的帧率表示每秒处理的帧数。混合渲染时，原生片段可能一次提交多帧。队列从第二批开始计算处理速度，积累足够的帧后再估算剩余渲染时间。封装、写入封面和保存文件还需要额外时间。
+
 队列保存在本地服务的内存中。关闭网页后已启动的任务会继续执行，重启服务会清空队列。Windows 默认使用 Edge，其他平台默认使用 Chrome。可用 `SCENOTION_BROWSER` 指定 Chromium，用 `SCENOTION_FFMPEG` 和 `SCENOTION_FFPROBE` 指定本机可执行文件。实际编解码能力取决于 FFmpeg 构建和显卡驱动。MCP 的 `render_bilingual` 沿用项目的多语言 MP4 输出规则。
 
 ### 视频编码与画面处理
@@ -547,7 +549,21 @@ Windows 会检查 NVIDIA NVENC、AMD AMF 和 Intel Quick Sync。安装项目依�
 
 浏览器约每 250 毫秒把录音分段发给本地服务。未正常结束的录音保存在 `.part` 文件中。中断后等几秒重新打开项目，点击 **恢复未完成录音**。最后一个未发送的分段无法恢复。单条录音上传限制为 64 MB。
 
-`npm test` 运行单元测试。`npm test -- mixer` 验证实时推子、全局预设、声道、LUT、法俄字幕和成片导出。`npm test -- studio` 使用临时数据目录、模拟麦克风和无头 Edge 验证 MCP、录音期间写盘、版本冲突和实际双语渲染。使用 `npm test -- video` 验证多素材导入、混剪、关键帧、独立原声和末帧保持。
-使用 `npm test -- workspace` 验证折叠、最大化、快捷键、跨轨拖动、分组滚动、预览裁剪、双音轨混音、手动字幕、绑定、音乐导入、播放头连续性、预览吸附、项目设置和光流导出。
-使用 `npm test -- codecs` 检查设备检测、项目设置、代理预览和 MP4 导出。测试会逐个使用本机可用的编码器，并验证显卡缺失后能切回软件解码。
-使用 `npm test -- delivery` 验证交付队列、独立片段音画、动画图像、独立音频和字幕文件。
+### 按改动选择测试
+
+在仓库根目录运行 `npm test` 执行单元测试。下表列出需要单独运行的集成测试。先按[导出说明](#导出)检查浏览器、FFmpeg 和 FFprobe，再选择与改动相关的模块。GPU 测试需要浏览器和显卡支持相应功能。同一条命令中的模块共用一次 UI 构建。
+
+| 改动范围 | 命令 | 检查内容 |
+| --- | --- | --- |
+| 预览代理 | `npm test -- source-proxy proxy-playback` | 共享代理、缓存命中、编码中断、双图层播放和暂停后精确取帧 |
+| 时间轴缓存 | `npm test -- preview-cache gpu-intra` | 分段更新、专业代理编解码和软件回退 |
+| 快速导出 | `npm test -- fast-export render-recovery` | 分数帧率、编码器回退、页面重载和断点续写 |
+| 原生和混合渲染 | `npm test -- native-timeline native-overlay` | 非关键帧裁切、双遍复用、画中画和合成器切换 |
+| GPU 合成 | `npm test -- gpu-layers gpu-delta gpu-yuv` | 图层合成、增量传输和 YUV 色彩转换 |
+| 色彩管理 | `npm test -- managed-color color-export` | 浮点合成、HDR 传递函数和输出色彩标签 |
+| 编解码器 | `npm test -- codecs av1-import av1-export` | 设备检测、代理预览、MP4 导出、AV1 导入和编码器回退 |
+| 交付队列 | `npm test -- delivery` | 队列操作、单独片段、动画图像、独立音频和字幕文件 |
+| 剪辑操作 | `npm test -- workspace video` | 工作区布局、快捷键、跨轨拖动、关键帧、多素材混剪、原声、字幕和末帧保持 |
+| 录音与混音 | `npm test -- studio mixer` | 模拟录音、写盘、版本冲突、MCP、推子、预设、声道和双语导出 |
+
+要比较速度和画质，请按[预览代理测速](./preview-benchmark.md#复现素材代理测试)或[视频导出基准](./export-benchmark.md#复现)中的步骤复测。

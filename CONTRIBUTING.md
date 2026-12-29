@@ -20,6 +20,8 @@ npm run serve
 
 运行 `npm test -- --list` 查看集成测试模块。`npm test -- localization plugins` 共用一次 UI 构建运行两个模块。用 `npm test -- unit tests/docs.test.ts` 只运行指定的 Vitest 文件。交互开发时可运行 `npm test -- watch`。
 
+CI 在 Windows 和 Linux 上执行到 `npm run build`。浏览器集成测试需单独运行。等集成测试结束后再运行类型检查或构建，这些命令会重建 UI，可能触发测试页面重载。修改预览或导出时，请[按改动选择测试](./docs/narration.md#按改动选择测试)，并在拉取请求中记录浏览器、编码器和回退情况。
+
 ## 更新文档
 
 参考 [Google 开发者文档风格指南](https://developers.google.com/style/highlights)，围绕读者要完成的任务编写说明。
@@ -36,6 +38,8 @@ npm run serve
 `src/` 保存共享模型与剪辑操作，供 `editor/` 和 `server/` 使用。DOM 事件和界面状态归编辑器管理，文件和媒体进程归服务端管理。共享类型使用 `import type`。延迟加载插件实现，确保停用插件后宿主也能启动。
 
 [架构测试](./tests/architecture.test.ts)检查目录间的静态依赖。[插件测试](./scripts/tests/test-plugins.mjs)覆盖加载、拦截和恢复。
+
+导出和预览共用[渲染页面](./server/renderPage.ts)。[导出调度](./server/renderFrames.ts)选择编码器并处理回退，[帧序列和进度统计](./server/renderProgress.ts)只在写入成功后推进进度。计算选区时使用 [`frameRange`](./src/narration/frames.ts)，返回的 `first` 是首帧，`limit` 是结束位置之后的第一帧。
 
 ## 提交改动
 

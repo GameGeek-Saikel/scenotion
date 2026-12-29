@@ -1,4 +1,4 @@
-import { toFrame } from "../../src/narration/frames";
+import { frameRange } from "../../src/narration/frames";
 import { ids } from "../../src/plugins/catalog";
 import { runtime, unavailableMotion } from "../plugins/state";
 import {
@@ -257,8 +257,8 @@ export async function exportProject(project: Project, params: URLSearchParams) {
   const draft = params.get("draft") === "true";
   const fps = options?.fps ?? (draft && !data.script.settings ? 24 : settings.fps);
   const end = request.end ?? (track.video ? Math.max(track.pictureEnd, track.audioEnd) : undefined);
-  const first = Math.max(0, toFrame(start, fps));
-  const last = end ? Math.max(first, toFrame(end, fps) - 1) : Infinity;
+  const { first, limit } = frameRange(start, end, fps);
+  const last = limit - 1;
   const scale = options?.scale ?? (draft ? data.script.settings ? draftScale(data.script.settings) : 2 / 3 : settings.resolutionScale);
   const output = deliveryPreview.peek()?.track ?? track;
   await document.fonts.ready;

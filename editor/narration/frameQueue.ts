@@ -1,24 +1,23 @@
 // Preserve frame order while overlapping GPU work, readback and the previous POST.
 export function ordered() {
   let tail = Promise.resolve();
-  let failure: unknown;
-  const pending = new Set<Promise<void>>();
+  let failure: { reason: unknown } | undefined;
+  const pending: Promise<void>[] = [];
   return {
     add(task: () => Promise<void>) {
-      const next = tail.then(() => {
-        if (!failure) return task();
-      });
-      tail = next
-        .catch((error) => {
-          failure = error;
+      tail = tail
+        .then(() => {
+          if (!failure) return task();
         })
-        .finally(() => pending.delete(done));
-      const done = tail;
-      pending.add(done);
+        .catch(reason => { failure = { reason }; })
+        .finally(() => { pending.shift(); });
+      pending.push(tail);
     },
     async untilBelow(limit: number) {
-      while (pending.size >= limit && !failure) await Promise.race(pending);
-      if (failure) throw failure;
+      if (!Number.isSafeInteger(limit) || limit < 1) throw RangeError("Invalid frame queue limit");
+      // Tasks run serially, so only the head can release the next slot.
+      while (pending.length >= limit && !failure) await pending[0];
+      if (failure) throw failure.reason;
     },
   };
 }

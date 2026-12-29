@@ -30,13 +30,14 @@ Scenotion 是独立项目，与 Motion Canvas 无隶属关系。
 
 | 渠道 | 安装命令 | 常见版本 |
 | --- | --- | --- |
-| 默认渠道 | `npm install -g @gamegeek-saikel/scenotion@latest` | 候选版（如 `1.0.0-rc.3`）或正式版 |
+| 默认渠道 | `npm install -g @gamegeek-saikel/scenotion@latest` | 正式版 |
 | 测试渠道 | `npm install -g @gamegeek-saikel/scenotion@beta` | Beta 测试版 |
 | 实验渠道 | `npm install -g @gamegeek-saikel/scenotion@alpha` | Alpha 预览版 |
 
-渠道由维护者在发布时指定，版本号后缀仅供参考。安装后运行以下命令。
+渠道由维护者在发布时指定。安装后先检查版本，再启动编辑器。Scenotion 1.0.0 正式版的版本号为 `1.0.0`，不带 `-rc` 后缀。
 
 ~~~bash
+scenotion --version
 scenotion start
 ~~~
 
@@ -133,9 +134,13 @@ npm run serve
 | `npm test -- watch` | 文件变更时重新运行相关单元测试 |
 | `npm test -- types` | 检查编辑器、服务端、插件示例和测试的类型 |
 | `npm test -- localization` | 在临时项目中验证语言切换、CLIFF 导入和插件恢复 |
+| `npm test -- source-proxy proxy-playback` | 验证素材代理生成、缓存复用和暂停后的精确定位 |
+| `npm test -- fast-export render-recovery delivery` | 验证快速导出、渲染中断恢复和交付队列 |
 | `npm test -- release` | 依次运行所有集成测试，包含耗时的视频导出 |
 | `npm run check:licenses` | 对照锁文件检查第三方许可清单 |
 | `npm run build` | 构建 UI 分支，检查类型并生成生产包 |
+
+修改媒体处理代码时，按[剪辑回归测试表](./docs/narration.md#按改动选择测试)选择模块。比较性能时，分别参考[预览代理测速](./docs/preview-benchmark.md#复现素材代理测试)和[视频导出基准](./docs/export-benchmark.md#复现)。
 
 ## 项目入口
 
@@ -180,7 +185,7 @@ npm run review -- "output/Seed Geometry.mp4" seed-geometry
 
 ## 维护文档
 
-- [Scenotion 1.0.0-rc.3 安装、兼容性和插件验收](./docs/release-1.0.0.md)
+- [Scenotion 1.0.0 正式版发布说明与插件兼容性](./docs/release-1.0.0.md)
 - [剪辑待办与验收条件](./TODO.md)
 - [剪辑操作对照](./docs/resolve-comparison.md)
 - [插件宿主维护指南](./docs/plugin-maintenance.md)

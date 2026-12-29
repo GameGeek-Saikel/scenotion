@@ -2,7 +2,7 @@ import type { Page } from "playwright-core";
 import { build } from "esbuild";
 import { isSrgbSdr } from "../src/narration/colorSpaces.ts";
 import { pictureTrack, type FrameRequest } from "../src/narration/delivery.ts";
-import { toFrame } from "../src/narration/frames.ts";
+import { frameRange, toFrame } from "../src/narration/frames.ts";
 import type { Studio } from "../src/narration/timeline";
 import { builtins, ids } from "../src/plugins/catalog.ts";
 
@@ -60,8 +60,8 @@ export async function prepareGpuPage(
       track.timelineGrade?.some(n => !n.disabled && n.mix !== 0)) return false;
 
   const { fps } = options;
-  const first = Math.max(0, toFrame(request.start, fps));
-  const last = Math.max(first, toFrame(end, fps) - 1);
+  const { first, limit } = frameRange(request.start, end, fps);
+  const last = limit - 1;
   if (track.captions && track.captionTrackVisible &&
       track.cues.some(c => c.start <= last / fps && c.end > first / fps)) return false;
   // During an audio tail the picture holds its last frame, but captions keep advancing.

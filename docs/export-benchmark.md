@@ -327,13 +327,12 @@ SVT 各跑五次取耗时中位数，码率和 SSIM 取各自最后一次成片�
 
 ## 复现
 
-运行本轮同源和双素材对照。每条命令都会在同一个工程中交替启用和关闭画中画直通，然后测量命令行。最后两条命令验证编码前的 16 位颜色和故障恢复。
+前两条命令分别测试同源素材和两路独立素材。脚本在同一个工程中交替启用和关闭画中画直通，再测量命令行导出耗时。最后一条命令运行两个回归模块，验证编码前的 16 位颜色和故障恢复。
 
 ```sh
 node scripts/benchmark-export.mjs --mode advanced --only svt-av1 --compare-composition --animated --runs 3
 node scripts/benchmark-export.mjs --mode advanced --only svt-av1 --compare-composition --layers --runs 3
-node scripts/tests/test-native-overlay.mjs
-node scripts/tests/test-gpu-layers.mjs
+npm test -- native-overlay gpu-layers
 ```
 
 以下命令测量 AV1 视频处理速度和带音轨、动画画中画的完整交付速度。请依次运行，避免同时争用 CPU 和显存。
@@ -376,4 +375,4 @@ node scripts/benchmark-export.mjs --mode simple --4k --seconds 2
 - `stages` 记录从提交测试请求到首次读取素材、上传首帧和上传末帧的毫秒数。该计时包含排队和初始化，与单独测量着色器执行时间的口径不同。
 - 脚本用 FFprobe 检查流信息，用 FFmpeg 完整解码输出，再将导入后的素材与成片分别转换为平面 RGB 计算 SSIM。无画中画的 1080p sRGB 测试要求 RGB SSIM 高于 0.90，以便发现未标记视频的矩阵选择错误。
 
-可运行 `npm test -- av1-import av1-export native-timeline native-overlay gpu-layers gpu-delta fast-export managed-color color-export render-recovery delivery` 检查 AV1 导入与编码器回退、非关键帧裁切、混合时间轴、分数帧率、双遍复用、编码中断、HEVC 和 AV1 封装、16 位打包、HDR 及交付队列。HEVC 和 AV1 的浏览器编码支持取决于本机环境。在缺少对应硬件支持时，测试会使用独立生成的码流检查封装，并验证原生回退。
+功能回归请[按改动选择测试](./narration.md#按改动选择测试)。HEVC 和 AV1 的浏览器编码支持取决于本机环境。在缺少对应硬件支持时，快速导出测试会使用独立生成的码流检查封装，并验证原生回退。

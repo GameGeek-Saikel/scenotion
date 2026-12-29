@@ -30,6 +30,8 @@ RGB SSIM 参考为将导入后的原片按自身矩阵转为 RGB，再用 Lanczo
 
 ### 复现素材代理测试
 
+先在仓库根目录运行 `npm test -- source-proxy proxy-playback`，验证共享任务、编码中断、并发读取、原生恢复和暂停后的精确取帧。要记录性能数据，再运行以下命令。
+
 ```sh
 node scripts/tests/test-source-proxy.mjs --benchmark
 node scripts/tests/test-source-proxy.mjs --benchmark --4k
@@ -38,7 +40,7 @@ node scripts/tests/test-proxy-playback.mjs --benchmark
 node scripts/tests/test-proxy-playback.mjs --benchmark --hardware
 ```
 
-按顺序运行。前三条命令输出 `results.json`，后两条输出 `playback.json`。使用 `--native-scale` 会在测试页中禁用 WebGPU。实际使用的路径以结果中的 `backend` 为准。去掉生成测试的 `--benchmark` 可检查共享任务、编码中断、并发读取与原生恢复。
+前三条命令在各自的临时目录中输出 `results.json`，后两条输出 `playback.json`。终端会显示目录路径。使用 `--native-scale` 会在测试页中禁用 WebGPU。实际使用的路径以结果中的 `backend` 为准。
 
 ## 原生动效单帧测速
 

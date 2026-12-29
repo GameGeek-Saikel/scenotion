@@ -4,6 +4,20 @@
 
 这里记录 Scenotion 各版本的功能变化、兼容性说明和发布流程调整。安装方法见[快速开始](./README.md#开始剪辑)。
 
+## 1.0.0
+
+Scenotion 首个正式版。主应用、编辑器、UI、MCP 服务和 npm 命令行包统一使用 `1.0.0`。以下是自 `1.0.0-rc.3` 以来的主要变化。
+
+- 导入符合条件的 8 位 SDR AV1 视频时，可保留原始视频码流，避免重复编码。支持在兼容设备上导出 10 位 AV1 HDR 视频。
+- [简易导出](./docs/narration.md#视频编码与画面处理)可使用浏览器硬件编码 H.264、HEVC 或 AV1。浏览器编码器不可用时，系统从当前片段开头切换到 FFmpeg 重试。
+- 兼容的片段可由 FFmpeg 直接渲染。混合渲染按批次统计帧数，修正了首批包含多帧时高估处理速度的问题。
+- 多个图层可共用同一份 H.264 素材代理。播放时使用代理，暂停后从原片精确取帧。移除某个图层不会中断其他图层的代理生成。
+- 交付队列支持停止单个任务或整批任务。停止后保留已经导出的文件。
+
+### 兼容性
+
+16 个内置插件和宿主插件 API 均保持 `1.0.0`。内置插件的 API 兼容范围仍为 `^1.0.0`，项目文件格式仍为 `2`。详见[正式版发布说明](./docs/release-1.0.0.md)。
+
 ## 1.0.0-rc.3 — 2026-12-28
 
 - [npm 包页面](https://www.npmjs.com/package/@gamegeek-saikel/scenotion/v/1.0.0-rc.3)和 GitHub 共用根目录的 README。在 npm 上也能查看 SVG 封面、架构图、样片截图和完整使用指南。
@@ -45,11 +59,25 @@
 ### 兼容性与升级
 
 - 宿主插件 API 和 16 个内置插件的版本保持为 `1.0.0`，项目文件格式保持为 `2`。若第三方插件将内置插件的最低版本设为 1.3 或 1.4，请核对依赖并重新测试。
-- 旧样片可能依赖已移除的专用动效。升级前请在原环境保留项目副本和成片。详见[候选版发布说明](./docs/release-1.0.0.md)。
+- 旧样片可能依赖已移除的专用动效。升级前请在原环境保留项目副本和成片。详见[安装与兼容](./docs/release-1.0.0.md#安装与兼容)。
 
 ## English
 
 See [Getting started](./README.en.md#start-editing) for installation instructions.
+
+### 1.0.0
+
+Scenotion's first stable release uses `1.0.0` for the application, editor, UI, MCP server, and npm CLI. The following changes build on `1.0.0-rc.3`.
+
+- Import compatible 8-bit SDR AV1 video without re-encoding the video stream. Supported systems can also export 10-bit AV1 HDR video.
+- [Simple export](./docs/narration.md#视频编码与画面处理) supports browser hardware encoding for H.264, HEVC, and AV1. If the browser encoder is unavailable, FFmpeg retries from the start of the current clip.
+- FFmpeg can render compatible clips directly. Hybrid rendering now counts frames per batch, fixing an inflated throughput estimate when the first batch contains multiple frames.
+- Layers can share an H.264 source proxy during playback. Pausing retrieves the exact frame from the original. Removing a layer keeps proxy generation running for the remaining layers.
+- You can stop one delivery job or an entire batch and keep completed files.
+
+#### Compatibility
+
+All 16 bundled plugins and the host plugin API remain at `1.0.0`. Bundled plugins still declare `^1.0.0` for the API. The project file format remains at `2`. See the [release notes (Chinese)](./docs/release-1.0.0.md).
 
 ### 1.0.0-rc.3 — 2026-12-28
 

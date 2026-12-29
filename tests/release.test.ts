@@ -4,7 +4,7 @@ import { createRequire } from "node:module";
 import semver from "semver";
 import { layersAt } from "../src/narration/layers";
 import { expect, it } from "vitest";
-import { builtins, ids } from "../src/plugins/catalog";
+import { builtins, ids, pluginApi } from "../src/plugins/catalog";
 import { previewPlan } from "../server/previewPlan";
 import { previewSize } from "../server/previewCodec";
 import { motionSample, sampleProject } from "../src/narration/sample";
@@ -97,7 +97,11 @@ it("keeps application release versions in sync independently of the plugin API",
   const version = packages[0].version;
   expect(semver.valid(version)).toBe(version);
   for (const item of [...packages, lock, lock.packages[""]]) expect(item.version).toBe(version);
-  for (const plugin of builtins) expect(plugin.version).toBe("1.0.0");
+  expect(pluginApi).toBe("1.0.0");
+  for (const plugin of builtins) {
+    expect(plugin.version, plugin.id).toBe("1.0.0");
+    expect(plugin.api, plugin.id).toBe("^1.0.0");
+  }
   expect(new Set(builtins.map(p => p.id)).size).toBe(16);
 });
 

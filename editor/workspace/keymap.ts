@@ -96,7 +96,8 @@ function index(actions: Bindings) {
   return { actions, shortcuts };
 }
 function preset(classic: boolean) {
-  return signal(index(readBindings(classic, typeof localStorage === "undefined" ? null : localStorage.getItem(storageKey(classic)))));
+  const saved = typeof window === "undefined" ? null : window.localStorage?.getItem(storageKey(classic));
+  return signal(index(readBindings(classic, saved ?? null)));
 }
 let classic: ReturnType<typeof preset>, resolve: ReturnType<typeof preset>;
 // The document direction is set after the editor modules load.

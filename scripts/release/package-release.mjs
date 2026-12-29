@@ -56,10 +56,10 @@ const additions = [
   /^docs\/(?:seed-geometry|release-1\.0\.0)\.md$/,
   /^editor\/(?:narration\/(?:(?:TrimRenderer|composite|sequenceExport)\.ts|TranscriptReview\.tsx)|workspace\/(?:Delivery(?:Checks|Chapters)\.tsx|useMotionPoster\.ts))$/,
   /^scripts\/(?:sample\/(?:archive|assemble|audit|cut|design|exercise|field|master|proof|render|session|sound|speech|verify)|test)\.mjs$/,
-  /^server\/(?:ai\/(?:preflight|timelineReview)|mediaProbe|mixLevels|loudnessTrace|frameTransport|pixelDelta|renderFrames|renderQueue)\.ts$/,
+  /^server\/(?:ai\/(?:preflight|timelineReview)|mediaProbe|mixLevels|loudnessTrace|frameTransport|pixelDelta|renderFrames|renderPage|renderProgress|renderQueue)\.ts$/,
   /^src\/narration\/(?:sample|layers|pixelDelta|preflight|translationChecks|transcription|chapters|captionClipboard)\.ts$/,
   /^src\/(?:motions\/seed-geometry\/Chapter|projects\/seed-geometry|scenes\/(?:Phyllotaxis|CodeSeedAlgorithm|SeedTitles))\.(?:tsx?|meta)$/,
-  /^tests\/(?:mediaProbe|release|frameTransport|timelineReview|pixelDelta|mixLevels|chapters|transcription|renderQueue)\.test\.ts$/,
+  /^tests\/(?:mediaProbe|release|frameQueue|frameTransport|renderProgress|timelineReview|pixelDelta|mixLevels|chapters|transcription|renderQueue)\.test\.ts$/,
 ];
 function allowed(file) {
   return file && file !== manifest && !/[\\:\0\r\n]/.test(file) &&
@@ -94,7 +94,8 @@ for (const file of ["README.md", "README.en.md", "CHANGELOG.md",
   "package.json", "package-lock.json", "editor/package.json", "packages/scenotion-ui/package.json",
   "src/projects/seed-geometry.ts", "content/narration/seed-geometry.json", "content/seed-geometry/ASSETS.md",
   "content/seed-geometry/story.json", "plugins/ai/src/server/preflight.ts", "editor/narration/sequenceExport.ts",
-  "server/renderQueue.ts", "tests/renderQueue.test.ts", "server/renderFrames.ts", "server/mixLevels.ts", "server/loudnessTrace.ts", "plugins/ai/src/server/timelineReview.ts", "src/narration/translationChecks.ts",
+  "server/renderQueue.ts", "tests/renderQueue.test.ts", "server/renderFrames.ts", "server/renderPage.ts", "server/renderProgress.ts",
+  "server/mixLevels.ts", "server/loudnessTrace.ts", "plugins/ai/src/server/timelineReview.ts", "src/narration/translationChecks.ts",
   "src/narration/transcription.ts", "editor/narration/TranscriptReview.tsx", "tests/transcription.test.ts",
   "src/narration/chapters.ts", "editor/workspace/DeliveryChapters.tsx", "editor/workspace/useMotionPoster.ts", "scripts/tests/test-chapters.mjs",
   "scripts/test.mjs", "scripts/mcp.mjs", "scripts/sample/archive.mjs", "scripts/sample/verify.mjs", "scripts/sample/audit.mjs"])

@@ -32,6 +32,9 @@ Keep both license files with this package.
 
 ## Maintenance
 
+The local `@scenotion/ui` package follows the Scenotion application version.
+Scenotion 1.0.0 uses the upstream Motion Canvas UI 3.17.2 base listed above.
+
 Keep this fork small. Record every local change in commit history and update this
 file when the upstream base or modifications change. Rebase deliberately on Motion
 Canvas upgrades; do not let the fork drift silently.

@@ -40,7 +40,7 @@ function probeVideo(ffprobe, file, count, fps) {
 async function compare(snapshot, base) {
   const { fps, language, scale, hidden, filter, retime, captions, burn } = base;
   const { openRenderBrowser } = await server.ssrLoadModule("/server/render.ts");
-  const { renderPage, renderUrl } = await server.ssrLoadModule("/server/renderFrames.ts");
+  const { renderPage, renderUrl } = await server.ssrLoadModule("/server/renderPage.ts");
   const { PixelUnpacker } = await server.ssrLoadModule("/server/pixelDelta.ts");
   const { toFrame } = await server.ssrLoadModule("/src/narration/frames.ts");
   const { receiveFrame } = await server.ssrLoadModule("/server/frameTransport.ts");

@@ -20,6 +20,8 @@ Run the checks and describe manual verification in the pull request.
 
 Run `npm test -- --list` to find integration modules. Use `npm test -- localization plugins` to run two modules with one UI build. To filter unit tests with Vitest, use `npm test -- unit tests/docs.test.ts`. Run `npm test -- watch` for interactive development.
 
+CI runs the commands through `npm run build` on Windows and Linux. Run browser integrations separately. Wait for them to finish before running type checks or builds. These commands rebuild the UI and can reload the test page. For preview or export changes, [select the relevant tests](./docs/narration.md#按改动选择测试) and record the browser, encoder, and any fallback in the pull request.
+
 ## Document a change
 
 Follow the [Google developer documentation style guide](https://developers.google.com/style/highlights). Write for the reader who needs to complete the task.
@@ -36,6 +38,8 @@ Follow the [Google developer documentation style guide](https://developers.googl
 Shared models and edit operations belong in `src/`. Both `editor/` and `server/` consume these models. Keep DOM events and UI state in the editor, and file access and media processes on the server. Use type-only imports for shared contracts. Keep plugin implementations lazy so the host can start with plugins disabled.
 
 [Architecture tests](./tests/architecture.test.ts) check static dependencies between these directories. [Plugin tests](./scripts/tests/test-plugins.mjs) cover loading, interception, and recovery.
+
+Exports and previews share the [render page](./server/renderPage.ts). The [export scheduler](./server/renderFrames.ts) selects encoders and handles fallbacks. The [frame sequence and progress meter](./server/renderProgress.ts) advance only after a successful write. Use [`frameRange`](./src/narration/frames.ts) to convert a selection to frames. The range includes `first` and excludes `limit`.
 
 ## Rules
 

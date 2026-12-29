@@ -30,13 +30,14 @@ Use `latest` for everyday editing. To test another version, choose a channel wit
 
 | Channel | Install command | Typical version |
 | --- | --- | --- |
-| Default | `npm install -g @gamegeek-saikel/scenotion@latest` | Release candidate such as `1.0.0-rc.3`, or a stable release |
+| Default | `npm install -g @gamegeek-saikel/scenotion@latest` | Stable release |
 | Testing | `npm install -g @gamegeek-saikel/scenotion@beta` | Beta |
 | Experimental | `npm install -g @gamegeek-saikel/scenotion@alpha` | Alpha |
 
-Maintainers select the channel independently of the version suffix. After installation, start the editor.
+Maintainers select the channel at release time. Check the installed version before starting the editor. The stable release reports `1.0.0` without an `-rc` suffix.
 
 ~~~bash
+scenotion --version
 scenotion start
 ~~~
 
@@ -135,9 +136,13 @@ Run `npm test -- --list` to see available modules. Separate names with spaces, a
 | `npm test -- watch` | Rerun affected unit tests when files change |
 | `npm test -- types` | Type-check the editor, server, example plugins, and tests |
 | `npm test -- localization` | Test language selection, CLIFF import, and plugin recovery in a temporary project |
+| `npm test -- source-proxy proxy-playback` | Check proxy generation, cache reuse, and frame-accurate seeking after playback |
+| `npm test -- fast-export render-recovery delivery` | Check fast exports, recovery after an interruption, and the delivery queue |
 | `npm test -- release` | Run every integration suite in sequence, including time-consuming video exports |
 | `npm run check:licenses` | Compare license notices with the lockfile |
 | `npm run build` | Build the UI fork, check types, and generate the production bundle |
+
+Use the [editing test guide](./docs/narration.md#按改动选择测试) to select modules for media changes. To compare performance, follow the [preview proxy benchmarks](./docs/preview-benchmark.md#复现素材代理测试) or [video export benchmarks](./docs/export-benchmark.md#复现). These guides are in Chinese.
 
 ## Project entries
 
@@ -182,7 +187,7 @@ The script writes `reviews/seed-geometry-720p.mp4`. Use the original render for 
 
 ## Maintenance guides
 
-- [Scenotion 1.0.0-rc.3 installation, compatibility and plugin review (Chinese)](./docs/release-1.0.0.md)
+- [Scenotion 1.0.0 release notes and plugin compatibility (Chinese)](./docs/release-1.0.0.md)
 - [Editing backlog and acceptance criteria (Chinese)](./TODO.md)
 - [Editing workflows and shortcuts (Chinese)](./docs/resolve-comparison.md)
 - [Plugin host maintenance (Chinese)](./docs/plugin-maintenance.md)

@@ -1,6 +1,6 @@
 import { defaultManagement, isSrgbSdr, sourceProfile, workingProfile } from "../src/narration/colorSpaces.ts";
 import { pictureTrack, type FrameRequest } from "../src/narration/delivery.ts";
-import { toFrame } from "../src/narration/frames.ts";
+import { frameRange, toFrame } from "../src/narration/frames.ts";
 import { sourceTime, type Timeline, type VideoAsset } from "../src/narration/timeline.ts";
 import { defaults, parameters, type VideoClip } from "../src/narration/video.ts";
 import { nativeInset, type NativeOverlay } from "./nativeOverlay.ts";
@@ -66,8 +66,7 @@ export function nativeTimeline(
       !isSrgbSdr(workingProfile(settings.management ?? defaultManagement)))) return;
 
   const { fps } = options;
-  const first = Math.max(0, toFrame(request.start, fps));
-  const limit = Math.max(first + 1, toFrame(end, fps));
+  const { first, limit } = frameRange(request.start, end, fps);
   const pictureEnd = Math.min(limit, toFrame(picture.pictureEnd, fps));
   if (first >= pictureEnd) return;
   const assets = new Map(videos.map(asset => [asset.file, asset]));

@@ -52,19 +52,20 @@ export async function prepareProxy(project: string, file: string, height: number
   }
   const shared = job;
   shared.users++;
-  let released = false;
-  const release = () => {
-    if (released) return;
-    released = true;
-    if (!--shared.users) shared.abort.abort();
-  };
-  signal?.addEventListener("abort", release, { once: true });
-  try {
-    return await shared.result;
-  } finally {
-    signal?.removeEventListener("abort", release);
-    release();
-  }
+  // A detached layer can stop waiting while other layers keep the same transcode.
+  return new Promise<Result>(resolve => {
+    let released = false;
+    const cancel = () => finish(undefined);
+    function finish(value: Result) {
+      if (released) return;
+      released = true;
+      signal?.removeEventListener("abort", cancel);
+      if (!--shared.users) shared.abort.abort();
+      resolve(value);
+    }
+    signal?.addEventListener("abort", cancel, { once: true });
+    void shared.result.then(finish);
+  });
 }
 
 async function build(project: string, file: string, height: number, revision: string, signal: AbortSignal): Promise<Result> {

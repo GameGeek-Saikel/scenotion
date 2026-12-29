@@ -1,27 +1,37 @@
-# Scenotion 1.0.0-rc.3 发布说明
+# Scenotion 1.0.0 正式版发布说明
 
-主应用、编辑器、UI 和 MCP 服务使用 `1.0.0-rc.3`。16 个内置插件和宿主插件 API 保留 `1.0.0`，项目文件格式保留 `2`。现有插件可继续用 `^1.0.0` 声明依赖。安装方式见[开始剪辑](../README.md#开始剪辑)。
+主应用、编辑器、UI、MCP 服务和 npm 命令行包统一使用 `1.0.0`。按[安装指南](../README.md#开始剪辑)安装后，运行 `scenotion --version` 确认版本号为 `1.0.0`。
 
-## 暂存 npm 候选版
+从候选版升级时，项目文件格式仍为 `2`。16 个内置插件的版本和[宿主插件 API](../src/plugins/manifest.ts) 版本均保持 `1.0.0`。内置插件继续用 `api: "^1.0.0"` 声明兼容范围。第三方插件无需仅因应用转为正式版而修改版本要求。
+
+## 正式版主要变化
+
+- [视频编解码器](./narration.md#视频编解码器)可在导入符合条件的 AV1 视频时保留原始视频码流。支持的编码器可输出 10 位 AV1 HDR 视频。
+- [素材代理](./narration.md#预渲染时间轴)支持多个图层共用一个 H.264 代理任务。播放时使用代理，暂停时从原片取帧。
+- [视频导出](./narration.md#视频编码与画面处理)可使用浏览器硬件编码、FFmpeg 原生渲染或混合渲染。交付队列可以停止单个任务或整批任务，并保留已导出的文件。
+
+各候选版的变更见[更新日志](../CHANGELOG.md)。性能测试见[预览代理测速](./preview-benchmark.md)和[视频导出基准](./export-benchmark.md)。
+
+## 暂存 npm 正式版
 
 维护者使用 Node.js 22.14 及以上的受支持版本、npm 11.15 及以上版本和启用双重验证的 npm 账号。仓库根包 `scenotion` 保持私有。以下流程只把独立命令行包 `@gamegeek-saikel/scenotion` 提交到 [npm 暂存区](https://docs.npmjs.com/staged-publishing/)。
 
-版本号遵循 [SemVer 2.0.0](https://semver.org/lang/zh-CN/)。暂存时必须显式指定一个渠道。通常将 `-rc.N` 候选版或正式版放在 `latest`，将 `-beta.N` 放在 `beta`，将 `-alpha.N` 放在 `alpha`。维护者可按测试范围另选渠道。脚本不会从版本号推断渠道。
+版本号遵循 [SemVer 2.0.0](https://semver.org/lang/zh-CN/)。暂存正式版 `1.0.0` 时选择 `latest`。脚本要求显式指定渠道，不会从版本号推断渠道。
 
 ### 通过 GitHub Actions 暂存
 
-在 GitHub 的 **Actions** 中选择 [Stage npm package](../.github/workflows/npm-stage.yml)，点击 **Run workflow**。选择 `main` 和目标渠道后运行。工作流检查许可证、运行测试、打包并通过 OIDC 暂存。推送提交不会触发暂存。
+确认 `main` 包含已审核的正式版提交后，在 GitHub 的 **Actions** 中选择 [Stage npm package](../.github/workflows/npm-stage.yml)，点击 **Run workflow**。选择 `main` 和 `latest` 后运行。工作流检查许可证、运行测试、打包并通过 OIDC 暂存。推送到 `dev` 或 `main` 都不会自动触发暂存。
 
-npm 的 Trusted Publisher 绑定到 `GameGeek-Saikel/scenotion` 的 `npm-stage.yml`，允许 `npm stage publish` 和 `npm dist-tag`，禁止直接执行 `npm publish`。当前工作流只暂存候选包，不修改已发布版本的渠道。无需配置长期 npm 令牌。暂存完成后，在 npm 的 **Staged Packages** 中核对版本、渠道和摘要，通过双重验证后批准上线。已有暂存记录时，直接审核该记录，避免重复提交同一版本。
+npm 的 Trusted Publisher 绑定到 `GameGeek-Saikel/scenotion` 的 `npm-stage.yml`，允许 `npm stage publish` 和 `npm dist-tag`，禁止直接执行 `npm publish`。当前工作流只暂存安装包，不修改已发布版本的渠道。无需配置长期 npm 令牌。暂存完成后，在 npm 的 **Staged Packages** 中核对版本、渠道和摘要，通过双重验证后批准上线。已有暂存记录时，直接审核该记录，避免重复提交同一版本。
 
 ### 在本地暂存
 
-1. 运行 `npm run package:npm`，生成源码包和 `output/scenotion-1.0.0-rc.3/gamegeek-saikel-scenotion-1.0.0-rc.3.tgz`。检查归档文件和 SHA-256 摘要。
-2. 在隔离环境安装该 tarball，验证 `scenotion --version` 和 `scenotion start`。检查项目库和样片。
-3. 运行 `npm run stage:npm -- --tag latest --dry-run` 演练，核对包名、版本和渠道。如需其他渠道，将 `latest` 换为 `beta` 或 `alpha`。
+1. 在已审核的发布提交上运行 `npm run package:npm`。默认在 `output/scenotion-1.0.0/` 下生成 `scenotion-1.0.0-source.zip` 和 `gamegeek-saikel-scenotion-1.0.0.tgz`。检查归档文件和 SHA-256 摘要。npm 包中的文档链接指向打包时的 Git 提交。
+2. 在隔离环境安装该 tarball，确认 `scenotion --version` 输出 `1.0.0`。运行 `scenotion start`，检查项目库和样片。
+3. 运行 `npm run stage:npm -- --tag latest --dry-run` 演练，核对包名、版本和渠道。
 4. 获得授权后运行 `npm run stage:npm -- --tag latest`。使用与演练一致的渠道。脚本先核验源码和安装包，再用 `npm stage publish` 暂存同一份 tarball。用 `npm stage list @gamegeek-saikel/scenotion` 查看记录。
 
-首次暂存新包时，npm 会公开 `0.0.0-stage` 占位版本。候选包须由维护者另行审核并通过双重验证后才能公开。此流程不执行批准操作。
+首次暂存新包时，npm 会公开 `0.0.0-stage` 占位版本。暂存的安装包须由维护者另行审核并通过双重验证后才能公开。此流程不执行批准操作。
 
 按 [npm 暂存规则](https://docs.npmjs.com/cli/v11/commands/npm-stage/)，暂存后无法原地修改标签。若选错渠道，请先核对暂存 ID 和公开版本，评估撤回影响并取得授权。
 
@@ -57,7 +67,7 @@ npm 的 Trusted Publisher 绑定到 `GameGeek-Saikel/scenotion` 的 `npm-stage.y
 - 导出单个 MP4、MOV 或 MKV 时，可把分镜标题、命名标记或 MCP 提供的清单写入成片章节。该功能默认关闭，便于先核对面向观众的标题。
 - 在交付预检中选择**比较各语言混音**。测量各语言的完整混音，比较响度、项目目标和真峰值。项目修订变化后重新测量。拖动瞬时响度图，或跳到真峰值、最响的 400 毫秒，检查相邻剪辑点。复制给 AI 的报告保留最高读数的位置。需要绘图时可单独请求曲线。
 - 对符合原生画布条件的高清画面，发送第一帧的完整 RGBA 像素。后续帧只传变化范围。密集变化和新页面会自动发送完整帧。解码器在上一次写入结束后才复用缓冲区。小尺寸和超出缓冲区预算的画面使用 PNG。
-- 交付队列可以取消正在渲染或排队的单个任务。已经保存的文件会保留，批次中的下一项照常运行。点击运行可以重新开始已取消的任务。MCP 的 `cancel_render` 使用每次运行的独立标识，避免旧请求误停新任务。
+- 在交付队列中，点击任务卡上的方形按钮可停止单个任务，批次中的下一项照常运行。点击 **停止导出** 可停止当前任务和同批等待中的任务。已经保存的文件会保留。选中已停止的任务后，点击 **导出当前任务** 可重新开始。MCP 的 `cancel_render` 使用每次运行的独立标识，避免旧请求误停新任务。
 - 交付队列显示渲染速度与本段当前遍的预计剩余时间。MCP 通过 `render_status` 返回 `renderStats`，可查看画面合成、图像封装与编码器接收图像所用的平均时间。
 - 导出时检查帧序号和帧率。若浏览器画布失效或开发服务器重载渲染页，编码器仍可用且没有未完成的帧写入，任务最多尝试两次从下一帧恢复。关闭服务、编码器异常或系统断电后需要重新导出。样片的 4K 和 8K 分段导出可以重新验证已完成的镜头并从断点续作，操作步骤见[样片说明](seed-geometry.md)。4K 和 8K 软件 H.264 分别限制帧线程为 6 和 2，以降低高分辨率峰值内存。
 - **动效缩略图**。时间线和交付页按实际片段的入点、出点、参数和语言提取中间帧。只为可见片段排队，播放期间暂停接收新请求。两处共享最多 96 张缩略图，长边最多 256 像素。交付页主轨的片段起点与分镜标记重合时，会显示镜头名。悬停查看素材名。

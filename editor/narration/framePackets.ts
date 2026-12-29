@@ -68,7 +68,7 @@ export class FramePackets {
     let patch: SourcePatch | undefined;
     if (n !== this.size) {
       const view = new DataView(this.staging.buffer, 0, n);
-      if (!n || view.getUint32(0, true) !== this.index - 1) throw Error("Invalid RGBA64 reference");
+      if (view.getUint32(0, true) !== this.index - 1) throw Error("Invalid RGBA64 reference");
       let end = 0;
       let used = 0;
       for (let offset = 4; offset < n;) {
@@ -101,7 +101,9 @@ export class FramePackets {
     this.index++;
     // Only fill staging. The current pixels remain stable throughout compositing.
     // Closing the layer or reaching EOF can abort an unused speculative read.
-    this.pending = this.packet().catch(() => 0);
+    this.pending = this.packet();
+    // Handle an unused read, but preserve its error for the next consumer.
+    void this.pending.catch(() => {});
     return patch ?? new Uint16Array(this.current.buffer);
   }
 }

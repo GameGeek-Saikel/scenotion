@@ -1,4 +1,4 @@
-import { toFrame } from "../../src/narration/frames";
+import { frameRange } from "../../src/narration/frames";
 import { ordered } from "./frameQueue";
 import { openLayerComposer, type LayerProject } from "./gpuLayers";
 
@@ -15,8 +15,7 @@ export async function run() {
     throw Error("Missing GPU render request");
   const { width, height } = request.rgb48;
   const { fps } = request.options;
-  const first = Math.max(0, toFrame(request.start, fps));
-  const end = Math.max(first + 1, toFrame(request.end, fps));
+  const { first, limit: end } = frameRange(request.start, request.end, fps);
   const compositor = await openLayerComposer(project, width, height, end);
   if (!compositor) {
     document.body.dataset.render = "deferred";

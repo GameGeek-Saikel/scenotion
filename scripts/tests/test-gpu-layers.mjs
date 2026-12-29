@@ -16,7 +16,7 @@ let browser;
 try {
   const { ffmpeg } = await server.ssrLoadModule("/server/media.ts");
   const { openRenderBrowser } = await server.ssrLoadModule("/server/render.ts");
-  const { renderPage, renderUrl } = await server.ssrLoadModule("/server/renderFrames.ts");
+  const { renderPage, renderUrl } = await server.ssrLoadModule("/server/renderPage.ts");
   const { PixelUnpacker } = await server.ssrLoadModule("/server/pixelDelta.ts");
   const { defaultManagement } = await server.ssrLoadModule("/src/narration/colorSpaces.ts");
   // Vite loads the HTTP middleware separately from the test's frame registry.
