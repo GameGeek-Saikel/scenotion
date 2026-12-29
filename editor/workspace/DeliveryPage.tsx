@@ -1,21 +1,24 @@
 /** @jsxImportSource preact */
 import { DockCard } from "./Dock";
 import { cutFor } from "../../src/narration/languageCuts";
-import { encoderLabel } from "../../src/narration/encoding";
-import { availableDelivery, extendedImage } from "../../src/plugins/media";
+import { languageName } from "../../src/narration/model";
+import { extendedImage } from "../../src/plugins/media";
 import { VOICE_LANE } from "../../src/narration/lanes";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "preact/hooks";
 import { useApplication, useDuration, usePreviewSettings } from "@scenotion/ui";
-import { Download, Film, Image as ImageIcon, ListVideo, Pencil, Rocket, Square, X } from "lucide-preact";
+import { Download, Film, Folder, Image as ImageIcon, ListVideo, Pencil, Rocket, Square, X } from "lucide-preact";
 import type { CoverFocus } from "../../plugins/cover/src/cover/Export";
 import { coverFormatName, coverOutput, coverResolutionName } from "../../src/narration/cover";
 import {
   audioLabel,
   allDeliveryLanguages,
+  deliveryResolution,
   deliveryTrack,
+  embeddedSubtitleLabel,
   outputPicture,
   orderedVideo,
   renderParts,
+  videoLabel,
   type Delivery,
   type RenderJob,
 } from "../../src/narration/delivery";
@@ -27,7 +30,7 @@ import { deliveryPreview } from "../narration/playback";
 import { current, emptyPicture, error, locale, state, projectDefaults } from "../narration/studio";
 import { warnings } from "../narration/BilingualPane";
 import { setVideoLocale } from "../i18n";
-import { deliveryFolder, dl, initialDelivery, Settings } from "./DeliverySettings";
+import { automaticEncoderLabel, deliveryFolder, dl, initialDelivery, restoreDelivery, Settings } from "./DeliverySettings";
 import { DeliveryViewer } from "./DeliveryViewer";
 import { useSequence } from "./sequence";
 import { DeliveryGrid, DeliveryHeader, DeliveryLayout, useDeliveryLayout } from "./DeliveryLayout";
@@ -78,19 +81,24 @@ function useQueue(project: string) {
   async function submit(action: string, id?: string, options?: Delivery, attempt?: string) {
     setPending(true);
     error.value = "";
+    const cancelling = action === "cancel" || action === "stop";
+    const attempts = action === "stop"
+      ? jobs.filter(job => job.status === "running" || job.status === "waiting").map(job => job.attempt)
+      : undefined;
     try {
       const job = await readJson<RenderJob>(
         await fetch(url, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ action, id, options, attempt, revision: state.value!.revision }),
+          signal: cancelling ? AbortSignal.timeout(10000) : undefined,
+          body: JSON.stringify({ action, id, options, attempt, attempts, revision: state.value!.revision }),
         }),
       );
       if (action !== "remove") select(job.id);
       await refresh();
       return true;
     } catch (e) {
-      error.value = action === "cancel" ? dl("cancelFailed") : e instanceof Error ? e.message : String(e);
+      error.value = cancelling ? dl("cancelFailed") : e instanceof Error ? e.message : String(e);
     } finally {
       setPending(false);
     }
@@ -108,6 +116,18 @@ function reason(message: string) {
   return message;
 }
 
+function SubtitleSummary({ options: o }: { options: Delivery }) {
+  const file = o.sidecar !== "off" && o.sidecar.toUpperCase();
+  const embedded = o.video && o.embed && embeddedSubtitleLabel(o.container);
+  const formats = [...new Set([file, embedded].filter(Boolean))];
+  const tip = [
+    file && dl("sidecar") + " · " + file,
+    embedded && dl("embed") + " · " + embedded,
+    o.video && o.burn && dl("burnedSubtitles"),
+  ].filter(Boolean).join("\n");
+  return <span data-tip={tip}>{formats.length ? formats.join(" / ") : dl("burnedSubtitles")}</span>;
+}
+
 function Queue({
   jobs,
   active,
@@ -120,6 +140,8 @@ function Queue({
   editing,
 }: ReturnType<typeof useQueue> & { edit: (job: RenderJob) => void; editing?: string }) {
   const busy = pending || !!active || offline || !!editing;
+  const waiting = jobs.some(job => job.status === "waiting");
+  const stopping = active?.cancelRequested && !waiting;
   const list = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const target = active ? '[data-status="running"]' : '[aria-current="true"]';
@@ -153,15 +175,18 @@ function Queue({
           const coverOnly = o.covers && !o.video && !o.audio && !(o.captions && o.sidecar !== "off");
           const cover = o.covers && o.language !== allDeliveryLanguages &&
             coverOutput(state.value!.script, o.language, o.coverOptions);
-          const coverTitle = cover
-            ? coverFormatName(extendedImage(cover.format) && !runtime.formats ? "png" : cover.format) +
-              " · " + coverResolutionName[cover.resolution]
-            : t("cvCover");
+          const coverFormat = cover && coverFormatName(extendedImage(cover.format) && !runtime.formats ? "png" : cover.format);
+          const coverTitle = cover ? coverFormat + " · " + coverResolutionName[cover.resolution] : t("cvCover");
+          const automatic = automaticEncoderLabel(o);
+          // Keep technical retry diagnostics in the job record.
+          const notices = automatic && job.videoFallback
+            ? job.warnings.filter(w => w !== "WebCodecs → FFmpeg · " + job.videoFallback)
+            : job.warnings;
+          const codec = o.codec === "hevc" ? "HEVC" : videoLabel[o.codec];
           const title = o.video
-            ? o.container.toUpperCase() + " · " + encoderLabel(o.encoder, o.codec)
-            : o.audio
-              ? audioLabel[o.audioCodec]
-              : coverOnly ? coverTitle : o.sidecar.toUpperCase();
+            ? o.container === o.codec ? codec : o.container.toUpperCase() + " · " + codec
+            : o.audio ? audioLabel[o.audioCodec] : coverOnly ? coverTitle : o.sidecar.toUpperCase();
+          const sound = o.audioCodec.startsWith("pcm") ? "PCM" : o.audioCodec === "aac_adts" ? "AAC" : audioLabel[o.audioCodec];
           const percent = Math.floor(100 * job.progress);
           return (
             <article
@@ -220,25 +245,40 @@ function Queue({
               <button class="dl-info" onClick={() => select(job.id)}>
                 {coverOnly ? <ImageIcon /> : <Film />}
                 <strong title={o.name}>{o.name}</strong>
-                <small class="dl-format">
-                  {title}
-                  {o.video && " · " + o.fps + " fps"}
-                  <span>
-                    {o.language === allDeliveryLanguages ? dl("allLanguages") : o.language}
-                    {" · "}
-                    {coverOnly ? t("cvCoverOnly") : dl(o.individual ? "multiple" : "single")}
-                    {o.covers && !coverOnly && " · " + t("cvCover") + (cover ? " " + coverTitle : "")}
-                  </span>
+                <small class="dl-format" data-tip={o.video ? title : undefined}>
+                  <span>{title}</span>
+                  {o.video && (
+                    <>
+                      <span dir="ltr">{job.media?.resolution ?? deliveryResolution(projectDefaults, o.scale).label}</span>
+                      <span dir="ltr">{o.fps} fps</span>
+                    </>
+                  )}
                 </small>
+                <small class="dl-outputs">
+                  {o.video && <span>{o.audio && job.media?.audio ? sound : dl("muted")}</span>}
+                  <span>{o.language === allDeliveryLanguages ? dl("allLanguages") : languageName(o.language)}</span>
+                  {job.media?.subtitles && (o.video || o.audio) && <SubtitleSummary options={o} />}
+                  {o.video && !job.media?.subtitles && <span>{dl("withoutSubtitles")}</span>}
+                  {coverOnly && <span>{t("cvCoverOnly")}</span>}
+                  {!coverOnly && o.individual && <span>{dl("multiple")}</span>}
+                  {!coverOnly && o.covers && <span>{t("cvCover")}{coverFormat && " " + coverFormat}</span>}
+                </small>
+                <Folder class="dl-folder-icon" aria-hidden="true" />
                 <small class="dl-path" data-tip={deliveryFolder(o)}>{deliveryFolder(o)}</small>
               </button>
-              {live && <progress max="1" value={job.progress} />}
-              {live && job.stage === "frames" && !!job.renderStats?.fps &&
-                <small class="dl-metrics">
-                  {dl("throughput")} {job.renderStats.fps.toFixed(2)} fps
-                  {job.renderStats.secondsLeft !== undefined &&
-                    <span>{dl("frameETA")} {remainingTime(job.renderStats.secondsLeft)}</span>}
-                </small>}
+              {live && (
+                <div class="dl-job-progress">
+                  <progress max="1" value={job.progress} aria-label={dl(job.stage) + " · " + o.name} />
+                  {job.stage === "frames" && !!job.renderStats?.fps && (
+                    <small class="dl-metrics">
+                      <span>{dl("throughput")} <strong dir="ltr">{job.renderStats.fps.toFixed(2)} fps</strong></span>
+                      {job.renderStats.secondsLeft !== undefined && (
+                        <span>{dl("frameETA")} <strong dir="ltr">{remainingTime(job.renderStats.secondsLeft)}</strong></span>
+                      )}
+                    </small>
+                  )}
+                </div>
+              )}
               {job.error && (
                 <p class="danger" role="alert">
                   {dl(job.stage)} · {reason(job.error)}
@@ -252,12 +292,12 @@ function Queue({
               ))}
               {runtime.cover && job.status === "done" && job.files.length > 1 &&
                 <runtime.cover.Delivery mode="download" job={job} />}
-              {!!job.warnings.length && (
+              {!!notices.length && (
                 <details>
                   <summary>
-                    {t("exportWarnings")} · {job.warnings.length}
+                    {t("exportWarnings")} · {notices.length}
                   </summary>
-                  {job.warnings.map((w) => (
+                  {notices.map((w) => (
                     <p>
                       {w
                         .split(" ")
@@ -272,21 +312,37 @@ function Queue({
         })}
       </div>
       <footer>
-        <button
-          class="dl-run"
-          disabled={busy || !focused || !["queued", "error", "cancelled"].includes(focused.status)}
-          onClick={() => submit("run", focused.id)}
-        >
-          {dl("run")}
-        </button>
-        <button
-          class="primary dl-run-all"
-          disabled={busy || !jobs.some((j) => j.status === "queued")}
-          onClick={() => submit("all")}
-        >
-          <Rocket />
-          {dl("all")}
-        </button>
+        {active ? (
+          <button
+            class="dl-stop"
+            disabled={pending || stopping || (active.stage === "publish" && !waiting)}
+            onClick={() => {
+              if (confirm(waiting ? dl("confirmStopBatch") : dl("confirmCancel") + "\n" + active.options!.name))
+                void submit("stop");
+            }}
+          >
+            <Square fill="currentColor" />
+            {dl(stopping ? "stopping" : "stopExport")}
+          </button>
+        ) : (
+          <>
+            <button
+              class="dl-run"
+              disabled={busy || !focused || !["queued", "error", "cancelled"].includes(focused.status)}
+              onClick={() => submit("run", focused.id)}
+            >
+              {dl("run")}
+            </button>
+            <button
+              class="primary dl-run-all"
+              disabled={busy || !jobs.some((j) => j.status === "queued")}
+              onClick={() => submit("all")}
+            >
+              <Rocket />
+              {dl("all")}
+            </button>
+          </>
+        )}
       </footer>
     </DockCard>
   );
@@ -305,9 +361,7 @@ export function DeliveryPage({ back, layout, initialRange, fromCover = false }: 
   const [tab, setTab] = useState((fromCover || empty) && runtime.cover ? "cvCover" : "video");
   const [focus, setFocus] = useState<CoverFocus>({});
   const [draft, setOptions] = useState(() => {
-    let saved = data.delivery
-      ? availableDelivery(data.delivery, !!runtime.hardware, !!runtime.formats)
-      : initialDelivery();
+    let saved = data.delivery ? restoreDelivery(data.delivery) : initialDelivery();
     if (runtime.cover && empty)
       return { ...saved, video: false, audio: false, captions: false, embed: false, individual: false,
         language: locale.value, covers: true };
@@ -440,7 +494,7 @@ export function DeliveryPage({ back, layout, initialRange, fromCover = false }: 
   const parts = renderParts(track, { ...options, scenes });
   function load(o: Delivery) {
     if (o.language !== allDeliveryLanguages && locale.peek() !== o.language) setVideoLocale(o.language);
-    setOptions(availableDelivery(o, !!runtime.hardware, !!runtime.formats));
+    setOptions(restoreDelivery(o));
   }
   function cancel() {
     if (editing) load(editing.draft);

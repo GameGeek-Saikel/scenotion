@@ -2723,6 +2723,16 @@ source: "Cancel export"
 target: "Annuler l’export"
 status: translated
 
+<dl_stopExport>
+source: "Stop export"
+target: "Arrêter l’export"
+status: translated
+
+<dl_confirmStopBatch>
+source: "Stop this export and cancel its waiting jobs? Completed files will be kept."
+target: "Arrêter cet export et annuler ses tâches en attente ? Les fichiers terminés seront conservés."
+status: translated
+
 <dl_confirmCancel>
 source: "Cancel this export at the next safe point? Completed files will be kept."
 target: "Annuler cet export au prochain point sûr ? Les fichiers terminés seront conservés."
@@ -2852,6 +2862,16 @@ status: translated
 source: "Export subtitles"
 target: "Exporter les sous-titres"
 status: translated
+
+<dl_burnedSubtitles>
+source: "Burned-in subtitles"
+target: "Sous-titres incrustés"
+status: final
+
+<dl_withoutSubtitles>
+source: "No subtitles"
+target: "Sans sous-titres"
+status: final
 
 <dl_muted>
 source: "Silent"
@@ -3192,6 +3212,36 @@ status: translated
 source: "Preset"
 target: "Préréglage"
 status: translated
+
+<dl_bitDepth>
+source: "Bit depth"
+target: "Profondeur de couleur"
+status: final
+
+<dl_threads>
+source: "Encoder threads"
+target: "Threads de l’encodeur"
+status: final
+
+<dl_parallelism>
+source: "Parallelism level"
+target: "Niveau de parallélisme"
+status: final
+
+<dl_parallelismHint>
+source: "Leave blank to use the export budget. Level 0 lets SVT choose. Levels 1–6 increase parallelism."
+target: "Laissez ce champ vide pour utiliser les ressources allouées à l’exportation. Avec 0, SVT choisit le niveau. Le parallélisme augmente de 1 à 6."
+status: final
+
+<dl_svtPresetHint>
+source: "Higher presets encode faster. Start at 8 for screen recordings. Presets 10 and above can introduce visible artifacts."
+target: "Les valeurs élevées accélèrent l’encodage. Pour les captures d’écran vidéo, commencez à 8. Des artefacts peuvent apparaître à partir de 10."
+status: final
+
+<dl_vq>
+source: "Visual quality (VQ)"
+target: "Qualité visuelle (VQ)"
+status: final
 
 <dl_tune>
 source: "Tuning"

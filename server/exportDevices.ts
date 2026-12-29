@@ -3,7 +3,7 @@ import { readdir, readFile } from "node:fs/promises";
 import { promisify } from "node:util";
 import { videoCodecs, type VideoCodec } from "../src/narration/delivery.ts";
 import { encoderName, type ExportDevice, type Capabilities } from "../src/narration/encoding.ts";
-import { encoderBinary, ffmpeg } from "./media.ts";
+import { encoderBinary, ffmpeg, ffprobe } from "./media.ts";
 
 const run = promisify(execFile);
 const opts = { windowsHide: true, timeout: 10000 };
@@ -111,6 +111,63 @@ export async function adapters() {
   return result;
 }
 
+// Some drivers accept an encoder name but return no packets or downconvert to 8 bits.
+async function av1Depth(id: string, software: string[], ten: boolean) {
+  const plan = deviceArgs(id, "av1", ten);
+  const format = !ten ? "yuv420p" : id === "cpu" || id === "svt" ? "yuv420p10le" : "p010le";
+  try {
+    const { stdout } = await run(encoderBinary(plan.encode), [
+      "-nostdin", "-v", "error", ...plan.init, "-f", "lavfi", "-i",
+      "testsrc2=size=640x360:rate=24,format=" + format, "-frames:v", "2",
+      ...(plan.upload ? ["-vf", plan.upload.slice(1)] : []), ...plan.encode, ...software, "-f", "ivf", "pipe:1",
+    ], { ...opts, env: plan.env, encoding: "buffer" });
+    if (stdout.length <= 44 || stdout.toString("ascii", 8, 12) !== "AV01") return false;
+    const probe = run(ffprobe, [
+      "-v", "error", "-f", "ivf", "-select_streams", "v:0", "-count_packets",
+      "-show_entries", "stream=pix_fmt,nb_read_packets", "-of", "json", "pipe:0",
+    ], opts);
+    probe.child.stdin?.on("error", () => {}).end(stdout);
+    const stream = JSON.parse((await probe).stdout).streams?.[0];
+    return stream?.pix_fmt === (ten ? "yuv420p10le" : "yuv420p") && Number(stream.nb_read_packets) === 2;
+  } catch {
+    return false;
+  }
+}
+
+// Time the library selected by the installed FFmpeg build. Keep the sample in
+// the hardware scan cache so an export never needs to recalibrate per clip.
+async function svtCapabilities(): Promise<Capabilities> {
+  const caps: Capabilities = { lookahead: false, aq: false };
+  const check = async (params?: string, preset = "8") => {
+    const result = await run(ffmpeg, [
+      "-hide_banner", "-nostats", "-benchmark", "-f", "lavfi", "-i", "testsrc2=size=640x360:rate=30",
+      "-frames:v", params ? "2" : "24", "-c:v", "libsvtav1", "-preset", preset, "-crf", "32",
+      ...(params ? ["-svtav1-params", params] : []), ...sink,
+    ], opts).catch(() => undefined);
+    const log = result?.stderr;
+    if (!log || /error parsing|invalid parameter|unknown option|Svt\[error\]/i.test(log)) return;
+    return log;
+  };
+  const sample = await check();
+  const seconds = Number(/rtime=([\d.]+)s/.exec(sample ?? "")?.[1]);
+  if (seconds > 0) caps.svtSample = {
+    fps: Math.round(24 / seconds),
+    simd: /asm level selected\s*:\s*(?:up to )?([\w.-]+)/i.exec(sample!)?.[1].toLowerCase(),
+  };
+  const lp = await check("lp=2");
+  if (lp && /Level of Parallelism:\s*2\b/i.test(lp)) caps.svtParallelism = "level";
+  else if (lp && /Number of logical cores available\s*:?\s*2\b/i.test(lp)) caps.svtParallelism = "threads";
+  caps.svtTunes = [];
+  for (const [index, tune] of ["vq", "psnr", "ssim"].entries()) {
+    const log = await check("tune=" + index);
+    if (log && new RegExp("/\\s*" + tune + "\\s*/", "i").test(log)) caps.svtTunes.push(tune);
+  }
+  const high = await check("lp=2", "12");
+  const maximum = Number(/preset \/ tune \/ pred struct\s*:\s*(\d+)/i.exec(high ?? "")?.[1]);
+  if (maximum >= 8 && maximum <= 12) caps.svtMaxPreset = maximum;
+  return caps;
+}
+
 async function probeCodec(id: string, codec: VideoCodec): Promise<Capabilities | undefined> {
   const { name, init, encode, upload, env } = deviceArgs(id, codec);
   const nv = name.endsWith("_nvenc");
@@ -151,9 +208,10 @@ async function probeCodec(id: string, codec: VideoCodec): Promise<Capabilities |
       () => false,
     );
   };
-  if (!(await test())) return;
-  if (id === "svt") return { lookahead: false, aq: false };
-  const caps: Capabilities = {};
+  if (!(codec === "av1" ? await av1Depth(id, software, false) : await test())) return;
+  const caps: Capabilities = id === "svt" ? await svtCapabilities() : {};
+  if (codec === "av1") caps.main10 = await av1Depth(id, software, true);
+  if (id === "svt") return caps;
   if (!common.includes(codec) && codec !== "vp9") return caps;
   const avc = codec === "h264";
   const x = avc || codec === "hevc";
@@ -172,7 +230,7 @@ async function probeCodec(id: string, codec: VideoCodec): Promise<Capabilities |
     caps.temporalAQ = await test(["-temporal" + sep + "aq", "1"]);
     caps.lossless = await test(caps.modern ? ["-tune", "lossless"] : ["-preset", "lossless"]);
   } else if (amf) {
-    caps.aq = await test(["-vbaq", "1"]);
+    caps.aq = await test([codec === "av1" ? "-aq_mode" : "-vbaq", "1"]);
     caps.lookahead = await test(["-preanalysis", "1", "-pa_lookahead_buffer_depth", "16"]);
   } else if (name.endsWith("_qsv") && x) {
     caps.aq = await test(["-mbbrc", "1", "-b:v", "2000k"]);

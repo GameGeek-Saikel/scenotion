@@ -23,7 +23,7 @@ import {
   type TrackKind,
 } from "../src/narration/model.ts";
 import { timeline, type Studio } from "../src/narration/timeline.ts";
-import { mixdown } from "./mixdown.ts";
+import { mixdown, type MixPrefix } from "./mixdown.ts";
 import { inspectAssets, mediaProbe } from "./mediaProbe.ts";
 import { read, atomicJson, HttpError } from "./files.ts";
 import { migrateStoryboard, validateScript } from "./scriptFormat.ts";
@@ -521,7 +521,7 @@ export async function studio(project: string): Promise<Studio> {
         folder: projectFolder(project),
         exportFolder: projectExports(project),
       },
-      delivery: doc.delivery,
+      delivery: doc.delivery && { ...doc.delivery, ...doc.deliveryUi },
     }),
     script,
     takes,
@@ -537,7 +537,7 @@ export async function studio(project: string): Promise<Studio> {
   return state;
 }
 
-export async function mix(state: Studio, locale: NarrationLocale, individual = false) {
+export async function mix(state: Studio, locale: NarrationLocale, individual = false, prefix?: MixPrefix) {
   if (!individual) requirePlugins(state.plugins?.transitionPlugins
     ?.filter(t => t.kind === "audio" && t.language === locale).map(t => t.id) ?? []);
   const plan = planFor(await pluginCatalog(state.script.project));
@@ -547,5 +547,6 @@ export async function mix(state: Studio, locale: NarrationLocale, individual = f
     state.tracks[locale],
     resolveMedia(state),
     provider(plan, "audio"),
+    prefix,
   );
 }

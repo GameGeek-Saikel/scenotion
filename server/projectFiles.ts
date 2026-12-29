@@ -92,6 +92,7 @@ export type Document = {
   script: NarrationScript;
   takes: Partial<Record<TakeManifest["locale"], TakeManifest["lines"]>>;
   delivery?: Delivery;
+  deliveryUi?: Pick<Delivery, "exportMode" | "manualEncoder" | "fixedShortEdge">;
 };
 const take = z.looseObject({
   file: z.string().regex(/^take-[a-z0-9-]+\.(webm|wav|m4a|ogg)$/),
@@ -117,6 +118,7 @@ const docSchema = z.looseObject({
   modified: z.number(),
   assets: uuid,
   delivery: deliverySchema.optional(),
+  deliveryUi: deliverySchema.pick({ exportMode: true, manualEncoder: true, fixedShortEdge: true }).optional(),
   script: z.unknown(),
   takes: z.record(
     videoLanguageSchema,
@@ -312,6 +314,7 @@ export async function restore(id: string, file: string) {
     pluginSettings: doc.pluginSettings,
     name: current.name,
     delivery: doc.delivery,
+    deliveryUi: doc.deliveryUi,
     formatVersion: Math.max(version, doc.formatVersion),
     minReaderVersion: version,
   });

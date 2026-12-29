@@ -2723,6 +2723,16 @@ source: "Cancel export"
 target: "Отменить экспорт"
 status: translated
 
+<dl_stopExport>
+source: "Stop export"
+target: "Остановить экспорт"
+status: translated
+
+<dl_confirmStopBatch>
+source: "Stop this export and cancel its waiting jobs? Completed files will be kept."
+target: "Остановить этот экспорт и отменить его ожидающие задания? Готовые файлы сохранятся."
+status: translated
+
 <dl_confirmCancel>
 source: "Cancel this export at the next safe point? Completed files will be kept."
 target: "Отменить экспорт в следующей безопасной точке? Готовые файлы сохранятся."
@@ -2852,6 +2862,16 @@ status: translated
 source: "Export subtitles"
 target: "Экспортировать субтитры"
 status: translated
+
+<dl_burnedSubtitles>
+source: "Burned-in subtitles"
+target: "Вшитые субтитры"
+status: final
+
+<dl_withoutSubtitles>
+source: "No subtitles"
+target: "Без субтитров"
+status: final
 
 <dl_muted>
 source: "Silent"
@@ -3192,6 +3212,36 @@ status: translated
 source: "Preset"
 target: "Предустановка"
 status: translated
+
+<dl_bitDepth>
+source: "Bit depth"
+target: "Глубина цвета"
+status: final
+
+<dl_threads>
+source: "Encoder threads"
+target: "Потоки кодировщика"
+status: final
+
+<dl_parallelism>
+source: "Parallelism level"
+target: "Уровень параллелизма"
+status: final
+
+<dl_parallelismHint>
+source: "Leave blank to use the export budget. Level 0 lets SVT choose. Levels 1–6 increase parallelism."
+target: "Оставьте поле пустым, чтобы использовать ресурсы, выделенные на экспорт. При значении 0 выбор сделает SVT. Уровень параллелизма возрастает от 1 до 6."
+status: final
+
+<dl_svtPresetHint>
+source: "Higher presets encode faster. Start at 8 for screen recordings. Presets 10 and above can introduce visible artifacts."
+target: "Чем выше значение, тем быстрее кодирование. Для записей экрана начните с 8. При значениях от 10 могут появиться заметные артефакты."
+status: final
+
+<dl_vq>
+source: "Visual quality (VQ)"
+target: "Визуальное качество (VQ)"
+status: final
 
 <dl_tune>
 source: "Tuning"

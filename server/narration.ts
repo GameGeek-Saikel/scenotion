@@ -51,6 +51,7 @@ import { proxyFile, proxySettings, sourceAudioFile } from "./mediaCache.ts";
 import { cacheRoot, cacheStatus, proxyRoot } from "./timelineCache.ts";
 import { watchProjectCaches } from "./projectCache.ts";
 import { hardwareInfo, softwareInfo, videoPlan, CodecError } from "./codecs.ts";
+import { tryAv1Import } from "./importAv1.ts";
 import { serveFrames } from "./frames.ts";
 import { subtitles, timeline } from "../src/narration/timeline.ts";
 import { moveSound } from "../src/narration/links.ts";
@@ -451,8 +452,10 @@ async function importFootage(url: URL, request: IncomingMessage | ReturnType<typ
       },
       createWriteStream(source),
     );
-    const input = original || !formats || (!audioOnly && active.some(p => p.provides?.includes("color"))) ? await inspectInput(source, audioOnly).catch(() => {
-      throw new HttpError(422, "Cannot decode media");
+    const previewAv1 = !audioOnly && formats && url.searchParams.get("av1") === "1";
+    const needsProbe = original || !formats || (!audioOnly && active.some(p => p.provides?.includes("color")));
+    const input = needsProbe || previewAv1 ? await inspectInput(source, audioOnly).catch(() => {
+      if (needsProbe) throw new HttpError(422, "Cannot decode media");
     }) : undefined;
     if (!formats && input && !basicInput(input, name, audioOnly)) requirePlugins([ids.formats]);
     const picture = input?.streams.find(s => s.codec_type === "video" && !s.disposition?.attached_pic);
@@ -461,13 +464,16 @@ async function importFootage(url: URL, request: IncomingMessage | ReturnType<typ
       ["smpte2084", "arib-std-b67"].includes(picture.color_transfer ?? ""));
     const copyVideo = highDepth && ["hevc","av1","h264","vp9"].includes(picture!.codec_name);
     const direct = !!original && !!input && canReference(input, original, audioOnly);
-    if (!direct) {
-      const codecs = audioOnly || !hardware ? cpuCodecs : (await loadScript(project)).settings?.codecs;
+    const codecs = direct || audioOnly || !hardware ? cpuCodecs : (await loadScript(project)).settings?.codecs;
+    const remux = previewAv1 && !direct && !copyVideo && input
+      ? await tryAv1Import(source, movie, input, hardware ? codecs : undefined) : undefined;
+    if (!direct && !remux) {
       const plan = await videoPlan({
         resources: codecs,
         decoder: highDepth ? "cpu" : codecs?.importDecoder,
         encoder: highDepth ? "cpu" : codecs?.importEncoder,
         input: source,
+        inputCodec: copyVideo || audioOnly ? undefined : picture?.codec_name,
         intermediate: true,
       });
       await encode(
@@ -509,7 +515,7 @@ async function importFootage(url: URL, request: IncomingMessage | ReturnType<typ
     const colorTags = [picture?.color_primaries, picture?.color_transfer, picture?.color_space].filter(Boolean).join(" / ");
     const asset = { name, file, ...(mediaLocale && { locale: mediaLocale }),
       ...(original && { originalPath: original, direct }),
-      ...(await streamDurations(direct ? original : movie)),
+      ...(remux ?? await streamDurations(direct ? original : movie)),
       ...(colorTags && { colorTags, primaries: picture?.color_primaries, transfer: picture?.color_transfer, colorMatrix: picture?.color_space }) };
     const grant = async () => {
       if (original) await saveRegistry({ grants: { ...registry.grants, [project + "/" + file]: original } });
@@ -798,6 +804,23 @@ async function studioRoute(url: URL, request: IncomingMessage, response: ServerR
     response.end(bytes);
     return;
   }
+  if (route === "/source-proxy" && method === "POST") {
+    const { beginSourceProxy, uploadSourceProxy } = await import("./sourceProxy.ts");
+    const token = request.headers["x-scenotion-proxy"];
+    if (typeof token === "string") {
+      if (request.headers.origin !== "http://" + request.headers.host || request.headers["sec-fetch-site"] !== "same-origin" ||
+          request.headers["content-type"] !== "application/octet-stream")
+        throw new HttpError(403, "Upload proxies from the editor");
+      await uploadSourceProxy(project, token, q, await readBody(request, 8 * 1024 * 1024));
+      return sendJson(response, 200, {});
+    }
+    requireUI(request);
+    const { file, height, revision } = await readJson(request);
+    const snapshot = await studio(project);
+    if (snapshot.revision !== revision || typeof file !== "string" || typeof height !== "number")
+      throw new HttpError(409, "Stale proxy request");
+    return sendJson(response, 200, await beginSourceProxy(snapshot, file, height));
+  }
   if (route === "/preview-cache") {
     if (method === "POST") {
       requireUI(request);
@@ -953,6 +976,7 @@ async function studioRoute(url: URL, request: IncomingMessage, response: ServerR
         codecs,
         wide ? asset.colorMatrix ?? "auto" : undefined,
         exporting && q.get("preview") === "1" && q.get("format") === "I420",
+        exporting && wide && q.get("delta") === "1",
       );
     return serveFile(request, response, source, "video/mp4");
   }

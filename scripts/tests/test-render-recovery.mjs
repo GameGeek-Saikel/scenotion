@@ -6,6 +6,7 @@ import { session } from "../sample/session.mjs";
 
 // Only this test process intercepts canvas encoding. Production has no fault switch.
 const launch = chromium.launch.bind(chromium);
+const workspaceRequests = new Set();
 let failures = 0;
 let reload = false;
 chromium.launch = async options => {
@@ -13,6 +14,10 @@ chromium.launch = async options => {
   const open = browser.newPage.bind(browser);
   browser.newPage = async options => {
     const page = await open(options);
+    page.on("request", request => {
+      const name = new URL(request.url()).pathname;
+      if (/\/editor\/(shell\.ts|workspace\/Workspace\.tsx)$/.test(name)) workspaceRequests.add(name);
+    });
     if (failures > 0) {
       failures--;
       await page.addInitScript(({ delta, reload }) => {
@@ -98,6 +103,7 @@ try {
     process.env.SCENOTION_RENDER_RGBA = "1";
     assert.equal(await run(2), continuous);
     await run(3);
+    assert.deepEqual([...workspaceRequests], [], "Background rendering loaded the interactive workspace");
     console.log("Identical 12-frame cut across Motion Canvas, PNG and sparse RGBA export after two canvas losses or a document reload. A third failure published no files.", continuous);
   }, "recovery-" + Date.now());
 } finally {

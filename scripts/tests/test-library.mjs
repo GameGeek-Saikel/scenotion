@@ -253,13 +253,22 @@ try {
   await loc(".dl-folder button").first().click();
   await until(() => pickerProject !== undefined);
   assert.equal(pickerProject, id);
+  const resolution = loc(".dl-settings [name=scale]");
+  assert.equal(await resolution.inputValue(), "timeline");
+  await resolution.selectOption("1");
   await loc("input[name=filename]").fill("final-video");
   await until(async () => (await doc(p)).delivery?.name === "final-video");
   assert.equal((await doc(p)).delivery.folder, "");
   assert.equal((await doc(p)).delivery.name, "final-video");
+  assert.equal((await doc(p)).delivery.exportMode, undefined);
+  assert.equal((await doc(p)).deliveryUi.exportMode, "simple");
+  assert.equal((await doc(p)).deliveryUi.fixedShortEdge, Math.min((await studio()).script.settings.width,
+    (await studio()).script.settings.height));
+  assert.equal((await studio()).delivery.exportMode, "simple");
   await page.reload();
   await loc(".workspace .export").click();
   assert.equal(await loc("input[name=filename]").inputValue(), "final-video");
+  assert.equal(await resolution.inputValue(), "1");
   await loc("input[name=filename]").fill("fast-exit");
   await loc(".dl-back").click();
   await until(async () => (await doc(p)).delivery?.name === "fast-exit");

@@ -31,7 +31,7 @@ import {
   type FrameRequest,
 } from "../src/narration/delivery.ts";
 import { HttpError, mix, studio } from "./storage.ts";
-import { encoderChoices, encoderBackend, projectGpus, isSoftware } from "../src/narration/encoding.ts";
+import { selectedEncoder, projectGpus, isSoftware } from "../src/narration/encoding.ts";
 import { hardwareInfo } from "./codecs.ts";
 import { containerArgs } from "./videoExport.ts";
 import { bindRenderSnapshot, deltaSize, renderFrames, renderPage, renderUrl } from "./renderFrames.ts";
@@ -39,8 +39,8 @@ import { durationOf, encode } from "./media.ts";
 import { chapterIntervals, chapterMetadata, chapterStarts } from "../src/narration/chapters.ts";
 import { languageCode, subtitleFile } from "./subtitleExport.ts";
 import { managed, registry } from "./projectFiles.ts";
-import { outputFolder, validateDelivery } from "./delivery.ts";
-import { cancelJob, checkCancellation, runBatch } from "./renderQueue.ts";
+import { deliveryMedia, outputFolder, validateDelivery } from "./delivery.ts";
+import { cancelJob, checkCancellation, markRender, runBatch, stopBatch } from "./renderQueue.ts";
 
 const jobs = new Map<string, RenderJob>();
 export function isRendering(project: string) {
@@ -111,6 +111,7 @@ function createJob(state: Studio, options?: Delivery, id: string = randomUUID())
     project: state.script.project,
     revision: state.revision,
     options,
+    media: options && deliveryMedia(state, options),
     status: "queued",
     stage: "prepare",
     time: 0,
@@ -137,6 +138,7 @@ export function updateQueue(state: Studio, port: number, body: Record<string, un
     return createJob(state, options);
   }
   const list = queue(project);
+  if (body.action === "stop") return stopBatch(list, body.attempts);
   const selected = list.find((j) => j.id === body.id);
   if (body.action === "cancel" && selected) return cancelJob(selected, body.attempt);
   if (body.action === "remove" && selected && !["running", "waiting"].includes(selected.status)) {
@@ -170,6 +172,7 @@ async function execute(batch: RenderJob[], port: number, approved?: Studio) {
     await runBatch(batch, async job => {
       // Queued jobs still have to match their revision when they start.
       const state = approved ?? await studio(job.project);
+      markRender(job, "snapshot");
       checkCancellation(job);
       if (state.revision !== job.revision) throw Error("Project changed. Add this task again.");
       await render(job, state, port, job.draft ?? false);
@@ -282,12 +285,7 @@ async function render(job: RenderJob, state: Studio, port: number, draft: boolea
   checkExport(state, options);
   let o: Encoding = options ?? legacyOptions(state);
   if (o.video && !isSoftware(o.encoder)) {
-    const choices = encoderChoices(
-      (await hardwareInfo()).outputs,
-      o.container,
-      projectGpus(state.script.settings?.codecs),
-    );
-    const selected = choices.find(c => c.codec === o.codec && c.encoder === encoderBackend(o.encoder));
+    const selected = selectedEncoder((await hardwareInfo()).outputs, o, projectGpus(state.script.settings?.codecs));
     if (!selected) throw Error("Encoder unavailable on selected GPUs: " + o.encoder + " " + o.codec);
     o = { ...o, encoder: selected.device };
   }
@@ -304,7 +302,12 @@ async function render(job: RenderJob, state: Studio, port: number, draft: boolea
       const managedOutput = outputProfile(management, outputSpace);
       if (managedOutput.range !== "sdr") {
         if (!management.hdr) throw Error("Enable HDR working range for PQ or HLG output");
-        if (o.codec !== "hevc" && o.codec !== "prores") throw Error("PQ and HLG require HEVC Main 10 or ProRes");
+        if (o.codec !== "hevc" && o.codec !== "prores" && o.codec !== "av1")
+          throw Error("PQ and HLG require 10-bit AV1, HEVC Main 10 or ProRes");
+        if (o.codec === "av1") {
+          if (o.tuning?.bitDepth === 8) throw Error("PQ and HLG require 10-bit AV1");
+          o = { ...o, tuning: { ...o.tuning, bitDepth: 10 } };
+        }
         if (o.codec === "hevc") o = { ...o, tuning: { ...o.tuning, profile: "main10" } };
       }
       o = { ...o, managedOutput };
@@ -312,11 +315,20 @@ async function render(job: RenderJob, state: Studio, port: number, draft: boolea
   }
   checkCancellation(job);
   await runServerPlugins(plan.active, job.project, job.revision, locales);
+  markRender(job, "plugins");
   checkCancellation(job);
   const withCovers = !draft && (options?.covers ?? o.video) && !!state.plugins?.enabled.includes(ids.cover);
   let browser: Browser | undefined;
+  // A native-only export needs no browser installation or GPU canvas.
+  const getBrowser = async () => {
+    if (!browser?.isConnected()) {
+      markRender(job, "browserStart");
+      browser = await openRenderBrowser();
+      markRender(job, "browserReady");
+    }
+    return browser;
+  };
   try {
-    if (o.video || withCovers) browser = await openRenderBrowser();
     for (const [index, locale] of locales.entries()) {
       checkCancellation(job);
       job.locale = locale;
@@ -358,7 +370,7 @@ async function render(job: RenderJob, state: Studio, port: number, draft: boolea
             track,
             locale,
             o,
-            browser,
+            getBrowser,
             port,
             part,
             temp,
@@ -367,15 +379,18 @@ async function render(job: RenderJob, state: Studio, port: number, draft: boolea
           ) : [];
           checkCancellation(job);
           job.stage = "finish";
-          if (browser && design) {
+          markRender(job, "mediaReady");
+          if (design) {
             const fallback = extendedImage(design.format) && !state.plugins?.enabled.includes(ids.formats);
             if (fallback) job.warnings.push(locale + " · " + ids.formats + " · PNG");
-            outputs.push(...await renderCovers(browser, port, job, state, fallback ? { ...design, format: "png" } : design, temp));
+            outputs.push(...await renderCovers(await getBrowser(), port, job, state, fallback ? { ...design, format: "png" } : design, temp));
+            markRender(job, "coverReady");
             report(1);
           }
           checkCancellation(job);
           if (outputs.length) await publish(job, path.join(folder, filename), outputs);
           else job.warnings.push(locale + " " + filename + " no-output");
+          markRender(job, "published");
         } finally {
           await fs.rm(temp, { recursive: true, force: true });
         }
@@ -392,7 +407,7 @@ async function renderPart(
   track: Timeline,
   locale: NarrationLocale,
   o: Encoding,
-  browser: Browser | undefined,
+  getBrowser: () => Promise<Browser>,
   port: number,
   part: Part,
   temp: string,
@@ -404,6 +419,7 @@ async function renderPart(
   job.time = start;
   job.clipId = item?.clip.id ?? part.sceneId;
   job.stage = "mix";
+  markRender(job, "mixStart");
   delete job.preview;
   report(0.01);
   const audioTrack = item
@@ -431,6 +447,7 @@ async function renderPart(
       { ...state, tracks: { ...state.tracks, [locale]: { ...source, settings } } },
       locale,
       options?.individual,
+      !item && options?.range && end !== undefined ? { end, directory: temp } : undefined,
     );
   };
   const streams: { file: string; title: string }[] = [];
@@ -451,6 +468,7 @@ async function renderPart(
     }
   }
   checkCancellation(job);
+  markRender(job, "mixReady");
   // Source clips have already been rebased. A timeline mix still starts at zero.
   const filters = [
     ...(!item && options?.range
@@ -464,20 +482,19 @@ async function renderPart(
       ? segmentCues(track.cues, start - offset, (end ?? Infinity) - offset)
       : [];
   let duration = length;
-  if (o.video && browser) {
+  if (o.video) {
     job.stage = "frames";
     const native = nativeGraphics(track, o);
     const scale = o.outputFilter && o.outputFilter !== "native" ? 1 : o.scale;
     const rgba = native && options && track.settings
       ? deltaSize(track.settings, scale, process.env.SCENOTION_RENDER_RGBA) : undefined;
-    const video = path.join(temp, "picture." + o.container);
-    await renderFrames(
-      browser,
+    const video = await renderFrames(
+      getBrowser,
       port,
       job,
       state,
       o,
-      video,
+      path.join(temp, "picture." + o.container),
       {
         start,
         end,
@@ -501,12 +518,14 @@ async function renderPart(
       draft,
       report,
       (track.settings?.width ?? 1920) * (track.settings?.height ?? 1080) * o.scale ** 2,
+      track,
     );
     checkCancellation(job);
     job.stage = "finish";
     report(0.94);
     const embed = o.embed && cues.length && subtitleCodec[o.container];
     if (streams.length || embed || stems.length || o.chapters) duration = await durationOf(video);
+    markRender(job, "durationReady");
     const chapters = o.chapters ? chapterIntervals(chapterStarts(state.script, o.chapters), start, duration!) : [];
     if (o.chapters && !chapters.length) job.warnings.push(locale + " · no-chapters-in-range");
     if (streams.length || embed || chapters.length) {

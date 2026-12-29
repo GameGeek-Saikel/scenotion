@@ -292,7 +292,9 @@ export async function libraryAction(body: Record<string, unknown>) {
         chosenFolder(folder);
         await saveRegistry({ grants: { ...registry.grants, [key]: folder } });
       }
-      await updateDocument(id, { delivery: options.data });
+      // Earlier readers validate the nested delivery object strictly, but allow new document fields.
+      const { exportMode, manualEncoder, fixedShortEdge, ...delivery } = options.data;
+      await updateDocument(id, { delivery, deliveryUi: { exportMode, manualEncoder, fixedShortEdge } });
       break;
     }
     default:

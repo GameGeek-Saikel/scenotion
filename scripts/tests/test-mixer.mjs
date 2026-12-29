@@ -215,7 +215,7 @@ try {
   const selectBus = async () => {
     await loc(".strip [data-audio-lane='1']").click({ position: { x: 12, y: 16 } });
     assert.equal(await pick.getAttribute("data-lane"), "-1");
-    assert.equal(await loc(".properties .pane-title small").innerText(), "总线");
+    assert.equal(await loc(".properties .pane-title small").innerText(), "主总线");
     assert.equal(await loc(".lanes .audios .track-label[data-active=true]").count(), 0);
   };
   await pick.waitFor();
@@ -575,7 +575,7 @@ try {
   await shapeToggle.click();
   const shapeMenu = fx.locator(".mx-shape-1-list");
   assert.equal(await shapeMenu.locator("[role=menuitemradio] svg").count(), 4);
-  await shapeMenu.getByRole("menuitemradio", { name: "低架" }).click();
+  await shapeMenu.getByRole("menuitemradio", { name: "低频搁架" }).click();
   assert.notEqual(await curvePoints(), digitalCurve);
   await shapeToggle.click();
   await shapeMenu.getByRole("menuitemradio", { name: "钟形" }).click();

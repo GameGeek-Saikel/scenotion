@@ -1,6 +1,7 @@
 import { floatContext, isFloat } from "./floatCanvas";
-import { nativeBitmap, nativePreview } from "./nativeBitmaps";
+import { nativeBitmap, nativePreview, trimNativeBitmaps } from "./nativeBitmaps";
 import { toFrame } from "../../src/narration/frames";
+import { projectGpus } from "../../src/narration/encoding";
 import { ids, motionOwner } from "../../src/plugins/catalog";
 import type { ThreeService } from "../../src/plugins/sdk";
 import { enabled, runtime, unavailableMotion } from "../plugins/state";
@@ -25,13 +26,14 @@ import { layersAt } from "../../src/narration/layers";
 import type { Timeline } from "../../src/narration/timeline";
 import { transitionParams, transitionProgress } from "../../src/narration/transitions";
 import type { VideoClip, TitleGraphic } from "../../src/narration/video";
-import { motionMap } from "../../src/narration/opticalFlow";
+import { FlowSamples } from "./flowSamples";
+import { supportsGraphics, type DeferredGraphics, type GpuGraphics } from "./gpuGraphics";
 import { locale, state } from "./studio";
 import { linkedPreview } from "../../src/narration/languageCuts";
 import { independent, peer } from "./compare";
 import { localeSignal } from "../../src/i18n/locale";
 import { selectSceneLanguage } from "../../src/i18n/catalog";
-import { composite, type Interpolation } from "./compositor";
+import { composite, hasCornerPin, releaseProjectors, type Interpolation } from "./compositor";
 import { NativeFrames } from "./frames";
 import { BASE } from "./api";
 import { t } from "../i18n/messages";
@@ -231,14 +233,16 @@ export function previewMotion(draft: MotionScene, seconds: number, canvas: HTMLC
 type StillTarget = { width: number; height: number; contain: boolean; thumbnail?: boolean };
 // Grading and overlay edits can redraw the same isolated source frame many times.
 const lastNative = new WeakMap<HTMLCanvasElement, { key: string; image: Blob }>();
-async function drawNative(canvas: HTMLCanvasElement, source: string, locale: string, seconds: number, fps: number,
+async function nativePicture(canvas: HTMLCanvasElement, source: string, locale: string, seconds: number, fps: number,
                           variables: VideoClip["variables"], width: number, height: number, live = false) {
   const { script: { project }, revision } = state.peek()!;
   const request = { source, locale, seconds, fps, variables, width, height, revision };
   const body=JSON.stringify(request);
-  const bitmap = await nativeBitmap(request) ??
+  return await nativeBitmap(request) ??
     (live ? await nativePreview(BASE + "/native-frame?" + new URLSearchParams({project}),body,width,height) : undefined) ??
     await nativePng(canvas, project, body);
+}
+function drawBitmap(canvas: HTMLCanvasElement, bitmap: ImageBitmap | VideoFrame, width: number, height: number) {
   try {
     if (canvas.width !== width) canvas.width = width;
     if (canvas.height !== height) canvas.height = height;
@@ -293,8 +297,10 @@ async function renderStill(source: string, language: string, seconds: number,
     Math.min(Math.max(1, requested), 8192 / Math.max(size.x, size.y), Math.sqrt(33_554_432 / (size.x * size.y)));
   const width = Math.max(1, Math.round(size.x * scale)), height = Math.max(1, Math.round(size.y * scale));
   const definition = projectMotion(source, state.peek()?.script);
-  if (definition && "kind" in definition)
-    return drawNative(document.createElement("canvas"), source, language, seconds, fps, variables, width, height);
+  if (definition && "kind" in definition) {
+    const canvas = document.createElement("canvas");
+    return drawBitmap(canvas, await nativePicture(canvas, source, language, seconds, fps, variables, width, height), width, height);
+  }
   const playback = await program(source, fps, width, height, language, target?.thumbnail ? "thumbnail" : "cover");
   const values = { ...project.variables, ...variables };
   for (const [key, field] of Object.entries(motionFields(source, state.peek()?.script) ?? {})) {
@@ -320,6 +326,8 @@ function ready(video: HTMLVideoElement, event: string) {
       clearTimeout(timer);
       video.removeEventListener(event, done);
       video.removeEventListener("error", fail);
+      video.removeEventListener("emptied", fail);
+      if (event === "loadeddata") video.removeEventListener("canplay", done);
       resolve();
     };
     const fail = () => {
@@ -329,6 +337,8 @@ function ready(video: HTMLVideoElement, event: string) {
     const timer = setTimeout(fail, 15000);
     video.addEventListener(event, done);
     video.addEventListener("error", fail);
+    video.addEventListener("emptied", fail);
+    if (event === "loadeddata") video.addEventListener("canplay", done);
   });
 }
 
@@ -349,23 +359,16 @@ export function pictureLayers(track: Timeline, time: number, fps: number, mix = 
   );
 }
 
-function estimateFlow(a: HTMLCanvasElement, b: HTMLCanvasElement) {
-  const scale = Math.min(1, 160 / Math.max(a.width, a.height));
-  const width = Math.max(8, Math.round(a.width * scale)),
-    height = Math.max(8, Math.round(a.height * scale));
-  const canvas = document.createElement("canvas");
-  canvas.width = width;
-  canvas.height = height;
-  const ctx = canvas.getContext("2d", { willReadFrequently: true })!;
-  function gray(image: HTMLCanvasElement) {
-    ctx.drawImage(image, 0, 0, width, height);
-    const { data } = ctx.getImageData(0, 0, width, height);
-    const plane = new Float32Array(width * height);
-    for (let i = 0; i < plane.length; i++)
-      plane[i] = (data[i * 4] * 77 + data[i * 4 + 1] * 150 + data[i * 4 + 2] * 29) / 256;
-    return plane;
-  }
-  return { pixels: motionMap(gray(a), gray(b), width, height), width, height };
+type SharedSamples = {
+  native: Map<string, HTMLCanvasElement>;
+  live: Map<string, HTMLVideoElement | HTMLCanvasElement>;
+};
+
+function unload(video?: HTMLVideoElement) {
+  if (!video) return;
+  video.pause();
+  video.removeAttribute("src");
+  video.load();
 }
 
 // Keep adjacent frames for retiming. Native playback can decode continuously between seeks.
@@ -380,9 +383,11 @@ class LayerDecoder {
   private variant = "";
   private proxy = 0;
   private playbackProxy?: HTMLVideoElement;
+  private preparing?: AbortController;
   private buffer = document.createElement("canvas");
   private graphics = document.createElement("canvas");
   private pair = new Map<number, HTMLCanvasElement>();
+  private flow = new FlowSamples();
   private motion?: Interpolation["flow"];
   stop() {
     this.sequential?.close();
@@ -391,38 +396,70 @@ class LayerDecoder {
     this.playbackProxy?.pause();
     this.native.close();
   }
+  dispose() {
+    this.stop();
+    this.preparing?.abort();
+    this.preparing = undefined;
+    unload(this.video);
+    unload(this.playbackProxy);
+    this.video = this.playbackProxy = undefined;
+    this.variant = "";
+    this.pair.clear();
+    this.motion = undefined;
+  }
   private warmProxy(source: string, height: number) {
     if (!height || this.playbackProxy) return;
+    const project = state.peek()!.script.project;
     const proxy = document.createElement("video");
     proxy.muted = true;
+    proxy.playsInline = true;
     proxy.preload = "auto";
-    proxy.src = movieUrl(state.peek()!.script.project, source) + "&proxy=" + height;
     this.playbackProxy = proxy;
+    this.preparing = new AbortController();
+    const { signal } = this.preparing;
+    // Opening the URL first would immediately launch a competing native transcode.
+    // Keep drawing the original while the browser prepares the playback copy.
+    void import("./prepareProxy").then(({ prepareProxy }) =>
+      prepareProxy(project, source, height, signal),
+    ).catch(() => undefined).then(() => {
+      if (signal.aborted || state.peek()?.script.project !== project) return;
+      proxy.src = movieUrl(project, source) + "&proxy=" + height;
+    });
   }
-  private loadVideo(source: string) {
+  private loadVideo(source: string, metadataOnly = false) {
     if (!this.video) {
       const proxy = this.proxy;
       const video = document.createElement("video");
       video.muted = true;
-      video.preload = "auto";
+      video.playsInline = true;
+      video.preload = metadataOnly ? "metadata" : "auto";
       video.src = movieUrl(state.peek()!.script.project, source) + (proxy ? "&proxy=" + proxy : "");
       this.video = video;
-    }
+    } else if (!metadataOnly && this.video.preload !== "auto") this.video.preload = "auto";
     return this.video;
   }
-  private async frame(source: string, seconds: number, rate = 0) {
+  private readyProxy() {
     const proxy = this.playbackProxy;
-    const video = rate && proxy && !proxy.error && proxy.readyState >= 2 ? proxy : this.loadVideo(source);
-    if (video === proxy) this.video?.pause();
-    else proxy?.pause();
-    if (video.error) throw Error(t("videoError"));
-    if (video.readyState < video.HAVE_CURRENT_DATA) await ready(video, "canplay");
-    seconds = Math.max(0, Math.min(seconds, video.duration - 0.001));
+    return proxy && !proxy.error && proxy.readyState >= 2 && !proxy.seeking ? proxy : undefined;
+  }
+  private async frame(source: string, seconds: number, rate = 0) {
     const continuous = rate >= 0.25 && rate <= 4;
+    const proxy = continuous && this.readyProxy();
+    // Seek the newly available copy in the background. Keep the original moving until
+    // the copy can take over without a synchronous seek on the presentation path.
+    const active = this.video && !this.video.paused;
+    const switching = proxy && active && proxy.paused &&
+      Math.abs(proxy.currentTime - seconds) > .085;
+    if (switching) proxy.currentTime = Math.min(seconds, Math.max(0, proxy.duration - .001));
+    const video = proxy && !switching ? proxy : this.loadVideo(source);
+    if (video === proxy) this.video?.pause();
+    else if (!continuous) this.playbackProxy?.pause();
+    if (video.error) throw Error(t("videoError"));
+    if (video.readyState < video.HAVE_CURRENT_DATA) await ready(video, "loadeddata");
+    seconds = Math.max(0, Math.min(seconds, video.duration - 0.001));
     if (!continuous) video.pause();
-    if (
-      Math.abs(seconds - video.currentTime) > (continuous && !video.paused ? 0.085 : 0.00001)
-    ) {
+    const advancing = continuous && (!video.paused || (video === proxy && active));
+    if (Math.abs(seconds - video.currentTime) > (advancing ? 0.085 : 0.00001)) {
       const wait = ready(video, "seeked");
       video.currentTime = seconds;
       await wait;
@@ -450,6 +487,7 @@ class LayerDecoder {
       this.pair.delete(key);
       canvas = oldest;
     } else canvas = document.createElement("canvas");
+    this.flow.invalidate(canvas);
     if (video) {
       canvas.width = video.videoWidth;
       canvas.height = video.videoHeight;
@@ -472,16 +510,18 @@ class LayerDecoder {
     { clip, seconds, transform, transition }: ReturnType<typeof pictureLayers>[number],
     fps: number,
     playing: boolean,
+    samples?: SharedSamples,
+    graphics?: GpuGraphics,
   ) {
     const { width, height } = ctx.canvas;
-    let image: HTMLVideoElement | HTMLCanvasElement;
+    let image: HTMLVideoElement | HTMLCanvasElement | VideoFrame;
     if (unavailableMotion(clip.source, state.peek()?.script) || transform.opacity <= 0 ||
         transform.cropLeft + transform.cropRight >= 100 || transform.cropTop + transform.cropBottom >= 100) return;
     const pipeline = runtime.grading?.pipeline(track.settings);
     const movie = clip.source.endsWith(".mp4");
     let tween: Interpolation | undefined;
     if (clip.graphic) {
-      this.stop();
+      if (this.variant) this.dispose();
       drawGraphic(this.buffer, width, height, clip.graphic, track.locale);
       image = this.buffer;
     } else if (movie) {
@@ -489,20 +529,31 @@ class LayerDecoder {
       const asset = state.peek()?.videos.find((v) => v.file === clip.source);
       const codecs = enabled(ids.hardware) ? track.settings?.codecs : cpuCodecs;
       const exporting = !!document.body.dataset.render;
-      const preferred = (exporting ? window.__scenotionRequest?.previewCache
-        ? window.__scenotionRequest.options?.decoder : codecs?.exportDecoder : codecs?.previewDecoder) ?? "browser";
+      const request = exporting ? window.__scenotionRequest : undefined;
+      const preferred = (request?.previewCache ? request.options?.decoder :
+        exporting ? codecs?.exportDecoder : codecs?.previewDecoder) ?? "browser";
       this.managed = pipeline && { pipeline, profile: pipeline.source(asset) };
-      const intra = exporting && window.__scenotionRequest?.cacheIntra;
+      const intra = request?.cacheIntra;
+      const browserSource = this.managed && this.managed.pipeline.isSrgbSdr(this.managed.profile) &&
+        !track.settings?.management?.overrides?.[clip.source] &&
+        (!asset?.colorMatrix || ["bt709", "smpte170m", "bt470bg", "unknown", "unspecified"].includes(asset.colorMatrix));
+      const browserColor = !this.managed || ((this.managed.pipeline.direct || request?.webCodecs) && browserSource);
       if (intra && mode==="flow") throw Error("Optical flow requires a native frame path");
-      if (intra && this.managed && (!this.managed.pipeline.direct || !this.managed.pipeline.isSrgbSdr(this.managed.profile) ||
-        track.settings?.management?.overrides?.[clip.source])) throw Error("Native color transform required");
-      const decoder = pipeline && !intra && preferred === "browser" ? "cpu" : preferred;
+      if (intra && !browserColor) throw Error("Native color transform required");
+      // Cache requests can already contain the GPU chosen by the server for automatic decoding.
+      const preference = request?.previewCache ? codecs?.previewDecoder : preferred;
+      const sequential = (request?.webCodecs || request?.cacheTransport === "avc") && typeof VideoDecoder !== "undefined" &&
+        mode === "sample" && browserColor && !projectGpus(codecs) &&
+        (!preference || preference === "hardware" || preference === "browser");
+      const decoder = sequential ? "browser" : pipeline && !intra && preferred === "browser" ? "cpu" : preferred;
       this.decoder = decoder;
       const proxy = exporting ? 0 : (track.settings?.proxy ?? 0);
       const variant = [
+        state.peek()!.script.project,
         clip.source,
         pipeline && JSON.stringify([track.settings?.management?.gamut, track.settings?.management?.hdr, this.managed?.profile]),
         decoder,
+        preferred,
         codecs?.gpus,
         proxy,
         proxy && track.settings?.proxyFormat,
@@ -510,18 +561,10 @@ class LayerDecoder {
         proxy && codecs?.proxyDecoder,
       ].join("/");
       if (this.variant !== variant) {
-        this.stop();
-        this.video?.removeAttribute("src");
-        this.video?.load();
-        this.video = undefined;
-        this.playbackProxy?.removeAttribute("src");
-        this.playbackProxy?.load();
-        this.playbackProxy = undefined;
+        this.dispose();
         this.browserFailed = false;
         this.sequentialFailed = false;
         this.proxy = decoder !== "browser" && !pipeline ? proxy : 0;
-        this.pair.clear();
-        this.motion = undefined;
         this.variant = variant;
       }
       const native = decoder !== "browser";
@@ -529,63 +572,90 @@ class LayerDecoder {
       // During reduced-resolution playback the browser can supply sRGB directly.
       // Seeking, grading tools and exports still use the exact managed samples.
       const monitor = runtime.grading?.monitor;
+      const readyProxy = this.readyProxy();
       const realtime = !exporting && preferred === "browser" && mode === "sample" &&
-          (proxy || (track.settings?.quality ?? 1) < 1) && this.managed && !this.browserFailed &&
-          this.managed.pipeline.isSrgbSdr(this.managed.profile) && this.managed.pipeline.isSrgbSdr(this.managed.pipeline.working) &&
-          !track.settings?.management?.overrides?.[clip.source] &&
-          !editingPicture() && !monitor?.grab && !monitor?.frame &&
+          (proxy || (track.settings?.quality ?? 1) < 1) && browserSource && (proxy || pipeline?.direct) &&
+          (!this.browserFailed || readyProxy) &&
+          !editingPicture() && !monitor?.grab && !monitor?.frame && !monitor?.inspect &&
           clip.speed >= 0.25 && clip.speed <= 4 && (transition || seconds < clip.out);
+      const liveKey = samples && playing && (realtime || (!native && !exporting && mode === "sample" &&
+        clip.speed >= .25 && clip.speed <= 4)) &&
+        (transition || seconds < clip.out) ? [variant, seconds, clip.speed].join(":") : undefined;
+      const live = liveKey ? samples!.live.get(liveKey) : undefined;
+      if (live) {
+        if (this.video || this.playbackProxy || this.pair.size) this.dispose();
+        composite(ctx, live, transform, track.settings, undefined, true);
+        return;
+      }
+      const position = rate && Math.max(0,
+        Math.min(seconds * rate, toFrame(asset?.duration ?? clip.out, rate) - 1));
+      const index = Math.floor(position + 1e-6);
+      const key = samples && native && mode === "sample" ? variant + ":" + index : undefined;
+      const shared = key && samples?.native.get(key);
       // Warm the browser decoder while the paused frame is being prepared.
-      if (realtime || !native) this.warmProxy(clip.source, proxy);
-      if (realtime && !playing) this.loadVideo(clip.source);
+      if (!shared && (realtime || !native)) this.warmProxy(clip.source, proxy);
+      if (!shared && realtime && !playing && !readyProxy) this.loadVideo(clip.source, !!proxy);
       if (realtime && playing) {
         this.native.close();
         let video: HTMLVideoElement | undefined;
         try {
           video = await this.frame(clip.source, seconds, clip.speed);
         } catch {
-          // Unsupported browser codecs can still be decoded by FFmpeg.
+          if (this.variant !== variant) return;
+          // A browser-incompatible original can still switch to a later H.264 proxy.
+          if (readyProxy) unload(readyProxy);
           this.video?.pause();
           this.browserFailed = true;
         }
         if (video) {
-          composite(ctx, video, transform, track.settings);
+          let picture: HTMLCanvasElement | HTMLVideoElement = video;
+          if (pipeline && !pipeline.direct) {
+            // A playback copy is sRGB. Convert at source size before compositing into
+            // a wide working space, just as the managed decoder does on an exact seek.
+            const graphics = this.graphics;
+            if (graphics.width !== video.videoWidth) graphics.width = video.videoWidth;
+            if (graphics.height !== video.videoHeight) graphics.height = video.videoHeight;
+            const ctx = floatContext(graphics);
+            ctx.drawImage(video, 0, 0);
+            pipeline.graphics(ctx);
+            picture = graphics;
+          }
+          if (liveKey) samples!.live.set(liveKey, picture);
+          composite(ctx, picture, transform, track.settings, undefined, true);
           return;
         }
       }
       if (!native && (!rate || mode === "sample")) {
-        const sampleTime = intra && rate ? (Math.floor(seconds * rate + 1e-6) + 0.1) / rate : seconds;
-        if (intra && !this.sequentialFailed && typeof VideoDecoder !== "undefined") {
-          let frame: VideoFrame | undefined;
+        const sampleTime = sequential && rate
+          ? (Math.min(Math.floor(seconds * rate + 1e-6), toFrame(asset?.duration ?? clip.out, rate) - 1) + 0.1) / rate
+          : seconds;
+        let frame: VideoFrame | undefined;
+        if (sequential && !this.sequentialFailed) {
           try {
             this.sequential ??= await (await import("./intra/decode")).openDecoder(
-              movieUrl(state.peek()!.script.project, clip.source));
+              movieUrl(state.peek()!.script.project, clip.source), asset?.colorMatrix);
             frame = await this.sequential.frame(sampleTime);
           } catch (error) {
             this.stop();
             this.sequentialFailed = true;
-            console.warn("[preview] Retrying with browser seeks", String(error));
-          }
-          if (frame) {
-            composite(ctx, frame, transform, track.settings);
-            return;
+            if (request?.webCodecs) throw Error("WebCodecs source decode failed: " + String(error));
+            console.warn("[render] Retrying with browser seeks", String(error));
           }
         }
-        image = await this.frame(
+        image = frame ?? await this.frame(
           clip.source,
           sampleTime,
           playing && (transition || seconds < clip.out) ? clip.speed : 0,
         );
+        if (liveKey && image instanceof HTMLVideoElement) samples!.live.set(liveKey, image);
       } else {
         this.video?.pause();
         this.playbackProxy?.pause();
         const duration = asset?.duration ?? clip.out;
-        const position = Math.max(
-          0,
-          Math.min(seconds * rate, toFrame(duration, rate) - 1),
-        );
-        const index = Math.floor(position + 1e-6);
-        const first = await this.sample(clip.source, index, rate, native);
+        // Each layer still composites and grades independently. Identical source
+        // samples only need one native read and color conversion per output frame.
+        const first = shared || await this.sample(clip.source, index, rate, native);
+        if (key && !shared) samples!.native.set(key, first);
         image = first;
         if (
           mode !== "sample" &&
@@ -594,18 +664,28 @@ class LayerDecoder {
         ) {
           const next = await this.sample(clip.source, index + 1, rate, native);
           tween = { next, weight: position - index };
-          if (mode === "flow") tween.flow = this.motion ??= estimateFlow(first, next);
+          if (mode === "flow") tween.flow = this.motion ??= this.flow.estimate(first, next);
         }
       }
     } else {
-      this.stop();
+      if (this.variant) this.dispose();
       const sample = motionSample(clip.source, seconds, clip.variables, clip.in);
       const definition = projectMotion(clip.source, state.peek()?.script);
       if (definition && "kind" in definition) {
-        await drawNative(this.buffer, clip.source, track.locale, sample.seconds, fps, sample.variables, width, height,
+        const bitmap = await nativePicture(this.buffer, clip.source, track.locale, sample.seconds, fps, sample.variables, width, height,
           playing && !document.body.dataset.render && !isFloat(ctx.canvas) && enabled(ids.hardware) &&
           track.settings?.codecs?.previewDecoder !== "cpu" &&
           motionRequirements(definition).includes(ids.three));
+        if (window.__scenotionRequest?.srgbComposition && pipeline?.isSrgbSdr(pipeline.working) &&
+            !hasCornerPin(transform) && bitmap instanceof ImageBitmap) {
+          try {
+            if (graphics) graphics.add(bitmap, transform.opacity, clip.grade);
+            else composite(ctx, bitmap, transform);
+          }
+          finally { bitmap.close(); }
+          return;
+        }
+        drawBitmap(this.buffer, bitmap, width, height);
       } else {
         const playback = await program(clip.source, fps, width, height, track.locale);
         const frame = Math.max(
@@ -633,11 +713,20 @@ class LayerDecoder {
       capture(clip.source, track.locale, this.buffer);
       image = this.buffer;
     }
-    if (pipeline && !pipeline.direct && !movie) {
+    if (graphics && image instanceof HTMLCanvasElement)
+      return graphics.add(image, transform.opacity, clip.grade);
+    // A browser-decoded SDR sample enters the working space at its source size,
+    // before clip transforms and grading. Native samples are already converted.
+    const decoded = typeof VideoFrame !== "undefined" && image instanceof VideoFrame ? image : undefined;
+    const sameSpace = window.__scenotionRequest?.srgbComposition && pipeline?.isSrgbSdr(pipeline.working);
+    // Projective sampling chooses its precision from the input texture.
+    if (pipeline && !pipeline.direct && (!movie || decoded) && (!sameSpace || hasCornerPin(transform))) {
+      const w = decoded?.displayWidth ?? width;
+      const h = decoded?.displayHeight ?? height;
+      if (this.graphics.width !== w) this.graphics.width = w;
+      if (this.graphics.height !== h) this.graphics.height = h;
       const graphics = floatContext(this.graphics);
-      if (this.graphics.width !== width) this.graphics.width = width;
-      if (this.graphics.height !== height) this.graphics.height = height;
-      graphics.clearRect(0,0,width,height);
+      graphics.clearRect(0,0,w,h);
       graphics.drawImage(image,0,0);
       pipeline.graphics(graphics);
       image = this.graphics;
@@ -679,6 +768,8 @@ export function drawGraphic(
 }
 
 export class SequenceRenderer {
+  constructor(private readonly drain?: () => Promise<void>) {}
+
   private layers = new Map<number, LayerDecoder>();
   private lookahead = -1;
 
@@ -723,7 +814,7 @@ export class SequenceRenderer {
     this.layers.forEach(layer => layer.stop());
   }
   dispose() {
-    this.pause();
+    this.layers.forEach(layer => layer.dispose());
     this.layers.clear();
     this.frames.clear();
     this.surfaces = [];
@@ -753,6 +844,7 @@ export class SequenceRenderer {
     fps: number,
     playing = false,
     useCache = true,
+    graphics?: DeferredGraphics,
   ) {
     this.mode(ctx);
     const hardware = runtime.hardware;
@@ -764,7 +856,7 @@ export class SequenceRenderer {
       cache.offer(undefined);
       await cache.cancel();
     }
-    await this.paint(ctx, track, time, fps, playing, limit);
+    await this.paint(ctx, track, time, fps, playing, limit, graphics);
     if (playing && useCache && !document.body.dataset.render) this.prepareThree(track, time);
     if (!limit || !cache || playing) return;
     const start = Math.round(time * fps);
@@ -786,7 +878,7 @@ export class SequenceRenderer {
   }
 
   private async paint(ctx: CanvasRenderingContext2D, track: Timeline, time: number, fps: number,
-                      playing: boolean, limit: number) {
+                      playing: boolean, limit: number, deferred?: DeferredGraphics) {
     ctx.resetTransform();
     const { width, height } = ctx.canvas;
     const key = [state.peek()?.revision, track.locale, width, height, fps].join("/");
@@ -804,29 +896,76 @@ export class SequenceRenderer {
       ctx.drawImage(cached, 0, 0);
       return;
     }
-    ctx.fillStyle = track.settings?.background ?? "#000";
-    ctx.fillRect(0, 0, ctx.canvas.width, ctx.canvas.height);
     const pipeline = runtime.grading?.pipeline(track.settings);
-    pipeline?.graphics(ctx);
+    const layers = pictureLayers(track, time, fps, true);
+    const exporting = window.__scenotionRequest?.compositeSequence;
+    if (exporting) {
+      const retiring = trimNativeBitmaps(new Set(layers.map(item => item.clip.source)), this.drain);
+      if (retiring) await retiring;
+      if (!layers.some(item => item.clip.source.endsWith(".mp4") || hasCornerPin(item.transform)))
+        releaseProjectors();
+    }
     // Keep the background outside the bus. Apply bus opacity once to the combined picture.
     const plugin = runtime.videoTracks;
     const master = plugin?.read(track, "master");
+    let graphics: GpuGraphics | undefined;
+    if (deferred) {
+      if (!master && supportsGraphics(track, layers) && !runtime.grading?.editing() &&
+          layers.every(item => !plugin?.read(track, item.lane) && !unavailableMotion(item.clip.source, state.peek()?.script)))
+        graphics = deferred.current ?? await deferred.open();
+      if (graphics) {
+        runtime.grading?.releaseGradeSurfaces();
+        graphics.begin(track.settings!.background);
+      } else {
+        deferred.current?.release();
+        ctx.reset();
+      }
+    }
     const output = master ? this.surface(4, width, height) : ctx;
     const used = new Set<number>();
-    for (const item of pictureLayers(track, time, fps, true)) {
+    // An isolated first grade can run directly on the clear output. Paint the
+    // background behind it before drawing any subsequent layers.
+    const base = layers[0];
+    const gradeFirst = exporting && window.__scenotionRequest?.srgbComposition &&
+      pipeline?.isSrgbSdr(pipeline.working) && !master && base && !base.transition &&
+      !plugin?.read(track, base.lane) && runtime.grading?.readGrade(base.clip.id, base.clip.grade);
+    const background = () => {
+      ctx.fillStyle = track.settings?.background ?? "#000";
+      ctx.fillRect(0, 0, width, height);
+    };
+    if (!gradeFirst && !graphics) {
+      background();
+      pipeline?.graphics(ctx);
+    }
+    const samples: SharedSamples | undefined = layers.length > 1 &&
+      (!document.body.dataset.render || window.__scenotionRequest?.compositeSequence)
+      ? { native: new Map(), live: new Map() } : undefined;
+    for (const item of layers) {
       const t = item.transition;
       const incoming = t?.right === item.clip.id;
       const lane = incoming ? -item.lane - 1 : item.lane;
       used.add(lane);
       const decoder = this.layers.get(lane) ?? new LayerDecoder();
       this.layers.set(lane, decoder);
+      if (graphics) {
+        await decoder.draw(ctx, track, item, fps, false, undefined, graphics);
+        continue;
+      }
       const transform = plugin?.read(track, item.lane);
       const grading = runtime.grading;
-      const nodes = grading?.readGrade(item.clip.id, item.clip.grade);
-      const target = t ? this.surface(incoming ? 1 : 0, width, height)
+      const first = item === base && gradeFirst;
+      const nodes = first || grading?.readGrade(item.clip.id, item.clip.grade);
+      const target = first ? ctx : t ? this.surface(incoming ? 1 : 0, width, height)
         : transform || nodes ? this.surface(3, width, height) : output;
-      await decoder.draw(target, track, item, fps, playing && !item.held && time < track.pictureEnd);
+      await decoder.draw(target, track, item, fps, playing && !item.held && time < track.pictureEnd, samples);
       if (grading && nodes) await grading.renderGrade(target, state.peek()!.script.project, item.clip.id, nodes, pipeline?.working.space);
+      if (first) {
+        ctx.save();
+        ctx.globalCompositeOperation = "destination-over";
+        background();
+        ctx.restore();
+        continue;
+      }
       if (!t) {
         if (plugin && transform) plugin.draw(output, target.canvas, transform);
         else if (nodes) output.drawImage(target.canvas, 0, 0);
@@ -871,7 +1010,7 @@ export class SequenceRenderer {
     }
     for (const lane of this.layers.keys())
       if (!used.has(lane)) {
-        this.layers.get(lane)?.stop();
+        this.layers.get(lane)?.dispose();
         this.layers.delete(lane);
       }
   }

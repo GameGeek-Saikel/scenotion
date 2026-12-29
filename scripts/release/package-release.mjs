@@ -19,6 +19,12 @@ const list = (...flags) => execFileSync("git", ["ls-files", "-z", ...flags], { e
 
 // Before a release commit, package only known additions alongside the tracked tree.
 const additions = [
+  /^docs\/export-benchmark\.md$/,
+  /^scripts\/benchmark-(?:export|seed-export)\.mjs$/,
+  /^editor\/narration\/(?:endpoint|flowSamples|framePackets|frameQueue|gpuColor|gpuExport|gpuGraphics|gpuLayers|gpuYuv|prepareProxy|renderEntry|webCodecsExport)\.ts$/,
+  /^server\/(?:av1|importAv1|framePackets|gpuPage|nativeOverlay|nativeTimeline|nativeVideo|passCache|sourceProxy|webCodecsMux)\.ts$/,
+  /^src\/narration\/(?:fastExport|sourceProxy)\.ts$/,
+  /^tests\/(?:av1|av1Encoding|diskPreview|importAv1|fastExport|inputFramePackets|mixPrefix|nativeTimeline|passCache|sourceProxy|webCodecsExport)\.test\.ts$/,
   /^(?:CHANGELOG|README\.en|CONTRIBUTING\.en)\.md$/,
   /^docs\/(?:assets|i18n|parity|requirements|transitions|ui-fork)\.en\.md$/,
   /^docs\/assets\/(?:(?:architecture(?:\.zh-CN)?|banner-scenotion|seed-geometry)\.svg|(?:color|cover|script|timeline)-(?:zh-CN|en-US)\.png)$/,
@@ -28,7 +34,7 @@ const additions = [
   /^plugins\/([a-z][a-z0-9-]*)\/locales\/[a-z]{2}-[A-Z]{2}\/\1\.cliff$/,
   /^locales\/[a-z]{2}-[A-Z]{2}\/(?:editor|native|scenes)\.cliff$/,
   /^editor\/i18n\/(?:locale|native|native\.generated|messages|index)\.ts$/,
-  /^scripts\/(?:tests\/test-[a-z-]+|release\/(?:check-licenses|package-release)|build\/(?:catalogs|sync|extract))\.mjs$/,
+  /^scripts\/(?:tests\/test-[a-z][a-z0-9-]*|release\/(?:check-licenses|package-release)|build\/(?:catalogs|sync|extract))\.mjs$/,
   /^tests\/i18n\/[a-z-]+\.test\.ts$/,
   /^src\/i18n\/scenes\.generated\.ts$/,
   /^src\/plugins\/builtins\.generated\.ts$/,

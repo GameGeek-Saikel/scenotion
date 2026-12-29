@@ -3,7 +3,7 @@ import { runtime } from "../plugins/state";
 import { ids, type Catalog as PluginCatalog, type PluginSettings } from "../../src/plugins/catalog";
 import { PluginFields } from "../plugins/PluginFields";
 import { nameOf } from "../plugins/PluginDetails";
-import { BASE, readJson } from "../narration/api";
+import { BASE, footageUrl, readJson } from "../narration/api";
 import { useEffect, useLayoutEffect, useRef, useState } from "preact/hooks";
 import type { ComponentChildren } from "preact";
 import { Archive, FolderOpen, History, Settings, X, Monitor, HardDrive } from "lucide-preact";
@@ -465,7 +465,7 @@ export async function linkSource(audio: boolean, replace?: string) {
   if (audio) q.set("audio", "1");
   if (replace) q.set("replace", replace);
   else if (mediaLanguage.peek()) q.set("mediaLocale", mediaLanguage.peek()!);
-  const result = await post<VideoAsset | null>("/footage?" + q, { uiLocale: getEditorLocale() });
+  const result = await post<VideoAsset | null>(footageUrl(q), { uiLocale: getEditorLocale() });
   if (result) await refresh();
   return result;
 }

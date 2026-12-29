@@ -2723,6 +2723,16 @@ source: "Cancel export"
 target: "내보내기 취소"
 status: translated
 
+<dl_stopExport>
+source: "Stop export"
+target: "내보내기 중지"
+status: translated
+
+<dl_confirmStopBatch>
+source: "Stop this export and cancel its waiting jobs? Completed files will be kept."
+target: "이번 내보내기를 중지하고 대기 중인 작업도 취소할까요? 완료된 파일은 유지됩니다."
+status: translated
+
 <dl_confirmCancel>
 source: "Cancel this export at the next safe point? Completed files will be kept."
 target: "다음 안전한 지점에서 내보내기를 취소할까요? 완료된 파일은 유지됩니다."
@@ -2852,6 +2862,16 @@ status: translated
 source: "Export subtitles"
 target: "자막 내보내기"
 status: translated
+
+<dl_burnedSubtitles>
+source: "Burned-in subtitles"
+target: "영상에 삽입된 자막"
+status: final
+
+<dl_withoutSubtitles>
+source: "No subtitles"
+target: "자막 없음"
+status: final
 
 <dl_muted>
 source: "Silent"
@@ -3192,6 +3212,36 @@ status: translated
 source: "Preset"
 target: "사전 설정"
 status: translated
+
+<dl_bitDepth>
+source: "Bit depth"
+target: "비트 심도"
+status: final
+
+<dl_threads>
+source: "Encoder threads"
+target: "인코더 스레드 수"
+status: final
+
+<dl_parallelism>
+source: "Parallelism level"
+target: "병렬 처리 수준"
+status: final
+
+<dl_parallelismHint>
+source: "Leave blank to use the export budget. Level 0 lets SVT choose. Levels 1–6 increase parallelism."
+target: "비워 두면 내보내기에 할당된 리소스를 사용합니다. 0이면 SVT가 자동으로 선택합니다. 수준이 1에서 6으로 높아질수록 병렬 처리량이 늘어납니다."
+status: final
+
+<dl_svtPresetHint>
+source: "Higher presets encode faster. Start at 8 for screen recordings. Presets 10 and above can introduce visible artifacts."
+target: "값이 클수록 인코딩 속도가 빨라집니다. 화면 녹화에는 8부터 사용해 보세요. 10 이상에서는 눈에 띄는 화질 저하가 발생할 수 있습니다."
+status: final
+
+<dl_vq>
+source: "Visual quality (VQ)"
+target: "시각 품질 (VQ)"
+status: final
 
 <dl_tune>
 source: "Tuning"

@@ -22,7 +22,7 @@ import { type Studio, outputTime, sourceTime, timeline } from "../../src/narrati
 import type { VideoClip } from "../../src/narration/video";
 import { source } from "../../src/scenes/Footage";
 import { applyEditorLocale, setVideoLocale } from "../i18n";
-import { BASE, readJson, RequestError, uploadTake, updateTake } from "./api";
+import { BASE, footageUrl, readJson, RequestError, uploadTake, updateTake } from "./api";
 import { pruneTransitions } from "../../src/narration/transitions";
 import { channel } from "../../src/narration/audioModel";
 import type { MixerProps } from "../../src/plugins/sdk";
@@ -658,7 +658,7 @@ export async function importVideos(files: File[]) {
     q.set("name", file.name);
     if (mediaLanguage.peek()) q.set("mediaLocale", mediaLanguage.peek()!);
     try {
-      await readJson(await fetch(BASE + "/footage?" + q, { method: "POST", body: file }));
+      await readJson(await fetch(BASE + footageUrl(q), { method: "POST", body: file }));
     } catch (e) {
       failures.push(file.name + " · " + (e instanceof Error ? e.message : String(e)));
     }

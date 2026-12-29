@@ -46,8 +46,17 @@ function renderer() {
     gl.texParameteri(type, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
     return t;
   }
-  const input = texture(gl.TEXTURE_2D);
-  const buffers = [0, 1].map(() => ({ image: texture(gl.TEXTURE_2D), fbo: gl.createFramebuffer()! }));
+  // Once the first pass has sampled the input, the second can overwrite it.
+  // Keep the attachments across uploads and changes in size or color depth.
+  const buffers = [0, 1].map(() => {
+    const image = texture(gl.TEXTURE_2D);
+    const fbo = gl.createFramebuffer()!;
+    gl.bindFramebuffer(gl.FRAMEBUFFER, fbo);
+    gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, image, 0);
+    return { image, fbo };
+  });
+  gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+  const input = buffers[1].image;
   gl.activeTexture(gl.TEXTURE1);
   texture(gl.TEXTURE_2D);
   gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, 256, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, curveTable(undefined));
@@ -59,7 +68,9 @@ function renderer() {
   gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB8, 512, 2, 0, gl.RGB, gl.UNSIGNED_BYTE, secondaryTable({}));
   gl.activeTexture(gl.TEXTURE4);
   const masks = [0, 1].map(() => ({ image: texture(gl.TEXTURE_2D), fbo: gl.createFramebuffer()! }));
-  gl.bindTexture(gl.TEXTURE_2D, input);
+  // Even an unused sampler must never reference the active render target.
+  const emptyMask = texture(gl.TEXTURE_2D);
+  gl.texImage2D(gl.TEXTURE_2D, 0, gl.R8, 1, 1, 0, gl.RED, gl.UNSIGNED_BYTE, null);
   let maskSize = "";
   // Only spatial refinement needs intermediate masks. Keep them in source orientation.
   function filterMask(width: number, height: number) {
@@ -73,7 +84,7 @@ function renderer() {
         gl.texImage2D(gl.TEXTURE_2D, 0, gl.R8, width, height, 0, gl.RED, gl.UNSIGNED_BYTE, null);
         gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, m.image, 0);
       }
-      gl.bindTexture(gl.TEXTURE_2D, i ? masks[0].image : input);
+      gl.bindTexture(gl.TEXTURE_2D, i ? masks[0].image : emptyMask);
       gl.uniform1i(u.filterStage, i + 1);
       gl.drawArrays(gl.TRIANGLES, 0, 3);
     });
@@ -102,7 +113,7 @@ function renderer() {
   let curveKey = "";
   let secondaryKey = "";
   let bufferSize = "";
-  return async (ctx: CanvasRenderingContext2D, project: string, nodes: ColorNode[], matte = false, gamut?: Space) => {
+  const draw = async (ctx: CanvasRenderingContext2D, project: string, nodes: ColorNode[], matte = false, gamut?: Space) => {
     const passes = nodes.filter((n, i) => (matte && i === nodes.length - 1) ||
       (!n.disabled && n.mix !== 0 && Object.keys(n).some(k => !["name", "locked", "mix", "disabled", "window", "qualifier"].includes(k))));
     if (!passes.length) return;
@@ -119,23 +130,22 @@ function renderer() {
     gl.uniform3fv(u.luma, gamut ? lumaWeights(gamut) : [.2126, .7152, .0722]);
     gl.viewport(0, 0, width, height);
     gl.activeTexture(gl.TEXTURE0);
-    if (passes.length > 1 && bufferSize !== width + "/" + height + "/" + wide) {
-      for (const b of buffers) {
-        gl.bindTexture(gl.TEXTURE_2D, b.image);
-        gl.texImage2D(gl.TEXTURE_2D, 0, wide ? gl.RGBA16F : gl.RGBA8, width, height, 0, gl.RGBA, wide ? gl.HALF_FLOAT : gl.UNSIGNED_BYTE, null);
-        gl.bindFramebuffer(gl.FRAMEBUFFER, b.fbo);
-        gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, b.image, 0);
-      }
-      bufferSize = width + "/" + height + "/" + wide;
+    const size = width + "/" + height + "/" + wide;
+    const format = wide ? gl.RGBA16F : gl.RGBA8;
+    const type = wide ? gl.HALF_FLOAT : gl.UNSIGNED_BYTE;
+    if (passes.length > 1 && bufferSize !== size) {
+      gl.bindTexture(gl.TEXTURE_2D, buffers[0].image);
+      gl.texImage2D(gl.TEXTURE_2D, 0, format, width, height, 0, gl.RGBA, type, null);
+      bufferSize = size;
     }
     gl.bindTexture(gl.TEXTURE_2D, input);
-    gl.texImage2D(gl.TEXTURE_2D, 0, wide ? gl.RGBA16F : gl.RGBA, gl.RGBA, wide ? gl.HALF_FLOAT : gl.UNSIGNED_BYTE, ctx.canvas);
+    gl.texImage2D(gl.TEXTURE_2D, 0, format, gl.RGBA, type, ctx.canvas);
     passes.forEach((n, i) => {
       const last = i === passes.length - 1;
       const table = n.look && lookup(project, n.look, cubes[i]);
       gl.uniform1i(u.showMatte, +(matte && last));
       gl.activeTexture(gl.TEXTURE0);
-      gl.bindTexture(gl.TEXTURE_2D, i ? buffers[(i - 1) % 2].image : input);
+      gl.bindTexture(gl.TEXTURE_2D, buffers[(i + 1) % 2].image);
       gl.activeTexture(gl.TEXTURE2);
       gl.bindTexture(gl.TEXTURE_3D, table?.image ?? empty);
       gl.uniform1f(u.lutSize, table?.size ?? 1);
@@ -196,6 +206,33 @@ function renderer() {
     ctx.drawImage(canvas, 0, 0);
     ctx.restore();
   };
+  // Keep the program and LUTs, but return large scratch surfaces on a cut
+  // to the WebGPU compositor. The next draw rebuilds them at source depth.
+  draw.release = () => {
+    if (canvas.width === 1 && canvas.height === 1) return;
+    canvas.width = canvas.height = 1;
+    floatBuffer(gl, false);
+    gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+    gl.activeTexture(gl.TEXTURE0);
+    for (const buffer of buffers) {
+      gl.bindTexture(gl.TEXTURE_2D, buffer.image);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, 1, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
+    }
+    if (maskSize) {
+      gl.activeTexture(gl.TEXTURE4);
+      for (const mask of masks) {
+        gl.bindTexture(gl.TEXTURE_2D, mask.image);
+        gl.texImage2D(gl.TEXTURE_2D, 0, gl.R8, 1, 1, 0, gl.RED, gl.UNSIGNED_BYTE, null);
+      }
+      gl.bindTexture(gl.TEXTURE_2D, emptyMask);
+    }
+    maskSize = bufferSize = "";
+  };
+  return draw;
+}
+
+export function releaseGradeSurfaces() {
+  render?.release();
 }
 
 let render: ReturnType<typeof renderer> | undefined;

@@ -4,7 +4,7 @@ import { useApplication } from "@scenotion/ui";
 import type { VideoAsset } from "../../../../src/narration/timeline";
 import { basicFormats } from "../../../../src/plugins/media";
 import { t } from "../../../../editor/i18n/messages";
-import { BASE, readJson } from "../../../../editor/narration/api";
+import { BASE, footageUrl, readJson } from "../../../../editor/narration/api";
 import { action, progress, query, refresh, state } from "../../../../editor/narration/studio";
 import { capture, movieUrl } from "../../../../editor/narration/sources";
 import { addSound } from "../../../../editor/workspace/Audio";
@@ -30,7 +30,7 @@ export function AssetPicker({ kind, file, select }: {
     const q = query();
     if (audio) q.set("audio", "1");
     q.set("name", file.name);
-    const result = await readJson<VideoAsset>(await fetch(BASE + "/footage?" + q, { method: "POST", body: file }));
+    const result = await readJson<VideoAsset>(await fetch(BASE + footageUrl(q), { method: "POST", body: file }));
     await refresh();
     select(result.file);
   }

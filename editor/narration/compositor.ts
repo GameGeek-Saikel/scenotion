@@ -9,17 +9,17 @@ export type Interpolation = {
   flow?: { pixels: Uint8Array; width: number; height: number };
 };
 
-type Image = HTMLVideoElement | HTMLCanvasElement | VideoFrame;
+type Image = HTMLVideoElement | HTMLCanvasElement | ImageBitmap | VideoFrame;
 const imageWidth = (image: Image) => image instanceof HTMLVideoElement ? image.videoWidth :
-  image instanceof HTMLCanvasElement ? image.width : image.displayWidth;
+  "displayWidth" in image ? image.displayWidth : image.width;
 const imageHeight = (image: Image) => image instanceof HTMLVideoElement ? image.videoHeight :
-  image instanceof HTMLCanvasElement ? image.height : image.displayHeight;
+  "displayHeight" in image ? image.displayHeight : image.height;
 
 // Project the four corners onto the output plane. Homogeneous vertex weights
 // keep the texture continuous across the two triangles.
-function perspective() {
+function perspective(antialias: boolean) {
   const buffer = document.createElement("canvas");
-  const gl = buffer.getContext("webgl2", { alpha: true, premultipliedAlpha: false });
+  const gl = buffer.getContext("webgl2", { alpha: true, premultipliedAlpha: false, antialias, depth: false });
   if (!gl) throw new Error("WebGL unavailable");
   const program = gl.createProgram()!;
   function shader(type: number, code: string) {
@@ -104,7 +104,16 @@ function perspective() {
   const dimensions = gl.getUniformLocation(program, "dimensions");
   const cubic = gl.getUniformLocation(program, "cubic");
   const crop = gl.getUniformLocation(program, "crop");
-  return (
+  let uploaded: {
+    flow: NonNullable<Interpolation["flow"]>;
+    first: WeakRef<HTMLCanvasElement>;
+    second: WeakRef<HTMLCanvasElement>;
+    width: number;
+    height: number;
+    wide: boolean;
+  } | undefined;
+  buffer.addEventListener("webglcontextlost", () => { uploaded = undefined; });
+  const draw = (
     image: Image,
     width: number,
     height: number,
@@ -114,6 +123,7 @@ function perspective() {
     tween?: Interpolation,
   ) => {
     if (buffer.width !== width || buffer.height !== height) {
+      uploaded = undefined;
       buffer.width = width;
       buffer.height = height;
     }
@@ -157,7 +167,15 @@ function perspective() {
       dimensions,
       imageWidth(image), imageHeight(image),
     );
-    if (flow) {
+    // LayerDecoder recycles its canvases but invalidates the flow map on every
+    // decoded sample. Only consecutive uses of that exact pair can skip upload.
+    const cacheable = window.__scenotionRequest?.compositeSequence && flow && image instanceof HTMLCanvasElement &&
+      image.width === tween.next.width && image.height === tween.next.height && wide === isFloat(tween.next);
+    const reuse = cacheable && uploaded?.flow === flow && uploaded.first.deref() === image &&
+      uploaded.second.deref() === tween.next && uploaded.width === image.width &&
+      uploaded.height === image.height && uploaded.wide === wide;
+    if (!reuse) uploaded = undefined;
+    if (flow && !reuse) {
       gl.activeTexture(gl.TEXTURE2);
       gl.texImage2D(
         gl.TEXTURE_2D,
@@ -176,28 +194,43 @@ function perspective() {
       gl.activeTexture(gl.TEXTURE0 + i);
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, mode);
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, mode);
-      gl.texImage2D(gl.TEXTURE_2D, 0, wide ? gl.RGBA16F : gl.RGBA, gl.RGBA, wide ? gl.HALF_FLOAT : gl.UNSIGNED_BYTE, source);
+      if (!reuse)
+        gl.texImage2D(gl.TEXTURE_2D, 0, wide ? gl.RGBA16F : gl.RGBA, gl.RGBA, wide ? gl.HALF_FLOAT : gl.UNSIGNED_BYTE, source);
     }
+    if (cacheable && !reuse) uploaded = {
+      flow, first: new WeakRef(image), second: new WeakRef(tween.next),
+      width: image.width, height: image.height, wide,
+    };
     gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
     return buffer;
+  };
+  return {
+    draw,
+    release() {
+      if (buffer.width === 1 && buffer.height === 1) return;
+      uploaded = undefined;
+      buffer.width = buffer.height = 1;
+      floatBuffer(gl, false);
+      for (let i = 0; i < 3; i++) {
+        gl.activeTexture(gl.TEXTURE0 + i);
+        gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 1, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
+      }
+    },
   };
 }
 
 let projectQuad: ReturnType<typeof perspective> | undefined;
+let fullQuad: ReturnType<typeof perspective> | undefined;
 
-export function composite(
-  ctx: CanvasRenderingContext2D,
-  image: Image,
-  t: Transform,
-  settings?: ProjectSettings,
-  tween?: Interpolation,
-) {
-  const { width: w, height: h } = ctx.canvas;
-  const iw = imageWidth(image);
-  const ih = imageHeight(image);
+export function releaseProjectors() {
+  projectQuad?.release();
+  fullQuad?.release();
+}
+
+export function layerMatrix(w: number, h: number, iw: number, ih: number, t: Transform, settings?: ProjectSettings) {
   const size = imageSize(w, h, iw, ih, settings?.fit);
   const zoom = (t.zoom * (settings?.zoom ?? 100)) / 100;
-  const matrix = new DOMMatrix()
+  return new DOMMatrix()
     .translate(w * (0.5 + t.x / 100), h * (0.5 + t.y / 100))
     .rotate(t.rotate)
     .skewX(t.skewX)
@@ -207,6 +240,24 @@ export function composite(
       ((size.height / ih) * zoom * t.height) / 10000,
     )
     .translate(-iw / 2, -ih / 2);
+}
+
+export function hasCornerPin(t: Transform) {
+  return !!(t.tlX || t.tlY || t.trX || t.trY || t.blX || t.blY || t.brX || t.brY);
+}
+
+export function composite(
+  ctx: CanvasRenderingContext2D,
+  image: Image,
+  t: Transform,
+  settings?: ProjectSettings,
+  tween?: Interpolation,
+  livePreview = false,
+) {
+  const { width: w, height: h } = ctx.canvas;
+  const iw = imageWidth(image);
+  const ih = imageHeight(image);
+  const matrix = layerMatrix(w, h, iw, ih, t, settings);
   ctx.save();
   try {
     ctx.globalAlpha = t.opacity / 100;
@@ -222,21 +273,10 @@ export function composite(
     ].filter(Boolean);
     if (filters.length) ctx.filter = filters.join(" ");
     // Canvas can scale a live video directly without a round trip through a WebGL texture.
-    const liveBilinear = settings?.filter === "bilinear" && (
+    const liveBilinear = settings?.filter === "bilinear" && (livePreview ||
       (image instanceof HTMLVideoElement && !document.body.dataset.render && !image.paused) ||
       (typeof VideoFrame !== "undefined" && image instanceof VideoFrame));
-    if (
-      (settings && !liveBilinear) ||
-      tween ||
-      t.tlX ||
-      t.tlY ||
-      t.trX ||
-      t.trY ||
-      t.blX ||
-      t.blY ||
-      t.brX ||
-      t.brY
-    ) {
+    if ((settings && !liveBilinear) || tween || hasCornerPin(t)) {
       const point = (x: number, y: number) =>
         matrix.transformPoint({ x: (iw * x) / 100, y: (ih * y) / 100 });
       const points = [
@@ -245,8 +285,13 @@ export function composite(
         point(t.blX, 100 + t.blY),
         point(100 + t.brX, 100 + t.brY),
       ];
-      projectQuad ??= perspective();
-      ctx.drawImage(projectQuad(image, w, h, points, t, settings?.filter, tween), 0, 0);
+      // A rectangle covering every sample has no edges inside the viewport.
+      // Avoid allocating a multisampled UHD float buffer for this case.
+      const full = window.__scenotionRequest?.compositeSequence && !hasCornerPin(t) &&
+        !matrix.b && !matrix.c && points[0].x <= 0 && points[0].y <= 0 &&
+        points[3].x >= w && points[3].y >= h;
+      const quad = full ? fullQuad ??= perspective(false) : projectQuad ??= perspective(true);
+      ctx.drawImage(quad.draw(image, w, h, points, t, settings?.filter, tween), 0, 0);
     } else {
       ctx.setTransform(matrix);
       const x = (iw * t.cropLeft) / 100,

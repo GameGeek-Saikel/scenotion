@@ -1,39 +1,14 @@
 import type { FrameRequest } from "../../src/narration/delivery";
 import { PixelPacker } from "../../src/narration/pixelDelta";
-import type { outputFrames } from "./sequenceExport";
+import type { OutputFrame } from "./sequenceExport";
 import type { openIntra } from "./intra/encoder";
+import { ordered } from "./frameQueue";
 
-type Sink = ReturnType<typeof outputFrames>;
 type Queue = {
   push(canvas: HTMLCanvasElement, frame: number, drawMs: number): Promise<void>;
   finish(): Promise<void>;
   close(): void;
 };
-
-// Keep frame order across the local transport while overlapping GPU work, readback and the previous POST.
-function ordered() {
-  let tail = Promise.resolve();
-  let failure: unknown;
-  const pending = new Set<Promise<void>>();
-  return {
-    add(task: () => Promise<void>) {
-      const next = tail.then(() => {
-        if (!failure) return task();
-      });
-      tail = next
-        .catch((error) => {
-          failure = error;
-        })
-        .finally(() => pending.delete(done));
-      const done = tail;
-      pending.add(done);
-    },
-    async untilBelow(limit: number) {
-      while (pending.size >= limit && !failure) await Promise.race(pending);
-      if (failure) throw failure;
-    },
-  };
-}
 
 function avc(
   request: FrameRequest,
@@ -350,7 +325,7 @@ export async function cacheFrames(
   fps: number,
   width: number,
   height: number,
-  send: Sink,
+  send: OutputFrame,
 ): Promise<Queue> {
   if (request.cacheIntra) {
     const { openIntra } = await import("./intra/encoder");

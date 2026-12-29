@@ -15,12 +15,24 @@ import {
   probeExportDevices,
   type Adapter,
 } from "./exportDevices.ts";
-import { projectGpus } from "../src/narration/encoding.ts";
+import { isSoftware, projectGpus } from "../src/narration/encoding.ts";
 import { checkNvencDriver, encoderBinary, ffmpeg, ffprobe, videoInputs } from "./media.ts";
 import { probeVulkanProres } from "./vulkanProres.ts";
 
 const run = promisify(execFile);
 export class CodecError extends Error {}
+
+// The NVENC compatibility executable can have different decoders from the main build.
+const dav1d = new Map<string, Promise<boolean>>();
+function hasDav1d(binary: string) {
+  let available = dav1d.get(binary);
+  if (!available) {
+    available = run(binary, ["-hide_banner", "-decoders"], { windowsHide: true, timeout: 10000 })
+      .then(({ stdout }) => /^\s*V\S*\s+libdav1d\s/m.test(stdout), () => false);
+    dav1d.set(binary, available);
+  }
+  return available;
+}
 
 function decoderArgs(id: string, codec: string, ordinal: number, probing = false) {
   if (id === "cpu") return ["-hwaccel", "none"];
@@ -163,6 +175,7 @@ async function probe(cards: Adapter[], compiled: Set<string>) {
   return devices;
 }
 
+let latestSoftware: HardwareInfo | undefined;
 async function scanHardware(gpu = true): Promise<HardwareInfo> {
   const compiled = await compiledEncoders();
   const cards = gpu ? await adapters() : [];
@@ -177,6 +190,7 @@ async function scanHardware(gpu = true): Promise<HardwareInfo> {
     memoryMB: Math.floor(totalmem() / 1024 ** 2),
     processor: cpus()[0]?.model.trim() ?? "CPU",
   };
+  latestSoftware = { system, devices: [], outputs: outputs.filter(device => isSoftware(device.id)) };
   return { system, devices, outputs };
 }
 
@@ -199,13 +213,16 @@ export function createHardwareCache(scan: () => Promise<HardwareInfo>) {
 }
 
 export const hardwareInfo = createHardwareCache(scanHardware);
-export const softwareInfo = createHardwareCache(() => scanHardware(false));
+const scanSoftware = createHardwareCache(() => scanHardware(false));
+export const softwareInfo = (refresh = false) =>
+  !refresh && latestSoftware ? Promise.resolve(latestSoftware) : scanSoftware(refresh);
 
 export async function videoPlan({
   resources,
   decoder = "cpu",
   encoder = "cpu",
   input,
+  inputCodec,
   format = "h264",
   intermediate = false,
   bitrate = 0,
@@ -214,18 +231,19 @@ export async function videoPlan({
   decoder?: string;
   encoder?: string;
   input?: string;
+  inputCodec?: string;
   format?: VideoFormat;
   intermediate?: boolean;
   bitrate?: number;
 }) {
-  let source = "h264";
+  let source = inputCodec ?? "h264";
   if (decoder !== "cpu" || encoder !== "cpu") {
     const allowed = projectGpus(resources);
     const devices = (await hardwareInfo()).devices.filter(
       (d) => d.id !== "cpu" && (!allowed || allowed.includes(d.id)),
     );
     if (input && decoder !== "cpu") {
-      const type = await run(
+      const type = inputCodec ?? await run(
         ffprobe,
         [
           "-v",
@@ -282,13 +300,16 @@ export async function videoPlan({
   const ordinal = encoder.startsWith("nvenc:")
     ? Number(encoder.split(":")[1])
     : ids.indexOf(encoder);
+  const encode = adapter.upload
+    ? adapter.encode
+    : [...encoderArgs(format, ordinal, intermediate, bitrate), "-pix_fmt", "yuv420p"];
+  if (decoder === "cpu" && source === "av1" && await hasDav1d(encoderBinary(encode)))
+    decode.push("-c:v", "libdav1d");
   // CUDA ordinals are local to this child, even if the system changes its GPU order.
   return {
     env: ids.length ? { ...process.env, CUDA_VISIBLE_DEVICES: ids.join(",") } : undefined,
     decode: [...adapter.init, ...decode],
     upload: adapter.upload,
-    encode: adapter.upload
-      ? adapter.encode
-      : [...encoderArgs(format, ordinal, intermediate, bitrate), "-pix_fmt", "yuv420p"],
+    encode,
   };
 }

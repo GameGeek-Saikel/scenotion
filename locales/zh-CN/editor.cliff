@@ -2723,6 +2723,16 @@ source: "Cancel export"
 target: "取消导出"
 status: final
 
+<dl_stopExport>
+source: "Stop export"
+target: "停止导出"
+status: final
+
+<dl_confirmStopBatch>
+source: "Stop this export and cancel its waiting jobs? Completed files will be kept."
+target: "停止本次导出及其等待中的任务吗？已经导出的文件将保留。"
+status: final
+
 <dl_confirmCancel>
 source: "Cancel this export at the next safe point? Completed files will be kept."
 target: "要在下一个安全位置停止此任务吗？已经导出的文件将保留。"
@@ -2851,6 +2861,16 @@ status: final
 <dl_captions>
 source: "Export subtitles"
 target: "导出字幕"
+status: final
+
+<dl_burnedSubtitles>
+source: "Burned-in subtitles"
+target: "烧录字幕"
+status: final
+
+<dl_withoutSubtitles>
+source: "No subtitles"
+target: "无字幕"
 status: final
 
 <dl_muted>
@@ -3191,6 +3211,36 @@ status: final
 <dl_speed>
 source: "Preset"
 target: "编码预设"
+status: final
+
+<dl_bitDepth>
+source: "Bit depth"
+target: "色深"
+status: final
+
+<dl_threads>
+source: "Encoder threads"
+target: "编码线程数"
+status: final
+
+<dl_parallelism>
+source: "Parallelism level"
+target: "并行级别"
+status: final
+
+<dl_parallelismHint>
+source: "Leave blank to use the export budget. Level 0 lets SVT choose. Levels 1–6 increase parallelism."
+target: "留空时按导出资源预算分配。填 0 由 SVT 自动选择。级别从 1 到 6，并行度逐级提高。"
+status: final
+
+<dl_svtPresetHint>
+source: "Higher presets encode faster. Start at 8 for screen recordings. Presets 10 and above can introduce visible artifacts."
+target: "数值越大，编码越快。录屏建议从 8 开始。10 及以上可能出现明显的画面瑕疵。"
+status: final
+
+<dl_vq>
+source: "Visual quality (VQ)"
+target: "视觉质量 (VQ)"
 status: final
 
 <dl_tune>

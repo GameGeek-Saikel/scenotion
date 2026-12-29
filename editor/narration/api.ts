@@ -1,7 +1,16 @@
 import type { NarrationLocale, VoiceTake, VoiceTakePatch } from "../../src/narration/model";
 import { t } from "../i18n/messages";
 
-export const BASE = "/__scenotion/narration";
+import { BASE } from "./endpoint";
+export { BASE };
+
+/** The media bin and source monitor play the published MP4 directly. */
+export function footageUrl(query: URLSearchParams) {
+  if (!query.has("audio") && document.createElement("video")
+      .canPlayType('video/mp4; codecs="av01.0.13M.08, mp4a.40.2"') === "probably")
+    query.set("av1", "1");
+  return "/footage?" + query;
+}
 
 export class RequestError extends Error {
   constructor(message: string, readonly status: number) {

@@ -4,8 +4,8 @@ export class PixelUnpacker {
   private index = -1;
   private readonly size: number;
 
-  constructor({ width, height }: { width: number; height: number }) {
-    this.size = width * height * 4;
+  constructor({ width, height }: { width: number; height: number }, bytesPerPixel: 1.5 | 4 | 6 = 4) {
+    this.size = width * height * bytesPerPixel;
   }
 
   decode(packet: Buffer, frame: number) {

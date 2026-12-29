@@ -2,6 +2,7 @@ import type { Timeline } from "../../src/narration/timeline";
 import { defaultCaptionStyle, type CaptionStyle } from "../../src/narration/model";
 import { renderExtensions, runtime } from "../plugins/state";
 import { current, state } from "./studio";
+import type { GpuGraphics } from "./gpuGraphics";
 
 function drawCaption(
   ctx: CanvasRenderingContext2D,
@@ -44,12 +45,19 @@ function drawCaption(
   ctx.strokeStyle = style.outlineColor;
   ctx.lineWidth = 2 * style.outline * scale;
   ctx.lineJoin = "round";
+  let minY = top, maxY = top + step * lines.length;
   lines.forEach((line, i) => {
     const y = top + step * (i + 0.5);
+    const bounds = ctx.measureText(line.trim());
+    minY = Math.min(minY, y - bounds.actualBoundingBoxAscent);
+    maxY = Math.max(maxY, y + bounds.actualBoundingBoxDescent);
     if (style.outline) ctx.strokeText(line.trim(), width / 2, y, maxWidth);
     ctx.fillText(line.trim(), width / 2, y, maxWidth);
   });
   ctx.restore();
+  const pad = Math.ceil(style.outline * scale) + 2;
+  const start = Math.max(0, Math.min(height - 1, Math.floor(minY) - pad));
+  return { top: start, height: Math.max(1, Math.min(height, Math.ceil(maxY) + pad) - start) };
 }
 
 export function sized(canvas: HTMLCanvasElement, size: HTMLCanvasElement) {
@@ -58,6 +66,26 @@ export function sized(canvas: HTMLCanvasElement, size: HTMLCanvasElement) {
   return canvas;
 }
 const overlays = new WeakMap<HTMLCanvasElement, HTMLCanvasElement>();
+
+function captionAt(track: Timeline, t: number) {
+  const cue = track.captions && track.captionTrackVisible && track.cues.find(c => t >= c.start && t < c.end);
+  if (cue) {
+    const line = state.peek()?.script.lines.find(line => line.id === cue.lineId);
+    const style = line?.styles?.[track.locale] ?? line?.style;
+    return { cue, style };
+  }
+}
+
+export function finishGraphics(ctx: CanvasRenderingContext2D, track: Timeline, t: number, graphics: GpuGraphics) {
+  const caption = captionAt(track, t);
+  if (!caption) return;
+  const { cue, style } = caption;
+  const key = JSON.stringify([cue.text, style]);
+  graphics.caption(key, ctx.canvas, () => {
+    ctx.reset();
+    return drawCaption(ctx, cue.text, style);
+  });
+}
 
 export async function finishFrame(context: CanvasRenderingContext2D, track: Timeline, t: number, monitor: boolean) {
   const pipeline = runtime.grading?.pipeline(track.settings);
@@ -93,11 +121,13 @@ export async function finishFrame(context: CanvasRenderingContext2D, track: Time
   }
   if (grading?.monitor.inspect?.matte) return;
   renderExtensions(context, t, track.locale, "afterColor", overlay);
-  const cue = track.captions && track.captionTrackVisible && track.cues.find(c => t >= c.start && t < c.end);
-  if (cue) {
-    const line = state.peek()?.script.lines.find(line => line.id === cue.lineId);
-    const style = line?.styles?.[track.locale] ?? line?.style;
-    if (overlay) overlay(layer => drawCaption(layer,cue.text,style));
+  const caption = captionAt(track, t);
+  if (caption) {
+    const { cue, style } = caption;
+    // Matching sRGB exports need no separate full-size float canvas for text.
+    const direct = window.__scenotionRequest?.srgbComposition && !runtime.frames.length &&
+      pipeline?.isSrgbSdr(pipeline.working);
+    if (overlay && !direct) overlay(layer => drawCaption(layer, cue.text, style));
     else drawCaption(context, cue.text, style);
   }
   renderExtensions(context, t, track.locale, "afterCaptions", overlay);

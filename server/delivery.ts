@@ -11,6 +11,11 @@ import {
   allDeliveryLanguages,
   audioModes,
   audioOutputs,
+  clipAudio,
+  deliveryResolution,
+  deliveryTrack,
+  renderParts,
+  selectedLanes,
   outputChannels,
   subtitleCodec,
   subtitleFormats,
@@ -24,6 +29,8 @@ import {
 } from "../src/narration/delivery.ts";
 import { chapterContainer, chapterStarts } from "../src/narration/chapters.ts";
 import { videoLanguages } from "../src/narration/model.ts";
+import { cutFor } from "../src/narration/languageCuts.ts";
+import { clipDuration } from "../src/narration/video.ts";
 import { videoLanguageSchema } from "./videoLanguage.ts";
 import { coverOptionsSchema } from "./coverSchema.ts";
 import { coverOutput, coverPixels, fitsCover } from "../src/narration/cover.ts";
@@ -41,7 +48,12 @@ export const fileName = z.string().trim().min(1).max(120)
   .regex(/[^. ]$/)
   .refine((v) => !/^(con|aux|prn|nul|com[1-9]|lpt[1-9])(\.|$)/i.test(v));
 export const deliverySchema = z.strictObject({
+  exportMode: z.enum(["simple", "advanced"]).optional(),
+  manualEncoder: z.boolean().optional(),
   tuning: z.strictObject({
+    bitDepth: z.union([z.literal(8), z.literal(10)]).optional(),
+    threads: z.number().int().min(1).max(64).optional(),
+    parallelism: z.number().int().min(0).max(6).optional(),
     rateControl: z.enum(rateModes).optional(),
     quality: z.number().int().min(0).max(100).optional(),
     maxBitrate: z.number().int().min(0).max(1000000).optional(),
@@ -100,6 +112,7 @@ export const deliverySchema = z.strictObject({
   bitrate: z.number().int().min(0).max(1000000),
   fps: z.number().min(1).max(120),
   scale: z.number().min(0.01).max(4),
+  fixedShortEdge: z.number().int().min(2).max(8192).optional(),
   audio: z.boolean(),
   audioCodec: z.enum(audioCodecs),
   audioRate: z.number().int().min(32).max(320),
@@ -200,6 +213,37 @@ export async function chooseFolder(
       pickerOpen = false;
     }
   }
+}
+
+// Capture the queued revision once. Later timeline edits must not change completed cards.
+export function deliveryMedia(state: Studio, o: Delivery) {
+  const settings = state.script.settings;
+  const resolution = o.video && settings ? deliveryResolution(settings, o.scale).label : undefined;
+  const languages = o.language === allDeliveryLanguages ? videoLanguages(settings) : [o.language];
+  const captions = o.captions && (o.sidecar !== "off" || (o.video && (o.burn || (o.embed && subtitleCodec[o.container]))));
+  const offset = (o.subtitleOffset ?? 0) / 1000;
+  let audio = false, subtitles = false;
+  for (const lang of languages) {
+    const source = state.tracks[lang];
+    if (!source) continue;
+    const track = deliveryTrack(source, o, cutFor(state.script, lang).originals);
+    const lanes = audioOutputs(o).mix ? undefined : selectedLanes(o, track.audioCount, track.narration);
+    const audible = (c: { muted?: boolean; lane?: number }) => !c.muted && (!lanes || lanes.includes(c.lane ?? 0));
+    for (const part of renderParts(track, o)) {
+      const { start, end = Infinity, item } = part;
+      if (captions && !subtitles) subtitles = track.cues.some(c =>
+        Math.min(c.end, end - offset) - Math.max(c.start, start - offset) >= 0.001);
+      if (o.audio && !audio) {
+        audio = o.individual
+          ? !!item && clipAudio(track, item, state.videos.find(a => a.file === item.clip.source), { start, end }).some(audible)
+          : track.clips.some(c => c.take && audible(c) && c.start < end && c.end > start) ||
+            track.originals.some(c => audible(c) && c.start < end && c.start + clipDuration(c) > start);
+      }
+      if ((!captions || subtitles) && (!o.audio || audio)) break;
+    }
+    if ((!captions || subtitles) && (!o.audio || audio)) break;
+  }
+  return { resolution, audio, subtitles };
 }
 
 export function validateDelivery(input: unknown, state: Studio, remembered?: string): Delivery {

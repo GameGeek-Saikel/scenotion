@@ -7,6 +7,7 @@ const require = createRequire(import.meta.url);
 const bundle = await build({
   stdin: { resolveDir: process.cwd(), contents: `
     export * from "./plugins/color/src/managedColor";
+    export { openGpuPpm } from "./plugins/color/src/gpuPpm";
     export { default as transitions } from "./plugins/effects/src/render";
     export { composite } from "./editor/narration/compositor";
     export { transformAt } from "./src/narration/video";
@@ -22,8 +23,49 @@ const browser = await chromium.launch(process.env.SCENOTION_BROWSER ?
   {executablePath: process.env.SCENOTION_BROWSER} : {channel:process.platform==="win32"?"msedge":"chrome"});
 try {
   const page = await browser.newPage();
+  await page.route("http://localhost/", route => route.fulfill({ contentType: "text/html", body: "<body></body>" }));
+  await page.goto("http://localhost/");
   page.on("console",msg=>{ if (msg.text().includes("GL_")) console.log(msg.text()); });
   await page.addScriptTag({content:bundle.outputFiles[0].text});
+  console.log(await page.evaluate(async () => {
+    const { pipeline, openGpuPpm, ppmBytes } = testColor;
+    const canvas = document.createElement("canvas");
+    canvas.width = 258;
+    canvas.height = 67;
+    const ctx = pipeline().context(canvas);
+    const gpu = await openGpuPpm(canvas.width, canvas.height);
+    try {
+      for (let pass = 0; pass < 2; pass++) {
+        const frame = ctx.createImageData(canvas.width, canvas.height, { pixelFormat: "rgba-float16" });
+        const bits = new Uint16Array(frame.data.buffer);
+        for (let i = 0; i < bits.length; i += 4) {
+          bits[i] = (i / 4 + pass) % 0x3c01;
+          bits[i + 1] = 0x3c00 - bits[i];
+          bits[i + 2] = 0x3800;
+          bits[i + 3] = 0x3c00;
+        }
+        ctx.putImageData(frame, 0, 0);
+        const bytes = ppmBytes(ctx);
+        const values = ctx.getImageData(0, 0, canvas.width, canvas.height, { pixelFormat: "rgba-float16" }).data;
+        const view = new DataView(bytes.buffer);
+        let offset = bytes.length - canvas.width * canvas.height * 6;
+        for (let i = 0; i < values.length; i++) if (i % 4 !== 3) {
+          if (view.getUint16(offset) !== Math.round(values[i] * 65535)) throw Error("CPU RGB48 quantization changed");
+          offset += 2;
+        }
+        if (gpu) {
+          const actual = await gpu.pack(canvas);
+          const expected = bytes.subarray(bytes.length - canvas.width * canvas.height * 6);
+          const mismatch = actual.findIndex((v, i) => expected[i] !== v);
+          if (actual.length !== expected.length || mismatch !== -1)
+            throw Error("GPU RGB48 mismatch at byte " + mismatch + ": " + actual[mismatch] + " vs " + expected[mismatch]);
+        }
+      }
+      return gpu ? "GPU and CPU RGB48 match byte for byte" : "CPU RGB48 verified (no hardware WebGPU)";
+    } finally {
+      gpu?.close();
+    }
+  }));
   const tests=await page.evaluate(async ()=>{
     const {displayTargets,pipeline,composite,transformAt,ppm,renderGrade,color}=testColor;
     for (const project of [undefined, {}, {space:"display-p3"}]) {

@@ -76,9 +76,10 @@ try {
     return jobs;
   };
   const download = async name => {
-    const result = page.waitForEvent("download", { timeout: 30000 });
-    await click(name);
-    const file = await result;
+    const [file] = await Promise.all([
+      page.waitForEvent("download", { timeout: 30000 }),
+      click(name),
+    ]);
     return [file.suggestedFilename(), await readFile(await file.path())];
   };
   const open = async (suffix = "&locale=zh-CN") => {
@@ -465,7 +466,7 @@ try {
     if (format === "jxl") assert.ok(image.toString("hex",0,2)==="ff0a" || image.toString("ascii",4,8)==="JXL ");
     if (["avif", "jxl"].includes(format)) extras.push({ name: file, mimeType: "image/" + format, buffer: image });
   }
-  const [, all] = await download("打包下载封面");
+  const [, all] = await download("将封面打包为 ZIP 下载");
   const archive = unzipSync(all);
   const files = Object.keys(archive);
   assert.equal(files.length, 4);

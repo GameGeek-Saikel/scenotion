@@ -2723,6 +2723,16 @@ source: "Cancel export"
 target: "Cancelar exportação"
 status: translated
 
+<dl_stopExport>
+source: "Stop export"
+target: "Parar exportação"
+status: translated
+
+<dl_confirmStopBatch>
+source: "Stop this export and cancel its waiting jobs? Completed files will be kept."
+target: "Parar esta exportação e cancelar suas tarefas pendentes? Os arquivos concluídos serão mantidos."
+status: translated
+
 <dl_confirmCancel>
 source: "Cancel this export at the next safe point? Completed files will be kept."
 target: "Cancelar esta exportação no próximo ponto seguro? Os arquivos concluídos serão mantidos."
@@ -2852,6 +2862,16 @@ status: translated
 source: "Export subtitles"
 target: "Exportar legendas"
 status: translated
+
+<dl_burnedSubtitles>
+source: "Burned-in subtitles"
+target: "Legendas gravadas no vídeo"
+status: final
+
+<dl_withoutSubtitles>
+source: "No subtitles"
+target: "Sem legendas"
+status: final
 
 <dl_muted>
 source: "Silent"
@@ -3192,6 +3212,36 @@ status: translated
 source: "Preset"
 target: "Predefinição"
 status: translated
+
+<dl_bitDepth>
+source: "Bit depth"
+target: "Profundidade de bits"
+status: final
+
+<dl_threads>
+source: "Encoder threads"
+target: "Threads do codificador"
+status: final
+
+<dl_parallelism>
+source: "Parallelism level"
+target: "Nível de paralelismo"
+status: final
+
+<dl_parallelismHint>
+source: "Leave blank to use the export budget. Level 0 lets SVT choose. Levels 1–6 increase parallelism."
+target: "Deixe em branco para usar os recursos alocados à exportação. Com 0, o SVT escolhe automaticamente. O paralelismo aumenta de 1 a 6."
+status: final
+
+<dl_svtPresetHint>
+source: "Higher presets encode faster. Start at 8 for screen recordings. Presets 10 and above can introduce visible artifacts."
+target: "Valores maiores aceleram a codificação. Para gravações de tela, comece com 8. A partir de 10, podem surgir artefatos visíveis."
+status: final
+
+<dl_vq>
+source: "Visual quality (VQ)"
+target: "Qualidade visual (VQ)"
+status: final
 
 <dl_tune>
 source: "Tuning"

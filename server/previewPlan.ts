@@ -63,7 +63,8 @@ export function previewPlan(state: Studio, locale: string, versions: Record<stri
           // Invalidate pre-hook frames without evicting unrelated media segments.
           motion && "kind" in motion ? ["native-v3", motion]
             : codeMotions.includes(clip.source) ? "code-hooks-v1" : motion,
-          movies.get(clip.source),
+          // Retire only movie segments sampled before the untagged YUV matrix fix.
+          clip.source.endsWith(".mp4") ? ["mp4-v2", movies.get(clip.source)] : movies.get(clip.source),
           versions[clip.source],
           s.management?.overrides?.[clip.source],
           region?.scenes,

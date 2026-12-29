@@ -4,6 +4,7 @@ import { defaultTakeManifest, type NarrationScript } from "../src/narration/mode
 import { timeline } from "../src/narration/timeline";
 import {
   clipAudio,
+  deliveryResolutions,
   deliveryTrack,
   orderedVideo,
   renderParts,
@@ -27,6 +28,28 @@ const options = { muted: [0], hidden: [1], captions: false };
 const asset = { file: movie.source, duration: 9, name: "source", audio: true };
 
 describe("delivery", () => {
+  it("keeps a fixed UHD choice and sorts actual output sizes independently of the timeline option", () => {
+    const sizes = deliveryResolutions({ width: 3840, height: 2160 }, 1);
+    expect(sizes.map(size => [size.label, size.standard])).toEqual([
+      ["854 × 480", "SD"], ["960 × 540", "qHD"], ["1280 × 720", "HD"],
+      ["1920 × 1080", "FHD"], ["2560 × 1440", "QHD"], ["2880 × 1620", "3K"],
+      ["3840 × 2160", "UHD"], ["5120 × 2880", "5K"], ["5760 × 3240", "6K"],
+      ["7680 × 4320", "8K"],
+    ]);
+    expect(sizes.find(item => item.scale === 1)?.edge).toBe(2160);
+  });
+  it("labels portrait outputs and respects the encoder size limits without losing custom scales", () => {
+    const sizes = deliveryResolutions({ width: 2160, height: 3840 }, .4);
+    expect(sizes.find(size => size.scale === .4)?.label).toBe("864 × 1536");
+    expect(sizes.find(size => size.scale === .5)?.standard).toBe("FHD");
+    expect(sizes.find(size => size.scale === 1)).toMatchObject({ label: "2160 × 3840", standard: "UHD" });
+    expect(deliveryResolutions({ width: 4096, height: 2160 }, 1).find(size => size.scale === 1)?.standard)
+      .toBe("DCI 4K");
+    const square = deliveryResolutions({ width: 1080, height: 1080 }, 1);
+    expect(square.find(size => size.scale === 1)?.standard).toBe("1080p");
+    expect(deliveryResolutions({ width: 8192, height: 4320 }, 1).at(-1)?.standard).toBe("DCI 8K");
+    expect(deliveryResolutions({ width: 320, height: 180 }, 1).every(size => size.scale <= 4)).toBe(true);
+  });
   it("includes measured base scenes in an unsaved legacy project's individual exports", () => {
     const source = timeline({ ...script, implicitScenes: true, originals: [], video: [
       { id: "title", source: "LocalizedTitle", lane: 1, gap: 1, in: 0, out: 1, speed: 1,

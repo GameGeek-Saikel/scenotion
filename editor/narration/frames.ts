@@ -1,6 +1,6 @@
-import { BASE } from "./api";
-import { t } from "../i18n/messages";
+import { BASE } from "./endpoint";
 import type { FrameRequest } from "../../src/narration/delivery";
+import { FramePackets, type SourcePatch } from "./framePackets";
 
 declare global {
   interface Window {
@@ -10,6 +10,9 @@ declare global {
 
 // Keep one backpressured stream per active layer. Seek by restarting only on discontinuities.
 export class NativeFrames {
+  lastBytes = 0;
+  private packets?: FramePackets;
+  private rawOnly = false;
   private abort?: AbortController;
   private reader?: ReadableStreamDefaultReader<Uint8Array>;
   private bytes = new Uint8ClampedArray(0);
@@ -25,6 +28,7 @@ export class NativeFrames {
     this.abort.abort();
     this.abort = undefined;
     this.reader = undefined;
+    this.packets = undefined;
     this.remainder = new Uint8Array(0);
     this.bytes = new Uint8ClampedArray(0);
   }
@@ -38,8 +42,10 @@ export class NativeFrames {
     decoder?: string,
     decode?: (bytes: Uint16Array) => void,
     matrix?: "bt709" | "smpte170m",
-  ) {
+    patchTexture?: (patch: SourcePatch) => void,
+  ): Promise<void> {
     window.clearTimeout(this.idle);
+    this.lastBytes = 0;
     try {
       if (!this.reader || index < this.next || index > this.next + 3) {
         this.close();
@@ -52,6 +58,8 @@ export class NativeFrames {
           start: String(Math.max(0, index - 0.1) / rate),
         });
         if (decode) params.set("wide", "1");
+        if (decode && window.__scenotionRequest?.compositeSequence && !this.rawOnly)
+          params.set("delta", "1");
         if (window.__scenotionRequest?.previewCache) params.set("preview", "1");
         const transport = window.__scenotionRequest?.cacheTransport;
         if (matrix && transport && transport !== "rgba" && typeof VideoFrame !== "undefined")
@@ -64,10 +72,39 @@ export class NativeFrames {
         this.compact = response.headers.get("X-Frame-Format") === "I420";
         if (decode && !this.compact && response.headers.get("X-Frame-Depth") !== "16") throw Error();
         this.reader = response.body.getReader();
-        this.bytes = new Uint8ClampedArray(this.width * this.height * (this.compact ? 1.5 : decode ? 8 : 4));
+        const size = this.width * this.height * (this.compact ? 1.5 : decode ? 8 : 4);
+        if (decode && response.headers.get("X-Frame-Format") === "RGBA64-delta-v1")
+          this.packets = new FramePackets(this.reader, size);
+        else this.bytes = new Uint8ClampedArray(size);
         this.next = index;
       }
+      if (canvas.width !== this.width || canvas.height !== this.height) {
+        canvas.width = this.width;
+        canvas.height = this.height;
+      }
+      let pixels: Uint16Array | undefined;
+      const direct = this.packets && patchTexture && decode;
       while (this.next <= index) {
+        if (this.packets) {
+          let data: Uint16Array | SourcePatch;
+          try {
+            data = direct ? await this.packets.nextTexture() : await this.packets.next();
+          } catch {
+            if (!this.abort || this.abort.signal.aborted || this.rawOnly) throw Error();
+            // Retry the requested source frame through the original unframed transport.
+            this.close();
+            this.rawOnly = true;
+            return this.draw(canvas, project, file, proxy, index, rate, decoder, decode, matrix);
+          }
+          // Apply all intermediate patches if the output skips a source frame.
+          // Upload failures belong to the renderer, not to the transport retry.
+          if (!(data instanceof Uint16Array)) patchTexture!(data);
+          else if (direct) direct(data);
+          else pixels = data;
+          this.lastBytes += this.packets.lastBytes;
+          this.next++;
+          continue;
+        }
         let offset = 0;
         while (offset < this.bytes.length) {
           if (!this.remainder.length) {
@@ -80,11 +117,8 @@ export class NativeFrames {
           offset += count;
           this.remainder = this.remainder.subarray(count);
         }
+        this.lastBytes += this.bytes.length;
         this.next++;
-      }
-      if (canvas.width !== this.width || canvas.height !== this.height) {
-        canvas.width = this.width;
-        canvas.height = this.height;
       }
       if (this.compact) {
         const frame = new VideoFrame(this.bytes.buffer, {
@@ -93,13 +127,18 @@ export class NativeFrames {
         });
         try { canvas.getContext("2d")!.drawImage(frame, 0, 0); }
         finally { frame.close(); }
-      } else if (decode) decode(new Uint16Array(this.bytes.buffer));
-      else canvas
+      } else if (decode) {
+        if (!direct) decode(pixels ?? new Uint16Array(this.bytes.buffer));
+      } else canvas
         .getContext("2d")!
         .putImageData(new ImageData(this.bytes, this.width, this.height), 0, 0);
-      this.idle = window.setTimeout(() => this.close(), 2000);
-    } catch {
+      // Slow motion can reuse one decoded pair for several expensive output
+      // frames. Keep its stream alive below the server's 20-second timeout.
+      this.idle = window.setTimeout(() => this.close(), window.__scenotionRequest?.compositeSequence ? 15000 : 2000);
+    } catch (error) {
       this.close();
+      if ("__scenotionLayers" in window) throw error;
+      const { t } = await import("../i18n/messages");
       throw Error(t("ps_decodeFailed"));
     }
   }

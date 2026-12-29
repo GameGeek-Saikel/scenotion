@@ -111,14 +111,12 @@ try {
   await play.click();
   assert.ok(difference(before, await sample()) > 0.2);
   const tab = (name) => page.getByRole("tab", { name, exact: true }).click();
-  await seek(4);
+  const graded = await seek(4);
   await tab("调色");
   await page.locator('.cg-strip button[data-clip="view-0"]').click();
   await page.locator('.cg-chain button[name="node-2"]').waitFor();
   const monitor = page.locator(".cg-screen .screen canvas").first();
-  const graded = await sample(monitor);
   const bypass = page.locator('.cg-page button[name="bypass"]');
-  await bypass.click();
   const until = async (test) => {
     const deadline = Date.now() + 15000;
     while (!(await test())) {
@@ -126,9 +124,36 @@ try {
       await page.waitForTimeout(80);
     }
   };
+  // Mounting the node controls can precede the monitor's first painted frame.
+  await until(async () => difference(graded, await sample(monitor)) < 0.1);
+  await bypass.click();
   await until(async () => difference(graded, await sample(monitor)) > 1);
   await bypass.click();
   await until(async () => difference(graded, await sample(monitor)) < 0.1);
+  // Measure the caches drawn into the actual UHD particle layer. A frame-sized
+  // cache per translucent dot exhausts small GPUs even on the opening shot.
+  const pollen = await page.evaluate(async () => {
+    const { motionStill } = await import("/editor/narration/sources.ts");
+    const context = CanvasRenderingContext2D.prototype;
+    const draw = context.drawImage;
+    const areas = new WeakMap();
+    context.drawImage = function (image, ...args) {
+      if (image instanceof HTMLCanvasElement)
+        areas.set(this.canvas, (areas.get(this.canvas) ?? 0) + image.width * image.height);
+      return draw.call(this, image, ...args);
+    };
+    try {
+      const layer = await motionStill("project/pollen", "zh-CN", 3, {}, { width: 3840, height: 2160, contain: true });
+      const pixels = layer.getContext("2d").getImageData(0, 0, layer.width, layer.height).data;
+      let visible = 0;
+      for (let i = 3; i < pixels.length; i += 4) if (pixels[i] > 16 && pixels[i] < 255) visible++;
+      return { width: layer.width, visible, area: areas.get(layer) ?? 0 };
+    } finally {
+      context.drawImage = draw;
+    }
+  });
+  assert.equal(pollen.width, 3840);
+  assert.ok(pollen.visible > 1000 && pollen.area < 3840 * 2160, JSON.stringify(pollen));
   await tab("脚本");
   await page.locator(".sb-row-cover").first().waitFor();
   assert.equal(await page.locator(".sb-row-cover").count(), 24);

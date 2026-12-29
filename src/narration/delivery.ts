@@ -72,17 +72,59 @@ export const videoLabel = {
   webp: "WebP",
 };
 
+const resolutionNames: Record<string, string> = {
+  "640x480": "SD", "720x480": "SD", "854x480": "SD", "720x576": "SD",
+  "960x540": "qHD", "1280x720": "HD", "1920x1080": "FHD", "2048x1080": "DCI 2K",
+  "2560x1440": "QHD", "2880x1620": "3K", "3840x2160": "UHD", "4096x2160": "DCI 4K",
+  "5120x2880": "5K", "5760x3240": "6K", "7680x4320": "8K", "8192x4320": "DCI 8K",
+};
+
+type FrameSize = Pick<ProjectSettings, "width" | "height">;
+
+export function deliveryResolution(size: FrameSize, scale: number) {
+  const even = (n: number) => Math.ceil(Math.floor(n * scale) / 2) * 2;
+  const width = even(size.width), height = even(size.height);
+  const edge = Math.min(width, height);
+  const standard = resolutionNames[Math.max(width, height) + "x" + edge] ?? edge + "p";
+  return { scale, width, height, edge, standard, label: width + " × " + height };
+}
+
+/** Preserve the aspect ratio and the existing fractional presets. The timeline
+ * choice is separate, even when a fixed size has exactly the same dimensions.
+ */
+export function deliveryResolutions(size: FrameSize, current: number) {
+  const edge = Math.min(size.width, size.height);
+  const scales = [current, 1, .25, .5, 2 / 3, .75, 4 / 3, 1.5, 2,
+    ...[480, 720, 1080, 1440, 2160].map(n => n / edge)];
+  const sizes = new Map<string, ReturnType<typeof deliveryResolution>>();
+  for (const scale of scales) {
+    if (scale < .01 || scale > 4 || Math.max(size.width, size.height) * scale > 8192) continue;
+    const item = deliveryResolution(size, scale);
+    if (!sizes.has(item.label)) sizes.set(item.label, item);
+  }
+  return [...sizes.values()].sort((a, b) => a.width * a.height - b.width * b.height);
+}
+
 export const outputChannels = [1, 2] as const;
 export const audioModes = ["mix", "tracks", "mixTracks", "files", "mixFiles"] as const;
 export const subtitleFormats = ["off", "srt", "vtt", "ass"] as const;
 export const textEncodings = ["utf8", "utf8bom", "utf16le"] as const;
-export const subtitleCodec: Partial<Record<Container, string>> = {
+const subtitleNames = { mov_text: "Timed Text", srt: "SRT", webvtt: "VTT" };
+export const subtitleCodec: Partial<Record<Container, keyof typeof subtitleNames>> = {
   mp4: "mov_text",
   mov: "mov_text",
   mkv: "srt",
   webm: "webvtt",
 };
+
+export function embeddedSubtitleLabel(container: Container) {
+  const codec = subtitleCodec[container];
+  return codec && subtitleNames[codec];
+}
+
 export type Encoding = {
+  exportMode?: "simple" | "advanced";
+  manualEncoder?: boolean;
   managedOutput?: import("./colorSpaces").Profile;
   decoder?: string;
   filter?: ProjectSettings["filter"];
@@ -110,6 +152,7 @@ export type Encoding = {
   bitrate: number;
   fps: number;
   scale: number;
+  fixedShortEdge?: number;
   audio: boolean;
   audioCodec: AudioCodec;
   audioRate: number;
@@ -209,9 +252,30 @@ export type Delivery = Encoding &
     scenes: { start: number; end: number }[];
   };
 
-export type FrameTiming = { drawMs?: number; packMs: number; readback?: "webgpu" };
+export type FrameTiming = {
+  drawMs?: number;
+  packMs: number;
+  readback?: "webgpu";
+  readbackBytes?: number;
+  gpuLayers?: boolean;
+  sourceBytes?: number;
+  textureUploadBytes?: number;
+  sourceMs?: number;
+};
 export type RenderStats = {
   frames: number;
+  nativeFrames?: number;
+  nativePixelFormat?: "yuv420p" | "yuv420p10le";
+  browserFrames?: number;
+  reusedFrames?: number;
+  gpuPackedFrames?: number;
+  gpuYuvFrames?: number;
+  gpuCompositeFrames?: number;
+  gpuReadbackBytes?: number;
+  sourceBytes?: number;
+  textureUploadBytes?: number;
+  nativeOverlayFrames?: number;
+  averageSourceMs?: number;
   totalFrames?: number;
   pass?: 1 | 2;
   fps: number;
@@ -223,7 +287,11 @@ export type RenderStats = {
 };
 
 export type RenderJob = {
+  videoEncoder?: string;
+  videoFallback?: string;
   renderStats?: RenderStats;
+  media?: { resolution?: string; audio: boolean; subtitles: boolean };
+  timings?: { event: string; ms: number }[];
   recoveries?: number;
   elapsed?: number;
   id: string;
@@ -318,6 +386,19 @@ export function nativeGraphics(track: Timeline, encoding: Encoding) {
 }
 
 export type FrameRequest = {
+  compositeSequence?: boolean;
+  srgbComposition?: boolean;
+  gpuLayers?: boolean;
+  gpuDelta?: boolean;
+  webCodecs?: {
+    codec: "h264" | "hevc" | "av1";
+    width: number;
+    height: number;
+    bitrate: number;
+    keyInterval: number;
+  };
+  rgb48?: { width: number; height: number };
+  yuv420?: { width: number; height: number; reducedQueue?: boolean };
   previewCache?: boolean;
   cacheTransport?: "avc" | "yuyv422" | "rgba";
   cacheStep?: number;

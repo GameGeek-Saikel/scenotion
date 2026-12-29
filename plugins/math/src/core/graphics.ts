@@ -224,6 +224,12 @@ export class MathGraphic extends Layout {
 }
 
 export function mathLayer(spec: MathObject, read: () => MotionFrame) {
+  // Motion Canvas caches each translucent node separately. Bound a circle's
+  // cache to its outer stroke instead of allocating a full design frame per dot.
+  if (spec.kind === "circle") {
+    const diameter = Math.ceil(2 * spec.radius + (spec.stroke ?? 5));
+    return new MathGraphic(spec, read, { size: [Math.min(1920, diameter), Math.min(1080, diameter)] });
+  }
   if (spec.kind !== "formula") return new MathGraphic(spec, read);
   const root = new Node({});
   const fontSize = spec.fontSize ?? 72;

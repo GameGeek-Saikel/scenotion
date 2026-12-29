@@ -1,11 +1,30 @@
-import { expect, it } from "vitest";
+import { expect, it, vi } from "vitest";
 import type { RenderJob } from "../src/narration/delivery";
-import { cancelJob, checkCancellation, runBatch } from "../server/renderQueue";
+import { cancelJob, checkCancellation, markRender, runBatch, stopBatch } from "../server/renderQueue";
 
 function makeJob(id: string): RenderJob {
   return { id, project: "studio", revision: "original", status: "queued", stage: "prepare",
     progress: 0, time: 0, files: [], warnings: [] };
 }
+
+it("limits startup timings to the traced attempt", async () => {
+  const row = makeJob("trace");
+  const render = async (job: RenderJob) => {
+    markRender(job, "firstInput");
+    job.files.push("render.mp4");
+  };
+  try {
+    vi.stubEnv("SCENOTION_EXPORT_TRACE", "1");
+    await runBatch([row], render);
+    expect(row.timings?.map(t => t.event)).toEqual(["firstInput", "done"]);
+    expect(row.timings?.every(t => t.ms >= 0)).toBe(true);
+    vi.stubEnv("SCENOTION_EXPORT_TRACE", undefined);
+    await runBatch([row], render);
+    expect(row.timings).toBeUndefined();
+  } finally {
+    vi.unstubAllEnvs();
+  }
+});
 
 it("skips a cancelled waiting job without interrupting its neighbors", async () => {
   const jobs = ["first", "second", "third"].map(makeJob);
@@ -43,6 +62,41 @@ it("keeps completed parts and drops the thumbnail when a frame is cancelled", as
   expect(job.cancelRequested).toBeUndefined();
   expect(job.preview).toBeUndefined();
   expect(job.error).toBeUndefined();
+});
+
+it("stops a batch even if the next row started during confirmation, and preserves later jobs", async () => {
+  const batch = ["first", "second", "third"].map(makeJob);
+  const later = makeJob("later");
+  let attempts: (string | undefined)[] = [];
+  await runBatch(batch, async job => {
+    if (job === batch[0]) {
+      attempts = batch.map(row => row.attempt);
+      job.files.push("first.mp4");
+      return;
+    }
+    expect(job).toBe(batch[1]);
+    expect(stopBatch([...batch, later], attempts)).toBe(job);
+    expect(job.cancelRequested).toBe(true);
+    expect(batch[2].status).toBe("cancelled");
+  });
+  expect(batch.map(row => row.status)).toEqual(["done", "cancelled", "cancelled"]);
+  expect(later.status).toBe("queued");
+  await runBatch(batch.slice(1), async job => {
+    expect(() => stopBatch(batch, attempts)).toThrow(/attempt changed/);
+    expect(() => stopBatch(batch, undefined)).toThrow(/attempt changed/);
+    job.files.push(job.id + ".mp4");
+  });
+  expect(batch.map(row => row.status)).toEqual(["done", "done", "done"]);
+});
+
+it("stops waiting exports without interrupting file publication", async () => {
+  const batch = ["publishing", "waiting"].map(makeJob);
+  await runBatch(batch, async job => {
+    job.stage = "publish";
+    stopBatch(batch, batch.map(row => row.attempt));
+    job.files.push("finished.mp4");
+  });
+  expect(batch.map(row => row.status)).toEqual(["done", "cancelled"]);
 });
 
 it("locks publication and terminal results against late cancellation", async () => {

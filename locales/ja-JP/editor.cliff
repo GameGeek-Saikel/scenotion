@@ -2723,6 +2723,16 @@ source: "Cancel export"
 target: "書き出しをキャンセル"
 status: translated
 
+<dl_stopExport>
+source: "Stop export"
+target: "書き出しを停止"
+status: translated
+
+<dl_confirmStopBatch>
+source: "Stop this export and cancel its waiting jobs? Completed files will be kept."
+target: "今回の書き出しを停止し、待機中のジョブもキャンセルしますか？書き出し済みのファイルは保持されます。"
+status: translated
+
 <dl_confirmCancel>
 source: "Cancel this export at the next safe point? Completed files will be kept."
 target: "次の安全な時点で書き出しをキャンセルしますか？完了済みファイルは保持されます。"
@@ -2852,6 +2862,16 @@ status: translated
 source: "Export subtitles"
 target: "字幕を書き出す"
 status: translated
+
+<dl_burnedSubtitles>
+source: "Burned-in subtitles"
+target: "焼き込み字幕"
+status: final
+
+<dl_withoutSubtitles>
+source: "No subtitles"
+target: "字幕なし"
+status: final
 
 <dl_muted>
 source: "Silent"
@@ -3192,6 +3212,36 @@ status: translated
 source: "Preset"
 target: "プリセット"
 status: translated
+
+<dl_bitDepth>
+source: "Bit depth"
+target: "ビット深度"
+status: final
+
+<dl_threads>
+source: "Encoder threads"
+target: "エンコーダーのスレッド数"
+status: final
+
+<dl_parallelism>
+source: "Parallelism level"
+target: "並列処理レベル"
+status: final
+
+<dl_parallelismHint>
+source: "Leave blank to use the export budget. Level 0 lets SVT choose. Levels 1–6 increase parallelism."
+target: "空欄の場合は書き出しのリソース配分に従います。0 では SVT が自動で選択します。1～6 の順に並列度が高くなります。"
+status: final
+
+<dl_svtPresetHint>
+source: "Higher presets encode faster. Start at 8 for screen recordings. Presets 10 and above can introduce visible artifacts."
+target: "数値が大きいほどエンコードは速くなります。画面録画にはまず 8 をお試しください。10 以上では映像に乱れが生じることがあります。"
+status: final
+
+<dl_vq>
+source: "Visual quality (VQ)"
+target: "視覚品質 (VQ)"
+status: final
 
 <dl_tune>
 source: "Tuning"

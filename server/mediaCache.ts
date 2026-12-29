@@ -9,7 +9,7 @@ import { hardwareInfo, videoPlan } from "./codecs.ts";
 import { intermediateArgs, previewSize, vulkanArgs } from "./previewCodec.ts";
 import { selectVulkan } from "./vulkanProres.ts";
 import type { CodecSettings } from "../src/narration/codecs";
-import { encode, encoderBinary, ffmpeg, streamDurations } from "./media.ts";
+import { encode, encoderBinary, ffmpeg, videoInfo } from "./media.ts";
 
 export const cacheKey = (value: unknown) => createHash("sha256").update(JSON.stringify(value)).digest("hex");
 const jobs = new Map<string, Promise<string>>();
@@ -73,12 +73,19 @@ export function proxyName(base: string, height: number, codecs: CodecSettings | 
   return base + "-proxy-" + height + suffix + (format === "h264" ? "" : "-" + format);
 }
 
-export function proxyFile(source: string, height: number, codecs: CodecSettings | undefined, base: string,
+export async function proxyFile(source: string, height: number, codecs: CodecSettings | undefined, base: string,
                           format: ProxyFormat) {
   const { decoder, encoder } = proxyOptions(codecs, format);
   const file = proxyName(base, height, codecs, format) + ".mp4";
+  // A concurrent playback request may be waiting on an in-browser upload.
+  // If it fails, let all waiting readers share one native retry.
+  const pending = jobs.get(file);
+  if (pending && encoder === "hardware" && format === "h264") {
+    const result = await pending.catch(() => undefined);
+    if (result) return result;
+  }
   return cached(file, async (temp) => {
-    const original = await streamDurations(source);
+    const { metadata: original, codec } = await videoInfo(source);
     if (!original.width || !original.height) throw Error("Missing proxy source dimensions");
     const size = previewSize(original.width, original.height, height);
     const scale = "scale=" + size.width + ":" + size.height;
@@ -86,7 +93,7 @@ export function proxyFile(source: string, height: number, codecs: CodecSettings 
       ? selectVulkan(await hardwareInfo().then(info => info.devices, () => []), codecs, format) : undefined;
     const build = async (decode: string, encodeWith: string, index?: number) => {
       const planFor = (decoder: string, encoder: string) =>
-        videoPlan({ resources: codecs, decoder, encoder, input: source, intermediate: true });
+        videoPlan({ resources: codecs, decoder, encoder, input: source, inputCodec: codec, intermediate: true });
       let plan = await planFor(decode, encodeWith).catch(error => {
         if (index === undefined) throw error;
         return planFor("cpu", "cpu");

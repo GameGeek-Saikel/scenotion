@@ -147,8 +147,15 @@ export function mediaWaveform(file: string, stream: number, duration: number) {
   return result;
 }
 
-type MediaInfo = {
-  streams: { codec_type: string; codec_name: string; pix_fmt?: string; color_space?: string; color_transfer?: string; color_primaries?: string; disposition?: { attached_pic?: number } }[];
+export type MediaInfo = {
+  streams: {
+    codec_type: string; codec_name: string; pix_fmt?: string;
+    color_space?: string; color_transfer?: string; color_primaries?: string; color_range?: string;
+    profile?: string; level?: number; width?: number; height?: number;
+    field_order?: string; sample_aspect_ratio?: string; start_time?: string; avg_frame_rate?: string;
+    disposition?: { attached_pic?: number };
+    side_data_list?: { side_data_type?: string }[];
+  }[];
   format: { format_name: string; tags?: { major_brand?: string } };
 };
 
@@ -170,7 +177,9 @@ export function basicInput(info: MediaInfo, name: string, audio: boolean) {
 export async function inspectInput(file: string, audio: boolean) {
   const { stdout } = await run(ffprobe, ["-v", "error", "-protocol_whitelist", "file,pipe",
     "-format_whitelist", audio ? audioInputs : videoInputs, "-show_entries",
-    "stream=codec_type,codec_name,pix_fmt,color_primaries,color_transfer,color_space:stream_disposition=attached_pic:format=format_name:format_tags=major_brand",
+    "stream=codec_type,codec_name,pix_fmt,color_primaries,color_transfer,color_space," +
+      "profile,level,width,height,field_order,sample_aspect_ratio,start_time,avg_frame_rate,color_range:" +
+      "stream_side_data=side_data_type:stream_disposition=attached_pic:format=format_name:format_tags=major_brand",
     "-of", "json", file], { windowsHide: true, timeout: 30000 });
   return JSON.parse(stdout) as MediaInfo;
 }
@@ -181,13 +190,19 @@ export function canReference({ streams }: MediaInfo, file: string, audio: boolea
 }
 
 export async function streamDurations(file: string) {
+  return (await videoInfo(file)).metadata;
+}
+
+/** Share a single probe for frame sizing and decoder selection without changing saved assets. */
+export async function videoInfo(file: string) {
   const { stdout } = await run(
     ffprobe,
     [
       "-v",
       "error",
       "-show_entries",
-      "stream=codec_type,duration,width,height,avg_frame_rate,color_primaries,color_transfer,color_space:stream_tags=title,language:format=duration",
+      "stream=codec_type,codec_name,start_time,duration,width,height,avg_frame_rate," +
+        "color_primaries,color_transfer,color_space,color_range:stream_tags=title,language:format=duration",
       "-of",
       "json",
       file,
@@ -197,10 +212,13 @@ export async function streamDurations(file: string) {
   const data = JSON.parse(stdout) as {
     streams: {
       codec_type: string;
+      codec_name: string;
+      start_time?: string;
       avg_frame_rate?: string;
       color_primaries?: string;
       color_transfer?: string;
       color_space?: string;
+      color_range?: string;
       duration?: string;
       width?: number;
       height?: number;
@@ -229,7 +247,7 @@ export async function streamDurations(file: string) {
     streams.some((s) => !Number.isFinite(s.duration) || s.duration <= 0)
   )
     throw Error("Invalid media duration");
-  return {
+  const metadata = {
     duration,
     audio: audioDuration > 0,
     audioDuration,
@@ -242,6 +260,7 @@ export async function streamDurations(file: string) {
     fps: frames > 0 && seconds > 0 ? frames / seconds : undefined,
     height: video?.height,
   };
+  return { codec: video?.codec_name, start: Number(video?.start_time), range: video?.color_range, metadata };
 }
 
 export async function recognize(file: string, locale: NarrationLocale, stream = 0) {

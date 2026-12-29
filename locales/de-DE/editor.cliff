@@ -2723,6 +2723,16 @@ source: "Cancel export"
 target: "Export abbrechen"
 status: translated
 
+<dl_stopExport>
+source: "Stop export"
+target: "Export stoppen"
+status: translated
+
+<dl_confirmStopBatch>
+source: "Stop this export and cancel its waiting jobs? Completed files will be kept."
+target: "Diesen Export stoppen und die zugehörigen wartenden Aufträge abbrechen? Fertige Dateien bleiben erhalten."
+status: translated
+
 <dl_confirmCancel>
 source: "Cancel this export at the next safe point? Completed files will be kept."
 target: "Export am nächsten sicheren Punkt abbrechen? Fertige Dateien bleiben erhalten."
@@ -2852,6 +2862,16 @@ status: translated
 source: "Export subtitles"
 target: "Untertitel exportieren"
 status: translated
+
+<dl_burnedSubtitles>
+source: "Burned-in subtitles"
+target: "Eingebrannte Untertitel"
+status: final
+
+<dl_withoutSubtitles>
+source: "No subtitles"
+target: "Ohne Untertitel"
+status: final
 
 <dl_muted>
 source: "Silent"
@@ -3192,6 +3212,36 @@ status: translated
 source: "Preset"
 target: "Voreinstellung"
 status: translated
+
+<dl_bitDepth>
+source: "Bit depth"
+target: "Farbtiefe"
+status: final
+
+<dl_threads>
+source: "Encoder threads"
+target: "Encoder-Threads"
+status: final
+
+<dl_parallelism>
+source: "Parallelism level"
+target: "Parallelitätsstufe"
+status: final
+
+<dl_parallelismHint>
+source: "Leave blank to use the export budget. Level 0 lets SVT choose. Levels 1–6 increase parallelism."
+target: "Leer lassen, um das Ressourcenbudget für den Export zu verwenden. Bei 0 wählt SVT automatisch. Von 1 bis 6 nimmt die Parallelität zu."
+status: final
+
+<dl_svtPresetHint>
+source: "Higher presets encode faster. Start at 8 for screen recordings. Presets 10 and above can introduce visible artifacts."
+target: "Höhere Werte erhöhen die Kodiergeschwindigkeit. Für Bildschirmaufnahmen mit 8 beginnen. Ab 10 können sichtbare Artefakte auftreten."
+status: final
+
+<dl_vq>
+source: "Visual quality (VQ)"
+target: "Visuelle Qualität (VQ)"
+status: final
 
 <dl_tune>
 source: "Tuning"

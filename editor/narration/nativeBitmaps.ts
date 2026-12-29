@@ -17,8 +17,9 @@ declare global {
 }
 
 let serial = 0;
-const active = new Map<string, { id: number; port: MessagePort }>();
+const active = new Map<string, { id: number; port: MessagePort; source: string }>();
 let queue = Promise.resolve();
+let pending = 0;
 let disabled = false;
 
 let decoder: VideoDecoder | undefined;
@@ -84,12 +85,30 @@ export async function nativePreview(url: string, body: string, width: number, he
 }
 export function nativeBitmap(request: Request) {
   if (!window.__nativeOpen || disabled) return;
+  pending++;
   const result = queue.then(() => receive(request));
-  queue = result.then(
-    () => {},
-    () => {},
-  );
+  queue = result.then(settled, settled);
   return result;
+}
+
+function settled() {
+  pending--;
+}
+
+// A queued frame can open a new page. Wait for it before releasing its GPU resources.
+export function trimNativeBitmaps(sources: Set<string>, drain?: () => Promise<void>) {
+  if (!pending) {
+    let stale = false;
+    for (const entry of active.values()) if (!sources.has(entry.source)) stale = true;
+    if (!stale) return;
+  }
+  const visible = new Set(sources);
+  queue = queue.then(async () => {
+    // Finish consuming transferred bitmaps before closing their source windows.
+    if (drain) await drain();
+    for (const [key, entry] of active) if (!visible.has(entry.source)) await close(key);
+  });
+  return queue;
 }
 
 async function close(key: string) {
@@ -110,7 +129,7 @@ async function receive(request: Request): Promise<ImageBitmap | undefined> {
       if (active.size >= 2) await close(active.keys().next().value!);
       const { port1, port2 } = new MessageChannel();
       const id = ++serial;
-      entry = { id, port: port1 };
+      entry = { id, port: port1, source: request.source };
       active.set(key, entry);
       window.__takeNativePort = (expected) => {
         if (expected !== id) throw Error("Invalid native session");

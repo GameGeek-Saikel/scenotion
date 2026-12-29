@@ -58,7 +58,10 @@ export async function receiveFrame(request: IncomingMessage) {
   const { fps, frame, preview, timing } = metadata ?? {};
   const duration = (n: unknown) => typeof n === "number" && Number.isFinite(n) && n >= 0 && n <= 3_600_000;
   if (timing !== undefined && (!duration(timing?.packMs) ||
-      (timing.drawMs !== undefined && !duration(timing.drawMs)))) throw new HttpError(400, "Invalid frame timing");
+      (timing.drawMs !== undefined && !duration(timing.drawMs)) ||
+      (timing.sourceMs !== undefined && !duration(timing.sourceMs)) ||
+      [timing.sourceBytes, timing.textureUploadBytes, timing.readbackBytes].some(n => n !== undefined &&
+        (!Number.isSafeInteger(n) || n < 0 || n > 2 ** 32)))) throw new HttpError(400, "Invalid frame timing");
   if (!Number.isFinite(fps) || fps < 1 || fps > 120 || !Number.isSafeInteger(frame) || frame < 0 ||
       (preview !== undefined && (typeof preview !== "string" || !preview.startsWith("data:image/jpeg;base64,"))))
     throw new HttpError(400, "Invalid frame metadata");

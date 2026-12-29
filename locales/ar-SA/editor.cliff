@@ -2723,6 +2723,16 @@ source: "Cancel export"
 target: "إلغاء التصدير"
 status: translated
 
+<dl_stopExport>
+source: "Stop export"
+target: "إيقاف التصدير"
+status: translated
+
+<dl_confirmStopBatch>
+source: "Stop this export and cancel its waiting jobs? Completed files will be kept."
+target: "هل تريد إيقاف هذا التصدير وإلغاء مهامه المنتظرة؟ ستُحفظ الملفات المكتملة."
+status: translated
+
 <dl_confirmCancel>
 source: "Cancel this export at the next safe point? Completed files will be kept."
 target: "إلغاء التصدير عند النقطة الآمنة التالية؟ ستُحفظ الملفات المكتملة."
@@ -2852,6 +2862,16 @@ status: translated
 source: "Export subtitles"
 target: "تصدير التسميات"
 status: translated
+
+<dl_burnedSubtitles>
+source: "Burned-in subtitles"
+target: "ترجمة مدمجة في الصورة"
+status: final
+
+<dl_withoutSubtitles>
+source: "No subtitles"
+target: "بدون ترجمة"
+status: final
 
 <dl_muted>
 source: "Silent"
@@ -3192,6 +3212,36 @@ status: translated
 source: "Preset"
 target: "إعداد مسبق"
 status: translated
+
+<dl_bitDepth>
+source: "Bit depth"
+target: "عمق اللون"
+status: final
+
+<dl_threads>
+source: "Encoder threads"
+target: "سلاسل ترميز متوازية"
+status: final
+
+<dl_parallelism>
+source: "Parallelism level"
+target: "مستوى التوازي"
+status: final
+
+<dl_parallelismHint>
+source: "Leave blank to use the export budget. Level 0 lets SVT choose. Levels 1–6 increase parallelism."
+target: "اترك الحقل فارغًا لاستخدام ميزانية موارد التصدير. يختار SVT تلقائيًا عند تعيين 0. يزداد التوازي من المستوى 1 إلى 6."
+status: final
+
+<dl_svtPresetHint>
+source: "Higher presets encode faster. Start at 8 for screen recordings. Presets 10 and above can introduce visible artifacts."
+target: "تزداد سرعة الترميز مع ارتفاع القيمة. ابدأ بالقيمة 8 لتسجيلات الشاشة. قد تظهر عيوب مرئية عند اختيار 10 أو أعلى."
+status: final
+
+<dl_vq>
+source: "Visual quality (VQ)"
+target: "الجودة المرئية (VQ)"
+status: final
 
 <dl_tune>
 source: "Tuning"

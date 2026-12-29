@@ -2723,6 +2723,16 @@ source: "Cancel export"
 target: "Cancel export"
 status: final
 
+<dl_stopExport>
+source: "Stop export"
+target: "Stop export"
+status: final
+
+<dl_confirmStopBatch>
+source: "Stop this export and cancel its waiting jobs? Completed files will be kept."
+target: "Stop this export and cancel its waiting jobs? Completed files will be kept."
+status: final
+
 <dl_confirmCancel>
 source: "Cancel this export at the next safe point? Completed files will be kept."
 target: "Cancel this export at the next safe point? Completed files will be kept."
@@ -2851,6 +2861,16 @@ status: final
 <dl_captions>
 source: "Export subtitles"
 target: "Export subtitles"
+status: final
+
+<dl_burnedSubtitles>
+source: "Burned-in subtitles"
+target: "Burned-in subtitles"
+status: final
+
+<dl_withoutSubtitles>
+source: "No subtitles"
+target: "No subtitles"
 status: final
 
 <dl_muted>
@@ -3191,6 +3211,36 @@ status: final
 <dl_speed>
 source: "Preset"
 target: "Preset"
+status: final
+
+<dl_bitDepth>
+source: "Bit depth"
+target: "Bit depth"
+status: final
+
+<dl_threads>
+source: "Encoder threads"
+target: "Encoder threads"
+status: final
+
+<dl_parallelism>
+source: "Parallelism level"
+target: "Parallelism level"
+status: final
+
+<dl_parallelismHint>
+source: "Leave blank to use the export budget. Level 0 lets SVT choose. Levels 1–6 increase parallelism."
+target: "Leave blank to use the export budget. Level 0 lets SVT choose. Levels 1–6 increase parallelism."
+status: final
+
+<dl_svtPresetHint>
+source: "Higher presets encode faster. Start at 8 for screen recordings. Presets 10 and above can introduce visible artifacts."
+target: "Higher presets encode faster. Start at 8 for screen recordings. Presets 10 and above can introduce visible artifacts."
+status: final
+
+<dl_vq>
+source: "Visual quality (VQ)"
+target: "Visual quality (VQ)"
 status: final
 
 <dl_tune>

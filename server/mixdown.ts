@@ -10,6 +10,33 @@ import type { Studio, Timeline } from "../src/narration/timeline";
 import { cutFor } from "../src/narration/languageCuts.ts";
 import { encode, mixArgs } from "./media.ts";
 
+export type MixPrefix = { end: number; directory: string };
+const blockSize = 8192;
+type Limit = { directory: string; frames: number; seconds: string };
+
+// Process the original timeline from zero so fades, compressor history and
+// sidechains have the same state at the in point. Leave a block after the
+// requested out point for timestamp rounding. The muxer trims the exact range.
+function mixLimit(track: Timeline, rate: number, prefix?: MixPrefix): Limit | undefined {
+  if (!prefix || !Number.isFinite(prefix.end) || prefix.end <= 0) return;
+  const frames = (Math.ceil(prefix.end * rate / blockSize) + 1) * blockSize;
+  // When less than a quarter can be skipped, keep the complete mix for subsequent jobs.
+  if (!Number.isSafeInteger(frames) || frames >= track.audioEnd * rate * 0.75) return;
+  return { directory: prefix.directory, frames, seconds: (frames / rate).toFixed(6) };
+}
+
+async function cachedAudio(file: string, limit: Limit | undefined, build: (temp: string) => Promise<void>) {
+  if (!limit) return cached(file, build);
+  // Reuse complete editor files. Partial files only live in the export's
+  // scratch directory and must never satisfy a later full-length request.
+  const complete = await fs.stat(file).catch((error: NodeJS.ErrnoException) => {
+    if (error.code !== "ENOENT") throw error;
+    return undefined;
+  });
+  if (complete?.isFile()) return file;
+  return cached(path.join(limit.directory, "prefix-" + limit.frames + "-" + path.basename(file)), build);
+}
+
 export function dryTrack(state: Studio, locale: string, lane: number) {
   const track = state.tracks[locale];
   if (!audioTrackAt(track, lane)?.disabled) return track;
@@ -38,9 +65,10 @@ function stemPlan(directory: string, track: Timeline, lane: number, resolve?: (f
   return { file, args };
 }
 
-export function stem(directory: string, track: Timeline, lane: number, resolve?: (file: string) => string) {
+export function stem(directory: string, track: Timeline, lane: number, resolve?: (file: string) => string, limit?: Limit) {
   const plan = stemPlan(directory, track, lane, resolve);
-  return plan && cached(plan.file, (temp) => encode([...plan.args.slice(0, -1), "-f", "f32le", temp]));
+  return plan && cachedAudio(plan.file, limit, temp =>
+    encode([...plan.args.slice(0, -1), ...(limit ? ["-t", limit.seconds] : []), "-f", "f32le", temp]));
 }
 
 function mixPlan(directory: string, track: Timeline, resolve?: (file: string) => string, plugin?: Plugin) {
@@ -85,19 +113,23 @@ export function audioCacheNames(directory: string, state: Studio, locale: string
 }
 
 // Read the same interleaved, unclipped PCM used by the editor a block at a time.
-export async function mixdown(directory: string, track: Timeline, resolve?: (file: string) => string, plugin?: Plugin) {
+export async function mixdown(
+  directory: string, track: Timeline, resolve?: (file: string) => string, plugin?: Plugin, prefix?: MixPrefix,
+) {
   const plan = mixPlan(directory, track, resolve, plugin);
   if (!plan) return null;
   const { file, args, lanes, mixes, channelFormats } = plan;
-  return cached(file, async (temp) => {
+  const rate = track.settings?.sampleRate ?? 48000;
+  // Third-party processors can have their own block and end-of-stream semantics.
+  const limit = plugin?.digest ? undefined : mixLimit(track, rate, prefix);
+  return cachedAudio(file, limit, async (temp) => {
     if (!plugin || (!plugin.digest && !track.master && !mixes.some(Boolean) && !channelFormats.some(Boolean))) {
-      await encode([...args.slice(0, -1), temp]);
+      await encode([...args.slice(0, -1), ...(limit ? ["-t", limit.seconds] : []), temp]);
       return;
     }
-    const rate = track.settings?.sampleRate ?? 48000,
-      count = track.settings?.channels ?? 2;
+    const count = track.settings?.channels ?? 2;
     const target = targetFor(track.settings);
-    const size = 8192,
+    const size = blockSize,
       bytes = count * 4;
     const inputs: {
       lane: number;
@@ -116,7 +148,7 @@ export async function mixdown(directory: string, track: Timeline, resolve?: (fil
       const master = make(track.master);
       for (const lane of lanes) {
         const channels = trackChannels(audioTrackAt(track, lane), count);
-        const f = await stem(directory, track, lane, resolve);
+        const f = await stem(directory, track, lane, resolve, limit);
         if (f)
           inputs.push({
             lane,
@@ -136,7 +168,9 @@ export async function mixdown(directory: string, track: Timeline, resolve?: (fil
       for (const mix of [...(mixes ?? []), track.master]) {
         if (mix?.sidechain !== undefined) keys.set(mix.sidechain, new Float32Array(size));
       }
-      while (true) {
+      // Cached stems can be longer than the output requested by this job.
+      let processed = 0;
+      while (!limit || processed < limit.frames) {
         a.fill(0);
         b?.fill(0);
         let frames = 0;
@@ -175,6 +209,7 @@ export async function mixdown(directory: string, track: Timeline, resolve?: (fil
           if (b) buffer[i * count + 1] = b[i];
         }
         await output.writeFile(Buffer.from(buffer.buffer, 0, frames * bytes));
+        processed += frames;
       }
       await output.close();
       await encode(["-f", "f32le", "-ar", String(rate), "-ac", String(count), "-i", raw, temp]);

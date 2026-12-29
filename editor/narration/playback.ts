@@ -183,12 +183,14 @@ export async function adaptScenes(project: Project) {
         if (!track.video && (missingMotion || preview?.hideScene)) pipeline?.graphics(context);
         await finishFrame(context, track, this.playback.time, true);
         if (pipeline) {
-          const output = window.__scenotionRequest?.managedOutput;
+          const request = window.__scenotionRequest;
+          const output = request?.managedOutput;
           if (output) {
             encodedFrame = pipeline.context(sized(encodedFrame?.canvas ?? document.createElement("canvas"),context.canvas));
             pipeline.output(context.canvas,encodedFrame,output);
           }
-          if (runtime.grading?.monitor.inspect?.matte) visible.drawImage(context.canvas,0,0);
+          if (request?.webCodecs && !pipeline.direct) pipeline.output(context.canvas, visible, { space: "srgb", range: "sdr" });
+          else if (runtime.grading?.monitor.inspect?.matte) visible.drawImage(context.canvas,0,0);
           else pipeline.display(context.canvas,visible);
         }
         if (peerFrame && !preview && track === current())
@@ -257,14 +259,21 @@ export async function exportProject(project: Project, params: URLSearchParams) {
   const end = request.end ?? (track.video ? Math.max(track.pictureEnd, track.audioEnd) : undefined);
   const first = Math.max(0, toFrame(start, fps));
   const last = end ? Math.max(first, toFrame(end, fps) - 1) : Infinity;
-  const send = outputFrames(request, fps, last);
   const scale = options?.scale ?? (draft ? data.script.settings ? draftScale(data.script.settings) : 2 / 3 : settings.resolutionScale);
   const output = deliveryPreview.peek()?.track ?? track;
   await document.fonts.ready;
-  if (output.video && (request.review || (request.nativeGraphics && !request.useStage && Number.isFinite(last)))) {
+  const sequence = request.nativeGraphics || request.webCodecs || request.compositeSequence;
+  if (output.video && (request.review || (sequence && !request.useStage && Number.isFinite(last)))) {
     const width = request.review?.width ?? Math.floor(settings.size.x * scale);
     const height = request.review?.height ?? Math.floor(settings.size.y * scale);
-    await sequenceFrames(output, fps, width, height, first, last, request.review?.frames, send);
+    const sink = await outputFrames(request, fps, last);
+    let success = false;
+    try {
+      await sequenceFrames(output, fps, width, height, first, last, request.review?.frames, sink.push);
+      success = true;
+    } finally {
+      await sink.finish(success);
+    }
     document.body.dataset.render = "done";
     return;
   }
@@ -274,7 +283,11 @@ export async function exportProject(project: Project, params: URLSearchParams) {
     displayName: "Scenotion",
     meta: () => new ObjectMetaField("Scenotion", {}),
     async create() {
-      return { handleFrame: (canvas, frame) => send(canvas, frame, encodedFrame) };
+      const sink = await outputFrames(request, fps, last);
+      return {
+        handleFrame: (canvas, frame) => sink.push(canvas, frame, encodedFrame),
+        stop: result => sink.finish(result === RendererResult.Success),
+      };
     },
   });
   const renderer = new Renderer(project);
@@ -291,6 +304,7 @@ export async function exportProject(project: Project, params: URLSearchParams) {
   const seconds = (frame: number) => Math.max(0, frame - 1e-6) / fps;
   await renderer.render({
     ...settings,
+    ...(request.webCodecs && { colorSpace: "srgb" as const }),
     name: [data.script.project, track.locale, id].join("-"),
     range: [seconds(first), seconds(last)],
     fps,

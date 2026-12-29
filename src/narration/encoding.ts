@@ -30,6 +30,8 @@ export const xPresets = [
 ];
 export const nvPresets = ["p1", "p2", "p3", "p4", "p5", "p6", "p7"];
 export const legacyPresets = ["hp", "hq", "fast", "medium", "slow", "llhq", "llhp"];
+// SVT and libaom use different numeric identifiers for the same metric.
+export const svtTuneIds = { vq: 0, psnr: 1, ssim: 2 } as const;
 
 export type VideoTuning = {
   rateControl?: (typeof rateModes)[number];
@@ -38,6 +40,9 @@ export type VideoTuning = {
   keySeconds?: number;
   speed?: string;
   tune?: string;
+  bitDepth?: 8 | 10;
+  threads?: number;
+  parallelism?: number;
   profile?: string;
   multipass?: (typeof passes)[number];
   lookahead?: number;
@@ -62,6 +67,10 @@ export const softwareNames: Record<VideoCodec, string> = {
 export type Capabilities = {
   modern?: boolean;
   main10?: boolean;
+  svtParallelism?: "level" | "threads";
+  svtTunes?: string[];
+  svtMaxPreset?: number;
+  svtSample?: { fps: number; simd?: string };
   bFrames?: boolean;
   lookahead?: boolean;
   aq?: boolean;
@@ -82,6 +91,11 @@ export function encoderBackend(id: string) {
   return id.startsWith("GPU-") ? "nvenc" : id.split(":")[0];
 }
 export const isSoftware = (id: string) => id === "cpu" || id === "svt";
+
+export function automaticAv1(o: Encoding) {
+  return o.video && o.exportMode === "simple" && o.codec === "av1" && o.encoder === "cpu" &&
+    !o.manualEncoder && !Object.values(o.tuning ?? {}).some(value => value !== undefined);
+}
 
 // Earlier projects stored the NVIDIA UUID in the default encoder field.
 export function projectGpus(settings?: CodecSettings) {
@@ -163,7 +177,9 @@ export function encoderChoices(devices: ExportDevice[], container: Container, gp
     for (const codec of videoChoices[container]) {
       const caps = device.codecs[codec];
       const name = encoderName(encoder, codec);
-      if (!caps || choices.has(name)) continue;
+      // One entry per backend. Prefer a card that can also honor a 10-bit request.
+      const previous = choices.get(name);
+      if (!caps || (previous && (previous.caps.main10 || !caps.main10))) continue;
       choices.set(name, {
         name,
         label: encoderLabel(encoder, codec),
@@ -177,6 +193,12 @@ export function encoderChoices(devices: ExportDevice[], container: Container, gp
   return [...choices.values()];
 }
 
+export function selectedEncoder(devices: ExportDevice[], o: Encoding, gpus?: string[]) {
+  const available = hardwareId.test(o.encoder) ? devices.filter(d => d.id === o.encoder) : devices;
+  return encoderChoices(available, o.container, gpus)
+    .find(c => c.codec === o.codec && c.encoder === encoderBackend(o.encoder));
+}
+
 export function videoControls(
   { codec, encoder }: Pick<Encoding, "codec" | "encoder">,
   caps?: Capabilities,
@@ -184,6 +206,7 @@ export function videoControls(
   const modern = caps?.modern ?? true;
   const backend = encoderBackend(encoder);
   const svt = backend === "svt";
+  const aom = backend === "cpu" && codec === "av1";
   const nv = backend === "nvenc";
   const amf = backend === "amf";
   const qsv = backend === "qsv";
@@ -226,7 +249,7 @@ export function videoControls(
           : x
             ? xPresets
             : inter
-              ? Array.from({ length: svt ? 13 : codec === "vp9" ? 6 : 9 }, (_, i) => String(i))
+              ? Array.from({ length: svt ? (caps?.svtMaxPreset ?? 12) + 1 : codec === "vp9" ? 6 : 9 }, (_, i) => String(i))
               : [];
   const tunes = nv
     ? modern
@@ -238,9 +261,16 @@ export function videoControls(
         ? ["film", "animation", "grain", "stillimage", "fastdecode", "zerolatency"]
         : x
           ? ["animation", "grain", "fastdecode", "zerolatency"]
-          : [];
+          : svt
+            ? Object.keys(svtTuneIds).filter(name => !caps || caps.svtTunes?.includes(name))
+            : aom ? ["psnr", "ssim"] : [];
   const quality = !cpu ? 20 : avc ? 23 : x ? 24 : codec === "vp9" ? 31 : codec === "webp" ? 85 : 32;
   return {
+    svt,
+    aom,
+    threads: aom || (svt && caps?.svtParallelism === "threads"),
+    parallelism: svt && caps?.svtParallelism === "level",
+    zeroQuality: !svt || !caps || !!caps.svtParallelism || !!caps.svtTunes?.length,
     nv,
     x,
     inter,
@@ -280,6 +310,28 @@ export function tuningError(o: Encoding, caps?: Capabilities) {
   const c = videoControls(o, caps);
   const mode = t.rateControl ?? "auto";
   if (!c.modes.includes(mode)) return "rateControl";
+  if (t.bitDepth !== undefined &&
+      (o.codec !== "av1" || ![8, 10].includes(t.bitDepth) ||
+        (t.bitDepth === 10 && caps && !caps.main10) ||
+        (t.bitDepth === 8 && o.managedOutput && o.managedOutput.range !== "sdr")))
+    return "bitDepth";
+  if (t.threads !== undefined &&
+      (!Number.isInteger(t.threads) || t.threads < 1 || t.threads > 64 || (!c.threads && !(c.svt && !caps))))
+    return "threads";
+  if (t.parallelism !== undefined &&
+      (!Number.isInteger(t.parallelism) || t.parallelism < 0 || t.parallelism > 6 ||
+        t.threads !== undefined || (!c.parallelism && !(c.svt && !caps))))
+    return "parallelism";
+  if (o.codec === "av1") {
+    if (t.maxBitrate && (c.svt ? mode !== "crf" : mode !== "vbr" && mode !== "cqvbr")) return "maxBitrate";
+    if (t.quality !== undefined && (mode === "vbr" || mode === "cbr" || mode === "lossless" ||
+        (mode === "auto" && o.bitrate > 0))) return "quality";
+    if (t.aqStrength !== undefined && (!c.nv || !t.aq)) return "aqStrength";
+  }
+  if (c.svt) {
+    if (t.lookahead !== undefined) return "lookahead";
+    if (t.aq !== undefined || t.aqStrength !== undefined) return "aq";
+  }
   if ((mode === "cbr" || mode === "vbr") && !o.bitrate) return "bitrate";
   if (
     (mode === "vbr" && t.maxBitrate && t.maxBitrate < o.bitrate) ||
@@ -288,7 +340,7 @@ export function tuningError(o: Encoding, caps?: Capabilities) {
     return "maxBitrate";
   if (
     t.quality !== undefined &&
-    (t.quality > c.maxQuality || (t.quality === 0 && (mode === "cqvbr" || (c.x && c.cpu))))
+    (t.quality > c.maxQuality || (t.quality === 0 && (!c.zeroQuality || mode === "cqvbr" || (c.x && c.cpu))))
   )
     return "quality";
   if (t.profile && !c.profiles.includes(t.profile)) return "profile";

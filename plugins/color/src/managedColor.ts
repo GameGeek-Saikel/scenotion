@@ -123,7 +123,11 @@ function transform(input: HTMLCanvasElement | Uint16Array, ctx: CanvasRenderingC
 export function pipeline(settings?: ProjectSettings) {
   const m = settings?.management ?? defaultManagement;
   const working = workingProfile(m);
-  const direct = (!document.body.dataset.render || !!window.__scenotionRequest?.previewCache) && isSrgbSdr(working);
+  const request = window.__scenotionRequest;
+  const direct = (!document.body.dataset.render || !!request?.previewCache || !!request?.webCodecs) && isSrgbSdr(working);
+  // Graphics are authored in sRGB. Keep managed video decoding independent
+  // of this shortcut so 16-bit source samples never go through 8-bit Canvas.
+  const convertGraphics = !direct && !(request?.srgbComposition && isSrgbSdr(working));
   return {
     working,
     direct,
@@ -134,7 +138,7 @@ export function pipeline(settings?: ProjectSettings) {
       transform(bytes,ctx,profile,working);
     },
     graphics(ctx: CanvasRenderingContext2D) {
-      if (!direct) transform(ctx.canvas,ctx,srgb,working);
+      if (convertGraphics) transform(ctx.canvas,ctx,srgb,working);
     },
     display(canvas: HTMLCanvasElement, ctx: CanvasRenderingContext2D) {
       const wide = displayTargets.has(ctx.canvas);
@@ -155,17 +159,26 @@ export function pipeline(settings?: ProjectSettings) {
   };
 }
 
+// Map every binary16 bit pattern once, including saturation outside the unit interval.
+const quantize = new Uint16Array(65536);
+for (let i = 0; i < 0x7c01; i++) {
+  const exponent = i >> 10;
+  const value = exponent ? (1024 + (i & 1023)) * 2 ** (exponent - 25) : i * 2 ** -24;
+  quantize[i] = Math.round(Math.min(1, value) * 65535);
+}
+
 // PPM carries full-range 16-bit RGB through the existing FFmpeg image pipe.
-export function ppmBytes(ctx: CanvasRenderingContext2D) {
+export function ppmBytes(ctx: CanvasRenderingContext2D, raw = false) {
   const {width,height} = ctx.canvas;
-  const header = new TextEncoder().encode("P6\n"+width+" "+height+"\n65535\n");
+  const header = new TextEncoder().encode(raw ? "" : "P6\n"+width+" "+height+"\n65535\n");
   const bytes = new Uint8Array(header.length+width*height*6);
   bytes.set(header);
   const values = ctx.getImageData(0,0,width,height,{pixelFormat:"rgba-float16"} as ImageDataSettings).data;
   if (Number(values.BYTES_PER_ELEMENT) !== 2) throw Error("Float16 pixel readback unavailable");
+  const words = new Uint16Array(values.buffer, values.byteOffset, values.length);
   let offset = header.length;
-  for (let i=0;i<values.length;i+=4) for (let j=0;j<3;j++) {
-    const n = Math.round(Math.max(0,Math.min(1,values[i+j]))*65535);
+  for (let i=0;i<words.length;i+=4) for (let j=0;j<3;j++) {
+    const n = quantize[words[i+j]];
     bytes[offset++]=n>>8;
     bytes[offset++]=n;
   }

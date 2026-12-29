@@ -1,0 +1,26 @@
+import { expect, it } from "vitest";
+import { browserProxyAllowed } from "../src/narration/sourceProxy";
+import type { Studio } from "../src/narration/timeline";
+import { ids } from "../src/plugins/manifest";
+
+const file = "take-12345678-1234-1234-1234-123456789abc.mp4";
+const state = (codecs = {}, proxyFormat = "h264", enabled = [ids.hardware, ids.formats]) => ({
+  script: { settings: { proxy: 540, codecs, proxyFormat } },
+  videos: [{ file }], plugins: { enabled },
+} as unknown as Studio);
+
+it("limits browser proxy generation to hardware H.264 preview copies with automatic GPU selection", () => {
+  expect(browserProxyAllowed(state(), file, 540)).toBe(false);
+  const hardware = { proxyEncoder: "hardware" };
+  expect(browserProxyAllowed(state(hardware), file, 540)).toBe(true);
+  expect(browserProxyAllowed(state({ proxyEncoder: "hardware", proxyDecoder: "hardware" }), file, 540)).toBe(true);
+  for (const codecs of [{ proxyEncoder: "cpu" }, { proxyDecoder: "cpu" }, { proxyEncoder: "nvenc:1" },
+    { gpus: [] }, { gpus: ["qsv:0"] }]) expect(browserProxyAllowed(state({ ...hardware, ...codecs }), file, 540)).toBe(false);
+  expect(browserProxyAllowed(state(hardware, "dnxhr-lb"), file, 540)).toBe(false);
+  expect(browserProxyAllowed(state(hardware, "h264", [ids.formats]), file, 540)).toBe(false);
+  expect(browserProxyAllowed(state(hardware), file, 720)).toBe(false);
+  expect(browserProxyAllowed(state(hardware), "../" + file, 540)).toBe(false);
+  const offline = state(hardware);
+  offline.videos[0].offline = true;
+  expect(browserProxyAllowed(offline, file, 540)).toBe(false);
+});

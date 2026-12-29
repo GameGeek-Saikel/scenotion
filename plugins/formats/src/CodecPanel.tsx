@@ -66,7 +66,8 @@ export function CodecPanel({
   function picker(key: "importEncoder" | "proxyEncoder") {
     const capable = available.filter((d) => d.encode.includes("h264") ||
       (key === "proxyEncoder" && runtime.formats && d.vulkanProres?.profiles.length));
-    const id = value[key] ?? (key === "proxyEncoder" && capable.length ? "hardware" : "cpu");
+    const automatic = key === "proxyEncoder" && !value[key] && !cpuOnly;
+    const id = value[key] ?? "cpu";
     const invalid = ready && id !== "cpu" && !capable.some((d) => id === "hardware" || id === d.id);
     if (invalid) missing.push(t("ps_" + key));
     return (
@@ -76,14 +77,15 @@ export function CodecPanel({
           required
           name={key}
           disabled={!ready || cpuOnly}
-          value={invalid ? "" : id === "cpu" ? "cpu" : "hardware"}
-          onChange={(e) => patch({ [key]: e.currentTarget.value })}
+          value={invalid ? "" : automatic ? "auto" : id === "cpu" ? "cpu" : "hardware"}
+          onChange={(e) => patch({ [key]: e.currentTarget.value === "auto" ? undefined : e.currentTarget.value })}
         >
           {invalid && (
             <option value="" disabled>
               {t("ps_missingDevice")}
             </option>
           )}
+          {key === "proxyEncoder" && !cpuOnly && <option value="auto">{t("dl_auto")}</option>}
           <option value="cpu">{t("ps_software")}</option>
           <option value="hardware" disabled={!capable.length}>
             {t("ps_hardware")}

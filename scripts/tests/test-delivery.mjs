@@ -424,26 +424,87 @@ try {
   assert.match(await loc(".dl-chapters").innerText(), /Scene two/);
   assert.doesNotMatch(await loc(".dl-chapters").innerText(), /Edit note/);
   await chapterMenu.selectOption("off");
+  const modes = loc(".dl-switch button");
+  const encoder = loc(".dl-settings [name=encoder]");
+  const preset = loc(".dl-settings [name=preset]");
+  const resolution = loc(".dl-settings [name=scale]");
+  assert.equal(await resolution.inputValue(), "timeline");
+  const dimensions = await resolution.locator("option").evaluateAll(options =>
+    options.map(option => [...option.children].map(span => span.textContent)));
+  assert.deepEqual(dimensions[0], ["时间轴分辨率", "360p"]);
+  assert.deepEqual(dimensions.find(([name]) => name === "640 × 360"), ["640 × 360", "360p"]);
+  const areas = dimensions.slice(1).map(([name]) => name.split(" × ").reduce((n, side) => n * Number(side), 1));
+  assert.deepEqual(areas, [...new Set(areas)].sort((a, b) => a - b));
+  await resolution.selectOption("1");
+  assert.equal(await resolution.inputValue(), "1");
+  await resolution.selectOption("timeline");
+  assert.equal(await resolution.inputValue(), "timeline");
+  assert.equal(await modes.first().getAttribute("aria-pressed"), "true");
+  assert.equal(await encoder.locator("option:checked").innerText(), "H.264");
+  for (const id of ["share", "hevc", "av1", "master"]) {
+    await preset.selectOption(id);
+    assert.equal(await encoder.inputValue(), "auto");
+    assert.equal(await encoder.locator("option:checked").innerText(),
+      id === "hevc" ? "HEVC" : id === "av1" ? "AV1" : "H.264");
+    assert.doesNotMatch(await encoder.getAttribute("data-tip") ?? "", /WebCodecs|FFmpeg/);
+  }
+  await modes.last().click();
+  assert.equal(await encoder.locator("option[value=auto]").count(), 0);
+  assert.equal(await encoder.inputValue(), "libx264");
+  await modes.first().click();
+  assert.equal(await encoder.inputValue(), "auto");
   await loc(".dl-settings [name=filename]").fill("交付演示");
   await loc(".dl-audio button").last().click();
   await loc(".dl-video .track-actions button").first().click();
   await loc(".dl-add").click();
   await loc(".dl-job").waitFor();
   const [first] = await request("queue");
+  assert.equal(first.options.exportMode, "simple");
+  assert.equal(first.options.manualEncoder, false);
   assert.deepEqual(first.options.hidden, [1]);
   assert.deepEqual(first.options.muted, [1]);
   assert.equal(first.options.range, undefined);
+  assert.deepEqual(first.media, { resolution: "640 × 360", audio: true, subtitles: true });
+  assert.match(await loc(".dl-job .dl-format").textContent(), /640 × 360/);
+  assert.match(await loc(".dl-job .dl-outputs").textContent(), /AAC.*SRT/);
+  const subtitle = index => loc(".dl-job").nth(index).locator(".dl-outputs [data-tip]");
+  assert.equal(await subtitle(0).innerText(), "SRT");
+  assert.match(await subtitle(0).getAttribute("data-tip"), /独立字幕文件 · SRT\n烧录字幕/);
   await loc(".dl-edit").click();
   await loc("[name=filename]").fill("临时修改");
+  if (await encoder.locator("option[value=h264_nvenc]").count()) {
+    await encoder.selectOption("h264_nvenc");
+    assert.equal(await encoder.inputValue(), "h264_nvenc");
+    assert.equal(await encoder.locator("option[value=auto]").count(), 1);
+    await encoder.selectOption("auto");
+    assert.equal(await encoder.inputValue(), "auto");
+  }
+  await encoder.selectOption("libx264");
+  assert.equal(await encoder.inputValue(), "libx264");
   await loc(".dl-settings footer button").first().click();
   assert.equal(await loc("[name=filename]").inputValue(), first.options.name);
+  assert.equal(await encoder.inputValue(), "auto");
   await loc(".dl-edit").click();
   await loc("[name=bitrate]").fill("2000");
+  await encoder.selectOption("libx264");
+  await loc(".dl-update").click();
+  await loc(".dl-update").waitFor({ state: "hidden" });
+  const [manual] = await request("queue");
+  assert.equal(manual.options.exportMode, "simple");
+  assert.equal(manual.options.manualEncoder, true);
+  assert.equal(await loc(".dl-job .dl-format").getAttribute("data-tip"), "MP4 · H.264");
+  assert.doesNotMatch(await loc(".dl-job .dl-info").innerText(), /libx264|FFmpeg|WebCodecs|zh-CN|单个片段/);
+  assert.match(await loc(".dl-job .dl-outputs").innerText(), /中文/);
+  await loc(".dl-edit").click();
+  assert.equal(await encoder.inputValue(), "libx264");
+  await encoder.selectOption("auto");
   await loc(".dl-update").click();
   await loc(".dl-update").waitFor({ state: "hidden" });
   const [updated] = await request("queue");
   assert.equal(updated.id, first.id);
   assert.equal(updated.options.bitrate, 2000);
+  assert.equal(updated.options.encoder, "cpu");
+  assert.equal(updated.options.manualEncoder, false);
   await loc(".dl-audio button").last().click();
   await loc(".dl-video .track-actions button").first().click();
   await loc("[name=individual]").last().check();
@@ -451,14 +512,23 @@ try {
   await loc("[name=encoder]").selectOption("prores_ks");
   await loc(".dl-add").click();
   await loc(".dl-job").nth(1).waitFor();
+  const multiple = loc(".dl-job").nth(1);
+  assert.match(await multiple.locator(".dl-format").innerText(), /MOV · ProRes 422/);
+  assert.match(await multiple.locator(".dl-outputs").innerText(), /多个单独片段/);
+  const formatBox = await multiple.locator(".dl-format").boundingBox();
+  const extrasBox = await multiple.locator(".dl-outputs").boundingBox();
+  assert.ok(extrasBox.y >= formatBox.y + formatBox.height, "Output details should start on their own line");
   await page.screenshot({ path: path.join(root, "delivery.png") });
   await loc(".dl-job").first().locator("button.dl-select").click();
   await loc(".dl-run").click();
   await loc(".dl-job[data-status=running] progress").waitFor();
   const cancel = loc(".dl-job[data-status=running] .dl-cancel");
   assert.equal(await cancel.getAttribute("title"), "取消导出");
+  const stop = loc(".dl-queue footer .dl-stop");
+  assert.equal(await stop.innerText(), "停止导出");
+  assert.equal(await loc(".dl-run, .dl-run-all").count(), 0);
   page.once("dialog", dialog => dialog.accept());
-  await cancel.click();
+  await stop.click();
   await loc(".dl-job[data-status=cancelled]").waitFor({ timeout: 60000 });
   const [stopped] = await request("queue");
   assert.equal(stopped.status, "cancelled");
@@ -470,7 +540,13 @@ try {
   await loc(".dl-job:is([data-status=done],[data-status=error])").waitFor({ timeout: 90000 });
   const [finished, second] = await request("queue");
   assert.equal(finished.status, "done", finished.error);
+  assert.match(finished.videoEncoder, /^(WebCodecs|FFmpeg) · /);
+  const summary = loc(".dl-job").first().locator(".dl-format");
+  assert.match(await summary.innerText(), /MP4 · H\.264/);
+  assert.doesNotMatch(await summary.innerText(), /WebCodecs|FFmpeg/);
+  assert.equal(await summary.getAttribute("data-tip"), "MP4 · H.264");
   assert.equal(second.status, "queued");
+  assert.equal(second.options.manualEncoder, true);
   assert.equal(streams(finished.files[0])[0].nb_frames, "24");
   assert.ok((await readFile(finished.files[1], "utf8")).includes("交付测试"));
   const compact = loc('.dl-tracks header button[title="紧凑轨道"]');
@@ -530,6 +606,11 @@ try {
   );
   assert.ok(preview);
   for (const job of jobs) assert.equal(job.status, "done", job.error);
+  assert.equal(jobs[2].media.audio, false);
+  assert.equal(jobs[4].media.resolution, "320 × 180");
+  assert.match(await loc(".dl-job .dl-outputs").nth(2).innerText(), /无声/);
+  assert.match(await loc(".dl-job .dl-outputs").nth(4).innerText(), /FLAC/);
+  assert.doesNotMatch(await loc(".dl-job .dl-format").nth(6).innerText(), /×|fps/);
   const parts = jobs[1].files.filter((f) => f.endsWith(".mov"));
   assert.equal(parts.length, 2);
   for (const [i, file] of parts.entries()) {
@@ -624,7 +705,25 @@ try {
     (d) => d.id.startsWith("GPU-") && d.codecs.hevc?.modern && d.codecs.hevc.main10,
   );
   if (nv) assert(names.includes("h264_nvenc") && names.includes("hevc_nvenc"));
+  await field("encoder").selectOption("libaom-av1");
+  await field("threads").fill("4");
+  const svt = devices.find(d => d.id === "svt")?.codecs.av1;
+  if (svt) {
+    await field("encoder").selectOption("libsvtav1");
+    if (svt.main10) await field("bitDepth").selectOption("10");
+    if (svt.svtParallelism === "level") {
+      assert.equal(await field("threads").count(), 0);
+      await field("parallelism").fill("2");
+    }
+    if (svt.svtTunes?.includes("ssim")) await field("tune").selectOption("ssim");
+    await field("rateControl").selectOption("crf");
+    await field("quality").fill("24");
+    await field("maxBitrate").fill("8000");
+    if (svt.main10) assert.equal(await field("bitDepth").inputValue(), "10");
+  }
   await field("encoder").selectOption(nv ? "hevc_nvenc" : "libx265");
+  assert.equal(await field("bitDepth").count(), 0);
+  assert.equal(await field("parallelism").count(), 0);
   await field("encoder").click();
   await settings.screenshot({ path: path.join(root, "encoders.png"), animations: "disabled" });
   await page.keyboard.press("Escape");
@@ -657,6 +756,7 @@ try {
   await settings.screenshot({ path: path.join(root, "audio.png") });
   await settings.getByRole("tab", { name: "字幕", exact: true }).click();
   await field("embed").check();
+  assert.match(await field("embed").locator("..").innerText(), /Timed Text/);
   await field("sidecar").selectOption("ass");
   await field("textEncoding").selectOption("utf8bom");
   await field("subtitleOffset").fill("125");
@@ -664,6 +764,8 @@ try {
   await loc(".dl-add").click();
   await loc(".dl-job").nth(11).waitFor();
   const advanced = (await request("queue"))[11];
+  assert.equal(advanced.options.exportMode, "advanced");
+  assert.equal(advanced.options.manualEncoder, true);
   assert.equal(advanced.options.filter, "bicubic");
   assert.equal(advanced.options.outputFilter, undefined);
   assert.equal(advanced.options.tuning.quality, 15);
@@ -673,10 +775,14 @@ try {
   assert.equal(await field("aq").count(), 0);
   await field("preset").selectOption("master");
   assert.equal(await field("rateControl").inputValue(), "auto");
+  await modes.first().click();
+  assert.equal(await encoder.inputValue(), "auto");
   await loc(".dl-job").nth(11).locator(".dl-edit").click();
+  assert.equal(await modes.last().getAttribute("aria-pressed"), "true");
   assert.equal(await field("profile").inputValue(), "main10");
   assert.equal(await field("quality").inputValue(), "15");
   await settings.locator("footer button").first().click();
+  assert.equal(await modes.first().getAttribute("aria-pressed"), "true");
   await submit({
     name: "Stems",
     video: false,
@@ -730,6 +836,7 @@ try {
     await page.waitForTimeout(300);
   }
   for (const job of jobs) assert.equal(job.status, "done", job.error ?? job.status);
+  assert.match(jobs[0].videoEncoder, /^FFmpeg · /);
   const media = streams(jobs[0].files[0]);
   assert.deepEqual(
     media.map((s) => s.codec_name),
@@ -761,6 +868,16 @@ try {
     ["vp9", "opus", "opus", "webvtt"],
   );
   assert.equal(streams(jobs[4].files[0])[0].nb_frames, "24");
+  assert.equal(await subtitle(11).innerText(), "ASS / Timed Text");
+  assert.equal(await subtitle(13).innerText(), "SRT");
+  assert.equal(await subtitle(14).innerText(), "VTT");
+  assert.equal(await subtitle(15).innerText(), "烧录字幕");
+  const silent = await submit({ name: "Muted selection", muted: [0, 1], range: { start: 0, end: 0.25 },
+    burn: true, subtitleOffset: 500 });
+  assert.deepEqual(silent.media, { resolution: "640 × 360", audio: false, subtitles: false });
+  const silentCard = loc(".dl-job").filter({ hasText: "Muted selection" });
+  await silentCard.locator(".dl-outputs").waitFor();
+  assert.match(await silentCard.locator(".dl-outputs").textContent(), /无声.*无字幕/);
   if (nv) {
     await settings.getByRole("tab").first().click();
     await field("encoder").selectOption("hevc_nvenc");

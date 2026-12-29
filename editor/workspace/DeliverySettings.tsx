@@ -5,7 +5,7 @@ import { chapterContainer } from "../../src/narration/chapters";
 import { DeliveryChecks } from "./DeliveryChecks";
 import { audioCode, audioLanes, audioTrackAt } from "../../src/narration/lanes";
 import { DeliveryHeader } from "./DeliveryLayout";
-import { useEffect, useState } from "preact/hooks";
+import { useEffect } from "preact/hooks";
 import {
   AudioLines,
   Captions,
@@ -22,18 +22,23 @@ import {
   audioLabel,
   audioModes,
   audioOutputs,
+  deliveryResolution,
+  deliveryResolutions,
   selectedLanes,
+  embeddedSubtitleLabel,
   subtitleCodec,
   subtitleFormats,
   textEncodings,
   outputChannels,
   videoChoices,
+  videoLabel,
   type Delivery,
   type Encoding,
 } from "../../src/narration/delivery";
+import { fastExportPlan } from "../../src/narration/fastExport";
 import { requiredForExport } from "../../src/plugins/catalog";
 import { runtime, availableLanguages as videoLanguages } from "../plugins/state";
-import { basicFormats, exportDefaults } from "../../src/plugins/media";
+import { availableDelivery, basicFormats, exportDefaults } from "../../src/plugins/media";
 import { languageName } from "../../src/narration/model";
 import { coverOutput, coverPixels, fitsCover } from "../../src/narration/cover";
 import type { CoverFocus } from "../../plugins/cover/src/cover/Export";
@@ -44,10 +49,12 @@ import { OutputFolderPicker } from "./OutputFolderPicker";
 import { t } from "../i18n/messages";
 
 import {
+  automaticAv1,
   isSoftware,
   encoderChoices,
   encoderName,
   encoderLabel,
+  selectedEncoder,
   projectGpus,
   tuningError,
 } from "../../src/narration/encoding";
@@ -55,6 +62,41 @@ import { AudioEncoding, VideoEncoding, choice, dl, numberField } from "./Deliver
 export { dl };
 export function deliveryFolder(options: Delivery) {
   return options.folder || state.value?.library?.exportFolder || "output";
+}
+
+function hdrOutput(o: Encoding) {
+  const settings = current()?.settings ?? state.value?.script.settings;
+  const range = runtime.providers.color && settings?.management?.output;
+  return (o.managedOutput?.range ?? range ?? "sdr") !== "sdr";
+}
+
+export function automaticEncoderLabel(o: Encoding) {
+  if (!o.video || o.exportMode !== "simple" || o.manualEncoder || o.encoder !== "cpu") return;
+  if (o.container === "mp4" || (o.codec === "av1" && o.container === "mkv"))
+    return o.codec === "hevc" ? "HEVC" : videoLabel[o.codec];
+}
+
+function hasProjectEncoder() {
+  return !!current()?.settings?.codecs?.exportEncoder;
+}
+
+export function restoreDelivery(options: Delivery): Delivery {
+  const o = availableDelivery(options, !!runtime.hardware, !!runtime.formats);
+  const size = current()?.settings ?? projectDefaults;
+  if (o.fixedShortEdge && deliveryResolution(size, o.scale).edge !== o.fixedShortEdge) {
+    const scale = o.fixedShortEdge / Math.min(size.width, size.height);
+    if (scale >= .01 && scale <= 4 && Math.max(size.width, size.height) * scale <= 8192) o.scale = scale;
+    else {
+      o.scale = 1;
+      o.fixedShortEdge = undefined;
+    }
+  }
+  if (!o.exportMode) {
+    // Keep the native encoder selected in older custom drafts.
+    o.exportMode = "simple";
+    o.manualEncoder = !o.preset || o.preset === "custom" || (o.preset === "master" && hasProjectEncoder());
+  }
+  return o;
 }
 
 function defaults(): Encoding {
@@ -73,6 +115,7 @@ function defaults(): Encoding {
     bitrate: 0,
     fps: s.exportFps,
     scale: 1,
+    fixedShortEdge: undefined,
     audioCodec: "aac",
     audioRate: s.aac ?? 192,
     sampleRate: s.sampleRate,
@@ -100,6 +143,8 @@ export function initialDelivery(): Delivery {
   const lanes = (count: number) => Array.from({ length: count }, (_, i) => i);
   return {
     ...defaults(),
+    exportMode: "simple",
+    manualEncoder: hasProjectEncoder(),
     preset: "master",
     name: state.value!.library?.name ?? script.project,
     folder: "",
@@ -152,7 +197,7 @@ export function Settings({
   const oversizedCover = covers.some(size => !fitsCover(size));
   const coverOnly = !!covers.length && !o.video && !o.audio && !(o.captions && o.sidecar !== "off");
   const preset = o.preset ?? "custom";
-  const [advanced, setAdvanced] = useState(false);
+  const advanced = o.exportMode === "advanced";
   const { audioCodecs, containers, deliveryPresets } = runtime.formats ?? basicFormats;
   const { info, status } = hardware.value;
   const devices = info?.outputs;
@@ -169,9 +214,15 @@ export function Settings({
     .filter(c => runtime.formats || c.codec === "h264");
   const choices = encoders(o.container);
   const selected = encoderName(o.encoder, o.codec);
-  const caps = choices.find((c) => c.name === selected)?.caps;
-  const missing = o.video && !caps;
-  const error = o.video && tuningError(o, caps);
+  const automatic = automaticEncoderLabel(o.manualEncoder ? { ...o, encoder: "cpu", manualEncoder: false } : o);
+  const plan = fastExportPlan(o, s, !!runtime.hardware);
+  const caps = selectedEncoder(devices ?? [], o, gpus)?.caps;
+  const missing = o.video && (automaticAv1(o)
+    ? !choices.some(c => c.codec === "av1" && (!hdrOutput(o) || c.caps.main10))
+    : !caps);
+  const invalidDepth = o.codec === "av1" && hdrOutput(o) &&
+    (o.tuning?.bitDepth === 8 || (!automaticAv1(o) && caps && !caps.main10));
+  const error = o.video && (invalidDepth ? "bitDepth" : tuningError(o, caps));
   const noLanes = o.audio && (mode.files || mode.tracks) && !lanes.length;
   const captions =
     o.captions &&
@@ -188,7 +239,9 @@ export function Settings({
       change({ encoder: "cpu", tuning: undefined, bitrate: 0 });
     } else if (o.preset === "master") {
       const { codec, encoder } = defaults();
-      if (codec !== o.codec || encoder !== o.encoder) change({ codec, encoder, tuning: undefined });
+      const manualEncoder = hasProjectEncoder();
+      if (codec !== o.codec || encoder !== o.encoder || manualEncoder !== o.manualEncoder)
+        change({ codec, encoder, manualEncoder, tuning: undefined });
     }
   }, [s.codecs?.format, s.codecs?.exportEncoder, gpus?.length, o.encoder]);
 
@@ -256,7 +309,7 @@ export function Settings({
     };
     if (id === "custom") change({ preset: id });
     else {
-      change({ ...defaults(), ...presets[id], preset: id });
+      change({ ...defaults(), ...presets[id], preset: id, manualEncoder: id === "master" && hasProjectEncoder() });
       setTab(id === "music" ? "audio" : "video");
     }
   }
@@ -292,8 +345,9 @@ export function Settings({
       {dl(key)}
     </label>
   );
-  const size = (scale: number) =>
-    [s.width, s.height].map((n) => Math.ceil(Math.floor(n * scale) / 2) * 2).join(" × ");
+  const resolution = deliveryResolution(s, o.scale);
+  const timeline = deliveryResolution(s, 1);
+  const resolutions = deliveryResolutions(s, o.scale);
   const pixels = s.width * s.height * o.scale ** 2 * o.fps;
   const videoRate = !o.video
     ? 0
@@ -301,7 +355,9 @@ export function Settings({
       ? (pixels * 2.36) / 1000
       : image
         ? (pixels * (o.codec === "gif" ? 3 : 0.65)) / 1000
-        : o.bitrate || (pixels * (o.codec === "h264" ? 0.14 : 0.09)) / 1000;
+        : plan
+          ? plan.bitrate / 1000
+          : o.bitrate || (pixels * (o.codec === "h264" ? 0.14 : 0.09)) / 1000;
   const singleRate = !o.audio
     ? 0
     : o.audioCodec.startsWith("pcm") || o.audioCodec === "flac"
@@ -339,7 +395,7 @@ export function Settings({
           <button
             type="button"
             aria-pressed={advanced === value}
-            onClick={() => setAdvanced(value)}
+            onClick={() => change({ exportMode: value ? "advanced" : "simple" })}
           >
             {dl(value ? "advancedMode" : "simple")}
           </button>
@@ -458,14 +514,18 @@ export function Settings({
                     <select
                       id="delivery-encoder"
                       name="encoder"
-                      value={selected}
+                      value={automatic && !o.manualEncoder ? "auto" : selected}
                       disabled={!devices}
                       onChange={(e) => {
+                        // Retain the target bitrate and use software if browser encoding fails.
+                        if (e.currentTarget.value === "auto")
+                          return change({ encoder: "cpu", manualEncoder: false, preset: "custom" });
                         const item = choices.find((c) => c.name === e.currentTarget.value);
-                        if (item) configure({ encoder: item.encoder, codec: item.codec });
+                        if (item) configure({ encoder: item.encoder, codec: item.codec, manualEncoder: true });
                       }}
                     >
-                      {!caps && (
+                      {automatic && <option value="auto">{automatic}</option>}
+                      {!caps && missing && (
                         <option value={selected} disabled>
                           {devices ? t("ps_missingDevice") : encoderLabel(o.encoder, o.codec)}
                         </option>
@@ -492,15 +552,29 @@ export function Settings({
                     </label>
                   )}
                   <hr />
-                  {select(
-                    "scale",
-                    t("ps_preset"),
-                    [1, 0.75, 2 / 3, 0.5, 0.25, 4 / 3, 1.5, 2].filter(
-                      (v) => Math.max(s.width, s.height) * v <= 8192,
-                    ),
-                    (v) => (v === 1 ? dl("resolution") : size(v)),
-                  )}
-                  <div class="dl-pixels">{size(o.scale)}</div>
+                  <label>
+                    {t("ps_preset")}
+                    <select
+                      name="scale"
+                      class="dl-resolution"
+                      value={o.scale === 1 && !o.fixedShortEdge ? "timeline" : String(o.scale)}
+                      onChange={(e) => {
+                        const item = resolutions[e.currentTarget.selectedIndex - 1];
+                        configure({ scale: item?.scale ?? 1, fixedShortEdge: item?.edge });
+                      }}
+                    >
+                      <button type="button"><selectedcontent /></button>
+                      <option value="timeline">
+                        <span>{dl("resolution")}</span>{" "}<span>{timeline.standard}</span>
+                      </option>
+                      {resolutions.map(item => (
+                        <option key={item.label} value={String(item.scale)}>
+                          <span dir="ltr">{item.label}</span>{" "}<span>{item.standard}</span>
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+                  <div class="dl-pixels">{resolution.label}</div>
                   {select(
                     "fps",
                     t("ps_exportFps"),
@@ -662,7 +736,7 @@ export function Settings({
                         disabled={!captions}
                         onChange={() => configure({ embed: !o.embed })}
                       />
-                      {dl("embed")} · {subtitleCodec[o.container]}
+                      {dl("embed")} · {embeddedSubtitleLabel(o.container)}
                     </label>
                   )}
                   {select("sidecar", dl("sidecar"), subtitleFormats, (v) =>
@@ -737,7 +811,7 @@ export function Settings({
               <strong>{coverOnly ? covers.length + " " + t("cvImageCount") : estimate}</strong>
               <small>
                 {o.video
-                  ? size(o.scale) + " · " + o.fps + " fps"
+                  ? resolution.label + " · " + o.fps + " fps"
                   : o.audio
                     ? audioLabel[o.audioCodec]
                     : coverOnly ? t("cvCoverOnly") : o.sidecar.toUpperCase()}

@@ -128,7 +128,7 @@ export function VideoEncoding({ options: o, configure, caps, advanced }: Props) 
         mode,
         c.modes,
         (rateControl) => {
-          const capped = rateControl === "vbr" || rateControl === "cqvbr";
+          const capped = (rateControl === "vbr" && !c.svt) || rateControl === "cqvbr";
           const rate = rateControl === "vbr" || rateControl === "cbr";
           configure({
             bitrate: rate ? o.bitrate || 8000 : 0,
@@ -164,7 +164,7 @@ export function VideoEncoding({ options: o, configure, caps, advanced }: Props) 
             "quality",
             mode === "cqp" ? dl("qp") : mode === "crf" ? "CRF" : dl("quality"),
             v.quality,
-            mode === "cqvbr" || (c.cpu && c.x) ? 1 : 0,
+            mode === "cqvbr" || (c.cpu && c.x) || !c.zeroQuality ? 1 : 0,
             c.maxQuality,
             (quality) => tune({ quality }),
             1,
@@ -173,7 +173,7 @@ export function VideoEncoding({ options: o, configure, caps, advanced }: Props) 
           )}
         </>
       )}
-      {(mode === "vbr" || mode === "cqvbr") &&
+      {(c.svt ? mode === "crf" || !!v.maxBitrate : mode === "vbr" || mode === "cqvbr") &&
         numberField("maxBitrate", dl("maxBitrate"), v.maxBitrate, 1, 1000000, (maxBitrate) =>
           tune({ maxBitrate }),
         )}
@@ -191,6 +191,20 @@ export function VideoEncoding({ options: o, configure, caps, advanced }: Props) 
             dl("keyHint"),
           )}
           <h3>{dl("encoderOptions")}</h3>
+          {o.codec === "av1" &&
+            choice(
+              "bitDepth",
+              dl("bitDepth"),
+              v.bitDepth,
+              caps?.main10 || v.bitDepth === 10 ? [undefined, 8, 10] as const : [undefined, 8] as const,
+              (bitDepth) => tune({ bitDepth }),
+              (depth) => depth ? depth + "-bit" : dl("auto"),
+            )}
+          {(c.threads || v.threads !== undefined) &&
+            numberField("threads", dl("threads"), v.threads, 1, 64, (threads) => tune({ threads }))}
+          {(c.parallelism || v.parallelism !== undefined) &&
+            numberField("parallelism", dl("parallelism"), v.parallelism, 0, 6,
+              (parallelism) => tune({ parallelism }), 1, dl("auto"), dl("parallelismHint"))}
           {!!c.speeds.length &&
             !(c.nv && lossless && !caps?.modern) &&
             choice(
@@ -200,8 +214,9 @@ export function VideoEncoding({ options: o, configure, caps, advanced }: Props) 
               c.speeds,
               (speed) => tune({ speed }),
               (speed) => (c.nv && caps?.modern ? speed.toUpperCase() + " · " + dl(speed) : speed),
+              c.svt ? dl("svtPresetHint") : undefined,
             )}
-          {!!c.tunes.length &&
+          {(!!c.tunes.length || !!v.tune) &&
             !lossless &&
             choice(
               "tune",
@@ -209,7 +224,8 @@ export function VideoEncoding({ options: o, configure, caps, advanced }: Props) 
               v.tune,
               [undefined, ...c.tunes],
               (tuneName) => tune({ tune: tuneName }),
-              (value) => (value ? dl(value === "animation" ? "animationTune" : value) : dl("auto")),
+              (value) => value === "psnr" || value === "ssim" ? value.toUpperCase()
+                : value ? dl(value === "animation" ? "animationTune" : value) : dl("auto"),
             )}
           {c.nv &&
             !lossless &&
