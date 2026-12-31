@@ -34,14 +34,16 @@ Use `latest` for everyday editing. To test another version, choose a channel wit
 | Testing | `npm install -g @gamegeek-saikel/scenotion@beta` | Beta |
 | Experimental | `npm install -g @gamegeek-saikel/scenotion@alpha` | Alpha |
 
-Maintainers select the channel at release time. Check the installed version before starting the editor. The stable release reports `1.0.0` without an `-rc` suffix.
+Maintainers select the channel at release time. Check the installed version before starting the editor. The stable release reports `1.0.1` without an `-rc` suffix.
 
 ~~~bash
 scenotion --version
 scenotion start
 ~~~
 
-The first start needs an internet connection. The launcher extracts the bundled source into `~/.scenotion/runtime/`, installs locked dependencies and builds the UI. Subsequent starts reuse that installation. Press **Ctrl+C** to stop the service.
+The first start needs an internet connection. The launcher extracts the bundled source into `~/.scenotion/runtime/`, installs locked dependencies and builds the UI. Subsequent starts reuse that installation.
+
+Each time you run `scenotion start`, the editor opens in your default browser once the server is ready. Press **Ctrl+C** to stop the service.
 
 ### Run from Git
 
@@ -54,7 +56,7 @@ npm run serve
 
 ### Open a project
 
-1. Open the URL that Vite prints. To follow the [sample walkthrough](#seed-geometry), open **Seed Geometry**. To edit your own footage, create a project or import a folder and continue below.
+1. If the editor doesn't open automatically, open the URL that Vite prints in your browser. To follow the [sample walkthrough](#seed-geometry), open **Seed Geometry**. To edit your own footage, create a project or import a folder and continue below.
 2. In **Project media**, import a video and click its source monitor icon. Press **I** and **O** to mark the range, then choose **Insert** or **Overwrite**.
 3. Select a clip on the timeline. Press **T** to trim adjacent clips or **A** to return to the selection tool. Press **Shift+K** to edit the keyframe curve.
 4. Open the delivery page, choose the language, range and format, and add the job to the queue.

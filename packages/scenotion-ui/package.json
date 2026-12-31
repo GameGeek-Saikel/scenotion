@@ -1,6 +1,6 @@
 {
   "name": "@scenotion/ui",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Scenotion editor UI, forked from Motion Canvas UI",
   "main": "dist/main.js",
   "types": "dist/main.d.ts",

@@ -4,6 +4,10 @@
 
 这里记录 Scenotion 各版本的功能变化、兼容性说明和发布流程调整。安装方法见[快速开始](./README.md#开始剪辑)。
 
+## 1.0.1
+
+- 运行 `scenotion start` 后，编辑器会在服务就绪时自动在默认浏览器中打开。如果默认端口已被占用，浏览器会打开实际使用的地址。
+
 ## 1.0.0
 
 Scenotion 首个正式版。主应用、编辑器、UI、MCP 服务和 npm 命令行包统一使用 `1.0.0`。以下是自 `1.0.0-rc.3` 以来的主要变化。
@@ -64,6 +68,10 @@ Scenotion 首个正式版。主应用、编辑器、UI、MCP 服务和 npm 命�
 ## English
 
 See [Getting started](./README.en.md#start-editing) for installation instructions.
+
+### 1.0.1
+
+- `scenotion start` now opens the editor in your default browser once the server is ready. If the default port is busy, the browser opens the address the server selected.
 
 ### 1.0.0
 

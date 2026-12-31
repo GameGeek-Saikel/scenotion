@@ -15,7 +15,7 @@ if (command === "--version" || command === "-v") {
   const runtime = prepare();
   process.chdir(runtime);
   const vite = path.join(runtime, "node_modules/vite/bin/vite.js");
-  process.argv = [process.execPath, vite, "--host", "127.0.0.1"];
+  process.argv = [process.execPath, vite, "--host", "127.0.0.1", "--open"];
   await import(pathToFileURL(vite).href);
 } else {
   console.log("Scenotion " + pkg.version + "\n\n  scenotion start       启动本地编辑器 / Start the local editor\n  scenotion --version   显示版本 / Show version");
